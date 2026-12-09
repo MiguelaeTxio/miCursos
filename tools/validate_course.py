@@ -17,6 +17,9 @@ from datetime import datetime
 SCHEMA_VERSION = 1
 CONCEPT_TYPES = ("grammar", "vocabulary", "communication", "phonetics")
 LOG_FILE_NAME = "validate_course.log"
+TEACHING_FIELDS = ("languageName", "voiceLocale", "examReference",
+                   "comprehensionQuestionsIn")
+QUESTION_LANGUAGES = ("target", "instruction")
 
 _log_file = None
 
@@ -102,6 +105,32 @@ def _check_text_list(report, items, where):
                          "texto vacío o no válido")
 
 
+def _check_teaching(report, teaching):
+    """
+    Checks the optional teaching sheet: every field optional, but if
+    present it must be a non-empty string, and
+    comprehensionQuestionsIn must be 'target' or 'instruction'.
+    ---
+    Comprueba la ficha didáctica opcional: todos los campos son
+    opcionales, pero si están deben ser texto no vacío, y
+    comprehensionQuestionsIn debe ser 'target' o 'instruction'.
+    """
+    if teaching is None:
+        return
+    if not isinstance(teaching, dict):
+        report.error("teaching", "debe ser un objeto")
+        return
+    for key, value in teaching.items():
+        if key not in TEACHING_FIELDS:
+            report.error("teaching", "campo desconocido '%s'" % key)
+        elif not isinstance(value, str) or not value.strip():
+            report.error("teaching", "'%s' debe ser texto no vacío" % key)
+    questions = teaching.get("comprehensionQuestionsIn")
+    if isinstance(questions, str) and questions not in QUESTION_LANGUAGES:
+        report.error("teaching", "comprehensionQuestionsIn debe ser "
+                     "'target' o 'instruction'")
+
+
 def validate_course(path, expected):
     """
     Validates one course.json against the index entry that points to
@@ -129,7 +158,12 @@ def validate_course(path, expected):
     if version is not None and version != expected.get("version"):
         report.error("curso", "'version' no coincide con index.json")
     _require(report, course, "title", str, "curso")
-    _require(report, course, "instructionLanguage", str, "curso")
+    instruction = _require(report, course, "instructionLanguage", str,
+                           "curso")
+    if instruction is not None and instruction != "es":
+        report.error("curso", "instructionLanguage debe ser 'es': la "
+                     "app está en castellano")
+    _check_teaching(report, course.get("teaching"))
 
     course_id = course.get("id", "")
     source_ids = set()

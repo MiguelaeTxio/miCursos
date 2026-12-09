@@ -46,7 +46,7 @@ Lista de cursos disponibles. La app lo lee primero.
       "level": "A2",
       "title": "Francés A2 (MCER)",
       "path": "fr/A2/course.json",
-      "version": 1
+      "version": 3
     }
   ]
 }
@@ -65,8 +65,14 @@ Lista de cursos disponibles. La app lo lee primero.
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 1,
+  "version": 3,
   "title": "Francés A2 (MCER)",
+  "teaching": {
+    "languageName": "francés",
+    "voiceLocale": "fr-FR",
+    "examReference": "el DELF A2",
+    "comprehensionQuestionsIn": "target"
+  },
   "sources": [
     { "id": "beacco-a2-2008", "title": "Niveau A2 pour le français…", "url": "…" }
   ],
@@ -95,7 +101,10 @@ Lista de cursos disponibles. La app lo lee primero.
 
 | Campo | Regla |
 |---|---|
-| `instructionLanguage` | Idioma de las explicaciones (`es`). |
+| `language` | Código ISO 639-1 del idioma que se aprende (`fr`, `en`, `de`…). |
+| `level` | Nivel del MCER (`A1`, `A2`, `B1`…). |
+| `instructionLanguage` | Idioma de las explicaciones. Siempre `es`: la app está en castellano. |
+| `teaching` | Ficha didáctica, opcional (ver abajo). |
 | `sources[]` | Fuentes del curso; cada `id` es único. `url` es opcional. |
 | `units[].id` | Empieza por el `id` del curso más un punto. Único. |
 | `units[].number` | Correlativo desde 1, en orden de estudio. |
@@ -110,6 +119,45 @@ Lista de cursos disponibles. La app lo lee primero.
 apunta a ellos, así que una vez publicado un `id` no se renombra ni se
 reutiliza para otra cosa: si un concepto cambia de sentido, se crea
 uno nuevo.
+
+### `teaching` (ficha didáctica, opcional)
+
+Lo que cambia con el idioma y el nivel y la app no puede deducir del
+código de idioma. Todos los campos son opcionales; lo que falte se
+deduce como dice la tabla.
+
+| Campo | Para qué | Si falta |
+|---|---|---|
+| `languageName` | Nombre del idioma en castellano, en minúscula, para las instrucciones a Gemini y los textos de la app («francés»). | El nombre que da Android para `language` («inglés», «alemán»…). |
+| `voiceLocale` | Voz del móvil que lee diálogos y frases modelo (`fr-FR`, `en-GB`, `pt-BR`…). | `language` tal cual (la voz por defecto de ese idioma). |
+| `examReference` | Examen oficial que se toma como modelo, tal como se diría en una frase («el DELF A2», «el Cambridge A2 Key»). | «el examen oficial de nivel {level}». |
+| `comprehensionQuestionsIn` | `target`: preguntas y respuestas de comprensión (Escuchar, Leer) en el idioma del curso, como en su examen oficial; las faltas de idioma se señalan como leves y no cuentan. `instruction`: en castellano. | `target`. |
+
+---
+
+## Dar de alta un curso nuevo
+
+La app ya está preparada para varios cursos (hito H14 de miA2F): un
+curso nuevo no exige tocar su código.
+
+1. Crear `{idioma}/{nivel}/course.json` con el formato de arriba: `id`
+   del tipo `{idioma}-{nivel}` en minúscula (`fr-b1`, `en-a2`), todos
+   los identificadores con ese prefijo, y su ficha `teaching`.
+2. Añadir sus fuentes a la tabla de fuentes de este README (cada
+   idioma y nivel tiene su referencial propio; no se copia el del
+   francés A2).
+3. Añadir su entrada a `index.json` con la misma `version` que su
+   `course.json`.
+4. Pasar el validador (sección siguiente) y commitear.
+
+En la app aparece en **Ajustes → Curso**. Cada curso lleva su propio
+progreso, también en la copia de Drive; cambiar de curso no borra
+nada.
+
+Lo que **no** viaja con el curso y sigue siendo de la app: los juegos
+con datos propios de un idioma («Être o avoir» y «Concordancias» solo
+salen en cursos de francés). Los juegos de vocabulario los prepara
+Gemini y sirven para cualquier idioma.
 
 ### Validación
 

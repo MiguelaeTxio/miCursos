@@ -4,8 +4,14 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 2,
+  "version": 3,
   "title": "Francés A2 (MCER)",
+  "teaching": {
+    "languageName": "francés",
+    "voiceLocale": "fr-FR",
+    "examReference": "el DELF A2",
+    "comprehensionQuestionsIn": "target"
+  },
   "sources": [
     {
       "id": "cefr-cv-2020",
