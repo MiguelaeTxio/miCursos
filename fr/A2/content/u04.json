@@ -1,0 +1,3433 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u04",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e001",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de être con je:",
+      "options": [
+        {
+          "text": "j'étais",
+          "correct": true
+        },
+        {
+          "text": "je étais",
+          "why": "Ante vocal se apostrofa: j'étais."
+        },
+        {
+          "text": "j'ai été",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "je suis",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e002",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de être con il:",
+      "options": [
+        {
+          "text": "il était",
+          "correct": true
+        },
+        {
+          "text": "il étais",
+          "why": "Con il la terminación es -ait."
+        },
+        {
+          "text": "il a été",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "il est",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e003",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de être con nous:",
+      "options": [
+        {
+          "text": "nous étions",
+          "correct": true
+        },
+        {
+          "text": "nous étons",
+          "why": "La terminación es -ions."
+        },
+        {
+          "text": "nous sommes",
+          "why": "Es presente."
+        },
+        {
+          "text": "nous étaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e004",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de être con ils:",
+      "options": [
+        {
+          "text": "ils étaient",
+          "correct": true
+        },
+        {
+          "text": "ils étais",
+          "why": "Con ils: -aient."
+        },
+        {
+          "text": "ils sont",
+          "why": "Es presente."
+        },
+        {
+          "text": "ils étions",
+          "why": "-ions es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e005",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de avoir con j':",
+      "options": [
+        {
+          "text": "j'avais",
+          "correct": true
+        },
+        {
+          "text": "j'ai eu",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "j'avait",
+          "why": "Con je: -ais."
+        },
+        {
+          "text": "j'aurai",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e006",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de avoir con tu:",
+      "options": [
+        {
+          "text": "tu avais",
+          "correct": true
+        },
+        {
+          "text": "tu avait",
+          "why": "Con tu: -ais."
+        },
+        {
+          "text": "tu as",
+          "why": "Es presente."
+        },
+        {
+          "text": "tu avez",
+          "why": "Avez es presente de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e007",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de avoir con vous:",
+      "options": [
+        {
+          "text": "vous aviez",
+          "correct": true
+        },
+        {
+          "text": "vous avez",
+          "why": "Es presente."
+        },
+        {
+          "text": "vous avions",
+          "why": "-ions es de nous."
+        },
+        {
+          "text": "vous avaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e008",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Imparfait de avoir con elles:",
+      "options": [
+        {
+          "text": "elles avaient",
+          "correct": true
+        },
+        {
+          "text": "elles avait",
+          "why": "Plural: -aient."
+        },
+        {
+          "text": "elles ont",
+          "why": "Es presente."
+        },
+        {
+          "text": "elles aviez",
+          "why": "-iez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e009",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "«Cuando era pequeño, tenía un perro» se dice:",
+      "options": [
+        {
+          "text": "Quand j'étais petit, j'avais un chien.",
+          "correct": true
+        },
+        {
+          "text": "Quand j'ai été petit, j'ai eu un chien.",
+          "why": "Para describir el pasado se usa el imparfait."
+        },
+        {
+          "text": "Quand je suis petit, j'ai un chien.",
+          "why": "Es presente."
+        },
+        {
+          "text": "Quand j'étais petit, j'avait un chien.",
+          "why": "Con je: avais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e010",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Para qué sirve el imparfait en A2?",
+      "options": [
+        {
+          "text": "Para describir cómo eran las cosas en el pasado",
+          "correct": true
+        },
+        {
+          "text": "Para hablar del futuro",
+          "why": "El futuro es otro tiempo."
+        },
+        {
+          "text": "Para dar órdenes",
+          "why": "Eso es el imperativo."
+        },
+        {
+          "text": "Para contar una acción puntual terminada",
+          "why": "Eso es el passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e011",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "La maison était grande.",
+          "correct": true
+        },
+        {
+          "text": "La maison étais grande.",
+          "why": "Con la maison (= elle): était."
+        },
+        {
+          "text": "La maison étaient grande.",
+          "why": "Singular: était."
+        },
+        {
+          "text": "La maison a été grande.",
+          "why": "Para describir: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e012",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Nous avions une voiture rouge.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons une voiture rouge.",
+          "why": "Es presente."
+        },
+        {
+          "text": "Nous avions un voiture rouge.",
+          "why": "Voiture es femenino: une."
+        },
+        {
+          "text": "Nous aviez une voiture rouge.",
+          "why": "-iez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e013",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il y avait beaucoup de monde.",
+          "correct": true
+        },
+        {
+          "text": "Il y était beaucoup de monde.",
+          "why": "Il y a en imparfait es il y avait."
+        },
+        {
+          "text": "Il avait beaucoup de monde.",
+          "why": "Falta y: il y avait."
+        },
+        {
+          "text": "Il y avaient beaucoup de monde.",
+          "why": "Il y avait es invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e014",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "«Había un parque» se dice:",
+      "options": [
+        {
+          "text": "Il y avait un parc.",
+          "correct": true
+        },
+        {
+          "text": "Il était un parc.",
+          "why": "«Había» = il y avait."
+        },
+        {
+          "text": "Il y a eu un parc.",
+          "why": "Para describir: il y avait."
+        },
+        {
+          "text": "Il avait un parc.",
+          "why": "Significa «él tenía un parque»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e015",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "«Estaba cansada» (ella) se dice:",
+      "options": [
+        {
+          "text": "Elle était fatiguée.",
+          "correct": true
+        },
+        {
+          "text": "Elle avait fatiguée.",
+          "why": "Estar cansado: être fatigué."
+        },
+        {
+          "text": "Elle était fatigué.",
+          "why": "Concordancia: fatiguée."
+        },
+        {
+          "text": "Elle étaient fatiguée.",
+          "why": "Singular: était."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e016",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "«Tenían frío» (ellos) se dice:",
+      "options": [
+        {
+          "text": "Ils avaient froid.",
+          "correct": true
+        },
+        {
+          "text": "Ils étaient froid.",
+          "why": "Tener frío: avoir froid."
+        },
+        {
+          "text": "Ils avait froid.",
+          "why": "Plural: avaient."
+        },
+        {
+          "text": "Ils ont eu froid.",
+          "why": "Para describir: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e017",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Completa: Mon grand-père ___ très gentil.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "étais",
+          "why": "Con él: était."
+        },
+        {
+          "text": "avait",
+          "why": "Para describir el carácter: être."
+        },
+        {
+          "text": "étaient",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e018",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Completa: Avant, j'___ les cheveux longs.",
+      "options": [
+        {
+          "text": "avais",
+          "correct": true
+        },
+        {
+          "text": "étais",
+          "why": "Tener el pelo largo: avoir."
+        },
+        {
+          "text": "avait",
+          "why": "Con je: avais."
+        },
+        {
+          "text": "ai eu",
+          "why": "Para describir: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e019",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ quel âge en 2010 ?",
+      "options": [
+        {
+          "text": "aviez",
+          "correct": true
+        },
+        {
+          "text": "étiez",
+          "why": "La edad se dice con avoir."
+        },
+        {
+          "text": "avez",
+          "why": "Es presente."
+        },
+        {
+          "text": "avaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e020",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ heureux dans ce village.",
+      "options": [
+        {
+          "text": "étions",
+          "correct": true
+        },
+        {
+          "text": "avions",
+          "why": "Ser feliz: être heureux."
+        },
+        {
+          "text": "sommes",
+          "why": "Es presente."
+        },
+        {
+          "text": "étaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e021",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: J'___ timide. (imparfait)",
+      "answers": [
+        "étais"
+      ],
+      "explanation": "J'étais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e022",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Tu ___ content ? (imparfait)",
+      "answers": [
+        "étais"
+      ],
+      "explanation": "Tu étais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e023",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Elle ___ professeure. (imparfait)",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Elle était."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e024",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Nous ___ voisins. (imparfait)",
+      "answers": [
+        "étions"
+      ],
+      "explanation": "Nous étions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e025",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Vous ___ en vacances ? (imparfait)",
+      "answers": [
+        "étiez"
+      ],
+      "explanation": "Vous étiez."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e026",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Les rues ___ vides. (imparfait)",
+      "answers": [
+        "étaient"
+      ],
+      "explanation": "Ils/elles étaient."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e027",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: J'___ dix ans. (imparfait)",
+      "answers": [
+        "avais"
+      ],
+      "explanation": "J'avais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e028",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Tu ___ un vélo ? (imparfait)",
+      "answers": [
+        "avais"
+      ],
+      "explanation": "Tu avais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e029",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Il ___ peur du noir. (imparfait)",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Il avait."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e030",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Nous ___ un jardin. (imparfait)",
+      "answers": [
+        "avions"
+      ],
+      "explanation": "Nous avions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e031",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Vous ___ des animaux ? (imparfait)",
+      "answers": [
+        "aviez"
+      ],
+      "explanation": "Vous aviez."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e032",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Mes parents ___ un restaurant. (imparfait)",
+      "answers": [
+        "avaient"
+      ],
+      "explanation": "Ils avaient."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e033",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: Il y ___ une boulangerie ici. (había)",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Il y avait."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e034",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: Quand j'___ petite, j'habitais à Cadix.",
+      "answers": [
+        "étais"
+      ],
+      "explanation": "J'étais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e035",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: C'___ un beau jour. (imparfait)",
+      "answers": [
+        "était"
+      ],
+      "explanation": "C'était."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e036",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: Mon chien ___ noir et blanc. (imparfait)",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Il était."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e037",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: Ils ___ faim après le match. (imparfait)",
+      "answers": [
+        "avaient"
+      ],
+      "explanation": "Avoir faim: ils avaient."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e038",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: Ma rue ___ très calme. (imparfait)",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Elle était."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e039",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: J'___ beaucoup d'amis au collège. (imparfait)",
+      "answers": [
+        "avais"
+      ],
+      "explanation": "J'avais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.e040",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ jeunes et sans argent. (imparfait)",
+      "answers": [
+        "étions"
+      ],
+      "explanation": "Nous étions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e001",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Imparfait de faire con il (el tiempo):",
+      "options": [
+        {
+          "text": "il faisait",
+          "correct": true
+        },
+        {
+          "text": "il fesait",
+          "why": "Se escribe faisait."
+        },
+        {
+          "text": "il a fait",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "il fait",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e002",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Imparfait de aller con nous:",
+      "options": [
+        {
+          "text": "nous allions",
+          "correct": true
+        },
+        {
+          "text": "nous allons",
+          "why": "Es presente."
+        },
+        {
+          "text": "nous allâmes",
+          "why": "Es passé simple, no se usa en A2."
+        },
+        {
+          "text": "nous allaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e003",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Imparfait de aller con je:",
+      "options": [
+        {
+          "text": "j'allais",
+          "correct": true
+        },
+        {
+          "text": "je allais",
+          "why": "Ante vocal: j'allais."
+        },
+        {
+          "text": "j'allait",
+          "why": "Con je: -ais."
+        },
+        {
+          "text": "je vais",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e004",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Imparfait de faire con je:",
+      "options": [
+        {
+          "text": "je faisais",
+          "correct": true
+        },
+        {
+          "text": "je faisait",
+          "why": "Con je: -ais."
+        },
+        {
+          "text": "je fais",
+          "why": "Es presente."
+        },
+        {
+          "text": "je fesais",
+          "why": "Se escribe faisais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e005",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Imparfait de faire con ils:",
+      "options": [
+        {
+          "text": "ils faisaient",
+          "correct": true
+        },
+        {
+          "text": "ils faisait",
+          "why": "Plural: -aient."
+        },
+        {
+          "text": "ils font",
+          "why": "Es presente."
+        },
+        {
+          "text": "ils faisions",
+          "why": "-ions es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e006",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Imparfait de aller con vous:",
+      "options": [
+        {
+          "text": "vous alliez",
+          "correct": true
+        },
+        {
+          "text": "vous allez",
+          "why": "Es presente."
+        },
+        {
+          "text": "vous allions",
+          "why": "-ions es de nous."
+        },
+        {
+          "text": "vous alliiez",
+          "why": "Una sola i: alliez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e007",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "«Hacía calor» se dice:",
+      "options": [
+        {
+          "text": "Il faisait chaud.",
+          "correct": true
+        },
+        {
+          "text": "Il était chaud.",
+          "why": "Para el tiempo: il faisait."
+        },
+        {
+          "text": "Il avait chaud.",
+          "why": "Significa «él tenía calor»."
+        },
+        {
+          "text": "Il a fait chaud.",
+          "why": "Para describir: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e008",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "«Íbamos a la playa todos los veranos» se dice:",
+      "options": [
+        {
+          "text": "Nous allions à la plage tous les étés.",
+          "correct": true
+        },
+        {
+          "text": "Nous sommes allés à la plage tous les étés.",
+          "why": "Costumbre pasada: imparfait."
+        },
+        {
+          "text": "Nous allons à la plage tous les étés.",
+          "why": "Es presente."
+        },
+        {
+          "text": "Nous allions en la plage tous les étés.",
+          "why": "Se dice à la plage."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e009",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "¿Qué expresa «nous allions» en «Le dimanche, nous allions chez mamie»?",
+      "options": [
+        {
+          "text": "Una costumbre del pasado",
+          "correct": true
+        },
+        {
+          "text": "Una acción única",
+          "why": "Una acción única iría en passé composé."
+        },
+        {
+          "text": "Un plan futuro",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Una orden",
+          "why": "No es imperativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e010",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Le samedi, je faisais du vélo.",
+          "correct": true
+        },
+        {
+          "text": "Le samedi, j'ai fait du vélo.",
+          "why": "Costumbre: imparfait."
+        },
+        {
+          "text": "Le samedi, je faisait du vélo.",
+          "why": "Con je: faisais."
+        },
+        {
+          "text": "Le samedi, je faisais de vélo.",
+          "why": "Faire du vélo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e011",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Où est-ce que tu allais en vacances ?",
+          "correct": true
+        },
+        {
+          "text": "Où est-ce que tu allait en vacances ?",
+          "why": "Con tu: allais."
+        },
+        {
+          "text": "Où est-ce que tu as allé en vacances ?",
+          "why": "Aller va con être, y aquí es costumbre."
+        },
+        {
+          "text": "Où est-ce que tu allais à vacances ?",
+          "why": "Se dice en vacances."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e012",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Completa: Quand j'étais petit, il ___ très froid l'hiver.",
+      "options": [
+        {
+          "text": "faisait",
+          "correct": true
+        },
+        {
+          "text": "faisais",
+          "why": "Il: faisait."
+        },
+        {
+          "text": "était",
+          "why": "Para el tiempo: faire."
+        },
+        {
+          "text": "a fait",
+          "why": "Descripción: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e013",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Completa: Avant, nous ___ au travail à pied.",
+      "options": [
+        {
+          "text": "allions",
+          "correct": true
+        },
+        {
+          "text": "allons",
+          "why": "Es presente."
+        },
+        {
+          "text": "sommes allés",
+          "why": "Costumbre: imparfait."
+        },
+        {
+          "text": "allaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e014",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Completa: Qu'est-ce que vous ___ le week-end ? (imparfait)",
+      "options": [
+        {
+          "text": "faisiez",
+          "correct": true
+        },
+        {
+          "text": "faisez",
+          "why": "No existe."
+        },
+        {
+          "text": "faites",
+          "why": "Es presente."
+        },
+        {
+          "text": "faisaient",
+          "why": "-aient es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e015",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Completa: Mes cousins ___ souvent à la piscine.",
+      "options": [
+        {
+          "text": "allaient",
+          "correct": true
+        },
+        {
+          "text": "allait",
+          "why": "Plural: allaient."
+        },
+        {
+          "text": "allions",
+          "why": "-ions es de nous."
+        },
+        {
+          "text": "vont",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e016",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ du piano quand tu étais jeune ?",
+      "options": [
+        {
+          "text": "faisais",
+          "correct": true
+        },
+        {
+          "text": "faisait",
+          "why": "Con tu: faisais."
+        },
+        {
+          "text": "fais",
+          "why": "Es presente."
+        },
+        {
+          "text": "as fait",
+          "why": "Costumbre: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e017",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "Terminaciones del imparfait:",
+      "options": [
+        {
+          "text": "-ais, -ais, -ait, -ions, -iez, -aient",
+          "correct": true
+        },
+        {
+          "text": "-ai, -as, -a, -ons, -ez, -ont",
+          "why": "Son las del futuro."
+        },
+        {
+          "text": "-e, -es, -e, -ons, -ez, -ent",
+          "why": "Son las del presente."
+        },
+        {
+          "text": "-é, -é, -é, -és, -és, -és",
+          "why": "Son participios."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e018",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "La raíz del imparfait se forma con:",
+      "options": [
+        {
+          "text": "la forma de nous del presente sin -ons",
+          "correct": true
+        },
+        {
+          "text": "el infinitivo completo",
+          "why": "El infinitivo es la base del futuro."
+        },
+        {
+          "text": "el participio pasado",
+          "why": "El participio va con el passé composé."
+        },
+        {
+          "text": "la forma de je del presente",
+          "why": "Se parte de nous: nous faisons → fais-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e019",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "«Hacía buen tiempo y paseábamos» se dice:",
+      "options": [
+        {
+          "text": "Il faisait beau et nous nous promenions.",
+          "correct": true
+        },
+        {
+          "text": "Il était beau et nous nous promenions.",
+          "why": "El tiempo: il faisait beau."
+        },
+        {
+          "text": "Il faisait beau et nous promenions.",
+          "why": "Falta el pronombre: nous nous promenions."
+        },
+        {
+          "text": "Il a fait beau et nous nous sommes promenés.",
+          "why": "Descripción y costumbre: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e020",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "choice",
+      "prompt": "«¿Adónde ibas?» (tú) se dice:",
+      "options": [
+        {
+          "text": "Où est-ce que tu allais ?",
+          "correct": true
+        },
+        {
+          "text": "Où est-ce que tu vas ?",
+          "why": "Es presente."
+        },
+        {
+          "text": "Où est-ce que tu es allé ?",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "Où est-ce que tu iras ?",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e021",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con faire: Il ___ beau. (imparfait)",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Il faisait."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e022",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con faire: Je ___ mes devoirs le soir. (imparfait)",
+      "answers": [
+        "faisais"
+      ],
+      "explanation": "Je faisais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e023",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con faire: Tu ___ du sport ? (imparfait)",
+      "answers": [
+        "faisais"
+      ],
+      "explanation": "Tu faisais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e024",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con faire: Nous ___ la fête le samedi. (imparfait)",
+      "answers": [
+        "faisions"
+      ],
+      "explanation": "Nous faisions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e025",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con faire: Vous ___ du ski ? (imparfait)",
+      "answers": [
+        "faisiez"
+      ],
+      "explanation": "Vous faisiez."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e026",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con faire: Elles ___ la cuisine ensemble. (imparfait)",
+      "answers": [
+        "faisaient"
+      ],
+      "explanation": "Elles faisaient."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e027",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con aller: J'___ à l'école à vélo. (imparfait)",
+      "answers": [
+        "allais"
+      ],
+      "explanation": "J'allais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e028",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con aller: Tu ___ souvent au cinéma ? (imparfait)",
+      "answers": [
+        "allais"
+      ],
+      "explanation": "Tu allais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e029",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con aller: Il ___ chez ses grands-parents. (imparfait)",
+      "answers": [
+        "allait"
+      ],
+      "explanation": "Il allait."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e030",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con aller: Nous ___ à la montagne en hiver. (imparfait)",
+      "answers": [
+        "allions"
+      ],
+      "explanation": "Nous allions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e031",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con aller: Vous ___ au marché le dimanche ? (imparfait)",
+      "answers": [
+        "alliez"
+      ],
+      "explanation": "Vous alliez."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e032",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa con aller: Ils ___ à la messe. (imparfait)",
+      "answers": [
+        "allaient"
+      ],
+      "explanation": "Ils allaient."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e033",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Il ___ froid dans la maison. (hacía)",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Il faisait froid."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e034",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Le dimanche, on ___ au parc. (iba)",
+      "answers": [
+        "allait"
+      ],
+      "explanation": "On allait."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e035",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Quand il ___ chaud, on se baignait. (hacía)",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Il faisait chaud."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e036",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Mon père ___ la vaisselle tous les soirs. (hacía)",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Il faisait."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e037",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ en Bretagne chaque été. (íbamos)",
+      "answers": [
+        "allions"
+      ],
+      "explanation": "Nous allions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e038",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce que tu ___ le mercredi après-midi ? (hacías)",
+      "answers": [
+        "faisais"
+      ],
+      "explanation": "Tu faisais."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e039",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Mes amis et moi, nous ___ du foot dans la rue. (hacíamos)",
+      "answers": [
+        "faisions"
+      ],
+      "explanation": "Nous faisions."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.e040",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "type": "gap",
+      "prompt": "Completa: Ma mère ___ au travail en bus. (iba)",
+      "answers": [
+        "allait"
+      ],
+      "explanation": "Elle allait."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e001",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hace buen tiempo» se dice:",
+      "options": [
+        {
+          "text": "Il fait beau.",
+          "correct": true
+        },
+        {
+          "text": "Il est beau.",
+          "why": "Para el tiempo se usa il fait."
+        },
+        {
+          "text": "Il fait bon temps.",
+          "why": "Se dice il fait beau."
+        },
+        {
+          "text": "C'est beau temps.",
+          "why": "Se dice il fait beau."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e002",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hace mal tiempo» se dice:",
+      "options": [
+        {
+          "text": "Il fait mauvais.",
+          "correct": true
+        },
+        {
+          "text": "Il fait mal.",
+          "why": "Il fait mal no es del tiempo."
+        },
+        {
+          "text": "Il est mauvais.",
+          "why": "Para el tiempo: il fait."
+        },
+        {
+          "text": "Il fait mauvaise.",
+          "why": "Invariable: mauvais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e003",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Llueve» se dice:",
+      "options": [
+        {
+          "text": "Il pleut.",
+          "correct": true
+        },
+        {
+          "text": "Il fait pluie.",
+          "why": "Se dice il pleut."
+        },
+        {
+          "text": "Il pleuve.",
+          "why": "Presente: il pleut."
+        },
+        {
+          "text": "Il y a pleut.",
+          "why": "Se dice il pleut."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e004",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Nieva» se dice:",
+      "options": [
+        {
+          "text": "Il neige.",
+          "correct": true
+        },
+        {
+          "text": "Il fait neige.",
+          "why": "Se dice il neige."
+        },
+        {
+          "text": "Il neigé.",
+          "why": "Neigé es participio."
+        },
+        {
+          "text": "Il nieve.",
+          "why": "Se dice il neige."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e005",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hace viento» se dice:",
+      "options": [
+        {
+          "text": "Il y a du vent.",
+          "correct": true
+        },
+        {
+          "text": "Il fait vent.",
+          "why": "Se dice il y a du vent."
+        },
+        {
+          "text": "Il est du vent.",
+          "why": "Se dice il y a du vent."
+        },
+        {
+          "text": "Il y a de vent.",
+          "why": "Partitivo: du vent."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e006",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Está nublado» se dice:",
+      "options": [
+        {
+          "text": "Il y a des nuages.",
+          "correct": true
+        },
+        {
+          "text": "Il fait des nuages.",
+          "why": "Se dice il y a des nuages."
+        },
+        {
+          "text": "Il est nuage.",
+          "why": "Se dice il y a des nuages."
+        },
+        {
+          "text": "Il nuage.",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e007",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hace sol» se dice:",
+      "options": [
+        {
+          "text": "Il y a du soleil.",
+          "correct": true
+        },
+        {
+          "text": "Il soleille.",
+          "why": "No existe; se dice il y a du soleil."
+        },
+        {
+          "text": "Il est du soleil.",
+          "why": "Se dice il y a du soleil."
+        },
+        {
+          "text": "Il soleil.",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e008",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hace 30 grados» se dice:",
+      "options": [
+        {
+          "text": "Il fait trente degrés.",
+          "correct": true
+        },
+        {
+          "text": "Il est trente degrés.",
+          "why": "Para la temperatura: il fait."
+        },
+        {
+          "text": "Il fait trente degré.",
+          "why": "Plural: degrés."
+        },
+        {
+          "text": "Il fait trente grades.",
+          "why": "Se dice degrés."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e009",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Ayer llovió» se dice:",
+      "options": [
+        {
+          "text": "Hier, il a plu.",
+          "correct": true
+        },
+        {
+          "text": "Hier, il a pleuvu.",
+          "why": "Pleuvoir hace plu."
+        },
+        {
+          "text": "Hier, il est plu.",
+          "why": "Pleuvoir va con avoir."
+        },
+        {
+          "text": "Hier, il pleut.",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e010",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hacía frío» se dice:",
+      "options": [
+        {
+          "text": "Il faisait froid.",
+          "correct": true
+        },
+        {
+          "text": "Il avait froid.",
+          "why": "Significa «él tenía frío»."
+        },
+        {
+          "text": "Il était froid.",
+          "why": "Para el tiempo: il faisait."
+        },
+        {
+          "text": "Il fait froid.",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e011",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«¿Qué tiempo hace?» se dice:",
+      "options": [
+        {
+          "text": "Quel temps fait-il ?",
+          "correct": true
+        },
+        {
+          "text": "Quel temps est-il ?",
+          "why": "Se dice quel temps fait-il."
+        },
+        {
+          "text": "Quelle heure fait-il ?",
+          "why": "Heure es la hora."
+        },
+        {
+          "text": "Comment est le temps ?",
+          "why": "La fórmula habitual es quel temps fait-il."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e012",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Mañana hará sol» (previsión) se dice:",
+      "options": [
+        {
+          "text": "Demain, il y aura du soleil.",
+          "correct": true
+        },
+        {
+          "text": "Demain, il y a eu du soleil.",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Demain, il y avait du soleil.",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Demain, il est du soleil.",
+          "why": "Se dice il y aura du soleil."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e013",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "¿Qué significa «Il fait doux»?",
+      "options": [
+        {
+          "text": "Hace una temperatura agradable",
+          "correct": true
+        },
+        {
+          "text": "Hace dulce",
+          "why": "Doux aplicado al tiempo: templado."
+        },
+        {
+          "text": "Hace mucho calor",
+          "why": "Eso es il fait très chaud."
+        },
+        {
+          "text": "Hay niebla",
+          "why": "Niebla es brouillard."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e014",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "¿Qué significa «Il y a du brouillard»?",
+      "options": [
+        {
+          "text": "Hay niebla",
+          "correct": true
+        },
+        {
+          "text": "Hay tormenta",
+          "why": "Tormenta es orage."
+        },
+        {
+          "text": "Hay humo",
+          "why": "Humo es fumée."
+        },
+        {
+          "text": "Hay viento",
+          "why": "Viento es vent."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e015",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "¿Qué significa «un orage»?",
+      "options": [
+        {
+          "text": "una tormenta",
+          "correct": true
+        },
+        {
+          "text": "un arcoíris",
+          "why": "Arcoíris es arc-en-ciel."
+        },
+        {
+          "text": "una ola",
+          "why": "Ola es vague."
+        },
+        {
+          "text": "un huracán",
+          "why": "Huracán es ouragan."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e016",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«En invierno nieva» se dice:",
+      "options": [
+        {
+          "text": "En hiver, il neige.",
+          "correct": true
+        },
+        {
+          "text": "Au hiver, il neige.",
+          "why": "Se dice en hiver."
+        },
+        {
+          "text": "En hiver, il neigeait.",
+          "why": "Es imparfait; aquí hay una verdad general en presente."
+        },
+        {
+          "text": "En hiver, il fait neige.",
+          "why": "Se dice il neige."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e017",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Las cuatro estaciones» son:",
+      "options": [
+        {
+          "text": "le printemps, l'été, l'automne, l'hiver",
+          "correct": true
+        },
+        {
+          "text": "le printemps, l'été, l'automne, la neige",
+          "why": "La neige es la nieve."
+        },
+        {
+          "text": "le soleil, l'été, l'automne, l'hiver",
+          "why": "Le soleil es el sol."
+        },
+        {
+          "text": "le printemps, l'orage, l'automne, l'hiver",
+          "why": "L'orage es la tormenta."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e018",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Llovía cuando salí» se dice:",
+      "options": [
+        {
+          "text": "Il pleuvait quand je suis sorti.",
+          "correct": true
+        },
+        {
+          "text": "Il a plu quand je sortais.",
+          "why": "El fondo (lluvia) va en imparfait; la acción, en passé composé."
+        },
+        {
+          "text": "Il pleut quand je suis sorti.",
+          "why": "Pleut es presente."
+        },
+        {
+          "text": "Il pleuvait quand je sortais.",
+          "why": "La acción puntual de salir va en passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e019",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "¿Qué frase habla de la temperatura?",
+      "options": [
+        {
+          "text": "Il fait moins cinq.",
+          "correct": true
+        },
+        {
+          "text": "Il fait nuit.",
+          "why": "Habla de la noche."
+        },
+        {
+          "text": "Il fait jour.",
+          "why": "Habla del día."
+        },
+        {
+          "text": "Il fait du vélo.",
+          "why": "Habla de una actividad."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e020",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "choice",
+      "prompt": "«Hace un calor horrible» se dice:",
+      "options": [
+        {
+          "text": "Il fait une chaleur terrible.",
+          "correct": true
+        },
+        {
+          "text": "Il est une chaleur terrible.",
+          "why": "Se dice il fait."
+        },
+        {
+          "text": "Il a une chaleur terrible.",
+          "why": "Se dice il fait."
+        },
+        {
+          "text": "Il fait un chaleur terrible.",
+          "why": "Chaleur es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e021",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il ___ beau aujourd'hui.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Il fait beau."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e022",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il ___ froid en janvier. (presente)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Il fait froid."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e023",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il y a du ___ : prends ton chapeau ! (sol)",
+      "answers": [
+        "soleil"
+      ],
+      "explanation": "Il y a du soleil."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e024",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il y a du ___, c'est dangereux en voiture. (niebla)",
+      "answers": [
+        "brouillard"
+      ],
+      "explanation": "Il y a du brouillard."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e025",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il ___ : prends ton parapluie ! (llueve)",
+      "answers": [
+        "pleut"
+      ],
+      "explanation": "Il pleut."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e026",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il ___ à la montagne. (nieva)",
+      "answers": [
+        "neige"
+      ],
+      "explanation": "Il neige."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e027",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Hier, il a ___ toute la journée. (llover)",
+      "answers": [
+        "plu"
+      ],
+      "explanation": "Il a plu."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e028",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: L'hiver dernier, il a beaucoup ___. (nevar)",
+      "answers": [
+        "neigé"
+      ],
+      "explanation": "Il a neigé."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e029",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Ce jour-là, il ___ très chaud. (imparfait)",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Il faisait chaud."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e030",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il y ___ du vent hier soir. (imparfait)",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Il y avait du vent."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e031",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Quel ___ fait-il à Paris ?",
+      "answers": [
+        "temps"
+      ],
+      "explanation": "Quel temps fait-il ?"
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e032",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il fait vingt-cinq ___. (grados)",
+      "answers": [
+        "degrés"
+      ],
+      "explanation": "Il fait vingt-cinq degrés."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e033",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il y a un ___ : il y a des éclairs. (tormenta)",
+      "answers": [
+        "orage"
+      ],
+      "explanation": "Un orage."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e034",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Le ciel est gris, il y a des ___. (nubes)",
+      "answers": [
+        "nuages"
+      ],
+      "explanation": "Des nuages."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e035",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il ___ mauvais depuis une semaine.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Il fait mauvais."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e036",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Au ___, les fleurs poussent. (primavera)",
+      "answers": [
+        "printemps"
+      ],
+      "explanation": "Au printemps."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e037",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: En ___, les feuilles tombent. (otoño)",
+      "answers": [
+        "automne"
+      ],
+      "explanation": "En automne."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e038",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il ___ quand je suis sorti. (llovía)",
+      "answers": [
+        "pleuvait"
+      ],
+      "explanation": "Il pleuvait."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e039",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Demain, il ___ beau. (futuro)",
+      "answers": [
+        "fera"
+      ],
+      "explanation": "Il fera beau."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.e040",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "type": "gap",
+      "prompt": "Completa: Il fait ___ : ni chaud ni froid. (templado)",
+      "answers": [
+        "doux"
+      ],
+      "explanation": "Il fait doux."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u04.l01",
+      "kind": "listening",
+      "title": "Mon enfance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mamie, tu habitais où quand tu étais petite ?"
+        },
+        {
+          "speaker": "B",
+          "text": "J'habitais dans un petit village, à la campagne. Nous avions une ferme."
+        },
+        {
+          "speaker": "A",
+          "text": "Il y avait une école ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, une petite école avec une seule classe. J'y allais à pied."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le week-end ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Le dimanche, nous allions à la rivière avec mes frères. C'était merveilleux."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u04.l01.q1",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Où habitait la grand-mère ?",
+          "options": [
+            {
+              "text": "Dans un petit village",
+              "correct": true
+            },
+            {
+              "text": "Dans une grande ville",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au bord de la mer",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l01.q2",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Qu'est-ce que sa famille avait ?",
+          "options": [
+            {
+              "text": "Une ferme",
+              "correct": true
+            },
+            {
+              "text": "Un magasin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un restaurant",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une boulangerie",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l01.q3",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Comment allait-elle à l'école ?",
+          "options": [
+            {
+              "text": "À pied",
+              "correct": true
+            },
+            {
+              "text": "À vélo",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À cheval",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l01.q4",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Où allaient-ils le dimanche ?",
+          "options": [
+            {
+              "text": "À la rivière",
+              "correct": true
+            },
+            {
+              "text": "À l'église",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au marché",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En ville",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.l02",
+      "kind": "listening",
+      "title": "La météo",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour à tous, voici la météo de ce mardi."
+        },
+        {
+          "speaker": "A",
+          "text": "Dans le nord, il pleut depuis ce matin et il fait seulement douze degrés."
+        },
+        {
+          "speaker": "B",
+          "text": "Et dans le sud ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Dans le sud, il fait beau et chaud : vingt-huit degrés à Marseille."
+        },
+        {
+          "speaker": "B",
+          "text": "Et à la montagne ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Dans les Alpes, attention : il neige au-dessus de deux mille mètres et il y a du vent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u04.l02.q1",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quel temps fait-il dans le nord ?",
+          "options": [
+            {
+              "text": "Il pleut",
+              "correct": true
+            },
+            {
+              "text": "Il fait beau",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il neige",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il y a du brouillard",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l02.q2",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quelle température fait-il dans le nord ?",
+          "options": [
+            {
+              "text": "Douze degrés",
+              "correct": true
+            },
+            {
+              "text": "Deux degrés",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vingt degrés",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vingt-huit degrés",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l02.q3",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quel temps fait-il à Marseille ?",
+          "options": [
+            {
+              "text": "Il fait beau et chaud",
+              "correct": true
+            },
+            {
+              "text": "Il pleut",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il fait froid",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il y a de l'orage",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l02.q4",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Que se passe-t-il dans les Alpes ?",
+          "options": [
+            {
+              "text": "Il neige et il y a du vent",
+              "correct": true
+            },
+            {
+              "text": "Il fait très chaud",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il pleut beaucoup",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il fait beau",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.l03",
+      "kind": "listening",
+      "title": "Une photo ancienne",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "C'est toi, sur la photo ? Tu avais quel âge ?"
+        },
+        {
+          "speaker": "B",
+          "text": "J'avais huit ans. C'était à la plage, en Espagne."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu étais blond !"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, j'avais les cheveux très clairs. Et j'étais très maigre."
+        },
+        {
+          "speaker": "A",
+          "text": "Il faisait beau ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Il faisait une chaleur terrible ! On allait à la plage tous les jours."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u04.l03.q1",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Quel âge avait-il sur la photo ?",
+          "options": [
+            {
+              "text": "Huit ans",
+              "correct": true
+            },
+            {
+              "text": "Six ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dix ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dix-huit ans",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l03.q2",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Comment était-il ?",
+          "options": [
+            {
+              "text": "Blond et maigre",
+              "correct": true
+            },
+            {
+              "text": "Brun et grand",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Roux et petit",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Blond et gros",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l03.q3",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quel temps faisait-il ?",
+          "options": [
+            {
+              "text": "Très chaud",
+              "correct": true
+            },
+            {
+              "text": "Froid",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il pleuvait",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il y avait du vent",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l03.q4",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Où allaient-ils tous les jours ?",
+          "options": [
+            {
+              "text": "À la plage",
+              "correct": true
+            },
+            {
+              "text": "À la piscine",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la montagne",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au parc",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.l04",
+      "kind": "listening",
+      "title": "Le quartier d'avant",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ton quartier a beaucoup changé ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh oui ! Avant, il n'y avait pas de supermarché. Il y avait des petits magasins."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le parc ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Le parc était plus petit, mais il y avait un lac. Les enfants faisaient du bateau."
+        },
+        {
+          "speaker": "A",
+          "text": "Et les voisins ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On se connaissait tous. On faisait une grande fête chaque été dans la rue."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u04.l04.q1",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Qu'est-ce qu'il n'y avait pas avant ?",
+          "options": [
+            {
+              "text": "Un supermarché",
+              "correct": true
+            },
+            {
+              "text": "Des petits magasins",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un parc",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un lac",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l04.q2",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Comment était le parc ?",
+          "options": [
+            {
+              "text": "Plus petit, avec un lac",
+              "correct": true
+            },
+            {
+              "text": "Plus grand",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Sans arbres",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Fermé",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l04.q3",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Que faisaient les enfants ?",
+          "options": [
+            {
+              "text": "Du bateau",
+              "correct": true
+            },
+            {
+              "text": "Du vélo",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du foot",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "De la natation",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.l04.q4",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Que faisaient les voisins chaque été ?",
+          "options": [
+            {
+              "text": "Une fête dans la rue",
+              "correct": true
+            },
+            {
+              "text": "Un voyage",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un repas au parc",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.r01",
+      "kind": "reading",
+      "title": "Souvenir d'école",
+      "text": "Quand j'avais dix ans, j'allais dans une petite école près de chez moi. Ma maîtresse s'appelait Madame Leroy. Elle était sévère mais très gentille. Le matin, nous faisions des maths et l'après-midi, nous lisions des histoires. J'avais une meilleure amie, Chloé. Nous étions toujours ensemble. En hiver, quand il neigeait, nous faisions des bonshommes de neige dans la cour. Ce sont de très bons souvenirs.",
+      "questions": [
+        {
+          "id": "fr-a2.u04.r01.q1",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Quel âge avait la narratrice ?",
+          "options": [
+            {
+              "text": "Dix ans",
+              "correct": true
+            },
+            {
+              "text": "Huit ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Douze ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Six ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r01.q2",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Comment était Madame Leroy ?",
+          "options": [
+            {
+              "text": "Sévère mais gentille",
+              "correct": true
+            },
+            {
+              "text": "Jeune et drôle",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Méchante",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Timide",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r01.q3",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Que faisaient-ils le matin ?",
+          "options": [
+            {
+              "text": "Des maths",
+              "correct": true
+            },
+            {
+              "text": "De la lecture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du sport",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la musique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r01.q4",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Que faisaient-elles quand il neigeait ?",
+          "options": [
+            {
+              "text": "Des bonshommes de neige",
+              "correct": true
+            },
+            {
+              "text": "Du ski",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles restaient en classe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des batailles d'eau",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.r02",
+      "kind": "reading",
+      "title": "Paris en 1900",
+      "text": "En 1900, Paris était très différente. Il n'y avait presque pas de voitures : les gens allaient à pied ou en calèche. Le métro était tout nouveau : la première ligne a ouvert cette année-là, pour l'Exposition universelle. Les femmes avaient des robes longues et les hommes portaient souvent un chapeau. Le soir, beaucoup de Parisiens allaient au café ou au théâtre. La tour Eiffel avait seulement onze ans.",
+      "questions": [
+        {
+          "id": "fr-a2.u04.r02.q1",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Comment les gens se déplaçaient-ils ?",
+          "options": [
+            {
+              "text": "À pied ou en calèche",
+              "correct": true
+            },
+            {
+              "text": "En voiture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À vélo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r02.q2",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Comment était le métro ?",
+          "options": [
+            {
+              "text": "Tout nouveau",
+              "correct": true
+            },
+            {
+              "text": "Très vieux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Fermé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Très cher",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r02.q3",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Où allaient beaucoup de Parisiens le soir ?",
+          "options": [
+            {
+              "text": "Au café ou au théâtre",
+              "correct": true
+            },
+            {
+              "text": "Au cinéma",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au restaurant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au parc",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r02.q4",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Quel âge avait la tour Eiffel ?",
+          "options": [
+            {
+              "text": "Onze ans",
+              "correct": true
+            },
+            {
+              "text": "Cent ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.r03",
+      "kind": "reading",
+      "title": "Vacances à la montagne",
+      "text": "L'année dernière, nous sommes partis une semaine dans les Alpes. Le premier jour, il faisait très beau et nous avons fait une longue randonnée. Mais le mercredi, il a commencé à pleuvoir et il y avait beaucoup de brouillard. Nous sommes restés à l'hôtel et nous avons joué aux cartes. Le vendredi, il a neigé ! C'était magnifique, mais il faisait moins cinq degrés. Heureusement, nous avions des vêtements chauds.",
+      "questions": [
+        {
+          "id": "fr-a2.u04.r03.q1",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quel temps faisait-il le premier jour ?",
+          "options": [
+            {
+              "text": "Très beau",
+              "correct": true
+            },
+            {
+              "text": "Il pleuvait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il neigeait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il y avait du brouillard",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r03.q2",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Qu'est-ce qui s'est passé le mercredi ?",
+          "options": [
+            {
+              "text": "Il a commencé à pleuvoir",
+              "correct": true
+            },
+            {
+              "text": "Il a neigé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a fait très chaud",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il y a eu un orage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r03.q3",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quelle température faisait-il le vendredi ?",
+          "options": [
+            {
+              "text": "Moins cinq degrés",
+              "correct": true
+            },
+            {
+              "text": "Cinq degrés",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Zéro degré",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins quinze degrés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r03.q4",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Qu'est-ce qu'ils avaient heureusement ?",
+          "options": [
+            {
+              "text": "Des vêtements chauds",
+              "correct": true
+            },
+            {
+              "text": "Une voiture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des cartes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des skis",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u04.r04",
+      "kind": "reading",
+      "title": "La maison de mes grands-parents",
+      "text": "La maison de mes grands-parents était au bord de la mer, en Bretagne. Elle était blanche avec des fenêtres bleues. Il y avait un grand jardin avec des pommiers. Mon grand-père avait un petit bateau et le matin, il allait pêcher. Ma grand-mère faisait des crêpes tous les vendredis. Il faisait souvent gris et il y avait du vent, mais pour moi, c'était le paradis.",
+      "questions": [
+        {
+          "id": "fr-a2.u04.r04.q1",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "Où était la maison ?",
+          "options": [
+            {
+              "text": "Au bord de la mer",
+              "correct": true
+            },
+            {
+              "text": "À la montagne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En ville",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la campagne, loin de la mer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r04.q2",
+          "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+          "prompt": "De quelle couleur était-elle ?",
+          "options": [
+            {
+              "text": "Blanche avec des fenêtres bleues",
+              "correct": true
+            },
+            {
+              "text": "Bleue avec des fenêtres blanches",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Grise",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rouge",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r04.q3",
+          "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+          "prompt": "Que faisait le grand-père le matin ?",
+          "options": [
+            {
+              "text": "Il allait pêcher",
+              "correct": true
+            },
+            {
+              "text": "Il faisait des crêpes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il travaillait au jardin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il allait au marché",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u04.r04.q4",
+          "conceptId": "fr-a2.u04.tiempo-atmosferico",
+          "prompt": "Quel temps faisait-il souvent ?",
+          "options": [
+            {
+              "text": "Gris, avec du vent",
+              "correct": true
+            },
+            {
+              "text": "Très chaud",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Très froid, avec de la neige",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Beau et sans vent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "la pluie",
+        "le parapluie"
+      ],
+      [
+        "le soleil",
+        "les lunettes de soleil"
+      ],
+      [
+        "la neige",
+        "le ski"
+      ],
+      [
+        "le froid",
+        "le manteau"
+      ],
+      [
+        "la chaleur",
+        "la plage"
+      ],
+      [
+        "le vent",
+        "le cerf-volant"
+      ],
+      [
+        "l'orage",
+        "l'éclair"
+      ],
+      [
+        "le brouillard",
+        "la visibilité"
+      ],
+      [
+        "l'hiver",
+        "la neige"
+      ],
+      [
+        "l'été",
+        "les vacances"
+      ],
+      [
+        "l'automne",
+        "les feuilles"
+      ],
+      [
+        "le printemps",
+        "les fleurs"
+      ],
+      [
+        "le nuage",
+        "le ciel"
+      ],
+      [
+        "la température",
+        "le thermomètre"
+      ],
+      [
+        "la météo",
+        "les prévisions"
+      ],
+      [
+        "la glace",
+        "le verglas"
+      ],
+      [
+        "l'enfance",
+        "les jouets"
+      ],
+      [
+        "l'école",
+        "la maîtresse"
+      ],
+      [
+        "la ferme",
+        "les vaches"
+      ],
+      [
+        "la rivière",
+        "la pêche"
+      ],
+      [
+        "le village",
+        "la campagne"
+      ],
+      [
+        "la photo",
+        "l'album"
+      ],
+      [
+        "le grand-père",
+        "la retraite"
+      ],
+      [
+        "la cour",
+        "la récréation"
+      ],
+      [
+        "le bateau",
+        "le port"
+      ],
+      [
+        "la calèche",
+        "le cheval"
+      ],
+      [
+        "le souvenir",
+        "la mémoire"
+      ],
+      [
+        "le jardin",
+        "les arbres"
+      ],
+      [
+        "l'écharpe",
+        "le cou"
+      ],
+      [
+        "les bottes",
+        "la boue"
+      ]
+    ],
+    "bilingual": [
+      [
+        "hace buen tiempo",
+        "il fait beau"
+      ],
+      [
+        "hace mal tiempo",
+        "il fait mauvais"
+      ],
+      [
+        "hace calor",
+        "il fait chaud"
+      ],
+      [
+        "hace frío",
+        "il fait froid"
+      ],
+      [
+        "llueve",
+        "il pleut"
+      ],
+      [
+        "nieva",
+        "il neige"
+      ],
+      [
+        "la lluvia",
+        "la pluie"
+      ],
+      [
+        "la nieve",
+        "la neige"
+      ],
+      [
+        "el viento",
+        "le vent"
+      ],
+      [
+        "la nube",
+        "le nuage"
+      ],
+      [
+        "la niebla",
+        "le brouillard"
+      ],
+      [
+        "la tormenta",
+        "l'orage"
+      ],
+      [
+        "el relámpago",
+        "l'éclair"
+      ],
+      [
+        "el sol",
+        "le soleil"
+      ],
+      [
+        "el cielo",
+        "le ciel"
+      ],
+      [
+        "el grado",
+        "le degré"
+      ],
+      [
+        "el paraguas",
+        "le parapluie"
+      ],
+      [
+        "la primavera",
+        "le printemps"
+      ],
+      [
+        "el verano",
+        "l'été"
+      ],
+      [
+        "el otoño",
+        "l'automne"
+      ],
+      [
+        "el invierno",
+        "l'hiver"
+      ],
+      [
+        "templado",
+        "doux"
+      ],
+      [
+        "húmedo",
+        "humide"
+      ],
+      [
+        "seco",
+        "sec"
+      ],
+      [
+        "la infancia",
+        "l'enfance"
+      ],
+      [
+        "el recuerdo",
+        "le souvenir"
+      ],
+      [
+        "el pueblo",
+        "le village"
+      ],
+      [
+        "la granja",
+        "la ferme"
+      ],
+      [
+        "el río",
+        "la rivière"
+      ],
+      [
+        "la maestra",
+        "la maîtresse"
+      ],
+      [
+        "el patio",
+        "la cour"
+      ],
+      [
+        "antes",
+        "avant"
+      ],
+      [
+        "entonces",
+        "à l'époque"
+      ],
+      [
+        "de pequeño",
+        "quand j'étais petit"
+      ],
+      [
+        "el abuelo",
+        "le grand-père"
+      ],
+      [
+        "la abuela",
+        "la grand-mère"
+      ],
+      [
+        "el vecino",
+        "le voisin"
+      ],
+      [
+        "el barrio",
+        "le quartier"
+      ],
+      [
+        "el juguete",
+        "le jouet"
+      ],
+      [
+        "la bufanda",
+        "l'écharpe"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p001",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "J'ai mangé une pomme."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p002",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Je mangeais une pomme."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p003",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "J'ai parlé avec mon père."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p004",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Je parlais avec mon père."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p005",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Il était à la fête."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p006",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Vous avez regardé la télé ?"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p007",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Elle préfère le café."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p008",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Mon frère est très près."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p009",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Nous avons fermé la fenêtre."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p010",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Ma mère faisait la tête."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p011",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "Le bébé est né en été."
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.p012",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "sentence": "C'était une belle fête."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.p001",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "sentence": "Quand j'étais petit, j'avais un chien."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.p002",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "sentence": "Il y avait un parc près de chez moi."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.p003",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "sentence": "Nous étions très heureux."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.p004",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "sentence": "Mes parents avaient une petite maison."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.p001",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "sentence": "Il faisait beau ; nous allions à la plage."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.p002",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "sentence": "Le dimanche, on allait chez mamie."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.p003",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "sentence": "Je faisais du vélo avec mes amis."
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.p004",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "sentence": "Vous alliez à l'école à pied ?"
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.p001",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "sentence": "Hier, il a plu toute la journée."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.p002",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "sentence": "Aujourd'hui, il fait froid et il y a du vent."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.p003",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "sentence": "Il neige à la montagne."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.p004",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "sentence": "Quel temps fait-il chez toi ?"
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.p005",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "sentence": "Il fait vingt degrés."
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.p006",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "sentence": "Il y a du brouillard ce matin."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u04.w01",
+      "prompt": "Describe cómo eras de pequeño o pequeña: tu aspecto, tu carácter, dónde vivías y qué tenías.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u04.imperfecto-etre-avoir",
+        "fr-a2.u04.imperfecto-faire-aller"
+      ]
+    },
+    {
+      "id": "fr-a2.u04.w02",
+      "prompt": "Cuenta qué hacías en las vacaciones de verano cuando eras niño o niña: adónde ibais, qué tiempo hacía y qué hacíais.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u04.imperfecto-faire-aller",
+        "fr-a2.u04.tiempo-atmosferico",
+        "fr-a2.u04.imperfecto-etre-avoir"
+      ]
+    },
+    {
+      "id": "fr-a2.u04.w03",
+      "prompt": "Escribe una postal a un amigo francés desde tu lugar de vacaciones: qué tiempo hace hoy y qué tiempo hizo ayer.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u04.tiempo-atmosferico"
+      ]
+    },
+    {
+      "id": "fr-a2.u04.w04",
+      "prompt": "Describe tu barrio o tu pueblo de antes y compáralo brevemente con cómo es hoy.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u04.imperfecto-etre-avoir",
+        "fr-a2.u04.imperfecto-faire-aller"
+      ]
+    },
+    {
+      "id": "fr-a2.u04.x01",
+      "prompt": "Examen. Una revista francesa publica recuerdos de infancia de sus lectores. Escribe el tuyo: dónde vivías, cómo era tu casa, qué hacías con tu familia y qué tiempo hacía.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u04.imperfecto-etre-avoir",
+        "fr-a2.u04.imperfecto-faire-aller",
+        "fr-a2.u04.tiempo-atmosferico"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u04.x02",
+      "prompt": "Examen. Escribe un correo a un amigo francés contándole un viaje en el que el tiempo fue cambiando cada día. Describe el lugar y cómo os sentíais.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u04.tiempo-atmosferico",
+        "fr-a2.u04.imperfecto-etre-avoir",
+        "fr-a2.u04.imperfecto-faire-aller"
+      ],
+      "exam": true
+    }
+  ]
+}
