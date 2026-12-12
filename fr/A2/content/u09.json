@@ -1,0 +1,4121 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u09",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u09.avoir-mal.e001",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duele la cabeza» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal à la tête.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal de la tête.",
+          "why": "Se dice avoir mal à."
+        },
+        {
+          "text": "Je suis mal à la tête.",
+          "why": "Se dice avoir mal."
+        },
+        {
+          "text": "J'ai mal à ma tête.",
+          "why": "Con partes del cuerpo: artículo, no posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e002",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duele la espalda» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal au dos.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal à le dos.",
+          "why": "À + le = au."
+        },
+        {
+          "text": "J'ai mal du dos.",
+          "why": "Se dice avoir mal à."
+        },
+        {
+          "text": "J'ai mal à la dos.",
+          "why": "Dos es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e003",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duelen los dientes» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal aux dents.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal à les dents.",
+          "why": "À + les = aux."
+        },
+        {
+          "text": "J'ai mal au dents.",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "J'ai mal des dents.",
+          "why": "Se dice avoir mal à."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e004",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duele el oído» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal à l'oreille.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal au oreille.",
+          "why": "Ante vocal: à l'."
+        },
+        {
+          "text": "J'ai mal à la oreille.",
+          "why": "Ante vocal: à l'."
+        },
+        {
+          "text": "J'ai mal de l'oreille.",
+          "why": "Se dice avoir mal à."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e005",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duele la garganta» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal à la gorge.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal au gorge.",
+          "why": "Gorge es femenino."
+        },
+        {
+          "text": "J'ai mal à le gorge.",
+          "why": "Gorge es femenino: à la."
+        },
+        {
+          "text": "J'ai mal à gorge.",
+          "why": "Falta el artículo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e006",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Le duelen los pies» (a él) se dice:",
+      "options": [
+        {
+          "text": "Il a mal aux pieds.",
+          "correct": true
+        },
+        {
+          "text": "Il a mal à ses pieds.",
+          "why": "Con partes del cuerpo: artículo."
+        },
+        {
+          "text": "Il a mal au pieds.",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "Il est mal aux pieds.",
+          "why": "Se dice avoir mal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e007",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duele el estómago» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal au ventre.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal à la ventre.",
+          "why": "Ventre es masculino."
+        },
+        {
+          "text": "J'ai mal à mon ventre.",
+          "why": "Con partes del cuerpo: artículo."
+        },
+        {
+          "text": "J'ai mal de ventre.",
+          "why": "Se dice mal au ventre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e008",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«¿Dónde te duele?» se dice:",
+      "options": [
+        {
+          "text": "Où est-ce que tu as mal ?",
+          "correct": true
+        },
+        {
+          "text": "Où est-ce que tu es mal ?",
+          "why": "Se dice avoir mal."
+        },
+        {
+          "text": "Où tu as mal à ?",
+          "why": "Sin à final."
+        },
+        {
+          "text": "Où ça fait mal tu ?",
+          "why": "Se dice où est-ce que tu as mal o où ça te fait mal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e009",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duelen las piernas» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal aux jambes.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal à les jambes.",
+          "why": "À + les = aux."
+        },
+        {
+          "text": "J'ai mal à la jambes.",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "J'ai mal aux jambe.",
+          "why": "Plural: jambes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e010",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me duelen los ojos» se dice:",
+      "options": [
+        {
+          "text": "J'ai mal aux yeux.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mal aux œils.",
+          "why": "El plural de œil es yeux."
+        },
+        {
+          "text": "J'ai mal à les yeux.",
+          "why": "À + les = aux."
+        },
+        {
+          "text": "J'ai mal au yeux.",
+          "why": "Plural: aux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e011",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle a mal au bras.",
+          "correct": true
+        },
+        {
+          "text": "Elle a mal à le bras.",
+          "why": "À + le = au."
+        },
+        {
+          "text": "Elle a mal à son bras.",
+          "why": "Con partes del cuerpo: artículo."
+        },
+        {
+          "text": "Elle est mal au bras.",
+          "why": "Se dice avoir mal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e012",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Nous avons mal aux genoux.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons mal au genoux.",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "Nous avons mal à nos genoux.",
+          "why": "Con partes del cuerpo: artículo."
+        },
+        {
+          "text": "Nous sommes mal aux genoux.",
+          "why": "Se dice avoir mal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e013",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Me he hecho daño en la mano» se dice:",
+      "options": [
+        {
+          "text": "Je me suis fait mal à la main.",
+          "correct": true
+        },
+        {
+          "text": "J'ai fait mal à la main.",
+          "why": "Pronominal: je me suis fait mal."
+        },
+        {
+          "text": "Je me suis fait mal au main.",
+          "why": "Main es femenino."
+        },
+        {
+          "text": "Je me suis fait mal de la main.",
+          "why": "Se dice à la main."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e014",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Ça fait mal» significa:",
+      "options": [
+        {
+          "text": "Duele.",
+          "correct": true
+        },
+        {
+          "text": "Está mal hecho.",
+          "why": "Ça fait mal es «duele»."
+        },
+        {
+          "text": "Me encuentro mal.",
+          "why": "Eso es je me sens mal."
+        },
+        {
+          "text": "Hace mal tiempo.",
+          "why": "Eso es il fait mauvais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e015",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«No me duele nada» se dice:",
+      "options": [
+        {
+          "text": "Je n'ai mal nulle part.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai pas mal rien.",
+          "why": "Se dice nulle part o je n'ai pas mal."
+        },
+        {
+          "text": "J'ai mal nulle part.",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Je n'ai rien mal.",
+          "why": "Se dice je n'ai mal nulle part."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e016",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "«Le duele el corazón» (sentido literal, a ella) se dice:",
+      "options": [
+        {
+          "text": "Elle a mal au cœur.",
+          "correct": true
+        },
+        {
+          "text": "Elle a mal à la cœur.",
+          "why": "Cœur es masculino."
+        },
+        {
+          "text": "Elle a mal à son cœur.",
+          "why": "Con partes del cuerpo: artículo."
+        },
+        {
+          "text": "Elle a mal du cœur.",
+          "why": "Se dice mal au cœur."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e017",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "Completa: J'ai mal ___ épaule.",
+      "options": [
+        {
+          "text": "à l'",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "Ante vocal: à l'."
+        },
+        {
+          "text": "à la",
+          "why": "Ante vocal: à l'."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e018",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "Completa: Tu as mal ___ cou ?",
+      "options": [
+        {
+          "text": "au",
+          "correct": true
+        },
+        {
+          "text": "à la",
+          "why": "Cou es masculino."
+        },
+        {
+          "text": "à l'",
+          "why": "Cou empieza por consonante."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e019",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "Completa: Il a mal ___ mains.",
+      "options": [
+        {
+          "text": "aux",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "à la",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "à les",
+          "why": "À + les = aux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e020",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "choice",
+      "prompt": "Completa: Vous avez mal ___ tête ?",
+      "options": [
+        {
+          "text": "à la",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "Tête es femenino."
+        },
+        {
+          "text": "à l'",
+          "why": "Tête empieza por consonante."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e021",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal ___ tête.",
+      "answers": [
+        "à la"
+      ],
+      "explanation": "Tête es femenino: à la."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e022",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal ___ dos.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Dos es masculino: au."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e023",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal ___ dents.",
+      "answers": [
+        "aux"
+      ],
+      "explanation": "Plural: aux."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e024",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Il a mal ___ ventre.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Ventre es masculino: au."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e025",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Elle a mal ___ oreilles.",
+      "answers": [
+        "aux"
+      ],
+      "explanation": "Plural: aux."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e026",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Tu as mal ___ gorge ?",
+      "answers": [
+        "à la"
+      ],
+      "explanation": "Gorge es femenino: à la."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e027",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Nous avons mal ___ pieds.",
+      "answers": [
+        "aux"
+      ],
+      "explanation": "Plural: aux."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e028",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Il a mal ___ œil.",
+      "answers": [
+        "à l'"
+      ],
+      "explanation": "Ante vocal: à l'."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e029",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal ___ genou.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Genou es masculino: au."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e030",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: J'___ mal partout ! (tengo)",
+      "answers": [
+        "ai"
+      ],
+      "explanation": "Avoir mal: j'ai mal."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e031",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Où est-ce que vous ___ mal ?",
+      "answers": [
+        "avez"
+      ],
+      "explanation": "Avoir mal: vous avez mal."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e032",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Je me suis ___ mal au bras. (hecho)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Se faire mal: je me suis fait mal."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e033",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Ça ___ mal ! (duele)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Ça fait mal."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e034",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Elle a mal ___ cœur. (náuseas)",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Avoir mal au cœur."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e035",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Les enfants ont mal ___ jambes.",
+      "answers": [
+        "aux"
+      ],
+      "explanation": "Plural: aux."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e036",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Il a mal ___ épaule droite.",
+      "answers": [
+        "à l'"
+      ],
+      "explanation": "Ante vocal: à l'."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e037",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Je n'ai mal nulle ___. (parte)",
+      "answers": [
+        "part"
+      ],
+      "explanation": "Nulle part."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e038",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal ___ bras gauche.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Bras es masculino: au."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e039",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Tu as mal ___ yeux ?",
+      "answers": [
+        "aux"
+      ],
+      "explanation": "Plural: aux."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.e040",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "type": "gap",
+      "prompt": "Completa: Elle a très ___ à la tête. (dolor)",
+      "answers": [
+        "mal"
+      ],
+      "explanation": "Avoir mal."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e001",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La cabeza» se dice:",
+      "options": [
+        {
+          "text": "la tête",
+          "correct": true
+        },
+        {
+          "text": "le tête",
+          "why": "Tête es femenino."
+        },
+        {
+          "text": "la cabesse",
+          "why": "Se dice la tête."
+        },
+        {
+          "text": "le chef",
+          "why": "Chef es «jefe»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e002",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«El brazo» se dice:",
+      "options": [
+        {
+          "text": "le bras",
+          "correct": true
+        },
+        {
+          "text": "la brasse",
+          "why": "Brasse es un estilo de natación."
+        },
+        {
+          "text": "le bra",
+          "why": "Se escribe bras, con s."
+        },
+        {
+          "text": "la bras",
+          "why": "Bras es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e003",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La pierna» se dice:",
+      "options": [
+        {
+          "text": "la jambe",
+          "correct": true
+        },
+        {
+          "text": "le jambon",
+          "why": "Jambon es «jamón»."
+        },
+        {
+          "text": "la pierre",
+          "why": "Pierre es «piedra»."
+        },
+        {
+          "text": "le pied",
+          "why": "Pied es «pie»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e004",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«El pie» se dice:",
+      "options": [
+        {
+          "text": "le pied",
+          "correct": true
+        },
+        {
+          "text": "la pied",
+          "why": "Pied es masculino."
+        },
+        {
+          "text": "le pie",
+          "why": "Se dice le pied."
+        },
+        {
+          "text": "la jambe",
+          "why": "Jambe es «pierna»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e005",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La mano» se dice:",
+      "options": [
+        {
+          "text": "la main",
+          "correct": true
+        },
+        {
+          "text": "le main",
+          "why": "Main es femenino."
+        },
+        {
+          "text": "la mano",
+          "why": "Se dice la main."
+        },
+        {
+          "text": "le doigt",
+          "why": "Doigt es «dedo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e006",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«Los ojos» se dice:",
+      "options": [
+        {
+          "text": "les yeux",
+          "correct": true
+        },
+        {
+          "text": "les œils",
+          "why": "Plural irregular: yeux."
+        },
+        {
+          "text": "les oeils",
+          "why": "Plural irregular: yeux."
+        },
+        {
+          "text": "les yeuxs",
+          "why": "Se escribe yeux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e007",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La espalda» se dice:",
+      "options": [
+        {
+          "text": "le dos",
+          "correct": true
+        },
+        {
+          "text": "l'espalde",
+          "why": "Se dice le dos."
+        },
+        {
+          "text": "l'épaule",
+          "why": "Épaule es «hombro»."
+        },
+        {
+          "text": "la dos",
+          "why": "Dos es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e008",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«El hombro» se dice:",
+      "options": [
+        {
+          "text": "l'épaule",
+          "correct": true
+        },
+        {
+          "text": "le hombre",
+          "why": "Se dice l'épaule."
+        },
+        {
+          "text": "le dos",
+          "why": "Dos es «espalda»."
+        },
+        {
+          "text": "le coude",
+          "why": "Coude es «codo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e009",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La rodilla» se dice:",
+      "options": [
+        {
+          "text": "le genou",
+          "correct": true
+        },
+        {
+          "text": "la rodille",
+          "why": "Se dice le genou."
+        },
+        {
+          "text": "le coude",
+          "why": "Coude es «codo»."
+        },
+        {
+          "text": "la cheville",
+          "why": "Cheville es «tobillo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e010",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«El estómago / la barriga» se dice:",
+      "options": [
+        {
+          "text": "le ventre",
+          "correct": true
+        },
+        {
+          "text": "la ventre",
+          "why": "Ventre es masculino."
+        },
+        {
+          "text": "la vente",
+          "why": "Vente es «venta»."
+        },
+        {
+          "text": "le venteux",
+          "why": "Se dice le ventre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e011",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La fiebre» se dice:",
+      "options": [
+        {
+          "text": "la fièvre",
+          "correct": true
+        },
+        {
+          "text": "le fièvre",
+          "why": "Fièvre es femenino."
+        },
+        {
+          "text": "la febre",
+          "why": "Se dice la fièvre."
+        },
+        {
+          "text": "la fiable",
+          "why": "Fiable es «fiable»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e012",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«El resfriado» se dice:",
+      "options": [
+        {
+          "text": "le rhume",
+          "correct": true
+        },
+        {
+          "text": "la grippe",
+          "why": "Grippe es «gripe»."
+        },
+        {
+          "text": "le froid",
+          "why": "Froid es «frío»."
+        },
+        {
+          "text": "le rhum",
+          "why": "Rhum es «ron»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e013",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La gripe» se dice:",
+      "options": [
+        {
+          "text": "la grippe",
+          "correct": true
+        },
+        {
+          "text": "le gripe",
+          "why": "Se dice la grippe."
+        },
+        {
+          "text": "le rhume",
+          "why": "Rhume es «resfriado»."
+        },
+        {
+          "text": "la toux",
+          "why": "Toux es «tos»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e014",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«Tener fiebre» se dice:",
+      "options": [
+        {
+          "text": "avoir de la fièvre",
+          "correct": true
+        },
+        {
+          "text": "être de la fièvre",
+          "why": "Se dice avoir."
+        },
+        {
+          "text": "avoir fièvre de",
+          "why": "Se dice avoir de la fièvre."
+        },
+        {
+          "text": "prendre la fièvre",
+          "why": "Se dice avoir de la fièvre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e015",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«Estoy cansado» se dice:",
+      "options": [
+        {
+          "text": "Je suis fatigué.",
+          "correct": true
+        },
+        {
+          "text": "J'ai fatigué.",
+          "why": "Se dice être fatigué."
+        },
+        {
+          "text": "Je suis fatigue.",
+          "why": "Hace falta el adjetivo: fatigué."
+        },
+        {
+          "text": "Je fatigue.",
+          "why": "Se dice je suis fatigué."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e016",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«Estoy enfermo» se dice:",
+      "options": [
+        {
+          "text": "Je suis malade.",
+          "correct": true
+        },
+        {
+          "text": "J'ai malade.",
+          "why": "Se dice être malade."
+        },
+        {
+          "text": "Je suis enfermé.",
+          "why": "Enfermé es «encerrado»."
+        },
+        {
+          "text": "Je suis maladie.",
+          "why": "Maladie es el nombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e017",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«El médico» se dice:",
+      "options": [
+        {
+          "text": "le médecin",
+          "correct": true
+        },
+        {
+          "text": "la médecine",
+          "why": "Médecine es la ciencia."
+        },
+        {
+          "text": "le médicament",
+          "why": "Médicament es el medicamento."
+        },
+        {
+          "text": "le pharmacien",
+          "why": "Es el farmacéutico."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e018",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«La receta» (del médico) se dice:",
+      "options": [
+        {
+          "text": "l'ordonnance",
+          "correct": true
+        },
+        {
+          "text": "la recette",
+          "why": "Recette es de cocina."
+        },
+        {
+          "text": "la note",
+          "why": "Note es nota o factura."
+        },
+        {
+          "text": "l'ordinateur",
+          "why": "Ordinateur es «ordenador»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e019",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«Toso» se dice:",
+      "options": [
+        {
+          "text": "Je tousse.",
+          "correct": true
+        },
+        {
+          "text": "Je tosse.",
+          "why": "Se dice je tousse."
+        },
+        {
+          "text": "Je toux.",
+          "why": "Toux es el nombre."
+        },
+        {
+          "text": "Je tue.",
+          "why": "Tuer es «matar»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e020",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "choice",
+      "prompt": "«Me encuentro mal» se dice:",
+      "options": [
+        {
+          "text": "Je me sens mal.",
+          "correct": true
+        },
+        {
+          "text": "Je me sens mauvais.",
+          "why": "Se dice je me sens mal."
+        },
+        {
+          "text": "Je suis mauvais.",
+          "why": "Mauvais es «malo»."
+        },
+        {
+          "text": "Je sens mal.",
+          "why": "Pronominal: je me sens."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e021",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal à la ___. (cabeza)",
+      "answers": [
+        "tête"
+      ],
+      "explanation": "La tête."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e022",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Il s'est cassé le ___. (brazo)",
+      "answers": [
+        "bras"
+      ],
+      "explanation": "Le bras."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e023",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal à la ___ droite. (pierna)",
+      "answers": [
+        "jambe"
+      ],
+      "explanation": "La jambe."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e024",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Lave-toi les ___ ! (manos)",
+      "answers": [
+        "mains"
+      ],
+      "explanation": "Les mains."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e025",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Elle a les ___ bleus. (ojos)",
+      "answers": [
+        "yeux"
+      ],
+      "explanation": "Les yeux."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e026",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal au ___. (espalda)",
+      "answers": [
+        "dos"
+      ],
+      "explanation": "Le dos."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e027",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Il a mal au ___. (rodilla)",
+      "answers": [
+        "genou"
+      ],
+      "explanation": "Le genou."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e028",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai de la ___ : 39 degrés ! (fiebre)",
+      "answers": [
+        "fièvre"
+      ],
+      "explanation": "La fièvre."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e029",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai un ___ : j'ai le nez qui coule. (resfriado)",
+      "answers": [
+        "rhume"
+      ],
+      "explanation": "Le rhume."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e030",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Il a la ___ : il reste au lit une semaine. (gripe)",
+      "answers": [
+        "grippe"
+      ],
+      "explanation": "La grippe."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e031",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Je suis ___ : je dois rester à la maison. (enfermo)",
+      "answers": [
+        "malade"
+      ],
+      "explanation": "Malade."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e032",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Je suis très ___ : j'ai mal dormi. (cansado)",
+      "answers": [
+        "fatigué"
+      ],
+      "explanation": "Fatigué."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e033",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Tu dois aller chez le ___. (médico)",
+      "answers": [
+        "médecin"
+      ],
+      "explanation": "Le médecin."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e034",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Le médecin m'a donné une ___. (receta)",
+      "answers": [
+        "ordonnance"
+      ],
+      "explanation": "L'ordonnance."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e035",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Je vais à la ___ acheter des médicaments. (farmacia)",
+      "answers": [
+        "pharmacie"
+      ],
+      "explanation": "La pharmacie."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e036",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal aux ___ : je mange trop de bonbons. (dientes)",
+      "answers": [
+        "dents"
+      ],
+      "explanation": "Les dents."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e037",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Il a mal à l'___. (hombro)",
+      "answers": [
+        "épaule"
+      ],
+      "explanation": "L'épaule."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e038",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: Je me ___ mal. (siento)",
+      "answers": [
+        "sens"
+      ],
+      "explanation": "Je me sens mal."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e039",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai le ___ qui coule. (nariz)",
+      "answers": [
+        "nez"
+      ],
+      "explanation": "Le nez."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.e040",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "type": "gap",
+      "prompt": "Completa: J'ai mal au ___ : j'ai trop mangé. (estómago)",
+      "answers": [
+        "ventre"
+      ],
+      "explanation": "Le ventre."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e001",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«Hay que beber agua» se dice:",
+      "options": [
+        {
+          "text": "Il faut boire de l'eau.",
+          "correct": true
+        },
+        {
+          "text": "Il faut de boire de l'eau.",
+          "why": "Il faut + infinitivo, sin de."
+        },
+        {
+          "text": "Il faut bois de l'eau.",
+          "why": "Tras il faut: infinitivo."
+        },
+        {
+          "text": "Il fait boire de l'eau.",
+          "why": "Il fait es de faire; obligación: il faut."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e002",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«Tienes que descansar» se dice:",
+      "options": [
+        {
+          "text": "Tu dois te reposer.",
+          "correct": true
+        },
+        {
+          "text": "Tu dois reposer.",
+          "why": "Falta el pronombre: te reposer."
+        },
+        {
+          "text": "Tu doit te reposer.",
+          "why": "Con tu: dois."
+        },
+        {
+          "text": "Tu dois se reposer.",
+          "why": "Con tu: te."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e003",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "¿Qué diferencia hay entre il faut y devoir?",
+      "options": [
+        {
+          "text": "Il faut es general e impersonal; devoir se conjuga con la persona",
+          "correct": true
+        },
+        {
+          "text": "Son exactamente iguales siempre",
+          "why": "Il faut no tiene sujeto personal."
+        },
+        {
+          "text": "Il faut es pasado",
+          "why": "Es presente."
+        },
+        {
+          "text": "Devoir solo se usa en negativo",
+          "why": "Se usa en todas las formas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e004",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Il ___ partir maintenant.",
+      "options": [
+        {
+          "text": "faut",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "Obligación: il faut."
+        },
+        {
+          "text": "faux",
+          "why": "Faux es «falso»."
+        },
+        {
+          "text": "faute",
+          "why": "Faute es «falta»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e005",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ prendre ce médicament.",
+      "options": [
+        {
+          "text": "devons",
+          "correct": true
+        },
+        {
+          "text": "doivons",
+          "why": "Con nous: devons."
+        },
+        {
+          "text": "devez",
+          "why": "Con vous: devez."
+        },
+        {
+          "text": "doivent",
+          "why": "Con ils: doivent."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e006",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Les enfants ___ se coucher tôt.",
+      "options": [
+        {
+          "text": "doivent",
+          "correct": true
+        },
+        {
+          "text": "devent",
+          "why": "Con ils: doivent."
+        },
+        {
+          "text": "doit",
+          "why": "Plural: doivent."
+        },
+        {
+          "text": "devons",
+          "why": "Con nous: devons."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e007",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ voir un médecin.",
+      "options": [
+        {
+          "text": "devez",
+          "correct": true
+        },
+        {
+          "text": "doivez",
+          "why": "Con vous: devez."
+        },
+        {
+          "text": "devons",
+          "why": "Con nous: devons."
+        },
+        {
+          "text": "doit",
+          "why": "Con il: doit."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e008",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Negativo de «Il faut fumer»:",
+      "options": [
+        {
+          "text": "Il ne faut pas fumer.",
+          "correct": true
+        },
+        {
+          "text": "Il faut pas ne fumer.",
+          "why": "Ne va delante de faut: il ne faut pas."
+        },
+        {
+          "text": "Il ne faut fumer pas.",
+          "why": "Pas va detrás de faut."
+        },
+        {
+          "text": "Il ne pas faut fumer.",
+          "why": "Pas va detrás de faut."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e009",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«No debes comer tanto» se dice:",
+      "options": [
+        {
+          "text": "Tu ne dois pas manger autant.",
+          "correct": true
+        },
+        {
+          "text": "Tu dois ne manger pas autant.",
+          "why": "Ne… pas rodea a dois."
+        },
+        {
+          "text": "Tu ne dois manger pas autant.",
+          "why": "Pas va detrás de dois."
+        },
+        {
+          "text": "Tu ne doit pas manger autant.",
+          "why": "Con tu: dois."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e010",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«Hay que tener paciencia» se dice:",
+      "options": [
+        {
+          "text": "Il faut avoir de la patience.",
+          "correct": true
+        },
+        {
+          "text": "Il faut être de la patience.",
+          "why": "Tener paciencia: avoir."
+        },
+        {
+          "text": "Il faut avoir la patience de.",
+          "why": "Se dice avoir de la patience."
+        },
+        {
+          "text": "Il faut a de la patience.",
+          "why": "Tras il faut: infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e011",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«Debo ir a la farmacia» se dice:",
+      "options": [
+        {
+          "text": "Je dois aller à la pharmacie.",
+          "correct": true
+        },
+        {
+          "text": "Je dois de aller à la pharmacie.",
+          "why": "Devoir + infinitivo, sin de."
+        },
+        {
+          "text": "Je doit aller à la pharmacie.",
+          "why": "Con je: dois."
+        },
+        {
+          "text": "Je dois va à la pharmacie.",
+          "why": "Tras dois: infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e012",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il faut dormir huit heures.",
+          "correct": true
+        },
+        {
+          "text": "Il faut dormons huit heures.",
+          "why": "Tras il faut: infinitivo."
+        },
+        {
+          "text": "Ils faut dormir huit heures.",
+          "why": "Il faut es invariable."
+        },
+        {
+          "text": "Il faut que dormir huit heures.",
+          "why": "Sin que ante infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e013",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On doit respecter les horaires.",
+          "correct": true
+        },
+        {
+          "text": "On doivent respecter les horaires.",
+          "why": "On va en singular: doit."
+        },
+        {
+          "text": "On doit respecte les horaires.",
+          "why": "Tras doit: infinitivo."
+        },
+        {
+          "text": "On faut respecter les horaires.",
+          "why": "Il faut no lleva otro sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e014",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle doit rester au lit.",
+          "correct": true
+        },
+        {
+          "text": "Elle doit de rester au lit.",
+          "why": "Sin de."
+        },
+        {
+          "text": "Elle dois rester au lit.",
+          "why": "Con elle: doit."
+        },
+        {
+          "text": "Elle doit reste au lit.",
+          "why": "Tras doit: infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e015",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«Hace falta un médico» se dice:",
+      "options": [
+        {
+          "text": "Il faut un médecin.",
+          "correct": true
+        },
+        {
+          "text": "Il fait un médecin.",
+          "why": "Obligación o necesidad: il faut."
+        },
+        {
+          "text": "Il doit un médecin.",
+          "why": "Il faut + nombre para «hace falta»."
+        },
+        {
+          "text": "Il faut de médecin.",
+          "why": "Se dice il faut un médecin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e016",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«Tuve que esperar» se dice:",
+      "options": [
+        {
+          "text": "J'ai dû attendre.",
+          "correct": true
+        },
+        {
+          "text": "J'ai devu attendre.",
+          "why": "Participio: dû."
+        },
+        {
+          "text": "Je suis dû attendre.",
+          "why": "Devoir va con avoir."
+        },
+        {
+          "text": "J'ai du attendre.",
+          "why": "El participio masculino singular lleva acento: dû."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e017",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "«No se debe llamar» se dice:",
+      "options": [
+        {
+          "text": "Il ne faut pas appeler.",
+          "correct": true
+        },
+        {
+          "text": "Il faut ne appeler.",
+          "why": "Ne… pas rodea a faut."
+        },
+        {
+          "text": "Il ne faut appeler pas.",
+          "why": "Pas va detrás de faut."
+        },
+        {
+          "text": "Il ne fait pas appeler.",
+          "why": "Obligación: faut."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e018",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Pour être en forme, ___ faire du sport.",
+      "options": [
+        {
+          "text": "il faut",
+          "correct": true
+        },
+        {
+          "text": "il fait",
+          "why": "Obligación: il faut."
+        },
+        {
+          "text": "il doit",
+          "why": "General: il faut."
+        },
+        {
+          "text": "faut il",
+          "why": "Orden: il faut."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e019",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Je ___ partir, il est tard.",
+      "options": [
+        {
+          "text": "dois",
+          "correct": true
+        },
+        {
+          "text": "doit",
+          "why": "Con je: dois."
+        },
+        {
+          "text": "faut",
+          "why": "Il faut no lleva je."
+        },
+        {
+          "text": "devons",
+          "why": "Con nous: devons."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e020",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ arrêter de fumer.",
+      "options": [
+        {
+          "text": "dois",
+          "correct": true
+        },
+        {
+          "text": "doit",
+          "why": "Con tu: dois."
+        },
+        {
+          "text": "faut",
+          "why": "Il faut no lleva tu."
+        },
+        {
+          "text": "devez",
+          "why": "Con vous: devez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e021",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Il ___ manger des fruits. (hay que)",
+      "answers": [
+        "faut"
+      ],
+      "explanation": "Il faut."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e022",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Je ___ travailler demain. (deber)",
+      "answers": [
+        "dois"
+      ],
+      "explanation": "Je dois."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e023",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ te reposer. (deber)",
+      "answers": [
+        "dois"
+      ],
+      "explanation": "Tu dois."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e024",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Elle ___ prendre ses médicaments. (deber)",
+      "answers": [
+        "doit"
+      ],
+      "explanation": "Elle doit."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e025",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ partir tôt. (deber)",
+      "answers": [
+        "devons"
+      ],
+      "explanation": "Nous devons."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e026",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Vous ___ boire beaucoup d'eau. (deber)",
+      "answers": [
+        "devez"
+      ],
+      "explanation": "Vous devez."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e027",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Ils ___ rester au lit. (deber)",
+      "answers": [
+        "doivent"
+      ],
+      "explanation": "Ils doivent."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e028",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Il ne ___ pas courir après le repas. (hay que)",
+      "answers": [
+        "faut"
+      ],
+      "explanation": "Il ne faut pas."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e029",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Tu ne ___ pas sortir avec cette fièvre. (deber)",
+      "answers": [
+        "dois"
+      ],
+      "explanation": "Tu ne dois pas."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e030",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Il faut ___ des légumes. (comer)",
+      "answers": [
+        "manger"
+      ],
+      "explanation": "Il faut + infinitivo."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e031",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Je dois ___ chez le dentiste. (ir)",
+      "answers": [
+        "aller"
+      ],
+      "explanation": "Devoir + infinitivo."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e032",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Hier, j'ai ___ rester à la maison. (tenido que)",
+      "answers": [
+        "dû"
+      ],
+      "explanation": "Participio de devoir: dû."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e033",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: On ___ se laver les mains. (debe)",
+      "answers": [
+        "doit"
+      ],
+      "explanation": "On doit."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e034",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Il ___ une ordonnance pour ce médicament. (hace falta)",
+      "answers": [
+        "faut"
+      ],
+      "explanation": "Il faut + nombre."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e035",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Pour guérir, il faut ___ patient. (ser)",
+      "answers": [
+        "être"
+      ],
+      "explanation": "Il faut être."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e036",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Vous ne devez pas ___. (fumar)",
+      "answers": [
+        "fumer"
+      ],
+      "explanation": "Devoir + infinitivo."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e037",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Il faut ___ coucher tôt.",
+      "answers": [
+        "se"
+      ],
+      "explanation": "Infinitivo pronominal general: se coucher."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e038",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Tu dois ___ reposer.",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Con tu: te reposer."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e039",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Nous devons ___ dépêcher.",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Con nous: nous dépêcher."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.e040",
+      "conceptId": "fr-a2.u09.obligacion",
+      "type": "gap",
+      "prompt": "Completa: Il ___ dormir pour être en forme. (hay que)",
+      "answers": [
+        "faut"
+      ],
+      "explanation": "Il faut."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e001",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«Deberías ir al médico» se dice:",
+      "options": [
+        {
+          "text": "Tu devrais aller chez le médecin.",
+          "correct": true
+        },
+        {
+          "text": "Tu devras aller chez le médecin.",
+          "why": "Devras es futuro; consejo: devrais."
+        },
+        {
+          "text": "Tu devrais aller au médecin.",
+          "why": "A casa de una persona: chez."
+        },
+        {
+          "text": "Tu devrait aller chez le médecin.",
+          "why": "Con tu: devrais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e002",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«Debería descansar» (usted) se dice:",
+      "options": [
+        {
+          "text": "Vous devriez vous reposer.",
+          "correct": true
+        },
+        {
+          "text": "Vous devrez vous reposer.",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Vous devriez reposer.",
+          "why": "Falta el pronombre: vous reposer."
+        },
+        {
+          "text": "Vous deviez vous reposer.",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e003",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Condicional de devoir con tu:",
+      "options": [
+        {
+          "text": "tu devrais",
+          "correct": true
+        },
+        {
+          "text": "tu devras",
+          "why": "Es futuro."
+        },
+        {
+          "text": "tu devais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "tu doivrais",
+          "why": "La raíz es devr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e004",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Condicional de devoir con vous:",
+      "options": [
+        {
+          "text": "vous devriez",
+          "correct": true
+        },
+        {
+          "text": "vous devrez",
+          "why": "Es futuro."
+        },
+        {
+          "text": "vous deviez",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "vous doivez",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e005",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "¿Para qué sirve «tu devrais»?",
+      "options": [
+        {
+          "text": "Para dar un consejo",
+          "correct": true
+        },
+        {
+          "text": "Para dar una orden",
+          "why": "La orden es el imperativo."
+        },
+        {
+          "text": "Para hablar del pasado",
+          "why": "No es pasado."
+        },
+        {
+          "text": "Para una obligación general",
+          "why": "Eso es il faut."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e006",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«No deberías fumar» se dice:",
+      "options": [
+        {
+          "text": "Tu ne devrais pas fumer.",
+          "correct": true
+        },
+        {
+          "text": "Tu devrais ne fumer pas.",
+          "why": "Ne… pas rodea a devrais."
+        },
+        {
+          "text": "Tu ne devrais fumer pas.",
+          "why": "Pas va detrás de devrais."
+        },
+        {
+          "text": "Tu ne devras pas fumer.",
+          "why": "Devras es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e007",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Tu amigo dice «Je suis très fatigué». ¿Qué consejo le das?",
+      "options": [
+        {
+          "text": "Tu devrais dormir un peu.",
+          "correct": true
+        },
+        {
+          "text": "Tu devrais courir un marathon.",
+          "why": "No es un consejo adecuado."
+        },
+        {
+          "text": "Tu devrais boire du café toute la nuit.",
+          "why": "No es un buen consejo."
+        },
+        {
+          "text": "Tu devrais travailler plus.",
+          "why": "No ayuda al cansancio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e008",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Tu amiga dice «J'ai mal aux dents». ¿Qué consejo le das?",
+      "options": [
+        {
+          "text": "Tu devrais aller chez le dentiste.",
+          "correct": true
+        },
+        {
+          "text": "Tu devrais manger des bonbons.",
+          "why": "No es buen consejo."
+        },
+        {
+          "text": "Tu devrais aller chez le coiffeur.",
+          "why": "No tiene relación."
+        },
+        {
+          "text": "Tu devrais faire du sport.",
+          "why": "No resuelve el dolor de muelas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e009",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«Si estuviera en tu lugar…» (fórmula fija) se dice:",
+      "options": [
+        {
+          "text": "À ta place…",
+          "correct": true
+        },
+        {
+          "text": "En ta place…",
+          "why": "Se dice à ta place."
+        },
+        {
+          "text": "Dans ta place…",
+          "why": "Se dice à ta place."
+        },
+        {
+          "text": "Sur ta place…",
+          "why": "Se dice à ta place."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e010",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«¿Por qué no vas al médico?» (consejo) se dice:",
+      "options": [
+        {
+          "text": "Pourquoi tu ne vas pas chez le médecin ?",
+          "correct": true
+        },
+        {
+          "text": "Pourquoi tu vas pas au médecin ?",
+          "why": "A casa del médico: chez; y falta ne."
+        },
+        {
+          "text": "Pourquoi tu ne vas chez le médecin ?",
+          "why": "Falta pas."
+        },
+        {
+          "text": "Pour quoi tu ne vas pas chez le médecin ?",
+          "why": "Junto: pourquoi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e011",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ boire plus d'eau.",
+      "options": [
+        {
+          "text": "devriez",
+          "correct": true
+        },
+        {
+          "text": "devrez",
+          "why": "Es futuro."
+        },
+        {
+          "text": "devriez-vous",
+          "why": "Afirmación: sin inversión."
+        },
+        {
+          "text": "devrais",
+          "why": "Con vous: devriez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e012",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Completa: Il ___ faire attention.",
+      "options": [
+        {
+          "text": "devrait",
+          "correct": true
+        },
+        {
+          "text": "devrais",
+          "why": "Con il: devrait."
+        },
+        {
+          "text": "devra",
+          "why": "Es futuro."
+        },
+        {
+          "text": "doivrait",
+          "why": "La raíz es devr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e013",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ te coucher plus tôt.",
+      "options": [
+        {
+          "text": "devrais",
+          "correct": true
+        },
+        {
+          "text": "devrait",
+          "why": "Con tu: devrais."
+        },
+        {
+          "text": "devras",
+          "why": "Es futuro."
+        },
+        {
+          "text": "dois devrais",
+          "why": "Una sola forma."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e014",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Vous devriez manger moins de sucre.",
+          "correct": true
+        },
+        {
+          "text": "Vous devriez manger moins du sucre.",
+          "why": "Tras moins: de."
+        },
+        {
+          "text": "Vous devriez mangez moins de sucre.",
+          "why": "Tras devriez: infinitivo."
+        },
+        {
+          "text": "Vous devrez manger moins de sucre.",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e015",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Tu devrais prendre un jour de repos.",
+          "correct": true
+        },
+        {
+          "text": "Tu devrais de prendre un jour de repos.",
+          "why": "Sin de."
+        },
+        {
+          "text": "Tu devrais prends un jour de repos.",
+          "why": "Tras devrais: infinitivo."
+        },
+        {
+          "text": "Tu devrait prendre un jour de repos.",
+          "why": "Con tu: devrais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e016",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "¿Qué frase da un consejo?",
+      "options": [
+        {
+          "text": "Tu devrais faire du sport.",
+          "correct": true
+        },
+        {
+          "text": "Tu fais du sport.",
+          "why": "Es una descripción."
+        },
+        {
+          "text": "Tu as fait du sport.",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Tu feras du sport.",
+          "why": "Es una predicción."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e017",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "¿Qué frase es una obligación general, no un consejo?",
+      "options": [
+        {
+          "text": "Il faut se laver les mains.",
+          "correct": true
+        },
+        {
+          "text": "Tu devrais te laver les mains.",
+          "why": "Es un consejo."
+        },
+        {
+          "text": "Vous devriez vous laver les mains.",
+          "why": "Es un consejo."
+        },
+        {
+          "text": "À ta place, je me laverais les mains.",
+          "why": "Es un consejo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e018",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "Respuesta a un consejo: «Tu as raison». Significa:",
+      "options": [
+        {
+          "text": "Tienes razón.",
+          "correct": true
+        },
+        {
+          "text": "Tienes ración.",
+          "why": "Raison es «razón»."
+        },
+        {
+          "text": "Tienes prisa.",
+          "why": "Prisa: être pressé."
+        },
+        {
+          "text": "Tienes frío.",
+          "why": "Frío: avoir froid."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e019",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«Es mejor quedarse en casa» se dice:",
+      "options": [
+        {
+          "text": "Il vaut mieux rester à la maison.",
+          "correct": true
+        },
+        {
+          "text": "Il vaut meilleur rester à la maison.",
+          "why": "Se dice il vaut mieux."
+        },
+        {
+          "text": "Il est mieux de rester à la maison chez.",
+          "why": "Se dice il vaut mieux."
+        },
+        {
+          "text": "Il faut mieux rester à la maison.",
+          "why": "La fórmula correcta es il vaut mieux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e020",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "choice",
+      "prompt": "«Deberíais ir a dormir» (vosotros) se dice:",
+      "options": [
+        {
+          "text": "Vous devriez aller dormir.",
+          "correct": true
+        },
+        {
+          "text": "Vous devrez aller dormir.",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Vous devriez allez dormir.",
+          "why": "Tras devriez: infinitivo."
+        },
+        {
+          "text": "Vous devriez aller dormez.",
+          "why": "Tras aller: infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.consejos.e021",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ voir un médecin. (deberías)",
+      "answers": [
+        "devrais"
+      ],
+      "explanation": "Tu devrais."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e022",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Vous ___ vous reposer. (debería)",
+      "answers": [
+        "devriez"
+      ],
+      "explanation": "Vous devriez."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e023",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Il ___ arrêter de fumer. (debería)",
+      "answers": [
+        "devrait"
+      ],
+      "explanation": "Il devrait."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e024",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ manger plus de légumes. (deberíamos)",
+      "answers": [
+        "devrions"
+      ],
+      "explanation": "Nous devrions."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e025",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Ils ___ dormir plus. (deberían)",
+      "answers": [
+        "devraient"
+      ],
+      "explanation": "Ils devraient."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e026",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Je ___ faire du sport. (debería)",
+      "answers": [
+        "devrais"
+      ],
+      "explanation": "Je devrais."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e027",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu ne devrais ___ boire autant de café. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne… pas."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e028",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu devrais ___ coucher plus tôt.",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Con tu: te coucher."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e029",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: À ta ___, je prendrais un rendez-vous. (lugar)",
+      "answers": [
+        "place"
+      ],
+      "explanation": "À ta place."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e030",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: ___ tu ne vas pas chez le médecin ? (por qué)",
+      "answers": [
+        "Pourquoi"
+      ],
+      "explanation": "Pourquoi."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e031",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Il vaut ___ rester au lit. (mejor)",
+      "answers": [
+        "mieux"
+      ],
+      "explanation": "Il vaut mieux."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e032",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu as ___, je vais appeler le médecin. (razón)",
+      "answers": [
+        "raison"
+      ],
+      "explanation": "Avoir raison."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e033",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Vous devriez ___ moins. (trabajar)",
+      "answers": [
+        "travailler"
+      ],
+      "explanation": "Infinitivo tras devriez."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e034",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu devrais ___ des vacances. (tomar)",
+      "answers": [
+        "prendre"
+      ],
+      "explanation": "Infinitivo tras devrais."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e035",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Elle ___ aller chez le dentiste. (debería)",
+      "answers": [
+        "devrait"
+      ],
+      "explanation": "Elle devrait."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e036",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Vous devriez ___ promener tous les jours.",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Con vous: vous promener."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e037",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: On ___ partir maintenant. (debería)",
+      "answers": [
+        "devrait"
+      ],
+      "explanation": "On devrait."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e038",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu devrais boire ___ tisane. (una)",
+      "answers": [
+        "une"
+      ],
+      "explanation": "Une tisane."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e039",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Tu devrais manger ___ de sel. (menos)",
+      "answers": [
+        "moins"
+      ],
+      "explanation": "Moins de."
+    },
+    {
+      "id": "fr-a2.u09.consejos.e040",
+      "conceptId": "fr-a2.u09.consejos",
+      "type": "gap",
+      "prompt": "Completa: Vous devriez faire ___ sport. (deporte)",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Faire du sport."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u09.l01",
+      "kind": "listening",
+      "title": "Chez le médecin",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, madame. Qu'est-ce qui ne va pas ?"
+        },
+        {
+          "speaker": "B",
+          "text": "J'ai mal à la gorge et à la tête depuis trois jours. Et je tousse beaucoup."
+        },
+        {
+          "speaker": "A",
+          "text": "Vous avez de la fièvre ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, trente-huit et demi hier soir."
+        },
+        {
+          "speaker": "A",
+          "text": "C'est la grippe. Vous devez rester au lit et boire beaucoup d'eau. Je vous fais une ordonnance."
+        },
+        {
+          "speaker": "B",
+          "text": "Je dois arrêter de travailler ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, pendant cinq jours."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u09.l01.q1",
+          "conceptId": "fr-a2.u09.avoir-mal",
+          "prompt": "Où la patiente a-t-elle mal ?",
+          "options": [
+            {
+              "text": "À la gorge et à la tête",
+              "correct": true
+            },
+            {
+              "text": "Au ventre",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au dos",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aux oreilles",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l01.q2",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Depuis combien de temps est-elle malade ?",
+          "options": [
+            {
+              "text": "Trois jours",
+              "correct": true
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Hier soir",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Cinq jours",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l01.q3",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Qu'est-ce qu'elle a ?",
+          "options": [
+            {
+              "text": "La grippe",
+              "correct": true
+            },
+            {
+              "text": "Un rhume",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une allergie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Rien de grave",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l01.q4",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Combien de jours doit-elle arrêter de travailler ?",
+          "options": [
+            {
+              "text": "Cinq",
+              "correct": true
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Huit",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.l02",
+      "kind": "listening",
+      "title": "Un accident de ski",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce qui t'est arrivé ? Tu as une jambe dans le plâtre !"
+        },
+        {
+          "speaker": "B",
+          "text": "Je suis tombé au ski, la semaine dernière."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, pauvre ! Tu as mal ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Un peu, au genou. Le médecin dit qu'il faut attendre six semaines."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu devrais rester à la maison et te reposer."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, mais je m'ennuie ! Tu pourrais venir me voir ce week-end ?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u09.l02.q1",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Qu'est-ce qui est dans le plâtre ?",
+          "options": [
+            {
+              "text": "Une jambe",
+              "correct": true
+            },
+            {
+              "text": "Un bras",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un pied",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une main",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l02.q2",
+          "conceptId": "fr-a2.u09.avoir-mal",
+          "prompt": "Où a-t-il mal ?",
+          "options": [
+            {
+              "text": "Au genou",
+              "correct": true
+            },
+            {
+              "text": "Au dos",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la cheville",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la tête",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l02.q3",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Combien de temps faut-il attendre ?",
+          "options": [
+            {
+              "text": "Six semaines",
+              "correct": true
+            },
+            {
+              "text": "Six jours",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux semaines",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l02.q4",
+          "conceptId": "fr-a2.u09.consejos",
+          "prompt": "Quel conseil lui donne A ?",
+          "options": [
+            {
+              "text": "Rester à la maison et se reposer",
+              "correct": true
+            },
+            {
+              "text": "Faire du sport",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Retourner au ski",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aller travailler",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.l03",
+      "kind": "listening",
+      "title": "À la pharmacie",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour. J'ai un rhume, vous auriez quelque chose ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Vous avez de la fièvre ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non, mais j'ai le nez qui coule et je suis fatiguée."
+        },
+        {
+          "speaker": "B",
+          "text": "Prenez ce sirop trois fois par jour. Et vous devriez boire des tisanes chaudes."
+        },
+        {
+          "speaker": "A",
+          "text": "Il faut une ordonnance ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, pas pour ce médicament. Ça fait six euros quarante."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u09.l03.q1",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Qu'est-ce que la cliente a ?",
+          "options": [
+            {
+              "text": "Un rhume",
+              "correct": true
+            },
+            {
+              "text": "La grippe",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Mal aux dents",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une allergie",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l03.q2",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "A-t-elle de la fièvre ?",
+          "options": [
+            {
+              "text": "Non",
+              "correct": true
+            },
+            {
+              "text": "Oui, un peu",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Oui, beaucoup",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle ne sait pas",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l03.q3",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Combien de fois par jour doit-elle prendre le sirop ?",
+          "options": [
+            {
+              "text": "Trois fois",
+              "correct": true
+            },
+            {
+              "text": "Une fois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux fois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quatre fois",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l03.q4",
+          "conceptId": "fr-a2.u09.consejos",
+          "prompt": "Que lui conseille le pharmacien ?",
+          "options": [
+            {
+              "text": "Boire des tisanes chaudes",
+              "correct": true
+            },
+            {
+              "text": "Rester au lit",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Faire du sport",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aller chez le médecin",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.l04",
+      "kind": "listening",
+      "title": "Le stress",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu as l'air fatigué, Pierre."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, je dors mal. J'ai trop de travail et j'ai souvent mal au dos."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu devrais faire du yoga. Moi, j'en fais deux fois par semaine et ça m'aide beaucoup."
+        },
+        {
+          "speaker": "B",
+          "text": "Peut-être… Mais je n'ai pas le temps !"
+        },
+        {
+          "speaker": "A",
+          "text": "Il faut prendre le temps ! Et tu ne devrais pas boire autant de café."
+        },
+        {
+          "speaker": "B",
+          "text": "Tu as raison. Je vais essayer."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u09.l04.q1",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Pourquoi Pierre est-il fatigué ?",
+          "options": [
+            {
+              "text": "Il dort mal",
+              "correct": true
+            },
+            {
+              "text": "Il fait trop de sport",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est malade",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a eu un accident",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l04.q2",
+          "conceptId": "fr-a2.u09.avoir-mal",
+          "prompt": "Où a-t-il souvent mal ?",
+          "options": [
+            {
+              "text": "Au dos",
+              "correct": true
+            },
+            {
+              "text": "À la tête",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aux yeux",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au ventre",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l04.q3",
+          "conceptId": "fr-a2.u09.consejos",
+          "prompt": "Que lui conseille son amie ?",
+          "options": [
+            {
+              "text": "Faire du yoga",
+              "correct": true
+            },
+            {
+              "text": "Prendre des médicaments",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Changer de travail",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dormir l'après-midi",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.l04.q4",
+          "conceptId": "fr-a2.u09.consejos",
+          "prompt": "Qu'est-ce qu'il ne devrait pas faire ?",
+          "options": [
+            {
+              "text": "Boire autant de café",
+              "correct": true
+            },
+            {
+              "text": "Faire du yoga",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Travailler",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dormir",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.r01",
+      "kind": "reading",
+      "title": "Conseils pour bien dormir",
+      "text": "Vous dormez mal ? Voici quelques conseils. D'abord, il faut se coucher et se lever à la même heure tous les jours. Il ne faut pas boire de café après seize heures. Le soir, vous devriez éviter les écrans : pas de téléphone ni d'ordinateur une heure avant de dormir. Votre chambre doit être calme, sombre et pas trop chaude : dix-huit degrés, c'est parfait. Enfin, faites du sport, mais pas juste avant de vous coucher.",
+      "questions": [
+        {
+          "id": "fr-a2.u09.r01.q1",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Que faut-il faire tous les jours ?",
+          "options": [
+            {
+              "text": "Se coucher et se lever à la même heure",
+              "correct": true
+            },
+            {
+              "text": "Faire la sieste",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Boire du café",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dormir dix heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r01.q2",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Après quelle heure ne faut-il pas boire de café ?",
+          "options": [
+            {
+              "text": "Seize heures",
+              "correct": true
+            },
+            {
+              "text": "Dix-huit heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Midi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r01.q3",
+          "conceptId": "fr-a2.u09.consejos",
+          "prompt": "Que devrait-on éviter le soir ?",
+          "options": [
+            {
+              "text": "Les écrans",
+              "correct": true
+            },
+            {
+              "text": "Le sport le matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les livres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La tisane",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r01.q4",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Quelle température est parfaite pour la chambre ?",
+          "options": [
+            {
+              "text": "Dix-huit degrés",
+              "correct": true
+            },
+            {
+              "text": "Vingt-deux degrés",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quinze degrés",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt-huit degrés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.r02",
+      "kind": "reading",
+      "title": "Un mot d'absence",
+      "text": "Madame, je vous écris pour vous informer que mon fils Lucas ne pourra pas venir à l'école cette semaine. Il est malade depuis dimanche : il a de la fièvre et il a très mal aux oreilles. Le médecin est venu hier et il a dit que Lucas doit rester au lit jusqu'à vendredi. Pourriez-vous me donner les devoirs de la semaine ? Son père passera les chercher mercredi. Merci beaucoup. Sophie Martin.",
+      "questions": [
+        {
+          "id": "fr-a2.u09.r02.q1",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Depuis quand Lucas est-il malade ?",
+          "options": [
+            {
+              "text": "Depuis dimanche",
+              "correct": true
+            },
+            {
+              "text": "Depuis hier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis vendredi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis une semaine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r02.q2",
+          "conceptId": "fr-a2.u09.avoir-mal",
+          "prompt": "Où a-t-il mal ?",
+          "options": [
+            {
+              "text": "Aux oreilles",
+              "correct": true
+            },
+            {
+              "text": "À la gorge",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au ventre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux dents",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r02.q3",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Jusqu'à quand doit-il rester au lit ?",
+          "options": [
+            {
+              "text": "Jusqu'à vendredi",
+              "correct": true
+            },
+            {
+              "text": "Jusqu'à mercredi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jusqu'à dimanche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une semaine de plus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r02.q4",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Qui viendra chercher les devoirs ?",
+          "options": [
+            {
+              "text": "Son père",
+              "correct": true
+            },
+            {
+              "text": "Sa mère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Lucas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le médecin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.r03",
+      "kind": "reading",
+      "title": "Courrier des lecteurs",
+      "text": "« J'ai trente-cinq ans et j'ai souvent mal à la tête, surtout le soir. Je travaille huit heures par jour devant un ordinateur. Que dois-je faire ? » Marc, Nantes. Réponse du docteur Blanc : « Cher Marc, vous devriez faire des pauses toutes les heures et regarder loin de l'écran. Il faut aussi boire au moins un litre et demi d'eau par jour. Si le mal de tête continue, vous devez consulter un ophtalmologue : vous avez peut-être besoin de lunettes. »",
+      "questions": [
+        {
+          "id": "fr-a2.u09.r03.q1",
+          "conceptId": "fr-a2.u09.avoir-mal",
+          "prompt": "Quand Marc a-t-il surtout mal à la tête ?",
+          "options": [
+            {
+              "text": "Le soir",
+              "correct": true
+            },
+            {
+              "text": "Le matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La nuit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le week-end",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r03.q2",
+          "conceptId": "fr-a2.u09.consejos",
+          "prompt": "Que lui conseille le docteur ?",
+          "options": [
+            {
+              "text": "Faire des pauses toutes les heures",
+              "correct": true
+            },
+            {
+              "text": "Changer de travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dormir plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prendre des médicaments",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r03.q3",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Combien d'eau faut-il boire ?",
+          "options": [
+            {
+              "text": "Au moins un litre et demi",
+              "correct": true
+            },
+            {
+              "text": "Deux verres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois litres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un demi-litre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r03.q4",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Qui doit-il consulter si le mal continue ?",
+          "options": [
+            {
+              "text": "Un ophtalmologue",
+              "correct": true
+            },
+            {
+              "text": "Un dentiste",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un pharmacien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un psychologue",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u09.r04",
+      "kind": "reading",
+      "title": "Le marathon de Paris",
+      "text": "Julie a couru son premier marathon dimanche dernier. Pendant trois mois, elle s'est entraînée quatre fois par semaine. Le jour de la course, tout allait bien jusqu'au trentième kilomètre. Ensuite, elle a commencé à avoir très mal aux jambes et aux pieds. Mais elle n'a pas abandonné ! Elle est arrivée en quatre heures et vingt minutes. Aujourd'hui, elle est fatiguée et elle a encore mal partout, mais elle est très fière. Son médecin lui a dit qu'elle doit se reposer pendant deux semaines.",
+      "questions": [
+        {
+          "id": "fr-a2.u09.r04.q1",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "Combien de fois par semaine s'est-elle entraînée ?",
+          "options": [
+            {
+              "text": "Quatre fois",
+              "correct": true
+            },
+            {
+              "text": "Trois fois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux fois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r04.q2",
+          "conceptId": "fr-a2.u09.avoir-mal",
+          "prompt": "Où a-t-elle eu mal après le trentième kilomètre ?",
+          "options": [
+            {
+              "text": "Aux jambes et aux pieds",
+              "correct": true
+            },
+            {
+              "text": "Au dos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la tête",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au ventre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r04.q3",
+          "conceptId": "fr-a2.u09.cuerpo",
+          "prompt": "En combien de temps est-elle arrivée ?",
+          "options": [
+            {
+              "text": "Quatre heures vingt",
+              "correct": true
+            },
+            {
+              "text": "Trois heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq heures vingt",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u09.r04.q4",
+          "conceptId": "fr-a2.u09.obligacion",
+          "prompt": "Que doit-elle faire maintenant ?",
+          "options": [
+            {
+              "text": "Se reposer deux semaines",
+              "correct": true
+            },
+            {
+              "text": "Courir un autre marathon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aller à l'hôpital",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "S'entraîner tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "les yeux",
+        "voir"
+      ],
+      [
+        "les oreilles",
+        "entendre"
+      ],
+      [
+        "le nez",
+        "sentir"
+      ],
+      [
+        "la bouche",
+        "manger"
+      ],
+      [
+        "les dents",
+        "le dentiste"
+      ],
+      [
+        "les jambes",
+        "marcher"
+      ],
+      [
+        "les pieds",
+        "les chaussures"
+      ],
+      [
+        "les mains",
+        "les gants"
+      ],
+      [
+        "la tête",
+        "le chapeau"
+      ],
+      [
+        "le cou",
+        "l'écharpe"
+      ],
+      [
+        "les cheveux",
+        "le coiffeur"
+      ],
+      [
+        "les doigts",
+        "les bagues"
+      ],
+      [
+        "le médecin",
+        "l'ordonnance"
+      ],
+      [
+        "la pharmacie",
+        "les médicaments"
+      ],
+      [
+        "l'hôpital",
+        "l'infirmière"
+      ],
+      [
+        "la fièvre",
+        "le thermomètre"
+      ],
+      [
+        "le rhume",
+        "le mouchoir"
+      ],
+      [
+        "la toux",
+        "le sirop"
+      ],
+      [
+        "la jambe cassée",
+        "le plâtre"
+      ],
+      [
+        "la blessure",
+        "le pansement"
+      ],
+      [
+        "la fatigue",
+        "le repos"
+      ],
+      [
+        "le stress",
+        "le yoga"
+      ],
+      [
+        "l'urgence",
+        "l'ambulance"
+      ],
+      [
+        "le rendez-vous",
+        "le cabinet"
+      ],
+      [
+        "la santé",
+        "le sport"
+      ],
+      [
+        "la vue",
+        "les lunettes"
+      ],
+      [
+        "le sommeil",
+        "le lit"
+      ],
+      [
+        "la grippe",
+        "le vaccin"
+      ],
+      [
+        "l'allergie",
+        "le pollen"
+      ],
+      [
+        "le cœur",
+        "le cardiologue"
+      ]
+    ],
+    "bilingual": [
+      [
+        "la cabeza",
+        "la tête"
+      ],
+      [
+        "el brazo",
+        "le bras"
+      ],
+      [
+        "la pierna",
+        "la jambe"
+      ],
+      [
+        "el pie",
+        "le pied"
+      ],
+      [
+        "la mano",
+        "la main"
+      ],
+      [
+        "el dedo",
+        "le doigt"
+      ],
+      [
+        "el ojo",
+        "l'œil"
+      ],
+      [
+        "los ojos",
+        "les yeux"
+      ],
+      [
+        "la oreja",
+        "l'oreille"
+      ],
+      [
+        "la nariz",
+        "le nez"
+      ],
+      [
+        "la boca",
+        "la bouche"
+      ],
+      [
+        "el diente",
+        "la dent"
+      ],
+      [
+        "la garganta",
+        "la gorge"
+      ],
+      [
+        "el cuello",
+        "le cou"
+      ],
+      [
+        "la espalda",
+        "le dos"
+      ],
+      [
+        "el hombro",
+        "l'épaule"
+      ],
+      [
+        "la rodilla",
+        "le genou"
+      ],
+      [
+        "el codo",
+        "le coude"
+      ],
+      [
+        "el tobillo",
+        "la cheville"
+      ],
+      [
+        "la barriga",
+        "le ventre"
+      ],
+      [
+        "el corazón",
+        "le cœur"
+      ],
+      [
+        "el pelo",
+        "les cheveux"
+      ],
+      [
+        "la fiebre",
+        "la fièvre"
+      ],
+      [
+        "el resfriado",
+        "le rhume"
+      ],
+      [
+        "la gripe",
+        "la grippe"
+      ],
+      [
+        "la tos",
+        "la toux"
+      ],
+      [
+        "cansado",
+        "fatigué"
+      ],
+      [
+        "enfermo",
+        "malade"
+      ],
+      [
+        "la enfermedad",
+        "la maladie"
+      ],
+      [
+        "el médico",
+        "le médecin"
+      ],
+      [
+        "la receta",
+        "l'ordonnance"
+      ],
+      [
+        "el medicamento",
+        "le médicament"
+      ],
+      [
+        "la farmacia",
+        "la pharmacie"
+      ],
+      [
+        "el hospital",
+        "l'hôpital"
+      ],
+      [
+        "la cita",
+        "le rendez-vous"
+      ],
+      [
+        "curarse",
+        "guérir"
+      ],
+      [
+        "toser",
+        "tousser"
+      ],
+      [
+        "descansar",
+        "se reposer"
+      ],
+      [
+        "hay que",
+        "il faut"
+      ],
+      [
+        "deberías",
+        "tu devrais"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p001",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "J'ai mal aux yeux et au dos."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p002",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Il a mal à la gorge depuis deux heures."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p003",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Deux œufs, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p004",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Mon cœur est heureux."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p005",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Il pleut, il pleut encore."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p006",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Ce gâteau est délicieux."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p007",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Le docteur est de bonne humeur."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p008",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Elle a les cheveux bleus !"
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p009",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Je veux un beau vélo jaune."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p010",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Leur fils a neuf ans."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p011",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "C'est une bonne école."
+    },
+    {
+      "id": "fr-a2.u09.eu-o-abiertas-cerradas.p012",
+      "conceptId": "fr-a2.u09.eu-o-abiertas-cerradas",
+      "sentence": "Il fait beau au bord de l'eau."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.p001",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "sentence": "J'ai mal à la tête, au dos et aux dents."
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.p002",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "sentence": "Où est-ce que tu as mal ?"
+    },
+    {
+      "id": "fr-a2.u09.avoir-mal.p003",
+      "conceptId": "fr-a2.u09.avoir-mal",
+      "sentence": "Je me suis fait mal au pied."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.p001",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "sentence": "Il a de la fièvre et il est fatigué."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.p002",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "sentence": "J'ai un rhume, j'ai le nez qui coule."
+    },
+    {
+      "id": "fr-a2.u09.cuerpo.p003",
+      "conceptId": "fr-a2.u09.cuerpo",
+      "sentence": "Je dois aller chez le médecin."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.p001",
+      "conceptId": "fr-a2.u09.obligacion",
+      "sentence": "Il faut boire de l'eau."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.p002",
+      "conceptId": "fr-a2.u09.obligacion",
+      "sentence": "Tu dois te reposer."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.p003",
+      "conceptId": "fr-a2.u09.obligacion",
+      "sentence": "Il ne faut pas fumer."
+    },
+    {
+      "id": "fr-a2.u09.obligacion.p004",
+      "conceptId": "fr-a2.u09.obligacion",
+      "sentence": "Vous devez prendre ce médicament trois fois par jour."
+    },
+    {
+      "id": "fr-a2.u09.consejos.p001",
+      "conceptId": "fr-a2.u09.consejos",
+      "sentence": "Tu devrais aller chez le médecin."
+    },
+    {
+      "id": "fr-a2.u09.consejos.p002",
+      "conceptId": "fr-a2.u09.consejos",
+      "sentence": "Vous devriez dormir plus."
+    },
+    {
+      "id": "fr-a2.u09.consejos.p003",
+      "conceptId": "fr-a2.u09.consejos",
+      "sentence": "À ta place, je resterais au lit."
+    },
+    {
+      "id": "fr-a2.u09.consejos.p004",
+      "conceptId": "fr-a2.u09.consejos",
+      "sentence": "Il vaut mieux rester à la maison."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u09.w01",
+      "prompt": "Escribe a tu profesor de francés para explicar que no puedes ir a clase porque estás enfermo: qué te pasa, qué te duele y qué te ha dicho el médico.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u09.avoir-mal",
+        "fr-a2.u09.cuerpo",
+        "fr-a2.u09.obligacion"
+      ]
+    },
+    {
+      "id": "fr-a2.u09.w02",
+      "prompt": "Un amigo francés duerme mal y está estresado. Escríbele un mensaje con consejos.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u09.consejos",
+        "fr-a2.u09.obligacion"
+      ]
+    },
+    {
+      "id": "fr-a2.u09.w03",
+      "prompt": "Escribe las normas para tener una vida sana: lo que hay que hacer y lo que no hay que hacer.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u09.obligacion",
+        "fr-a2.u09.cuerpo"
+      ]
+    },
+    {
+      "id": "fr-a2.u09.w04",
+      "prompt": "Cuenta un accidente o una enfermedad que tuviste: qué te pasó, dónde te dolía y qué tuviste que hacer.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u09.avoir-mal",
+        "fr-a2.u09.cuerpo",
+        "fr-a2.u09.obligacion"
+      ]
+    },
+    {
+      "id": "fr-a2.u09.x01",
+      "prompt": "Examen. Un amigo francés te escribe: «Estoy siempre cansado y me duele la espalda». Respóndele: pregúntale por su vida diaria y dale consejos, explicando lo que debe y no debe hacer.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u09.consejos",
+        "fr-a2.u09.obligacion",
+        "fr-a2.u09.avoir-mal",
+        "fr-a2.u09.cuerpo"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u09.x02",
+      "prompt": "Examen. Escribe un mensaje para un foro de salud: cuenta tus síntomas (qué te duele, desde cuándo) y pide consejos a los demás usuarios.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u09.avoir-mal",
+        "fr-a2.u09.cuerpo",
+        "fr-a2.u09.obligacion",
+        "fr-a2.u09.consejos"
+      ],
+      "exam": true
+    }
+  ]
+}
