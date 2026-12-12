@@ -1,0 +1,4122 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u05",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u05.futur-proche.e001",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Completa: Ce soir, je ___ regarder un film.",
+      "options": [
+        {
+          "text": "vais",
+          "correct": true
+        },
+        {
+          "text": "va",
+          "why": "Va es de il."
+        },
+        {
+          "text": "vas",
+          "why": "Vas es de tu."
+        },
+        {
+          "text": "allons",
+          "why": "Allons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e002",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ venir à la fête ?",
+      "options": [
+        {
+          "text": "vas",
+          "correct": true
+        },
+        {
+          "text": "va",
+          "why": "Con tu: vas."
+        },
+        {
+          "text": "vais",
+          "why": "Vais es de je."
+        },
+        {
+          "text": "allez",
+          "why": "Allez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e003",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Completa: Il ___ pleuvoir demain.",
+      "options": [
+        {
+          "text": "va",
+          "correct": true
+        },
+        {
+          "text": "vas",
+          "why": "Vas es de tu."
+        },
+        {
+          "text": "vont",
+          "why": "Vont es plural."
+        },
+        {
+          "text": "allait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e004",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ partir en vacances.",
+      "options": [
+        {
+          "text": "allons",
+          "correct": true
+        },
+        {
+          "text": "allez",
+          "why": "Allez es de vous."
+        },
+        {
+          "text": "vont",
+          "why": "Vont es de ils."
+        },
+        {
+          "text": "va",
+          "why": "Va es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e005",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ prendre le train ?",
+      "options": [
+        {
+          "text": "allez",
+          "correct": true
+        },
+        {
+          "text": "allons",
+          "why": "Allons es de nous."
+        },
+        {
+          "text": "vont",
+          "why": "Vont es de ils."
+        },
+        {
+          "text": "aller",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e006",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Completa: Ils ___ acheter une maison.",
+      "options": [
+        {
+          "text": "vont",
+          "correct": true
+        },
+        {
+          "text": "va",
+          "why": "Plural: vont."
+        },
+        {
+          "text": "allons",
+          "why": "Allons es de nous."
+        },
+        {
+          "text": "allent",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e007",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Futur proche de «je mange»:",
+      "options": [
+        {
+          "text": "je vais manger",
+          "correct": true
+        },
+        {
+          "text": "je vais mangé",
+          "why": "Tras aller va el infinitivo."
+        },
+        {
+          "text": "je vais mange",
+          "why": "Tras aller va el infinitivo."
+        },
+        {
+          "text": "je suis manger",
+          "why": "Se forma con aller."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e008",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Futur proche de «elle travaille»:",
+      "options": [
+        {
+          "text": "elle va travailler",
+          "correct": true
+        },
+        {
+          "text": "elle va travaille",
+          "why": "Tras aller va el infinitivo."
+        },
+        {
+          "text": "elle va travaillé",
+          "why": "Tras aller va el infinitivo."
+        },
+        {
+          "text": "elle vas travailler",
+          "why": "Con elle: va."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e009",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Futur proche de «nous nous levons»:",
+      "options": [
+        {
+          "text": "nous allons nous lever",
+          "correct": true
+        },
+        {
+          "text": "nous nous allons lever",
+          "why": "El pronombre va pegado al infinitivo."
+        },
+        {
+          "text": "nous allons se lever",
+          "why": "El pronombre concuerda con nous."
+        },
+        {
+          "text": "nous allons lever",
+          "why": "Falta el pronombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e010",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "Negativo de «Je vais sortir»:",
+      "options": [
+        {
+          "text": "Je ne vais pas sortir.",
+          "correct": true
+        },
+        {
+          "text": "Je vais ne pas sortir.",
+          "why": "Ne… pas rodea a aller."
+        },
+        {
+          "text": "Je ne vais sortir pas.",
+          "why": "Pas va detrás de aller."
+        },
+        {
+          "text": "Je ne pas vais sortir.",
+          "why": "Pas va detrás de aller."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e011",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "¿Para qué sirve el futur proche?",
+      "options": [
+        {
+          "text": "Para planes e intenciones cercanas",
+          "correct": true
+        },
+        {
+          "text": "Para hablar del pasado",
+          "why": "Es un futuro."
+        },
+        {
+          "text": "Para describir costumbres pasadas",
+          "why": "Eso es el imparfait."
+        },
+        {
+          "text": "Para dar órdenes",
+          "why": "Eso es el imperativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e012",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "«Vamos a comer» se dice:",
+      "options": [
+        {
+          "text": "On va manger.",
+          "correct": true
+        },
+        {
+          "text": "On vont manger.",
+          "why": "On va en singular."
+        },
+        {
+          "text": "On va à manger.",
+          "why": "Sin à: va manger."
+        },
+        {
+          "text": "On va mangé.",
+          "why": "Tras aller va el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e013",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "«¿Vas a llamar a Ana?» se dice:",
+      "options": [
+        {
+          "text": "Tu vas appeler Ana ?",
+          "correct": true
+        },
+        {
+          "text": "Tu vas à appeler Ana ?",
+          "why": "Sin à."
+        },
+        {
+          "text": "Tu va appeler Ana ?",
+          "why": "Con tu: vas."
+        },
+        {
+          "text": "Tu vas appelé Ana ?",
+          "why": "Tras aller va el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e014",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "«No vamos a esperar» se dice:",
+      "options": [
+        {
+          "text": "Nous n'allons pas attendre.",
+          "correct": true
+        },
+        {
+          "text": "Nous allons ne pas attendre.",
+          "why": "Ne… pas rodea a aller."
+        },
+        {
+          "text": "Nous ne allons pas attendre.",
+          "why": "Ante vocal: n'allons."
+        },
+        {
+          "text": "Nous n'allons attendre pas.",
+          "why": "Pas va detrás de aller."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e015",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je vais me coucher tôt.",
+          "correct": true
+        },
+        {
+          "text": "Je me vais coucher tôt.",
+          "why": "El pronombre va delante del infinitivo."
+        },
+        {
+          "text": "Je vais te coucher tôt.",
+          "why": "Significa «voy a acostarte»."
+        },
+        {
+          "text": "Je vais coucher me tôt.",
+          "why": "El pronombre va delante del infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e016",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Attention, tu vas tomber !",
+          "correct": true
+        },
+        {
+          "text": "Attention, tu vas tombé !",
+          "why": "Tras aller va el infinitivo."
+        },
+        {
+          "text": "Attention, tu va tomber !",
+          "why": "Con tu: vas."
+        },
+        {
+          "text": "Attention, tu es tomber !",
+          "why": "Se forma con aller."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e017",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "¿Qué frase está en futur proche?",
+      "options": [
+        {
+          "text": "Ils vont arriver.",
+          "correct": true
+        },
+        {
+          "text": "Ils sont arrivés.",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "Ils arrivaient.",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Ils arrivent.",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e018",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "¿Qué frase está en futur proche?",
+      "options": [
+        {
+          "text": "On va voir.",
+          "correct": true
+        },
+        {
+          "text": "On a vu.",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "On voyait.",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "On voit.",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e019",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "«Va a hacer frío» se dice:",
+      "options": [
+        {
+          "text": "Il va faire froid.",
+          "correct": true
+        },
+        {
+          "text": "Il va être froid.",
+          "why": "El tiempo: faire."
+        },
+        {
+          "text": "Il va avoir froid.",
+          "why": "Significa «él va a tener frío»."
+        },
+        {
+          "text": "Il va fait froid.",
+          "why": "Tras aller va el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e020",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "choice",
+      "prompt": "«Me voy a duchar» se dice:",
+      "options": [
+        {
+          "text": "Je vais me doucher.",
+          "correct": true
+        },
+        {
+          "text": "Je me vais doucher.",
+          "why": "El pronombre va delante del infinitivo."
+        },
+        {
+          "text": "Je vais doucher.",
+          "why": "Falta el pronombre."
+        },
+        {
+          "text": "Je vais se doucher.",
+          "why": "Con je: me."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e021",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con aller: Je ___ dormir.",
+      "answers": [
+        "vais"
+      ],
+      "explanation": "Je vais + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e022",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con aller: Tu ___ voir.",
+      "answers": [
+        "vas"
+      ],
+      "explanation": "Tu vas + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e023",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con aller: Elle ___ téléphoner.",
+      "answers": [
+        "va"
+      ],
+      "explanation": "Elle va + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e024",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con aller: Nous ___ dîner dehors.",
+      "answers": [
+        "allons"
+      ],
+      "explanation": "Nous allons + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e025",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con aller: Vous ___ aimer ce livre.",
+      "answers": [
+        "allez"
+      ],
+      "explanation": "Vous allez + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e026",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con aller: Ils ___ se marier.",
+      "answers": [
+        "vont"
+      ],
+      "explanation": "Ils vont + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e027",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con el infinitivo: Demain, je vais ___ mes parents. (visitar)",
+      "answers": [
+        "visiter"
+      ],
+      "explanation": "Infinitivo: visiter."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e028",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con el infinitivo: On va ___ le bus. (tomar)",
+      "answers": [
+        "prendre"
+      ],
+      "explanation": "Infinitivo: prendre."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e029",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con el infinitivo: Ils vont ___ à Lyon. (vivir)",
+      "answers": [
+        "habiter",
+        "vivre"
+      ],
+      "explanation": "Infinitivo: habiter o vivre."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e030",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con el infinitivo: Tu vas ___ quoi ? (hacer)",
+      "answers": [
+        "faire"
+      ],
+      "explanation": "Infinitivo: faire."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e031",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa con el infinitivo: Je vais ___ une pizza. (pedir)",
+      "answers": [
+        "commander"
+      ],
+      "explanation": "Infinitivo: commander."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e032",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Je vais ___ reposer ce week-end.",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Pronominal: je vais me reposer."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e033",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Nous allons ___ promener.",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Pronominal: nous allons nous promener."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e034",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Ils vont ___ retrouver au café.",
+      "answers": [
+        "se"
+      ],
+      "explanation": "Pronominal: ils vont se retrouver."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e035",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Je ne ___ pas venir. (aller)",
+      "answers": [
+        "vais"
+      ],
+      "explanation": "Je ne vais pas + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e036",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Tu ne vas ___ le regretter. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne… pas rodea a aller."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e037",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Il ___ va pas pleuvoir.",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Va empieza por consonante: il ne va pas."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e038",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: On ___ partir à huit heures. (aller)",
+      "answers": [
+        "va"
+      ],
+      "explanation": "On va + infinitivo."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e039",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Le film va ___ à vingt heures. (empezar)",
+      "answers": [
+        "commencer"
+      ],
+      "explanation": "Infinitivo: commencer."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.e040",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce que vous allez ___ ? (beber)",
+      "answers": [
+        "boire"
+      ],
+      "explanation": "Infinitivo: boire."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e001",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de être con je:",
+      "options": [
+        {
+          "text": "je serai",
+          "correct": true
+        },
+        {
+          "text": "je serais",
+          "why": "Serais es condicional."
+        },
+        {
+          "text": "j'étais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "je suis",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e002",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de avoir con j':",
+      "options": [
+        {
+          "text": "j'aurai",
+          "correct": true
+        },
+        {
+          "text": "j'aurais",
+          "why": "Aurais es condicional."
+        },
+        {
+          "text": "j'avais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "j'avoirai",
+          "why": "La raíz es aur-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e003",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de aller con j':",
+      "options": [
+        {
+          "text": "j'irai",
+          "correct": true
+        },
+        {
+          "text": "j'allerai",
+          "why": "La raíz de aller en futuro es ir-."
+        },
+        {
+          "text": "j'allais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "j'iras",
+          "why": "Con je: -ai."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e004",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de faire con il:",
+      "options": [
+        {
+          "text": "il fera",
+          "correct": true
+        },
+        {
+          "text": "il faira",
+          "why": "La raíz es fer-."
+        },
+        {
+          "text": "il fairera",
+          "why": "La raíz es fer-."
+        },
+        {
+          "text": "il faisait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e005",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de être con nous:",
+      "options": [
+        {
+          "text": "nous serons",
+          "correct": true
+        },
+        {
+          "text": "nous sommes",
+          "why": "Es presente."
+        },
+        {
+          "text": "nous serions",
+          "why": "Es condicional."
+        },
+        {
+          "text": "nous étions",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e006",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de avoir con ils:",
+      "options": [
+        {
+          "text": "ils auront",
+          "correct": true
+        },
+        {
+          "text": "ils ont",
+          "why": "Es presente."
+        },
+        {
+          "text": "ils auraient",
+          "why": "Es condicional."
+        },
+        {
+          "text": "ils avront",
+          "why": "La raíz es aur-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e007",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de aller con vous:",
+      "options": [
+        {
+          "text": "vous irez",
+          "correct": true
+        },
+        {
+          "text": "vous allez",
+          "why": "Es presente."
+        },
+        {
+          "text": "vous irons",
+          "why": "-ons es de nous."
+        },
+        {
+          "text": "vous allerez",
+          "why": "La raíz es ir-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e008",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de faire con tu:",
+      "options": [
+        {
+          "text": "tu feras",
+          "correct": true
+        },
+        {
+          "text": "tu fera",
+          "why": "Con tu: -as."
+        },
+        {
+          "text": "tu fais",
+          "why": "Es presente."
+        },
+        {
+          "text": "tu faisais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e009",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de parler con je:",
+      "options": [
+        {
+          "text": "je parlerai",
+          "correct": true
+        },
+        {
+          "text": "je parlrai",
+          "why": "Se añade la terminación al infinitivo completo."
+        },
+        {
+          "text": "je parlais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "je parlé",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e010",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Futuro de finir con nous:",
+      "options": [
+        {
+          "text": "nous finirons",
+          "correct": true
+        },
+        {
+          "text": "nous finissons",
+          "why": "Es presente."
+        },
+        {
+          "text": "nous finons",
+          "why": "Infinitivo + -ons: finirons."
+        },
+        {
+          "text": "nous finirez",
+          "why": "-ez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e011",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Las terminaciones del futuro son:",
+      "options": [
+        {
+          "text": "-ai, -as, -a, -ons, -ez, -ont",
+          "correct": true
+        },
+        {
+          "text": "-ais, -ais, -ait, -ions, -iez, -aient",
+          "why": "Son las del imparfait."
+        },
+        {
+          "text": "-e, -es, -e, -ons, -ez, -ent",
+          "why": "Son las del presente."
+        },
+        {
+          "text": "-rais, -rais, -rait…",
+          "why": "Es el condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e012",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "«Mañana hará buen tiempo» se dice:",
+      "options": [
+        {
+          "text": "Demain, il fera beau.",
+          "correct": true
+        },
+        {
+          "text": "Demain, il faira beau.",
+          "why": "La raíz es fer-."
+        },
+        {
+          "text": "Demain, il sera beau.",
+          "why": "El tiempo: faire."
+        },
+        {
+          "text": "Demain, il fait beau hier.",
+          "why": "Mezcla de tiempos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e013",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "«Iré a París en mayo» se dice:",
+      "options": [
+        {
+          "text": "J'irai à Paris en mai.",
+          "correct": true
+        },
+        {
+          "text": "J'irai en Paris en mai.",
+          "why": "Con ciudades: à."
+        },
+        {
+          "text": "J'allerai à Paris en mai.",
+          "why": "La raíz es ir-."
+        },
+        {
+          "text": "J'irais à Paris en mai.",
+          "why": "Irais es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e014",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "«Tendremos tiempo» se dice:",
+      "options": [
+        {
+          "text": "Nous aurons le temps.",
+          "correct": true
+        },
+        {
+          "text": "Nous serons le temps.",
+          "why": "Tener: avoir."
+        },
+        {
+          "text": "Nous avons le temps.",
+          "why": "Es presente."
+        },
+        {
+          "text": "Nous aurions le temps.",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e015",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "«Estarás cansado» se dice:",
+      "options": [
+        {
+          "text": "Tu seras fatigué.",
+          "correct": true
+        },
+        {
+          "text": "Tu sera fatigué.",
+          "why": "Con tu: -as."
+        },
+        {
+          "text": "Tu auras fatigué.",
+          "why": "Estar cansado: être."
+        },
+        {
+          "text": "Tu es fatigué.",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e016",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "¿Qué forma es futuro?",
+      "options": [
+        {
+          "text": "ils feront",
+          "correct": true
+        },
+        {
+          "text": "ils font",
+          "why": "Es presente."
+        },
+        {
+          "text": "ils faisaient",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "ils ont fait",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e017",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "¿Qué forma es futuro?",
+      "options": [
+        {
+          "text": "elle ira",
+          "correct": true
+        },
+        {
+          "text": "elle va",
+          "why": "Es presente."
+        },
+        {
+          "text": "elle allait",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "elle est allée",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e018",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "¿Qué forma es futuro?",
+      "options": [
+        {
+          "text": "vous serez",
+          "correct": true
+        },
+        {
+          "text": "vous êtes",
+          "why": "Es presente."
+        },
+        {
+          "text": "vous étiez",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "vous avez été",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e019",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Completa: L'année prochaine, j'___ trente ans.",
+      "options": [
+        {
+          "text": "aurai",
+          "correct": true
+        },
+        {
+          "text": "serai",
+          "why": "La edad: avoir."
+        },
+        {
+          "text": "ai",
+          "why": "Es presente."
+        },
+        {
+          "text": "avais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e020",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "choice",
+      "prompt": "Completa: Quand tu ___ grand, tu comprendras.",
+      "options": [
+        {
+          "text": "seras",
+          "correct": true
+        },
+        {
+          "text": "auras",
+          "why": "Ser mayor: être grand."
+        },
+        {
+          "text": "es",
+          "why": "Tras quand con valor futuro se usa futuro."
+        },
+        {
+          "text": "étais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e021",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de être: Je ___ là à huit heures.",
+      "answers": [
+        "serai"
+      ],
+      "explanation": "Je serai."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e022",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de être: Il ___ content.",
+      "answers": [
+        "sera"
+      ],
+      "explanation": "Il sera."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e023",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de être: Vous ___ en retard.",
+      "answers": [
+        "serez"
+      ],
+      "explanation": "Vous serez."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e024",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de avoir: Tu ___ ta réponse demain.",
+      "answers": [
+        "auras"
+      ],
+      "explanation": "Tu auras."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e025",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de avoir: Nous ___ une surprise.",
+      "answers": [
+        "aurons"
+      ],
+      "explanation": "Nous aurons."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e026",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de avoir: Elles ___ des vacances en août.",
+      "answers": [
+        "auront"
+      ],
+      "explanation": "Elles auront."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e027",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de aller: J'___ chez le médecin.",
+      "answers": [
+        "irai"
+      ],
+      "explanation": "J'irai."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e028",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de aller: On ___ à la plage.",
+      "answers": [
+        "ira"
+      ],
+      "explanation": "On ira."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e029",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de aller: Ils ___ en Italie.",
+      "answers": [
+        "iront"
+      ],
+      "explanation": "Ils iront."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e030",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de faire: Je ___ les courses.",
+      "answers": [
+        "ferai"
+      ],
+      "explanation": "Je ferai."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e031",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de faire: Il ___ chaud cet été.",
+      "answers": [
+        "fera"
+      ],
+      "explanation": "Il fera."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e032",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de faire: Nous ___ une fête.",
+      "answers": [
+        "ferons"
+      ],
+      "explanation": "Nous ferons."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e033",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro de faire: Qu'est-ce que vous ___ ?",
+      "answers": [
+        "ferez"
+      ],
+      "explanation": "Vous ferez."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e034",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Je te ___ demain. (téléphoner)",
+      "answers": [
+        "téléphonerai"
+      ],
+      "explanation": "Infinitivo + -ai."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e035",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Nous ___ à midi. (manger)",
+      "answers": [
+        "mangerons"
+      ],
+      "explanation": "Infinitivo + -ons."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e036",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Tu ___ ce livre. (aimer)",
+      "answers": [
+        "aimeras"
+      ],
+      "explanation": "Infinitivo + -as."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e037",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Ils ___ le travail lundi. (finir)",
+      "answers": [
+        "finiront"
+      ],
+      "explanation": "Infinitivo + -ont."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e038",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Elle ___ le train. (prendre)",
+      "answers": [
+        "prendra"
+      ],
+      "explanation": "Los verbos en -re pierden la e: prendra."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e039",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Vous ___ en mai. (partir)",
+      "answers": [
+        "partirez"
+      ],
+      "explanation": "Infinitivo + -ez."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.e040",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "type": "gap",
+      "prompt": "Completa con el futuro: Il ___ bientôt. (arriver)",
+      "answers": [
+        "arrivera"
+      ],
+      "explanation": "Infinitivo + -a."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e001",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Mañana» se dice:",
+      "options": [
+        {
+          "text": "demain",
+          "correct": true
+        },
+        {
+          "text": "hier",
+          "why": "Hier es «ayer»."
+        },
+        {
+          "text": "le matin",
+          "why": "Le matin es «por la mañana»."
+        },
+        {
+          "text": "aujourd'hui",
+          "why": "Aujourd'hui es «hoy»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e002",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Pasado mañana» se dice:",
+      "options": [
+        {
+          "text": "après-demain",
+          "correct": true
+        },
+        {
+          "text": "avant-hier",
+          "why": "Avant-hier es «anteayer»."
+        },
+        {
+          "text": "demain passé",
+          "why": "Se dice après-demain."
+        },
+        {
+          "text": "après demain",
+          "why": "Lleva guion: après-demain."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e003",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«La semana que viene» se dice:",
+      "options": [
+        {
+          "text": "la semaine prochaine",
+          "correct": true
+        },
+        {
+          "text": "la semaine dernière",
+          "why": "Dernière es «pasada»."
+        },
+        {
+          "text": "la prochaine semaine",
+          "why": "Lo habitual es pospuesto: la semaine prochaine."
+        },
+        {
+          "text": "le semaine prochain",
+          "why": "Semaine es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e004",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Esta noche» se dice:",
+      "options": [
+        {
+          "text": "ce soir",
+          "correct": true
+        },
+        {
+          "text": "cette soir",
+          "why": "Soir es masculino: ce soir."
+        },
+        {
+          "text": "cet soir",
+          "why": "Cet solo ante vocal."
+        },
+        {
+          "text": "la nuit",
+          "why": "La nuit es «la noche» en general."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e005",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Hasta mañana» se dice:",
+      "options": [
+        {
+          "text": "À demain !",
+          "correct": true
+        },
+        {
+          "text": "Jusqu'à demain !",
+          "why": "Para despedirse se dice à demain."
+        },
+        {
+          "text": "De demain !",
+          "why": "Se dice à demain."
+        },
+        {
+          "text": "En demain !",
+          "why": "Se dice à demain."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e006",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Hasta el lunes» se dice:",
+      "options": [
+        {
+          "text": "À lundi !",
+          "correct": true
+        },
+        {
+          "text": "Au lundi !",
+          "why": "Sin artículo: à lundi."
+        },
+        {
+          "text": "Le lundi !",
+          "why": "Para despedirse: à lundi."
+        },
+        {
+          "text": "En lundi !",
+          "why": "Se dice à lundi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e007",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Hasta luego» se dice:",
+      "options": [
+        {
+          "text": "À tout à l'heure !",
+          "correct": true
+        },
+        {
+          "text": "À tout l'heure !",
+          "why": "Se dice à tout à l'heure."
+        },
+        {
+          "text": "À la heure !",
+          "why": "Se dice à tout à l'heure."
+        },
+        {
+          "text": "À toute heure !",
+          "why": "Significa «a todas horas»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e008",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Dentro de dos días» se dice:",
+      "options": [
+        {
+          "text": "dans deux jours",
+          "correct": true
+        },
+        {
+          "text": "il y a deux jours",
+          "why": "Il y a es pasado: «hace»."
+        },
+        {
+          "text": "en deux jours",
+          "why": "En indica el tiempo que se tarda."
+        },
+        {
+          "text": "pendant deux jours",
+          "why": "Pendant es «durante»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e009",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«El mes que viene» se dice:",
+      "options": [
+        {
+          "text": "le mois prochain",
+          "correct": true
+        },
+        {
+          "text": "le mois dernier",
+          "why": "Dernier es pasado."
+        },
+        {
+          "text": "la mois prochaine",
+          "why": "Mois es masculino."
+        },
+        {
+          "text": "le prochain mois",
+          "why": "Lo habitual es pospuesto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e010",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«El año que viene» se dice:",
+      "options": [
+        {
+          "text": "l'année prochaine",
+          "correct": true
+        },
+        {
+          "text": "l'année dernière",
+          "why": "Es pasado."
+        },
+        {
+          "text": "le année prochaine",
+          "why": "Ante vocal: l'."
+        },
+        {
+          "text": "l'an passé",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e011",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Pronto» se dice:",
+      "options": [
+        {
+          "text": "bientôt",
+          "correct": true
+        },
+        {
+          "text": "tôt",
+          "why": "Tôt es «temprano»."
+        },
+        {
+          "text": "tard",
+          "why": "Tard es «tarde»."
+        },
+        {
+          "text": "bien tôt",
+          "why": "Junto: bientôt."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e012",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "Completa: On se voit ___ ? — Oui, à demain !",
+      "options": [
+        {
+          "text": "demain",
+          "correct": true
+        },
+        {
+          "text": "hier",
+          "why": "Responde «à demain»: demain."
+        },
+        {
+          "text": "lundi dernier",
+          "why": "Es pasado."
+        },
+        {
+          "text": "il y a une semaine",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e013",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "Completa: Je pars ___ une heure.",
+      "options": [
+        {
+          "text": "dans",
+          "correct": true
+        },
+        {
+          "text": "il y a",
+          "why": "Il y a es pasado."
+        },
+        {
+          "text": "depuis",
+          "why": "Depuis indica continuidad desde el pasado."
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant es duración."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e014",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "¿Qué expresión habla del futuro?",
+      "options": [
+        {
+          "text": "samedi prochain",
+          "correct": true
+        },
+        {
+          "text": "samedi dernier",
+          "why": "Es pasado."
+        },
+        {
+          "text": "il y a trois jours",
+          "why": "Es pasado."
+        },
+        {
+          "text": "hier soir",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e015",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Este fin de semana» (futuro) se dice:",
+      "options": [
+        {
+          "text": "ce week-end",
+          "correct": true
+        },
+        {
+          "text": "cet week-end",
+          "why": "Week-end empieza por consonante: ce."
+        },
+        {
+          "text": "cette week-end",
+          "why": "Week-end es masculino."
+        },
+        {
+          "text": "le week-end dernier",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e016",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«Mañana por la mañana» se dice:",
+      "options": [
+        {
+          "text": "demain matin",
+          "correct": true
+        },
+        {
+          "text": "demain au matin",
+          "why": "Se dice demain matin."
+        },
+        {
+          "text": "le matin demain",
+          "why": "Se dice demain matin."
+        },
+        {
+          "text": "matin demain",
+          "why": "Se dice demain matin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e017",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«¡Hasta pronto!» se dice:",
+      "options": [
+        {
+          "text": "À bientôt !",
+          "correct": true
+        },
+        {
+          "text": "À tôt !",
+          "why": "Tôt es «temprano»."
+        },
+        {
+          "text": "Au bientôt !",
+          "why": "Sin artículo: à bientôt."
+        },
+        {
+          "text": "Bientôt à !",
+          "why": "Se dice à bientôt."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e018",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«El año próximo iré a Canadá» se dice:",
+      "options": [
+        {
+          "text": "L'année prochaine, j'irai au Canada.",
+          "correct": true
+        },
+        {
+          "text": "L'année dernière, j'irai au Canada.",
+          "why": "Dernière es pasado."
+        },
+        {
+          "text": "L'année prochaine, je suis allé au Canada.",
+          "why": "Es pasado."
+        },
+        {
+          "text": "L'année prochaine, j'irai en Canada.",
+          "why": "Canadá es masculino: au Canada."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e019",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«En julio» se dice:",
+      "options": [
+        {
+          "text": "en juillet",
+          "correct": true
+        },
+        {
+          "text": "au juillet",
+          "why": "Con los meses: en."
+        },
+        {
+          "text": "à juillet",
+          "why": "Con los meses: en."
+        },
+        {
+          "text": "dans juillet",
+          "why": "Con los meses: en."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e020",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "choice",
+      "prompt": "«¿Cuándo vuelves?» se dice:",
+      "options": [
+        {
+          "text": "Quand est-ce que tu rentres ?",
+          "correct": true
+        },
+        {
+          "text": "Où est-ce que tu rentres ?",
+          "why": "Où es «dónde»."
+        },
+        {
+          "text": "Combien tu rentres ?",
+          "why": "Combien es «cuánto»."
+        },
+        {
+          "text": "Comment tu rentres ?",
+          "why": "Comment es «cómo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e021",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Je pars ___. (mañana)",
+      "answers": [
+        "demain"
+      ],
+      "explanation": "Demain."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e022",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: On se voit ___-demain. (pasado mañana)",
+      "answers": [
+        "après"
+      ],
+      "explanation": "Après-demain."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e023",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: La semaine ___, j'ai un examen. (que viene)",
+      "answers": [
+        "prochaine"
+      ],
+      "explanation": "La semaine prochaine."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e024",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: ___ soir, je vais au cinéma. (esta)",
+      "answers": [
+        "Ce"
+      ],
+      "explanation": "Ce soir."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e025",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: À ___ ! (hasta mañana)",
+      "answers": [
+        "demain"
+      ],
+      "explanation": "À demain."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e026",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: À ___ ! (hasta pronto)",
+      "answers": [
+        "bientôt"
+      ],
+      "explanation": "À bientôt."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e027",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: À tout à l'___ ! (hasta luego)",
+      "answers": [
+        "heure"
+      ],
+      "explanation": "À tout à l'heure."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e028",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Le train part ___ dix minutes. (dentro de)",
+      "answers": [
+        "dans"
+      ],
+      "explanation": "Dans + duración."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e029",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Le mois ___, je commence un nouveau travail. (que viene)",
+      "answers": [
+        "prochain"
+      ],
+      "explanation": "Le mois prochain."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e030",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: L'année ___, nous irons en Grèce. (que viene)",
+      "answers": [
+        "prochaine"
+      ],
+      "explanation": "L'année prochaine."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e031",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Samedi ___, on fait une fête. (próximo)",
+      "answers": [
+        "prochain"
+      ],
+      "explanation": "Samedi prochain."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e032",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Demain ___, je me lève tôt. (por la mañana)",
+      "answers": [
+        "matin"
+      ],
+      "explanation": "Demain matin."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e033",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: ___ week-end, on part à la campagne. (este)",
+      "answers": [
+        "Ce"
+      ],
+      "explanation": "Ce week-end."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e034",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Il arrivera ___ une semaine. (dentro de)",
+      "answers": [
+        "dans"
+      ],
+      "explanation": "Dans une semaine."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e035",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Mes vacances commencent ___ août.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En + mes."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e036",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: À ___ ! (hasta el lunes)",
+      "answers": [
+        "lundi"
+      ],
+      "explanation": "À lundi."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e037",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: ___ est-ce que tu pars ? (cuándo)",
+      "answers": [
+        "Quand"
+      ],
+      "explanation": "Quand."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e038",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Il va ___ pleuvoir. (pronto)",
+      "answers": [
+        "bientôt"
+      ],
+      "explanation": "Bientôt."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e039",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: Je vous appelle ___ soir. (mañana)",
+      "answers": [
+        "demain"
+      ],
+      "explanation": "Demain soir."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.e040",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "type": "gap",
+      "prompt": "Completa: ___ deux ans, je parlerai bien français. (dentro de)",
+      "answers": [
+        "Dans"
+      ],
+      "explanation": "Dans + duración."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e001",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si tu ___, on peut sortir ce soir.",
+      "options": [
+        {
+          "text": "veux",
+          "correct": true
+        },
+        {
+          "text": "voudras",
+          "why": "Tras si no va futuro."
+        },
+        {
+          "text": "voulais",
+          "why": "Aquí la condición es real: presente."
+        },
+        {
+          "text": "veut",
+          "why": "Con tu: veux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e002",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: S'il pleut, nous ___ à la maison.",
+      "options": [
+        {
+          "text": "resterons",
+          "correct": true
+        },
+        {
+          "text": "resterions",
+          "why": "Es condicional; con si + presente va presente o futuro."
+        },
+        {
+          "text": "sommes restés",
+          "why": "Es pasado."
+        },
+        {
+          "text": "restions",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e003",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si vous avez le temps, ___-moi.",
+      "options": [
+        {
+          "text": "appelez",
+          "correct": true
+        },
+        {
+          "text": "appeliez",
+          "why": "Imperativo: appelez."
+        },
+        {
+          "text": "appellerez",
+          "why": "Aquí va imperativo."
+        },
+        {
+          "text": "appelé",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e004",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si j'ai de l'argent, j'___ une voiture.",
+      "options": [
+        {
+          "text": "achèterai",
+          "correct": true
+        },
+        {
+          "text": "achèterais",
+          "why": "Con si + presente: futuro, no condicional."
+        },
+        {
+          "text": "achetais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "ai acheté",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e005",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Si tu viens, je serai content.",
+          "correct": true
+        },
+        {
+          "text": "Si tu viendras, je serai content.",
+          "why": "Tras si no va futuro."
+        },
+        {
+          "text": "Si tu viens, je serais content.",
+          "why": "Con si + presente: futuro o presente."
+        },
+        {
+          "text": "Si tu venais, je serai content.",
+          "why": "Mezcla de tiempos incorrecta."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e006",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "S'il fait beau, on ira à la plage.",
+          "correct": true
+        },
+        {
+          "text": "Si il fait beau, on ira à la plage.",
+          "why": "Si + il se contrae: s'il."
+        },
+        {
+          "text": "S'il fera beau, on ira à la plage.",
+          "why": "Tras si no va futuro."
+        },
+        {
+          "text": "S'il fait beau, on irait à la plage.",
+          "why": "Con si + presente: futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e007",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Si elle a faim, elle mange.",
+          "correct": true
+        },
+        {
+          "text": "S'elle a faim, elle mange.",
+          "why": "Si solo se contrae con il/ils."
+        },
+        {
+          "text": "Si elle aura faim, elle mange.",
+          "why": "Tras si no va futuro."
+        },
+        {
+          "text": "Si elle avait faim, elle mange.",
+          "why": "Mezcla de tiempos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e008",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Si delante de il se escribe:",
+      "options": [
+        {
+          "text": "s'il",
+          "correct": true
+        },
+        {
+          "text": "si il",
+          "why": "Se contrae: s'il."
+        },
+        {
+          "text": "s'i",
+          "why": "Se escribe s'il."
+        },
+        {
+          "text": "sil",
+          "why": "Lleva apóstrofo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e009",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Si delante de elle se escribe:",
+      "options": [
+        {
+          "text": "si elle",
+          "correct": true
+        },
+        {
+          "text": "s'elle",
+          "why": "Si solo se contrae con il e ils."
+        },
+        {
+          "text": "selle",
+          "why": "Son dos palabras."
+        },
+        {
+          "text": "s'el",
+          "why": "Se escribe si elle."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e010",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Tras si (condición real) el verbo va en:",
+      "options": [
+        {
+          "text": "presente",
+          "correct": true
+        },
+        {
+          "text": "futuro",
+          "why": "Nunca futuro tras este si."
+        },
+        {
+          "text": "condicional",
+          "why": "No con condiciones reales."
+        },
+        {
+          "text": "participio",
+          "why": "Va un verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e011",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "«Si estás cansado, acuéstate» se dice:",
+      "options": [
+        {
+          "text": "Si tu es fatigué, couche-toi.",
+          "correct": true
+        },
+        {
+          "text": "Si tu seras fatigué, couche-toi.",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "Si tu es fatigué, te couche.",
+          "why": "Imperativo: couche-toi."
+        },
+        {
+          "text": "Si tu es fatigué, tu couches.",
+          "why": "Falta el pronombre: tu te couches."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e012",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "«Si llegas tarde, te esperamos» se dice:",
+      "options": [
+        {
+          "text": "Si tu arrives en retard, on t'attend.",
+          "correct": true
+        },
+        {
+          "text": "Si tu arriveras en retard, on t'attend.",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "Si tu arrives en retard, on attend toi.",
+          "why": "El pronombre va delante del verbo: on t'attend."
+        },
+        {
+          "text": "Si tu arrives à retard, on t'attend.",
+          "why": "Se dice en retard."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e013",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "«Si quieres, te ayudo» se dice:",
+      "options": [
+        {
+          "text": "Si tu veux, je t'aide.",
+          "correct": true
+        },
+        {
+          "text": "Si tu voudras, je t'aide.",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "Si tu veux, je aide toi.",
+          "why": "El pronombre va delante: je t'aide."
+        },
+        {
+          "text": "Si tu veux, je te aide.",
+          "why": "Ante vocal: t'aide."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e014",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si nous partons tôt, nous ___ avant midi.",
+      "options": [
+        {
+          "text": "arriverons",
+          "correct": true
+        },
+        {
+          "text": "arriverions",
+          "why": "Con si + presente: futuro."
+        },
+        {
+          "text": "arrivions",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "arrivons-nous",
+          "why": "No hace falta inversión."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e015",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: ___ ils viennent, on fera un barbecue.",
+      "options": [
+        {
+          "text": "S'",
+          "correct": true
+        },
+        {
+          "text": "Si",
+          "why": "Ante ils se contrae: s'ils."
+        },
+        {
+          "text": "Se",
+          "why": "La conjunción es si."
+        },
+        {
+          "text": "Quand si",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e016",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si tu ___ fatigué, repose-toi.",
+      "options": [
+        {
+          "text": "es",
+          "correct": true
+        },
+        {
+          "text": "seras",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "étais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "est",
+          "why": "Con tu: es."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e017",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si on ___ le train de 8 h, on sera à l'heure.",
+      "options": [
+        {
+          "text": "prend",
+          "correct": true
+        },
+        {
+          "text": "prendra",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "prends",
+          "why": "On va con prend."
+        },
+        {
+          "text": "prenait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e018",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "¿Qué tiempo NO puede ir justo detrás de este si?",
+      "options": [
+        {
+          "text": "el futuro",
+          "correct": true
+        },
+        {
+          "text": "el presente",
+          "why": "El presente es lo normal tras si."
+        },
+        {
+          "text": "el passé composé",
+          "why": "Puede ir: si tu as fini, tu peux partir."
+        },
+        {
+          "text": "ninguno",
+          "why": "El futuro no puede ir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e019",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "«Si llueve, cogeré el autobús» se dice:",
+      "options": [
+        {
+          "text": "S'il pleut, je prendrai le bus.",
+          "correct": true
+        },
+        {
+          "text": "S'il pleuvra, je prendrai le bus.",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "Si il pleut, je prendrai le bus.",
+          "why": "Se contrae: s'il."
+        },
+        {
+          "text": "S'il pleut, je prendrais le bus.",
+          "why": "Con si + presente: futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e020",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "choice",
+      "prompt": "Completa: Si vous ne comprenez pas, ___ des questions.",
+      "options": [
+        {
+          "text": "posez",
+          "correct": true
+        },
+        {
+          "text": "posiez",
+          "why": "Imperativo: posez."
+        },
+        {
+          "text": "poserez-vous",
+          "why": "Aquí va imperativo."
+        },
+        {
+          "text": "posé",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e021",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si tu ___ (vouloir), on va au cinéma.",
+      "answers": [
+        "veux"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e022",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: S'il ___ (faire) beau, on ira au parc.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e023",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si nous ___ (avoir) le temps, nous visiterons le musée.",
+      "answers": [
+        "avons"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e024",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si vous ___ (être) libres, venez dîner.",
+      "answers": [
+        "êtes"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e025",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si elle ___ (venir), je serai contente.",
+      "answers": [
+        "vient"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e026",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si tu as faim, ___ (manger) un fruit.",
+      "answers": [
+        "mange"
+      ],
+      "explanation": "Imperativo de tu de un verbo en -er: mange, sin s."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e027",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: S'il pleut, je ___ (rester) à la maison. (futuro)",
+      "answers": [
+        "resterai"
+      ],
+      "explanation": "Futuro: resterai."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e028",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si j'ai le temps, je ___ (passer) te voir. (futuro)",
+      "answers": [
+        "passerai"
+      ],
+      "explanation": "Futuro: passerai."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e029",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si vous partez maintenant, vous ___ (arriver) à l'heure. (futuro)",
+      "answers": [
+        "arriverez"
+      ],
+      "explanation": "Futuro: arriverez."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e030",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si on ___ (se dépêcher), on prendra le train.",
+      "answers": [
+        "se dépêche"
+      ],
+      "explanation": "Si + presente: on se dépêche."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e031",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: ___'il fait froid, mets ton manteau.",
+      "answers": [
+        "S"
+      ],
+      "explanation": "Si + il = s'il."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e032",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: ___'ils arrivent tard, on dînera sans eux.",
+      "answers": [
+        "S"
+      ],
+      "explanation": "Si + ils = s'ils."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e033",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: ___ elle téléphone, dis-lui de rappeler.",
+      "answers": [
+        "Si"
+      ],
+      "explanation": "Si no se contrae con elle."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e034",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si tu ___ (finir) tôt, appelle-moi.",
+      "answers": [
+        "finis"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e035",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si je ___ (gagner) au loto, je ferai le tour du monde.",
+      "answers": [
+        "gagne"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e036",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si ça ne ___ (marcher) pas, on essaiera autre chose.",
+      "answers": [
+        "marche"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e037",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si tu veux, tu ___ (pouvoir) dormir ici. (presente)",
+      "answers": [
+        "peux"
+      ],
+      "explanation": "Si + presente, presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e038",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si vous prenez le métro, vous ___ (aller) plus vite. (futuro)",
+      "answers": [
+        "irez"
+      ],
+      "explanation": "Futuro de aller: irez."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e039",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: Si nous ___ (sortir) ce soir, je t'appelle.",
+      "answers": [
+        "sortons"
+      ],
+      "explanation": "Si + presente."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.e040",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "type": "gap",
+      "prompt": "Completa: S'il y ___ (avoir) du soleil, on mangera dehors.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "S'il y a."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u05.l01",
+      "kind": "listening",
+      "title": "Projets pour le week-end",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce que tu vas faire ce week-end ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Samedi matin, je vais faire les courses. L'après-midi, je vais aider ma sœur à déménager."
+        },
+        {
+          "speaker": "A",
+          "text": "Et dimanche ?"
+        },
+        {
+          "speaker": "B",
+          "text": "S'il fait beau, on va faire un pique-nique au bord du lac avec des amis."
+        },
+        {
+          "speaker": "A",
+          "text": "Et s'il pleut ?"
+        },
+        {
+          "speaker": "B",
+          "text": "S'il pleut, on ira au cinéma. Tu veux venir ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Avec plaisir !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u05.l01.q1",
+          "conceptId": "fr-a2.u05.futur-proche",
+          "prompt": "Que va faire B samedi matin ?",
+          "options": [
+            {
+              "text": "Les courses",
+              "correct": true
+            },
+            {
+              "text": "Un pique-nique",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le ménage",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du sport",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l01.q2",
+          "conceptId": "fr-a2.u05.futur-proche",
+          "prompt": "Qui va-t-il aider samedi après-midi ?",
+          "options": [
+            {
+              "text": "Sa sœur",
+              "correct": true
+            },
+            {
+              "text": "Son frère",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ses parents",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un ami",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l01.q3",
+          "conceptId": "fr-a2.u05.hipotesis-si",
+          "prompt": "Que feront-ils dimanche s'il fait beau ?",
+          "options": [
+            {
+              "text": "Un pique-nique au bord du lac",
+              "correct": true
+            },
+            {
+              "text": "Une randonnée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du bateau",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un barbecue",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l01.q4",
+          "conceptId": "fr-a2.u05.hipotesis-si",
+          "prompt": "Et s'il pleut ?",
+          "options": [
+            {
+              "text": "Ils iront au cinéma",
+              "correct": true
+            },
+            {
+              "text": "Ils resteront à la maison",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ils iront au musée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ils iront au restaurant",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.l02",
+      "kind": "listening",
+      "title": "À l'agence de voyages",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, je voudrais partir en Grèce le mois prochain."
+        },
+        {
+          "speaker": "B",
+          "text": "Très bien. Vous partirez combien de temps ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Dix jours, du 3 au 13 juin."
+        },
+        {
+          "speaker": "B",
+          "text": "Je vous propose un hôtel à Santorin. Vous aurez une chambre avec vue sur la mer."
+        },
+        {
+          "speaker": "A",
+          "text": "Parfait. Et le vol ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Vous partirez de Paris le 3 à sept heures et vous arriverez à onze heures."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u05.l02.q1",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Quand veut partir la cliente ?",
+          "options": [
+            {
+              "text": "Le mois prochain",
+              "correct": true
+            },
+            {
+              "text": "La semaine prochaine",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Demain",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "L'année prochaine",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l02.q2",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Combien de temps partira-t-elle ?",
+          "options": [
+            {
+              "text": "Dix jours",
+              "correct": true
+            },
+            {
+              "text": "Trois jours",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Treize jours",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux semaines",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l02.q3",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Qu'aura-t-elle à l'hôtel ?",
+          "options": [
+            {
+              "text": "Une chambre avec vue sur la mer",
+              "correct": true
+            },
+            {
+              "text": "Une piscine privée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une chambre double",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un petit déjeuner gratuit",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l02.q4",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "À quelle heure arrivera-t-elle ?",
+          "options": [
+            {
+              "text": "À onze heures",
+              "correct": true
+            },
+            {
+              "text": "À sept heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À trois heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À treize heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.l03",
+      "kind": "listening",
+      "title": "Au téléphone",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Allô, Marc ? On se voit quand pour préparer l'exposé ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Demain, je ne peux pas. Après-demain, ça te va ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Jeudi ? D'accord. À quelle heure ?"
+        },
+        {
+          "speaker": "B",
+          "text": "À quatorze heures, à la bibliothèque. Si tu arrives avant moi, prends une table."
+        },
+        {
+          "speaker": "A",
+          "text": "Pas de problème. J'apporterai mon ordinateur."
+        },
+        {
+          "speaker": "B",
+          "text": "Super. À jeudi !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u05.l03.q1",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Quand vont-ils se voir ?",
+          "options": [
+            {
+              "text": "Après-demain",
+              "correct": true
+            },
+            {
+              "text": "Demain",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La semaine prochaine",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ce soir",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l03.q2",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Quel jour est-ce ?",
+          "options": [
+            {
+              "text": "Jeudi",
+              "correct": true
+            },
+            {
+              "text": "Mardi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Mercredi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vendredi",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l03.q3",
+          "conceptId": "fr-a2.u05.hipotesis-si",
+          "prompt": "Que doit faire A s'il arrive avant ?",
+          "options": [
+            {
+              "text": "Prendre une table",
+              "correct": true
+            },
+            {
+              "text": "Attendre dehors",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Téléphoner",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Commencer l'exposé",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l03.q4",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Qu'est-ce que A apportera ?",
+          "options": [
+            {
+              "text": "Son ordinateur",
+              "correct": true
+            },
+            {
+              "text": "Des livres",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un café",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ses notes",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.l04",
+      "kind": "listening",
+      "title": "L'avenir",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce que tu feras après tes études ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je serai infirmière. J'irai travailler au Canada pendant deux ans."
+        },
+        {
+          "speaker": "A",
+          "text": "Au Canada ? Pourquoi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Parce qu'il y a beaucoup de travail et je veux parler anglais."
+        },
+        {
+          "speaker": "A",
+          "text": "Et après ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Après, je reviendrai en France et j'aurai peut-être des enfants !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u05.l04.q1",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Quel métier fera B ?",
+          "options": [
+            {
+              "text": "Infirmière",
+              "correct": true
+            },
+            {
+              "text": "Médecin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Professeure",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Traductrice",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l04.q2",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Où ira-t-elle travailler ?",
+          "options": [
+            {
+              "text": "Au Canada",
+              "correct": true
+            },
+            {
+              "text": "En Angleterre",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aux États-Unis",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En Australie",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l04.q3",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Combien de temps ?",
+          "options": [
+            {
+              "text": "Deux ans",
+              "correct": true
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Six mois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dix ans",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.l04.q4",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Que fera-t-elle après ?",
+          "options": [
+            {
+              "text": "Elle reviendra en France",
+              "correct": true
+            },
+            {
+              "text": "Elle restera au Canada",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle ira en Espagne",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle étudiera l'anglais",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.r01",
+      "kind": "reading",
+      "title": "Le programme de la fête du village",
+      "text": "Samedi prochain, le village de Saint-Paul fêtera ses mille ans ! À dix heures, il y aura un grand marché sur la place de l'église. À midi, le maire fera un discours et on servira un repas pour tout le monde. L'après-midi, les enfants pourront jouer à des jeux anciens. Le soir, un orchestre jouera jusqu'à minuit et il y aura un feu d'artifice. S'il pleut, la fête aura lieu dans la salle des sports.",
+      "questions": [
+        {
+          "id": "fr-a2.u05.r01.q1",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Quand aura lieu la fête ?",
+          "options": [
+            {
+              "text": "Samedi prochain",
+              "correct": true
+            },
+            {
+              "text": "Dimanche prochain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Samedi dernier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ce soir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r01.q2",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Qu'est-ce qu'il y aura à dix heures ?",
+          "options": [
+            {
+              "text": "Un marché",
+              "correct": true
+            },
+            {
+              "text": "Un discours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un repas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un concert",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r01.q3",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Que fera le maire à midi ?",
+          "options": [
+            {
+              "text": "Un discours",
+              "correct": true
+            },
+            {
+              "text": "Un repas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un jeu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un concert",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r01.q4",
+          "conceptId": "fr-a2.u05.hipotesis-si",
+          "prompt": "Où sera la fête s'il pleut ?",
+          "options": [
+            {
+              "text": "Dans la salle des sports",
+              "correct": true
+            },
+            {
+              "text": "Dans l'église",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la mairie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle sera annulée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.r02",
+      "kind": "reading",
+      "title": "Horoscope de la semaine",
+      "text": "Bélier : cette semaine, vous aurez beaucoup de travail, mais vous serez très efficace. Mercredi, vous recevrez une bonne nouvelle. Si vous êtes célibataire, vous ferez peut-être une rencontre importante ce week-end. Attention à votre santé : vous serez fatigué. Si vous dormez bien, tout ira mieux. Couleur de la semaine : le rouge.",
+      "questions": [
+        {
+          "id": "fr-a2.u05.r02.q1",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Comment sera le travail cette semaine ?",
+          "options": [
+            {
+              "text": "Il y en aura beaucoup",
+              "correct": true
+            },
+            {
+              "text": "Il n'y en aura pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il sera facile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il sera ennuyeux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r02.q2",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Quand recevra-t-on une bonne nouvelle ?",
+          "options": [
+            {
+              "text": "Mercredi",
+              "correct": true
+            },
+            {
+              "text": "Lundi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ce week-end",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vendredi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r02.q3",
+          "conceptId": "fr-a2.u05.hipotesis-si",
+          "prompt": "Que se passera-t-il si on dort bien ?",
+          "options": [
+            {
+              "text": "Tout ira mieux",
+              "correct": true
+            },
+            {
+              "text": "On sera fatigué",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On fera une rencontre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On aura plus de travail",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r02.q4",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Quelle est la couleur de la semaine ?",
+          "options": [
+            {
+              "text": "Le rouge",
+              "correct": true
+            },
+            {
+              "text": "Le bleu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le vert",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le noir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.r03",
+      "kind": "reading",
+      "title": "Un message de Sophie",
+      "text": "Coucou Julie ! Je vais enfin venir te voir à Bordeaux ! J'arriverai vendredi soir en train, vers vingt heures. Samedi, on va visiter la ville et le soir, on va dîner dans ton restaurant préféré. Dimanche, si tu es d'accord, on ira à la plage d'Arcachon. Je rentrerai à Paris lundi matin, parce que je travaille l'après-midi. J'ai hâte ! Bisous, Sophie.",
+      "questions": [
+        {
+          "id": "fr-a2.u05.r03.q1",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Comment Sophie viendra-t-elle ?",
+          "options": [
+            {
+              "text": "En train",
+              "correct": true
+            },
+            {
+              "text": "En avion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En voiture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r03.q2",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Quand arrivera-t-elle ?",
+          "options": [
+            {
+              "text": "Vendredi soir",
+              "correct": true
+            },
+            {
+              "text": "Samedi matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jeudi soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vendredi matin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r03.q3",
+          "conceptId": "fr-a2.u05.futur-proche",
+          "prompt": "Que vont-elles faire samedi soir ?",
+          "options": [
+            {
+              "text": "Dîner au restaurant",
+              "correct": true
+            },
+            {
+              "text": "Aller à la plage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aller au cinéma",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Visiter un musée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r03.q4",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Pourquoi rentre-t-elle lundi matin ?",
+          "options": [
+            {
+              "text": "Elle travaille l'après-midi",
+              "correct": true
+            },
+            {
+              "text": "Son train est le matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle a un rendez-vous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est fatiguée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u05.r04",
+      "kind": "reading",
+      "title": "Bonnes résolutions",
+      "text": "Le 1er janvier, Thomas a écrit ses bonnes résolutions. Cette année, il fera du sport trois fois par semaine. Il ne mangera plus de fast-food et il apprendra à cuisiner. Il va aussi arrêter de fumer : s'il réussit, il s'achètera un nouveau vélo avec l'argent économisé. Enfin, il ira voir ses grands-parents plus souvent. Mais Thomas sait que les bonnes résolutions durent rarement plus d'un mois…",
+      "questions": [
+        {
+          "id": "fr-a2.u05.r04.q1",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Combien de fois par semaine fera-t-il du sport ?",
+          "options": [
+            {
+              "text": "Trois fois",
+              "correct": true
+            },
+            {
+              "text": "Deux fois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une fois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r04.q2",
+          "conceptId": "fr-a2.u05.futuro-simple",
+          "prompt": "Qu'apprendra-t-il ?",
+          "options": [
+            {
+              "text": "À cuisiner",
+              "correct": true
+            },
+            {
+              "text": "À nager",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'anglais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À conduire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r04.q3",
+          "conceptId": "fr-a2.u05.hipotesis-si",
+          "prompt": "Que fera-t-il s'il arrête de fumer ?",
+          "options": [
+            {
+              "text": "Il s'achètera un vélo",
+              "correct": true
+            },
+            {
+              "text": "Il partira en voyage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il fera une fête",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ira voir ses grands-parents",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u05.r04.q4",
+          "conceptId": "fr-a2.u05.marcadores-futuro",
+          "prompt": "Combien de temps durent souvent les résolutions ?",
+          "options": [
+            {
+              "text": "Moins d'un mois",
+              "correct": true
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toute la vie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "partir",
+        "en vacances"
+      ],
+      [
+        "réserver",
+        "un billet"
+      ],
+      [
+        "faire",
+        "sa valise"
+      ],
+      [
+        "louer",
+        "un appartement"
+      ],
+      [
+        "prendre",
+        "l'avion"
+      ],
+      [
+        "visiter",
+        "la ville"
+      ],
+      [
+        "organiser",
+        "une fête"
+      ],
+      [
+        "inviter",
+        "des amis"
+      ],
+      [
+        "préparer",
+        "un examen"
+      ],
+      [
+        "chercher",
+        "un travail"
+      ],
+      [
+        "déménager",
+        "les cartons"
+      ],
+      [
+        "se marier",
+        "la mairie"
+      ],
+      [
+        "apprendre",
+        "une langue"
+      ],
+      [
+        "économiser",
+        "de l'argent"
+      ],
+      [
+        "arrêter",
+        "de fumer"
+      ],
+      [
+        "commencer",
+        "un régime"
+      ],
+      [
+        "prévoir",
+        "la météo"
+      ],
+      [
+        "fêter",
+        "un anniversaire"
+      ],
+      [
+        "envoyer",
+        "une invitation"
+      ],
+      [
+        "planter",
+        "des fleurs"
+      ],
+      [
+        "acheter",
+        "une voiture"
+      ],
+      [
+        "gagner",
+        "au loto"
+      ],
+      [
+        "passer",
+        "le permis"
+      ],
+      [
+        "s'inscrire",
+        "à un cours"
+      ],
+      [
+        "rendre visite",
+        "aux grands-parents"
+      ],
+      [
+        "faire",
+        "un pique-nique"
+      ],
+      [
+        "regarder",
+        "le feu d'artifice"
+      ],
+      [
+        "rentrer",
+        "de vacances"
+      ],
+      [
+        "téléphoner",
+        "plus tard"
+      ],
+      [
+        "revenir",
+        "bientôt"
+      ]
+    ],
+    "bilingual": [
+      [
+        "mañana",
+        "demain"
+      ],
+      [
+        "pasado mañana",
+        "après-demain"
+      ],
+      [
+        "la semana que viene",
+        "la semaine prochaine"
+      ],
+      [
+        "el mes que viene",
+        "le mois prochain"
+      ],
+      [
+        "el año que viene",
+        "l'année prochaine"
+      ],
+      [
+        "esta noche",
+        "ce soir"
+      ],
+      [
+        "pronto",
+        "bientôt"
+      ],
+      [
+        "más tarde",
+        "plus tard"
+      ],
+      [
+        "dentro de",
+        "dans"
+      ],
+      [
+        "hasta mañana",
+        "à demain"
+      ],
+      [
+        "hasta luego",
+        "à tout à l'heure"
+      ],
+      [
+        "hasta pronto",
+        "à bientôt"
+      ],
+      [
+        "el plan",
+        "le projet"
+      ],
+      [
+        "el futuro",
+        "l'avenir"
+      ],
+      [
+        "el viaje",
+        "le voyage"
+      ],
+      [
+        "la reserva",
+        "la réservation"
+      ],
+      [
+        "el vuelo",
+        "le vol"
+      ],
+      [
+        "el horóscopo",
+        "l'horoscope"
+      ],
+      [
+        "la previsión",
+        "la prévision"
+      ],
+      [
+        "el sueño",
+        "le rêve"
+      ],
+      [
+        "la boda",
+        "le mariage"
+      ],
+      [
+        "la mudanza",
+        "le déménagement"
+      ],
+      [
+        "el examen",
+        "l'examen"
+      ],
+      [
+        "el carné de conducir",
+        "le permis de conduire"
+      ],
+      [
+        "si",
+        "si"
+      ],
+      [
+        "quizá",
+        "peut-être"
+      ],
+      [
+        "seguramente",
+        "sûrement"
+      ],
+      [
+        "ahorrar",
+        "économiser"
+      ],
+      [
+        "dejar de",
+        "arrêter de"
+      ],
+      [
+        "empezar",
+        "commencer"
+      ],
+      [
+        "volver",
+        "revenir"
+      ],
+      [
+        "mudarse",
+        "déménager"
+      ],
+      [
+        "casarse",
+        "se marier"
+      ],
+      [
+        "jubilarse",
+        "prendre sa retraite"
+      ],
+      [
+        "tener ganas de",
+        "avoir hâte de"
+      ],
+      [
+        "la fiesta",
+        "la fête"
+      ],
+      [
+        "los fuegos artificiales",
+        "le feu d'artifice"
+      ],
+      [
+        "el alcalde",
+        "le maire"
+      ],
+      [
+        "el propósito",
+        "la résolution"
+      ],
+      [
+        "la suerte",
+        "la chance"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u05.liaison.p001",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Vous allez partir en vacances ?"
+    },
+    {
+      "id": "fr-a2.u05.liaison.p002",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Nous avons trois amis."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p003",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Les enfants sont à l'école."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p004",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "C'est un ami italien."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p005",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Ils ont deux enfants."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p006",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Nous irons aux États-Unis."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p007",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Elles arrivent à quelle heure ?"
+    },
+    {
+      "id": "fr-a2.u05.liaison.p008",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Mes amis habitent en Espagne."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p009",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Vous êtes très gentils."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p010",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Ils aiment les animaux."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p011",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Un ami et une amie."
+    },
+    {
+      "id": "fr-a2.u05.liaison.p012",
+      "conceptId": "fr-a2.u05.liaison",
+      "sentence": "Des hommes et des femmes."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.p001",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "sentence": "Ce soir, je vais regarder un film."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.p002",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "sentence": "Nous allons nous promener."
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.p003",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "sentence": "Il va pleuvoir demain."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.p001",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "sentence": "Demain, il fera beau."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.p002",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "sentence": "J'irai à Paris en mai."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.p003",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "sentence": "Nous aurons le temps."
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.p004",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "sentence": "Tu seras content."
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.p001",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "sentence": "On se voit la semaine prochaine ?"
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.p002",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "sentence": "Oui, à lundi !"
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.p003",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "sentence": "Je pars dans deux jours."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.p001",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "sentence": "Si tu veux, on peut sortir ce soir."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.p002",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "sentence": "S'il pleut, je prendrai le bus."
+    },
+    {
+      "id": "fr-a2.u05.hipotesis-si.p003",
+      "conceptId": "fr-a2.u05.hipotesis-si",
+      "sentence": "Si vous avez faim, mangez !"
+    },
+    {
+      "id": "fr-a2.u05.marcadores-futuro.p004",
+      "conceptId": "fr-a2.u05.marcadores-futuro",
+      "sentence": "À bientôt, mes amis !"
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u05.w01",
+      "prompt": "Escribe a un amigo francés tus planes para el próximo fin de semana: qué vas a hacer cada día y con quién.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u05.futur-proche",
+        "fr-a2.u05.marcadores-futuro"
+      ]
+    },
+    {
+      "id": "fr-a2.u05.w02",
+      "prompt": "Cuenta cómo te imaginas tu vida dentro de diez años: dónde vivirás, en qué trabajarás, qué tendrás.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u05.futuro-simple",
+        "fr-a2.u05.marcadores-futuro"
+      ]
+    },
+    {
+      "id": "fr-a2.u05.w03",
+      "prompt": "Organizas una excursión con tu clase. Escribe un mensaje con el programa y lo que haréis si llueve.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u05.futuro-simple",
+        "fr-a2.u05.hipotesis-si",
+        "fr-a2.u05.marcadores-futuro"
+      ]
+    },
+    {
+      "id": "fr-a2.u05.w04",
+      "prompt": "Escribe tus tres buenos propósitos para el año que viene y explica qué harás si los cumples.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u05.futuro-simple",
+        "fr-a2.u05.hipotesis-si",
+        "fr-a2.u05.futur-proche"
+      ]
+    },
+    {
+      "id": "fr-a2.u05.x01",
+      "prompt": "Examen. Un amigo francés viene a visitarte el mes que viene. Escríbele un correo con el programa de su visita: qué vais a hacer, adónde iréis, y qué haréis si hace mal tiempo.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u05.futur-proche",
+        "fr-a2.u05.futuro-simple",
+        "fr-a2.u05.marcadores-futuro",
+        "fr-a2.u05.hipotesis-si"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u05.x02",
+      "prompt": "Examen. Participas en un foro sobre «el trabajo de tus sueños». Explica qué harás en el futuro, dónde, cuándo y qué pasará si no lo consigues.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u05.futuro-simple",
+        "fr-a2.u05.marcadores-futuro",
+        "fr-a2.u05.hipotesis-si",
+        "fr-a2.u05.futur-proche"
+      ],
+      "exam": true
+    }
+  ]
+}
