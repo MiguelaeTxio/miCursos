@@ -1,0 +1,4125 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u10",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u10.gustos.e001",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Me encanta leer» se dice:",
+      "options": [
+        {
+          "text": "J'adore lire.",
+          "correct": true
+        },
+        {
+          "text": "J'adore de lire.",
+          "why": "Adorer + infinitivo, sin de."
+        },
+        {
+          "text": "J'adore le lire.",
+          "why": "Sin artículo ante infinitivo."
+        },
+        {
+          "text": "Je adore lire.",
+          "why": "Ante vocal: j'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e002",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Odio cocinar» se dice:",
+      "options": [
+        {
+          "text": "Je déteste faire la cuisine.",
+          "correct": true
+        },
+        {
+          "text": "Je déteste de faire la cuisine.",
+          "why": "Détester + infinitivo, sin de."
+        },
+        {
+          "text": "Je déteste fais la cuisine.",
+          "why": "Tras détester: infinitivo."
+        },
+        {
+          "text": "Je haïs faire la cuisine.",
+          "why": "Lo habitual es détester."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e003",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Me gusta el cine» se dice:",
+      "options": [
+        {
+          "text": "J'aime le cinéma.",
+          "correct": true
+        },
+        {
+          "text": "J'aime du cinéma.",
+          "why": "Gustos: artículo definido."
+        },
+        {
+          "text": "Je aime le cinéma.",
+          "why": "Ante vocal: j'."
+        },
+        {
+          "text": "Le cinéma me plaît à moi.",
+          "why": "Lo más sencillo: j'aime le cinéma."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e004",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Prefiero el té» se dice:",
+      "options": [
+        {
+          "text": "Je préfère le thé.",
+          "correct": true
+        },
+        {
+          "text": "Je préfère du thé.",
+          "why": "Gustos: artículo definido."
+        },
+        {
+          "text": "Je préfére le thé.",
+          "why": "Je préfère, con è."
+        },
+        {
+          "text": "Je prefer le thé.",
+          "why": "Se escribe préfère."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e005",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«No me gusta el fútbol» se dice:",
+      "options": [
+        {
+          "text": "Je n'aime pas le football.",
+          "correct": true
+        },
+        {
+          "text": "Je n'aime pas de football.",
+          "why": "Con aimer se mantiene le."
+        },
+        {
+          "text": "Je ne aime pas le football.",
+          "why": "Ante vocal: n'."
+        },
+        {
+          "text": "Je n'aime le football pas.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e006",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Me gusta mucho la música» se dice:",
+      "options": [
+        {
+          "text": "J'aime beaucoup la musique.",
+          "correct": true
+        },
+        {
+          "text": "J'aime la musique beaucoup.",
+          "why": "Beaucoup va detrás del verbo."
+        },
+        {
+          "text": "J'aime très la musique.",
+          "why": "Con verbos: beaucoup."
+        },
+        {
+          "text": "Je beaucoup aime la musique.",
+          "why": "Beaucoup va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e007",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Me gustan los gatos» se dice:",
+      "options": [
+        {
+          "text": "J'aime les chats.",
+          "correct": true
+        },
+        {
+          "text": "J'aime des chats.",
+          "why": "Gustos: artículo definido."
+        },
+        {
+          "text": "J'aime chats.",
+          "why": "Hace falta artículo."
+        },
+        {
+          "text": "Les chats me gustent.",
+          "why": "Se dice j'aime les chats."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e008",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«¿Qué te gusta hacer?» se dice:",
+      "options": [
+        {
+          "text": "Qu'est-ce que tu aimes faire ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que tu aimes de faire ?",
+          "why": "Sin de."
+        },
+        {
+          "text": "Quoi tu aimes faire ?",
+          "why": "Se dice qu'est-ce que."
+        },
+        {
+          "text": "Qu'est-ce que tu aime faire ?",
+          "why": "Con tu: aimes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e009",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "Conjugación de préférer con nous:",
+      "options": [
+        {
+          "text": "nous préférons",
+          "correct": true
+        },
+        {
+          "text": "nous préfèrons",
+          "why": "Con nous: é, préférons."
+        },
+        {
+          "text": "nous préférez",
+          "why": "Con vous: préférez."
+        },
+        {
+          "text": "nous préfèrent",
+          "why": "Con ils: préfèrent."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e010",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "Conjugación de préférer con ils:",
+      "options": [
+        {
+          "text": "ils préfèrent",
+          "correct": true
+        },
+        {
+          "text": "ils préférent",
+          "why": "Con ils: è, préfèrent."
+        },
+        {
+          "text": "ils préférons",
+          "why": "Con nous: préférons."
+        },
+        {
+          "text": "ils préfère",
+          "why": "Plural: préfèrent."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e011",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "Ordena de más a menos: adorer, aimer, ne pas aimer, détester",
+      "options": [
+        {
+          "text": "adorer > aimer > ne pas aimer > détester",
+          "correct": true
+        },
+        {
+          "text": "aimer > adorer > détester > ne pas aimer",
+          "why": "Adorer es más que aimer; détester es lo más negativo."
+        },
+        {
+          "text": "détester > adorer > aimer > ne pas aimer",
+          "why": "Détester es lo más negativo."
+        },
+        {
+          "text": "ne pas aimer > aimer > adorer > détester",
+          "why": "Adorer es lo más positivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e012",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Me gusta bastante» se dice:",
+      "options": [
+        {
+          "text": "J'aime bien.",
+          "correct": true
+        },
+        {
+          "text": "J'aime bon.",
+          "why": "Se dice j'aime bien."
+        },
+        {
+          "text": "Je bien aime.",
+          "why": "Bien va detrás del verbo."
+        },
+        {
+          "text": "J'aime bienne.",
+          "why": "Bien es invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e013",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Tampoco a mí» (respuesta a «No me gusta») se dice:",
+      "options": [
+        {
+          "text": "Moi non plus.",
+          "correct": true
+        },
+        {
+          "text": "Moi aussi.",
+          "why": "Moi aussi responde a una frase afirmativa."
+        },
+        {
+          "text": "Moi non aussi.",
+          "why": "Se dice moi non plus."
+        },
+        {
+          "text": "Je non plus.",
+          "why": "Se dice moi non plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e014",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«A mí también» (respuesta a «Me gusta») se dice:",
+      "options": [
+        {
+          "text": "Moi aussi.",
+          "correct": true
+        },
+        {
+          "text": "Moi non plus.",
+          "why": "Responde a una frase negativa."
+        },
+        {
+          "text": "Je aussi.",
+          "why": "Se dice moi aussi."
+        },
+        {
+          "text": "Moi également pas.",
+          "why": "Se dice moi aussi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e015",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«A mí sí» (respuesta a «No me gusta») se dice:",
+      "options": [
+        {
+          "text": "Moi, si.",
+          "correct": true
+        },
+        {
+          "text": "Moi, oui.",
+          "why": "Para contradecir una frase negativa: si."
+        },
+        {
+          "text": "Moi aussi.",
+          "why": "Indica acuerdo, no contradicción."
+        },
+        {
+          "text": "Moi non.",
+          "why": "Indica también negativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e016",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Me interesa la historia» se dice:",
+      "options": [
+        {
+          "text": "Je m'intéresse à l'histoire.",
+          "correct": true
+        },
+        {
+          "text": "Je m'intéresse de l'histoire.",
+          "why": "S'intéresser à."
+        },
+        {
+          "text": "J'intéresse à l'histoire.",
+          "why": "Pronominal: je m'intéresse."
+        },
+        {
+          "text": "Je m'intéresse à la histoire.",
+          "why": "Ante h muda: l'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e017",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Soy aficionado al jazz» se dice:",
+      "options": [
+        {
+          "text": "Je suis fan de jazz.",
+          "correct": true
+        },
+        {
+          "text": "Je suis fan du jazz de.",
+          "why": "Se dice fan de jazz."
+        },
+        {
+          "text": "J'ai fan de jazz.",
+          "why": "Se dice je suis fan."
+        },
+        {
+          "text": "Je suis fan à jazz.",
+          "why": "Se dice fan de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e018",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«¿Te gusta bailar?» se dice:",
+      "options": [
+        {
+          "text": "Tu aimes danser ?",
+          "correct": true
+        },
+        {
+          "text": "Tu aimes de danser ?",
+          "why": "Sin de."
+        },
+        {
+          "text": "Tu aimes dansé ?",
+          "why": "Tras aimes: infinitivo."
+        },
+        {
+          "text": "Tu aime danser ?",
+          "why": "Con tu: aimes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e019",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "«Mi pasatiempo favorito es la fotografía» se dice:",
+      "options": [
+        {
+          "text": "Mon passe-temps préféré, c'est la photo.",
+          "correct": true
+        },
+        {
+          "text": "Mon passe-temps préférée, c'est la photo.",
+          "why": "Passe-temps es masculino: préféré."
+        },
+        {
+          "text": "Ma passe-temps préféré, c'est la photo.",
+          "why": "Passe-temps es masculino: mon."
+        },
+        {
+          "text": "Mon passe-temps préféré, il est la photo.",
+          "why": "Se dice c'est."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e020",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "choice",
+      "prompt": "¿Qué expresión NO indica gusto?",
+      "options": [
+        {
+          "text": "J'en ai marre.",
+          "correct": true
+        },
+        {
+          "text": "Ça me plaît.",
+          "why": "Indica gusto."
+        },
+        {
+          "text": "J'adore ça.",
+          "why": "Indica gusto."
+        },
+        {
+          "text": "Je suis fan.",
+          "why": "Indica gusto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.gustos.e021",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: J'___ le chocolat ! (adoro)",
+      "answers": [
+        "adore"
+      ],
+      "explanation": "J'adore."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e022",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je ___ me lever tôt. (odio)",
+      "answers": [
+        "déteste"
+      ],
+      "explanation": "Je déteste."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e023",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ la mer ou la montagne ? (prefieres)",
+      "answers": [
+        "préfères"
+      ],
+      "explanation": "Tu préfères."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e024",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ le cinéma italien. (preferimos)",
+      "answers": [
+        "préférons"
+      ],
+      "explanation": "Nous préférons."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e025",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Ils ___ voyager. (les encanta)",
+      "answers": [
+        "adorent"
+      ],
+      "explanation": "Ils adorent."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e026",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: J'aime ___ les romans policiers. (mucho)",
+      "answers": [
+        "beaucoup"
+      ],
+      "explanation": "J'aime beaucoup."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e027",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: J'aime ___ le rap. (bastante)",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "J'aime bien."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e028",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je n'aime pas ___ jazz.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Gustos: artículo definido."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e029",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Elle aime ___ chiens.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Gustos: artículo definido."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e030",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je n'aime pas le bruit. — Moi non ___.",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Moi non plus."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e031",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: J'adore la plage. — Moi ___ !",
+      "answers": [
+        "aussi"
+      ],
+      "explanation": "Moi aussi."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e032",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je n'aime pas le sport. — Moi, ___ !",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Contradecir una negativa: si."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e033",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je m'intéresse ___ la politique.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "S'intéresser à."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e034",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Ça me ___ beaucoup ! (gusta)",
+      "answers": [
+        "plaît"
+      ],
+      "explanation": "Ça me plaît."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e035",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce que vous aimez ___ le week-end ? (hacer)",
+      "answers": [
+        "faire"
+      ],
+      "explanation": "Aimer + infinitivo."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e036",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je suis ___ de cette série ! (fan)",
+      "answers": [
+        "fan"
+      ],
+      "explanation": "Être fan de."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e037",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Ma couleur ___ est le bleu. (preferido)",
+      "answers": [
+        "préférée"
+      ],
+      "explanation": "Couleur es femenino: préférée."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e038",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Il préfère ___ à pied. (ir)",
+      "answers": [
+        "aller"
+      ],
+      "explanation": "Préférer + infinitivo."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e039",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Je déteste ___ en retard. (estar)",
+      "answers": [
+        "être"
+      ],
+      "explanation": "Détester + infinitivo."
+    },
+    {
+      "id": "fr-a2.u10.gustos.e040",
+      "conceptId": "fr-a2.u10.gustos",
+      "type": "gap",
+      "prompt": "Completa: Mon sport ___ est le tennis. (preferido)",
+      "answers": [
+        "préféré"
+      ],
+      "explanation": "Masculino: préféré."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e001",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Porque» se dice:",
+      "options": [
+        {
+          "text": "parce que",
+          "correct": true
+        },
+        {
+          "text": "pourquoi",
+          "why": "Pourquoi es «por qué», para preguntar."
+        },
+        {
+          "text": "pour que",
+          "why": "Pour que es «para que»."
+        },
+        {
+          "text": "par que",
+          "why": "Se dice parce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e002",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Así que / por lo tanto» se dice:",
+      "options": [
+        {
+          "text": "donc",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Parce que expresa causa."
+        },
+        {
+          "text": "mais",
+          "why": "Mais expresa oposición."
+        },
+        {
+          "text": "pourtant",
+          "why": "Pourtant es «sin embargo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e003",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Pero» se dice:",
+      "options": [
+        {
+          "text": "mais",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Donc es «así que»."
+        },
+        {
+          "text": "parce que",
+          "why": "Parce que es «porque»."
+        },
+        {
+          "text": "alors",
+          "why": "Alors es «entonces»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e004",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«A causa de la lluvia» se dice:",
+      "options": [
+        {
+          "text": "à cause de la pluie",
+          "correct": true
+        },
+        {
+          "text": "parce que la pluie",
+          "why": "Ante un nombre: à cause de."
+        },
+        {
+          "text": "à cause la pluie",
+          "why": "Falta de."
+        },
+        {
+          "text": "par cause de la pluie",
+          "why": "Se dice à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e005",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: Je reste à la maison ___ il pleut.",
+      "options": [
+        {
+          "text": "parce qu'",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Ante vocal: parce qu'."
+        },
+        {
+          "text": "à cause d'",
+          "why": "Ante una frase: parce que."
+        },
+        {
+          "text": "donc",
+          "why": "Donc expresa consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e006",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: Il pleut, ___ je prends mon parapluie.",
+      "options": [
+        {
+          "text": "donc",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Aquí es consecuencia: donc."
+        },
+        {
+          "text": "mais",
+          "why": "No hay oposición."
+        },
+        {
+          "text": "à cause de",
+          "why": "Ante frase no se usa à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e007",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: Le train est en retard ___ la neige.",
+      "options": [
+        {
+          "text": "à cause de",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Ante un nombre: à cause de."
+        },
+        {
+          "text": "donc",
+          "why": "Expresa consecuencia."
+        },
+        {
+          "text": "mais",
+          "why": "Expresa oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e008",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: J'aime le sport, ___ je n'ai pas le temps.",
+      "options": [
+        {
+          "text": "mais",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Hay oposición: mais."
+        },
+        {
+          "text": "parce que",
+          "why": "Hay oposición: mais."
+        },
+        {
+          "text": "alors",
+          "why": "Hay oposición: mais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e009",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«¿Por qué?» — «Porque…» se dice:",
+      "options": [
+        {
+          "text": "Pourquoi ? — Parce que…",
+          "correct": true
+        },
+        {
+          "text": "Parce que ? — Pourquoi…",
+          "why": "Al revés: pourquoi para preguntar."
+        },
+        {
+          "text": "Pour quoi ? — Pour que…",
+          "why": "Se dice pourquoi / parce que."
+        },
+        {
+          "text": "Pourquoi ? — Pourquoi…",
+          "why": "Para responder: parce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e010",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Por eso» se dice:",
+      "options": [
+        {
+          "text": "c'est pour cela",
+          "correct": true
+        },
+        {
+          "text": "c'est pour que",
+          "why": "Pour que es «para que»."
+        },
+        {
+          "text": "c'est parce",
+          "why": "Se dice c'est pour cela o c'est pour ça."
+        },
+        {
+          "text": "c'est à cause",
+          "why": "Falta el complemento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e011",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "¿Qué conector expresa causa?",
+      "options": [
+        {
+          "text": "parce que",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Donc expresa consecuencia."
+        },
+        {
+          "text": "mais",
+          "why": "Mais expresa oposición."
+        },
+        {
+          "text": "alors",
+          "why": "Alors expresa consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e012",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "¿Qué conector expresa consecuencia?",
+      "options": [
+        {
+          "text": "alors",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Parce que expresa causa."
+        },
+        {
+          "text": "à cause de",
+          "why": "Expresa causa."
+        },
+        {
+          "text": "mais",
+          "why": "Expresa oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e013",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je suis fatigué parce que j'ai mal dormi.",
+          "correct": true
+        },
+        {
+          "text": "Je suis fatigué à cause de j'ai mal dormi.",
+          "why": "Ante una frase: parce que."
+        },
+        {
+          "text": "Je suis fatigué donc j'ai mal dormi.",
+          "why": "Invierte causa y consecuencia."
+        },
+        {
+          "text": "Je suis fatigué pourquoi j'ai mal dormi.",
+          "why": "Pourquoi es para preguntar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e014",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il a faim, alors il mange un sandwich.",
+          "correct": true
+        },
+        {
+          "text": "Il a faim, parce qu'il mange un sandwich.",
+          "why": "Invierte causa y consecuencia."
+        },
+        {
+          "text": "Il a faim, mais il mange un sandwich.",
+          "why": "No hay oposición."
+        },
+        {
+          "text": "Il a faim, à cause de il mange un sandwich.",
+          "why": "Ante frase no: à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e015",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On n'est pas sortis à cause du froid.",
+          "correct": true
+        },
+        {
+          "text": "On n'est pas sortis à cause de le froid.",
+          "why": "De + le = du."
+        },
+        {
+          "text": "On n'est pas sortis parce que le froid.",
+          "why": "Ante un nombre: à cause de."
+        },
+        {
+          "text": "On n'est pas sortis donc le froid.",
+          "why": "Donc expresa consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e016",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Gracias a ti» (causa positiva) se dice:",
+      "options": [
+        {
+          "text": "grâce à toi",
+          "correct": true
+        },
+        {
+          "text": "à cause de toi",
+          "why": "À cause de suele tener matiz negativo."
+        },
+        {
+          "text": "merci à toi grâce",
+          "why": "Se dice grâce à toi."
+        },
+        {
+          "text": "grâce de toi",
+          "why": "Se dice grâce à."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e017",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Como llueve, no salimos» se dice:",
+      "options": [
+        {
+          "text": "Comme il pleut, on ne sort pas.",
+          "correct": true
+        },
+        {
+          "text": "Parce que il pleut, on ne sort pas.",
+          "why": "Ante vocal: parce qu'; y al principio se prefiere comme."
+        },
+        {
+          "text": "Comme il pleut, donc on ne sort pas.",
+          "why": "No se suman comme y donc."
+        },
+        {
+          "text": "Comment il pleut, on ne sort pas.",
+          "why": "Comment es «cómo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e018",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: J'ai raté le bus, ___ je suis arrivé en retard.",
+      "options": [
+        {
+          "text": "donc",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Es consecuencia: donc."
+        },
+        {
+          "text": "mais",
+          "why": "No hay oposición."
+        },
+        {
+          "text": "comme",
+          "why": "Comme va al principio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e019",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: C'est cher, ___ c'est très bon.",
+      "options": [
+        {
+          "text": "mais",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Hay oposición."
+        },
+        {
+          "text": "parce que",
+          "why": "Hay oposición."
+        },
+        {
+          "text": "alors",
+          "why": "Hay oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e020",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Completa: Je ne viens pas ___ je suis malade.",
+      "options": [
+        {
+          "text": "parce que",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Es causa."
+        },
+        {
+          "text": "à cause de",
+          "why": "Ante frase: parce que."
+        },
+        {
+          "text": "mais",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e021",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je ne sors pas ___ que je suis fatigué. (porque)",
+      "answers": [
+        "parce"
+      ],
+      "explanation": "Parce que."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e022",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il fait beau, ___ on va à la plage. (así que)",
+      "answers": [
+        "donc",
+        "alors"
+      ],
+      "explanation": "Donc o alors."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e023",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais venir, ___ je ne peux pas. (pero)",
+      "answers": [
+        "mais"
+      ],
+      "explanation": "Mais."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e024",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Le match est annulé à cause ___ la pluie.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "À cause de."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e025",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est en retard à cause ___ embouteillages.",
+      "answers": [
+        "des"
+      ],
+      "explanation": "De + les = des."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e026",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: On reste ici à cause ___ froid.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "De + le = du."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e027",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: ___ tu ne viens pas ? (por qué)",
+      "answers": [
+        "Pourquoi"
+      ],
+      "explanation": "Pourquoi."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e028",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Parce ___'il est malade.",
+      "answers": [
+        "qu"
+      ],
+      "explanation": "Ante vocal: parce qu'."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e029",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: J'ai réussi grâce ___ toi.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Grâce à."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e030",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: ___ il fait froid, je mets un manteau. (como)",
+      "answers": [
+        "Comme"
+      ],
+      "explanation": "Comme al principio."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e031",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: C'est pour ___ que je l'aime. (eso)",
+      "answers": [
+        "cela",
+        "ça"
+      ],
+      "explanation": "C'est pour cela / ça."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e032",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Elle est contente ___ elle a un nouveau travail. (porque)",
+      "answers": [
+        "parce qu'"
+      ],
+      "explanation": "Ante vocal: parce qu'."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e033",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: J'ai trop mangé, ___ j'ai mal au ventre. (así que)",
+      "answers": [
+        "donc",
+        "alors"
+      ],
+      "explanation": "Consecuencia."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e034",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est petit, ___ il joue bien au basket. (pero)",
+      "answers": [
+        "mais"
+      ],
+      "explanation": "Oposición."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e035",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je prends un taxi parce ___ je suis pressé.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Parce que."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e036",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Nous sommes restés à la maison à ___ de la grève. (causa)",
+      "answers": [
+        "cause"
+      ],
+      "explanation": "À cause de."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e037",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il n'y a plus de pain, ___ je vais à la boulangerie. (así que)",
+      "answers": [
+        "donc",
+        "alors"
+      ],
+      "explanation": "Consecuencia."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e038",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: J'apprends le français ___ j'aime la culture française. (porque)",
+      "answers": [
+        "parce que"
+      ],
+      "explanation": "Parce que."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e039",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il travaille beaucoup, ___ il n'est pas riche. (pero)",
+      "answers": [
+        "mais"
+      ],
+      "explanation": "Oposición."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.e040",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Completa: ___ c'est ton anniversaire, je t'invite. (como)",
+      "answers": [
+        "Comme"
+      ],
+      "explanation": "Comme al principio."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e001",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«El tren es más rápido que el autobús» se dice:",
+      "options": [
+        {
+          "text": "Le train est plus rapide que le bus.",
+          "correct": true
+        },
+        {
+          "text": "Le train est plus rapide de le bus.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "Le train est plus rapide comme le bus.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "Le train est plus rapide que du bus.",
+          "why": "Que + le bus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e002",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Es menos caro que…» se dice:",
+      "options": [
+        {
+          "text": "C'est moins cher que…",
+          "correct": true
+        },
+        {
+          "text": "C'est moins cher de…",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "C'est plus moins cher que…",
+          "why": "Solo moins."
+        },
+        {
+          "text": "C'est mois cher que…",
+          "why": "Se escribe moins."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e003",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Tan alto como» se dice:",
+      "options": [
+        {
+          "text": "aussi grand que",
+          "correct": true
+        },
+        {
+          "text": "si grand comme",
+          "why": "Se dice aussi… que."
+        },
+        {
+          "text": "aussi grand comme",
+          "why": "Se dice aussi… que."
+        },
+        {
+          "text": "autant grand que",
+          "why": "Con adjetivos: aussi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e004",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "Comparativo de bon:",
+      "options": [
+        {
+          "text": "meilleur",
+          "correct": true
+        },
+        {
+          "text": "plus bon",
+          "why": "Bon es irregular: meilleur."
+        },
+        {
+          "text": "mieux",
+          "why": "Mieux es el comparativo de bien."
+        },
+        {
+          "text": "plus meilleur",
+          "why": "Meilleur ya es comparativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e005",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "Comparativo de bien:",
+      "options": [
+        {
+          "text": "mieux",
+          "correct": true
+        },
+        {
+          "text": "plus bien",
+          "why": "Bien es irregular: mieux."
+        },
+        {
+          "text": "meilleur",
+          "why": "Meilleur es el de bon."
+        },
+        {
+          "text": "bienne",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e006",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Este pastel es mejor que el otro» se dice:",
+      "options": [
+        {
+          "text": "Ce gâteau est meilleur que l'autre.",
+          "correct": true
+        },
+        {
+          "text": "Ce gâteau est plus bon que l'autre.",
+          "why": "Bon: meilleur."
+        },
+        {
+          "text": "Ce gâteau est mieux que l'autre.",
+          "why": "Con un adjetivo como bon: meilleur."
+        },
+        {
+          "text": "Ce gâteau est meilleure que l'autre.",
+          "why": "Gâteau es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e007",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Ella canta mejor que yo» se dice:",
+      "options": [
+        {
+          "text": "Elle chante mieux que moi.",
+          "correct": true
+        },
+        {
+          "text": "Elle chante meilleur que moi.",
+          "why": "Con verbos: mieux."
+        },
+        {
+          "text": "Elle chante plus bien que moi.",
+          "why": "Bien: mieux."
+        },
+        {
+          "text": "Elle chante mieux que je.",
+          "why": "Tras que: pronombre tónico moi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e008",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Esta serie es mejor» se dice:",
+      "options": [
+        {
+          "text": "Cette série est meilleure.",
+          "correct": true
+        },
+        {
+          "text": "Cette série est meilleur.",
+          "why": "Femenino: meilleure."
+        },
+        {
+          "text": "Cette série est mieux.",
+          "why": "Lo correcto con être + adjetivo bon: meilleure."
+        },
+        {
+          "text": "Cette série est plus bonne.",
+          "why": "Bon: meilleure."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e009",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Más… que yo» lleva el pronombre:",
+      "options": [
+        {
+          "text": "moi",
+          "correct": true
+        },
+        {
+          "text": "je",
+          "why": "Tras que: tónico."
+        },
+        {
+          "text": "me",
+          "why": "Tras que: tónico."
+        },
+        {
+          "text": "mi",
+          "why": "Se dice moi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e010",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Mi hermano es más pequeño que tú» se dice:",
+      "options": [
+        {
+          "text": "Mon frère est plus petit que toi.",
+          "correct": true
+        },
+        {
+          "text": "Mon frère est plus petit que tu.",
+          "why": "Tras que: toi."
+        },
+        {
+          "text": "Mon frère est plus petit de toi.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "Mon frère est plus petit que te.",
+          "why": "Tras que: toi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e011",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Hay más gente que ayer» se dice:",
+      "options": [
+        {
+          "text": "Il y a plus de monde qu'hier.",
+          "correct": true
+        },
+        {
+          "text": "Il y a plus monde qu'hier.",
+          "why": "Con nombres: plus de."
+        },
+        {
+          "text": "Il y a plus du monde qu'hier.",
+          "why": "Con nombres: plus de."
+        },
+        {
+          "text": "Il y a plus de monde que hier.",
+          "why": "Ante vocal: qu'hier."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e012",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Tengo tantos libros como tú» se dice:",
+      "options": [
+        {
+          "text": "J'ai autant de livres que toi.",
+          "correct": true
+        },
+        {
+          "text": "J'ai aussi de livres que toi.",
+          "why": "Con nombres: autant de."
+        },
+        {
+          "text": "J'ai autant livres que toi.",
+          "why": "Falta de."
+        },
+        {
+          "text": "J'ai autant de livres comme toi.",
+          "why": "Comparativo: que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e013",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "La France est plus grande que la Belgique.",
+          "correct": true
+        },
+        {
+          "text": "La France est plus grande de la Belgique.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "La France est plus grande comme la Belgique.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "La France est la plus grande que la Belgique.",
+          "why": "Comparativo sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e014",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Le vélo est moins pratique que la voiture.",
+          "correct": true
+        },
+        {
+          "text": "Le vélo est moins pratique de la voiture.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "Le vélo est moins pratique comme la voiture.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "Le vélo est mois pratique que la voiture.",
+          "why": "Se escribe moins."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e015",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il travaille plus que moi.",
+          "correct": true
+        },
+        {
+          "text": "Il travaille plus de moi.",
+          "why": "Comparativo: que."
+        },
+        {
+          "text": "Il travaille plus que je.",
+          "why": "Tras que: moi."
+        },
+        {
+          "text": "Il travaille plus comme moi.",
+          "why": "Comparativo: que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e016",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Lo mejor» (superlativo, masc.) se dice:",
+      "options": [
+        {
+          "text": "le meilleur",
+          "correct": true
+        },
+        {
+          "text": "le plus bon",
+          "why": "Bon: le meilleur."
+        },
+        {
+          "text": "le mieux bon",
+          "why": "Se dice le meilleur."
+        },
+        {
+          "text": "la meilleur",
+          "why": "Masculino: le meilleur."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e017",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«El más alto de la clase» se dice:",
+      "options": [
+        {
+          "text": "le plus grand de la classe",
+          "correct": true
+        },
+        {
+          "text": "le plus grand que la classe",
+          "why": "Superlativo: de."
+        },
+        {
+          "text": "le plus grand en la classe",
+          "why": "Superlativo: de."
+        },
+        {
+          "text": "plus grand de la classe",
+          "why": "Superlativo: le plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e018",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Es la ciudad más bonita» se dice:",
+      "options": [
+        {
+          "text": "C'est la plus belle ville.",
+          "correct": true
+        },
+        {
+          "text": "C'est la ville plus belle.",
+          "why": "Falta el artículo: la ville la plus belle o la plus belle ville."
+        },
+        {
+          "text": "C'est la plus beau ville.",
+          "why": "Femenino: belle."
+        },
+        {
+          "text": "C'est le plus belle ville.",
+          "why": "Femenino: la plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e019",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Igual de interesante» se dice:",
+      "options": [
+        {
+          "text": "aussi intéressant",
+          "correct": true
+        },
+        {
+          "text": "autant intéressant",
+          "why": "Con adjetivos: aussi."
+        },
+        {
+          "text": "si intéressant que",
+          "why": "Se dice aussi… que."
+        },
+        {
+          "text": "même intéressant",
+          "why": "Se dice aussi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e020",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "choice",
+      "prompt": "«Cada vez mejor» se dice:",
+      "options": [
+        {
+          "text": "de mieux en mieux",
+          "correct": true
+        },
+        {
+          "text": "de meilleur en meilleur",
+          "why": "Se dice de mieux en mieux."
+        },
+        {
+          "text": "plus et plus bien",
+          "why": "Se dice de mieux en mieux."
+        },
+        {
+          "text": "de bien en bien",
+          "why": "Se dice de mieux en mieux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.comparar.e021",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Le TGV est ___ rapide que le bus. (más)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Plus… que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e022",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Ce pull est ___ cher que l'autre. (menos)",
+      "answers": [
+        "moins"
+      ],
+      "explanation": "Moins… que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e023",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Elle est ___ grande que sa sœur. (tan)",
+      "answers": [
+        "aussi"
+      ],
+      "explanation": "Aussi… que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e024",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Il est plus âgé ___ moi.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Comparativo: que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e025",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Ce vin est ___ que l'autre. (mejor)",
+      "answers": [
+        "meilleur"
+      ],
+      "explanation": "Bon → meilleur."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e026",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Cette pizza est ___ que l'autre. (mejor)",
+      "answers": [
+        "meilleure"
+      ],
+      "explanation": "Femenino: meilleure."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e027",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Tu parles français ___ que moi. (mejor)",
+      "answers": [
+        "mieux"
+      ],
+      "explanation": "Bien → mieux."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e028",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Il fait ___ chaud qu'hier. (más)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Plus… que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e029",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: J'ai ___ de travail que toi. (más)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Plus de + nombre."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e030",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Il y a ___ de touristes qu'en été. (menos)",
+      "answers": [
+        "moins"
+      ],
+      "explanation": "Moins de + nombre."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e031",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Elle a ___ d'amis que moi. (tantos)",
+      "answers": [
+        "autant"
+      ],
+      "explanation": "Autant de + nombre."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e032",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Il est plus grand que ___. (tú)",
+      "answers": [
+        "toi"
+      ],
+      "explanation": "Tras que: toi."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e033",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: C'est le ___ restaurant de la ville. (mejor)",
+      "answers": [
+        "meilleur"
+      ],
+      "explanation": "Le meilleur."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e034",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: C'est la ___ chanson de l'album. (mejor)",
+      "answers": [
+        "meilleure"
+      ],
+      "explanation": "La meilleure."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e035",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: C'est la plus belle plage ___ la région.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Superlativo: de."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e036",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Il est le ___ grand de la famille. (más)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Le plus."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e037",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Ça va de mieux en ___ !",
+      "answers": [
+        "mieux"
+      ],
+      "explanation": "De mieux en mieux."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e038",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Le métro est ___ pratique que la voiture en ville. (más)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Plus… que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e039",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Mon frère travaille ___ que moi. (menos)",
+      "answers": [
+        "moins"
+      ],
+      "explanation": "Moins que."
+    },
+    {
+      "id": "fr-a2.u10.comparar.e040",
+      "conceptId": "fr-a2.u10.comparar",
+      "type": "gap",
+      "prompt": "Completa: Ce film est aussi bon ___ le livre.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Aussi… que."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e001",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Creo que…» se dice:",
+      "options": [
+        {
+          "text": "Je pense que…",
+          "correct": true
+        },
+        {
+          "text": "Je pense de…",
+          "why": "Ante una frase: je pense que."
+        },
+        {
+          "text": "Je crois de…",
+          "why": "Se dice je crois que."
+        },
+        {
+          "text": "Je pense à que…",
+          "why": "Se dice je pense que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e002",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«En mi opinión…» se dice:",
+      "options": [
+        {
+          "text": "À mon avis…",
+          "correct": true
+        },
+        {
+          "text": "En mon avis…",
+          "why": "Se dice à mon avis."
+        },
+        {
+          "text": "À ma avis…",
+          "why": "Avis es masculino."
+        },
+        {
+          "text": "Dans mon avis…",
+          "why": "Se dice à mon avis."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e003",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Estoy de acuerdo» se dice:",
+      "options": [
+        {
+          "text": "Je suis d'accord.",
+          "correct": true
+        },
+        {
+          "text": "J'ai d'accord.",
+          "why": "Se dice être d'accord."
+        },
+        {
+          "text": "Je suis de accord.",
+          "why": "Se escribe d'accord."
+        },
+        {
+          "text": "Je suis accord.",
+          "why": "Se dice d'accord."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e004",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«No estoy de acuerdo» se dice:",
+      "options": [
+        {
+          "text": "Je ne suis pas d'accord.",
+          "correct": true
+        },
+        {
+          "text": "Je suis pas d'accord.",
+          "why": "En francés escrito falta ne."
+        },
+        {
+          "text": "Je ne suis d'accord pas.",
+          "why": "Pas va detrás de suis."
+        },
+        {
+          "text": "Je ne suis pas de accord.",
+          "why": "Se escribe d'accord."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e005",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Tienes razón» se dice:",
+      "options": [
+        {
+          "text": "Tu as raison.",
+          "correct": true
+        },
+        {
+          "text": "Tu es raison.",
+          "why": "Se dice avoir raison."
+        },
+        {
+          "text": "Tu as la raison.",
+          "why": "Sin artículo."
+        },
+        {
+          "text": "Tu as raisonné.",
+          "why": "Raisonner es «razonar»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e006",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Estás equivocado» se dice:",
+      "options": [
+        {
+          "text": "Tu as tort.",
+          "correct": true
+        },
+        {
+          "text": "Tu es tort.",
+          "why": "Se dice avoir tort."
+        },
+        {
+          "text": "Tu as tord.",
+          "why": "Se escribe tort."
+        },
+        {
+          "text": "Tu es tordu.",
+          "why": "Tordu es «torcido»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e007",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Para mí, es aburrido» se dice:",
+      "options": [
+        {
+          "text": "Pour moi, c'est ennuyeux.",
+          "correct": true
+        },
+        {
+          "text": "Pour je, c'est ennuyeux.",
+          "why": "Tras pour: moi."
+        },
+        {
+          "text": "Pour moi, c'est ennuyé.",
+          "why": "Para describir algo: ennuyeux."
+        },
+        {
+          "text": "Pour moi, il est ennuyeux.",
+          "why": "Opinión general: c'est."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e008",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«¿Qué piensas de esta película?» se dice:",
+      "options": [
+        {
+          "text": "Qu'est-ce que tu penses de ce film ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que tu penses à ce film ?",
+          "why": "Opinión: penser de."
+        },
+        {
+          "text": "Qu'est-ce que tu penses que ce film ?",
+          "why": "Se dice penser de."
+        },
+        {
+          "text": "Quoi tu penses de ce film ?",
+          "why": "Se dice qu'est-ce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e009",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "Diferencia entre «penser à» y «penser de»:",
+      "options": [
+        {
+          "text": "Penser à es pensar en alguien o algo; penser de es opinar sobre algo",
+          "correct": true
+        },
+        {
+          "text": "Son iguales",
+          "why": "Tienen sentidos distintos."
+        },
+        {
+          "text": "Penser à es opinar",
+          "why": "Al revés."
+        },
+        {
+          "text": "Penser de no existe",
+          "why": "Se usa para pedir opinión."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e010",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Me parece interesante» se dice:",
+      "options": [
+        {
+          "text": "Je trouve ça intéressant.",
+          "correct": true
+        },
+        {
+          "text": "Je trouve intéressant ça.",
+          "why": "Ça va detrás de trouve."
+        },
+        {
+          "text": "Je trouve ça intéressante.",
+          "why": "Con ça: masculino."
+        },
+        {
+          "text": "Je me trouve ça intéressant.",
+          "why": "Sin me."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e011",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«¡Claro!» se dice:",
+      "options": [
+        {
+          "text": "Bien sûr !",
+          "correct": true
+        },
+        {
+          "text": "Bien sur !",
+          "why": "Lleva acento: sûr."
+        },
+        {
+          "text": "Clair !",
+          "why": "Se dice bien sûr o évidemment."
+        },
+        {
+          "text": "Bon sûr !",
+          "why": "Se dice bien sûr."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e012",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Quizá» se dice:",
+      "options": [
+        {
+          "text": "peut-être",
+          "correct": true
+        },
+        {
+          "text": "peut être",
+          "why": "Adverbio con guion: peut-être."
+        },
+        {
+          "text": "puis-être",
+          "why": "Se dice peut-être."
+        },
+        {
+          "text": "quizás",
+          "why": "Se dice peut-être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e013",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Exacto» se dice:",
+      "options": [
+        {
+          "text": "Exactement !",
+          "correct": true
+        },
+        {
+          "text": "Exactamente !",
+          "why": "Se dice exactement."
+        },
+        {
+          "text": "Exacte !",
+          "why": "Para responder: exactement."
+        },
+        {
+          "text": "Exactmant !",
+          "why": "Se escribe exactement."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e014",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«No del todo» se dice:",
+      "options": [
+        {
+          "text": "Pas tout à fait.",
+          "correct": true
+        },
+        {
+          "text": "Pas tout à faite.",
+          "why": "Se escribe tout à fait."
+        },
+        {
+          "text": "Pas du tout à fait.",
+          "why": "Se dice pas tout à fait."
+        },
+        {
+          "text": "Tout pas à fait.",
+          "why": "Se dice pas tout à fait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e015",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«En absoluto» se dice:",
+      "options": [
+        {
+          "text": "Pas du tout.",
+          "correct": true
+        },
+        {
+          "text": "Pas de tout.",
+          "why": "Se dice pas du tout."
+        },
+        {
+          "text": "Pas tout.",
+          "why": "Se dice pas du tout."
+        },
+        {
+          "text": "Du tout pas.",
+          "why": "Se dice pas du tout."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e016",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "¿Qué frase expresa desacuerdo?",
+      "options": [
+        {
+          "text": "Je ne suis pas de ton avis.",
+          "correct": true
+        },
+        {
+          "text": "Je suis de ton avis.",
+          "why": "Expresa acuerdo."
+        },
+        {
+          "text": "Tu as raison.",
+          "why": "Expresa acuerdo."
+        },
+        {
+          "text": "Exactement !",
+          "why": "Expresa acuerdo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e017",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "¿Qué frase expresa acuerdo?",
+      "options": [
+        {
+          "text": "Tout à fait !",
+          "correct": true
+        },
+        {
+          "text": "Pas du tout !",
+          "why": "Expresa desacuerdo."
+        },
+        {
+          "text": "Tu as tort.",
+          "why": "Expresa desacuerdo."
+        },
+        {
+          "text": "Je ne crois pas.",
+          "why": "Expresa desacuerdo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e018",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Creo que no» se dice:",
+      "options": [
+        {
+          "text": "Je ne crois pas.",
+          "correct": true
+        },
+        {
+          "text": "Je crois que non pas.",
+          "why": "Se dice je ne crois pas o je crois que non."
+        },
+        {
+          "text": "Je crois ne pas.",
+          "why": "Se dice je ne crois pas."
+        },
+        {
+          "text": "Je ne pense que pas.",
+          "why": "Se dice je ne pense pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e019",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Es genial» se dice:",
+      "options": [
+        {
+          "text": "C'est génial !",
+          "correct": true
+        },
+        {
+          "text": "Ça génial !",
+          "why": "Falta el verbo: c'est génial."
+        },
+        {
+          "text": "C'est géniale !",
+          "why": "Con c'est: masculino."
+        },
+        {
+          "text": "C'est genial !",
+          "why": "Lleva acento: génial."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e020",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "choice",
+      "prompt": "«Es un rollo» (familiar) se dice:",
+      "options": [
+        {
+          "text": "C'est nul !",
+          "correct": true
+        },
+        {
+          "text": "C'est nulle !",
+          "why": "Con c'est: masculino."
+        },
+        {
+          "text": "C'est nule !",
+          "why": "Se escribe nul."
+        },
+        {
+          "text": "C'est rien !",
+          "why": "Significa «no es nada»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e021",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je ___ que c'est une bonne idée. (creo)",
+      "answers": [
+        "pense",
+        "crois"
+      ],
+      "explanation": "Je pense que / je crois que."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e022",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: À mon ___, ce livre est excellent. (opinión)",
+      "answers": [
+        "avis"
+      ],
+      "explanation": "À mon avis."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e023",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je suis ___'accord avec toi.",
+      "answers": [
+        "d"
+      ],
+      "explanation": "D'accord."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e024",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Tu as ___, c'est trop cher. (razón)",
+      "answers": [
+        "raison"
+      ],
+      "explanation": "Avoir raison."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e025",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Non, tu as ___ ! Ce n'est pas vrai. (estás equivocado)",
+      "answers": [
+        "tort"
+      ],
+      "explanation": "Avoir tort."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e026",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce que vous pensez ___ ce projet ?",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Penser de."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e027",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je ___ ça très drôle. (encuentro)",
+      "answers": [
+        "trouve"
+      ],
+      "explanation": "Je trouve ça."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e028",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Bien ___ ! (claro)",
+      "answers": [
+        "sûr"
+      ],
+      "explanation": "Bien sûr."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e029",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: ___-être, je ne sais pas. (quizá)",
+      "answers": [
+        "Peut"
+      ],
+      "explanation": "Peut-être."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e030",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Pas du ___ ! (en absoluto)",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Pas du tout."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e031",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Tout à ___ ! (totalmente)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Tout à fait."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e032",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je ne suis pas ___ ton avis.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Être de l'avis de quelqu'un."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e033",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Pour ___, c'est la meilleure solution. (mí)",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Pour moi."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e034",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je ne ___ pas. (creo)",
+      "answers": [
+        "crois",
+        "pense"
+      ],
+      "explanation": "Je ne crois pas / je ne pense pas."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e035",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: C'est ___ ! J'adore ! (genial)",
+      "answers": [
+        "génial",
+        "super"
+      ],
+      "explanation": "C'est génial / super."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e036",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Ce film est ___ : je me suis endormi. (aburrido)",
+      "answers": [
+        "ennuyeux"
+      ],
+      "explanation": "Ennuyeux."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e037",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je pense ___ tu as raison.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Je pense que."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e038",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: À ___ avis, il va pleuvoir. (tu)",
+      "answers": [
+        "ton"
+      ],
+      "explanation": "À ton avis."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e039",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: D'___, on y va ! (de acuerdo)",
+      "answers": [
+        "accord"
+      ],
+      "explanation": "D'accord."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.e040",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "type": "gap",
+      "prompt": "Completa: Je ne suis pas ___ fait d'accord. (del todo)",
+      "answers": [
+        "tout à"
+      ],
+      "explanation": "Pas tout à fait."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u10.l01",
+      "kind": "listening",
+      "title": "Après le film",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Alors, tu as aimé le film ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pas du tout ! Je l'ai trouvé trop long et un peu ennuyeux."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah bon ? Moi, j'ai adoré ! Les acteurs sont excellents."
+        },
+        {
+          "speaker": "B",
+          "text": "Je suis d'accord pour les acteurs, mais l'histoire est nulle."
+        },
+        {
+          "speaker": "A",
+          "text": "À mon avis, c'est le meilleur film de l'année."
+        },
+        {
+          "speaker": "B",
+          "text": "Tu exagères ! Le livre est beaucoup mieux."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u10.l01.q1",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "B a-t-il aimé le film ?",
+          "options": [
+            {
+              "text": "Non, pas du tout",
+              "correct": true
+            },
+            {
+              "text": "Oui, beaucoup",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un peu",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il ne l'a pas vu",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l01.q2",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Pourquoi ?",
+          "options": [
+            {
+              "text": "Il est trop long et ennuyeux",
+              "correct": true
+            },
+            {
+              "text": "Les acteurs sont mauvais",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est trop court",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est triste",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l01.q3",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Sur quoi sont-ils d'accord ?",
+          "options": [
+            {
+              "text": "Les acteurs",
+              "correct": true
+            },
+            {
+              "text": "L'histoire",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La musique",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le livre",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l01.q4",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Selon B, qu'est-ce qui est mieux ?",
+          "options": [
+            {
+              "text": "Le livre",
+              "correct": true
+            },
+            {
+              "text": "Le film",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La série",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "L'autre film",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.l02",
+      "kind": "listening",
+      "title": "Ville ou campagne ?",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu préfères vivre en ville ou à la campagne ?"
+        },
+        {
+          "speaker": "B",
+          "text": "À la campagne, parce que c'est plus calme et l'air est meilleur."
+        },
+        {
+          "speaker": "A",
+          "text": "Mais en ville, il y a plus de choses à faire : des cinémas, des musées…"
+        },
+        {
+          "speaker": "B",
+          "text": "C'est vrai, mais la vie est plus chère et il y a trop de bruit."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu as raison pour le bruit. Mais moi, je déteste prendre la voiture tous les jours."
+        },
+        {
+          "speaker": "B",
+          "text": "Alors, la ville, c'est pour toi !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u10.l02.q1",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Où B préfère-t-il vivre ?",
+          "options": [
+            {
+              "text": "À la campagne",
+              "correct": true
+            },
+            {
+              "text": "En ville",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la mer",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la montagne",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l02.q2",
+          "conceptId": "fr-a2.u10.causa-consecuencia",
+          "prompt": "Pourquoi ?",
+          "options": [
+            {
+              "text": "C'est plus calme",
+              "correct": true
+            },
+            {
+              "text": "C'est moins cher",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il y a plus de choses à faire",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il aime conduire",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l02.q3",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Selon B, comment est la vie en ville ?",
+          "options": [
+            {
+              "text": "Plus chère",
+              "correct": true
+            },
+            {
+              "text": "Moins chère",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Plus calme",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Plus saine",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l02.q4",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Qu'est-ce que A déteste ?",
+          "options": [
+            {
+              "text": "Prendre la voiture tous les jours",
+              "correct": true
+            },
+            {
+              "text": "Le bruit",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Les musées",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La campagne",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.l03",
+      "kind": "listening",
+      "title": "Les loisirs",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce que tu aimes faire le week-end ?"
+        },
+        {
+          "speaker": "B",
+          "text": "J'adore faire du vélo et lire. Et toi ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Moi, je n'aime pas beaucoup le sport. Je préfère jouer aux jeux vidéo."
+        },
+        {
+          "speaker": "B",
+          "text": "Je n'aime pas les jeux vidéo."
+        },
+        {
+          "speaker": "A",
+          "text": "Moi non plus, avant ! Mais maintenant, j'adore ça. C'est plus amusant que la télé."
+        },
+        {
+          "speaker": "B",
+          "text": "Peut-être… Tu me montres ?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u10.l03.q1",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Qu'est-ce que B adore faire ?",
+          "options": [
+            {
+              "text": "Du vélo et lire",
+              "correct": true
+            },
+            {
+              "text": "Jouer aux jeux vidéo",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Regarder la télé",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Cuisiner",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l03.q2",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Que préfère A ?",
+          "options": [
+            {
+              "text": "Jouer aux jeux vidéo",
+              "correct": true
+            },
+            {
+              "text": "Faire du sport",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Lire",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Regarder la télé",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l03.q3",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Selon A, les jeux vidéo sont…",
+          "options": [
+            {
+              "text": "Plus amusants que la télé",
+              "correct": true
+            },
+            {
+              "text": "Moins amusants que la télé",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aussi ennuyeux que la télé",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trop chers",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l03.q4",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Comment finit la conversation ?",
+          "options": [
+            {
+              "text": "B veut essayer",
+              "correct": true
+            },
+            {
+              "text": "B refuse",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ils se disputent",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ils vont faire du vélo",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.l04",
+      "kind": "listening",
+      "title": "Un débat en classe",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "À votre avis, les téléphones portables sont-ils bons pour les enfants ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je pense que non, parce qu'ils passent trop de temps sur les écrans."
+        },
+        {
+          "speaker": "A",
+          "text": "Et vous, Marie ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je ne suis pas d'accord. C'est pratique : les parents peuvent appeler leurs enfants."
+        },
+        {
+          "speaker": "A",
+          "text": "Donc, il faut trouver un équilibre ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Exactement ! Pas de téléphone avant douze ans, par exemple."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u10.l04.q1",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Quel est le sujet du débat ?",
+          "options": [
+            {
+              "text": "Les portables et les enfants",
+              "correct": true
+            },
+            {
+              "text": "L'école",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La télévision",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le sport",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l04.q2",
+          "conceptId": "fr-a2.u10.causa-consecuencia",
+          "prompt": "Pourquoi le premier élève pense que non ?",
+          "options": [
+            {
+              "text": "Les enfants passent trop de temps sur les écrans",
+              "correct": true
+            },
+            {
+              "text": "C'est trop cher",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "C'est dangereux",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ils ne travaillent pas",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l04.q3",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Marie est-elle d'accord ?",
+          "options": [
+            {
+              "text": "Non",
+              "correct": true
+            },
+            {
+              "text": "Oui",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un peu",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle ne sait pas",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.l04.q4",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Quelle solution propose-t-on à la fin ?",
+          "options": [
+            {
+              "text": "Pas de téléphone avant douze ans",
+              "correct": true
+            },
+            {
+              "text": "Pas de téléphone du tout",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un téléphone pour tous",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Pas d'écran à l'école",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.r01",
+      "kind": "reading",
+      "title": "Critique de restaurant",
+      "text": "Le Petit Bistrot : mon avis. Je suis allée dans ce restaurant samedi soir avec des amis. Le cadre est très joli et le service est rapide. Les entrées sont délicieuses, mais les plats sont moins bons : ma viande était froide. Le dessert, une tarte au citron, est le meilleur que j'ai mangé cette année ! Les prix sont un peu plus élevés que dans les autres restaurants du quartier, mais à mon avis, ça vaut la peine. Note : 4 sur 5.",
+      "questions": [
+        {
+          "id": "fr-a2.u10.r01.q1",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Comment est le service ?",
+          "options": [
+            {
+              "text": "Rapide",
+              "correct": true
+            },
+            {
+              "text": "Lent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Désagréable",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cher",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r01.q2",
+          "conceptId": "fr-a2.u10.causa-consecuencia",
+          "prompt": "Pourquoi les plats sont-ils moins bons ?",
+          "options": [
+            {
+              "text": "La viande était froide",
+              "correct": true
+            },
+            {
+              "text": "Ils sont trop chers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont trop petits",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il n'y a pas de poisson",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r01.q3",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Comment est le dessert ?",
+          "options": [
+            {
+              "text": "Le meilleur de l'année",
+              "correct": true
+            },
+            {
+              "text": "Moins bon que les plats",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trop sucré",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Normal",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r01.q4",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Comment sont les prix ?",
+          "options": [
+            {
+              "text": "Un peu plus élevés qu'ailleurs",
+              "correct": true
+            },
+            {
+              "text": "Moins chers qu'ailleurs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Très bas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les mêmes qu'ailleurs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.r02",
+      "kind": "reading",
+      "title": "Sondage : les Français et la lecture",
+      "text": "Selon un sondage récent, les Français aiment lire : huit Français sur dix ont lu au moins un livre cette année. Les romans policiers sont les livres préférés, devant les romans d'amour et les bandes dessinées. Les femmes lisent plus que les hommes. Mais les jeunes lisent moins qu'avant, parce qu'ils passent beaucoup de temps sur les réseaux sociaux. Beaucoup de lecteurs préfèrent encore le livre papier au livre numérique.",
+      "questions": [
+        {
+          "id": "fr-a2.u10.r02.q1",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Combien de Français ont lu un livre cette année ?",
+          "options": [
+            {
+              "text": "Huit sur dix",
+              "correct": true
+            },
+            {
+              "text": "Deux sur dix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La moitié",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r02.q2",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Quels sont les livres préférés ?",
+          "options": [
+            {
+              "text": "Les romans policiers",
+              "correct": true
+            },
+            {
+              "text": "Les romans d'amour",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les bandes dessinées",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les livres d'histoire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r02.q3",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Qui lit plus ?",
+          "options": [
+            {
+              "text": "Les femmes",
+              "correct": true
+            },
+            {
+              "text": "Les hommes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les jeunes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les enfants",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r02.q4",
+          "conceptId": "fr-a2.u10.causa-consecuencia",
+          "prompt": "Pourquoi les jeunes lisent-ils moins ?",
+          "options": [
+            {
+              "text": "À cause des réseaux sociaux",
+              "correct": true
+            },
+            {
+              "text": "Parce que les livres sont chers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce qu'ils travaillent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce qu'ils n'aiment pas l'école",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.r03",
+      "kind": "reading",
+      "title": "Le forum des voyageurs",
+      "text": "Question de Paul : « Pour visiter le sud de la France, vous préférez le train ou la voiture ? » Réponse de Sarah : « Moi, je préfère le train : c'est plus écologique et moins fatigant. On peut lire ou dormir ! » Réponse de Karim : « Je ne suis pas d'accord. La voiture est plus pratique, parce qu'on peut visiter les petits villages. Le train ne va pas partout. Et à quatre, c'est moins cher. » Réponse de Paul : « Merci ! Vous avez raison tous les deux. Je vais faire les deux ! »",
+      "questions": [
+        {
+          "id": "fr-a2.u10.r03.q1",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Que préfère Sarah ?",
+          "options": [
+            {
+              "text": "Le train",
+              "correct": true
+            },
+            {
+              "text": "La voiture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'avion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le vélo",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r03.q2",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Selon Sarah, le train est…",
+          "options": [
+            {
+              "text": "Plus écologique et moins fatigant",
+              "correct": true
+            },
+            {
+              "text": "Plus rapide",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus pratique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r03.q3",
+          "conceptId": "fr-a2.u10.causa-consecuencia",
+          "prompt": "Pourquoi Karim préfère-t-il la voiture ?",
+          "options": [
+            {
+              "text": "On peut visiter les petits villages",
+              "correct": true
+            },
+            {
+              "text": "Elle est plus rapide",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il n'aime pas le train",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est plus confortable",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r03.q4",
+          "conceptId": "fr-a2.u10.opinion-acuerdo",
+          "prompt": "Que décide Paul ?",
+          "options": [
+            {
+              "text": "Faire les deux",
+              "correct": true
+            },
+            {
+              "text": "Prendre le train",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prendre la voiture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne pas partir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u10.r04",
+      "kind": "reading",
+      "title": "Deux sœurs très différentes",
+      "text": "Léa et Chloé sont sœurs, mais elles sont très différentes. Léa a vingt ans, elle est plus âgée que Chloé, qui a dix-sept ans. Léa adore le sport et la nature : elle fait de l'escalade tous les week-ends. Chloé, elle, préfère l'art : elle dessine et elle joue du piano. Léa est plus sociable, mais Chloé est plus patiente. Elles se disputent souvent, parce qu'elles partagent la même chambre ! Mais elles s'aiment beaucoup.",
+      "questions": [
+        {
+          "id": "fr-a2.u10.r04.q1",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Qui est la plus âgée ?",
+          "options": [
+            {
+              "text": "Léa",
+              "correct": true
+            },
+            {
+              "text": "Chloé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles ont le même âge",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On ne sait pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r04.q2",
+          "conceptId": "fr-a2.u10.gustos",
+          "prompt": "Qu'est-ce que Léa adore ?",
+          "options": [
+            {
+              "text": "Le sport et la nature",
+              "correct": true
+            },
+            {
+              "text": "L'art",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La musique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La lecture",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r04.q3",
+          "conceptId": "fr-a2.u10.comparar",
+          "prompt": "Qui est plus patiente ?",
+          "options": [
+            {
+              "text": "Chloé",
+              "correct": true
+            },
+            {
+              "text": "Léa",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aucune",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u10.r04.q4",
+          "conceptId": "fr-a2.u10.causa-consecuencia",
+          "prompt": "Pourquoi se disputent-elles souvent ?",
+          "options": [
+            {
+              "text": "Elles partagent la même chambre",
+              "correct": true
+            },
+            {
+              "text": "Elles n'ont pas les mêmes goûts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Léa est plus âgée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chloé joue du piano",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "la lecture",
+        "le livre"
+      ],
+      [
+        "la musique",
+        "le concert"
+      ],
+      [
+        "le cinéma",
+        "le film"
+      ],
+      [
+        "le théâtre",
+        "la pièce"
+      ],
+      [
+        "la peinture",
+        "le tableau"
+      ],
+      [
+        "la photo",
+        "l'appareil"
+      ],
+      [
+        "la danse",
+        "la salsa"
+      ],
+      [
+        "le jardinage",
+        "les plantes"
+      ],
+      [
+        "la cuisine",
+        "les recettes"
+      ],
+      [
+        "les jeux vidéo",
+        "la console"
+      ],
+      [
+        "la randonnée",
+        "la montagne"
+      ],
+      [
+        "l'escalade",
+        "le rocher"
+      ],
+      [
+        "la natation",
+        "la piscine"
+      ],
+      [
+        "le football",
+        "le ballon"
+      ],
+      [
+        "le tennis",
+        "la raquette"
+      ],
+      [
+        "le vélo",
+        "le casque"
+      ],
+      [
+        "les échecs",
+        "le roi"
+      ],
+      [
+        "le dessin",
+        "le crayon"
+      ],
+      [
+        "la guitare",
+        "les cordes"
+      ],
+      [
+        "le piano",
+        "les touches"
+      ],
+      [
+        "la série",
+        "l'épisode"
+      ],
+      [
+        "le musée",
+        "l'exposition"
+      ],
+      [
+        "la bande dessinée",
+        "les bulles"
+      ],
+      [
+        "le roman",
+        "l'auteur"
+      ],
+      [
+        "la chanson",
+        "le chanteur"
+      ],
+      [
+        "le match",
+        "le stade"
+      ],
+      [
+        "la fête",
+        "les invités"
+      ],
+      [
+        "le voyage",
+        "la découverte"
+      ],
+      [
+        "la mode",
+        "les vêtements"
+      ],
+      [
+        "le yoga",
+        "la détente"
+      ]
+    ],
+    "bilingual": [
+      [
+        "encantar",
+        "adorer"
+      ],
+      [
+        "gustar",
+        "aimer"
+      ],
+      [
+        "preferir",
+        "préférer"
+      ],
+      [
+        "odiar",
+        "détester"
+      ],
+      [
+        "el pasatiempo",
+        "le loisir"
+      ],
+      [
+        "la afición",
+        "la passion"
+      ],
+      [
+        "aburrido",
+        "ennuyeux"
+      ],
+      [
+        "divertido",
+        "amusant"
+      ],
+      [
+        "interesante",
+        "intéressant"
+      ],
+      [
+        "genial",
+        "génial"
+      ],
+      [
+        "horrible",
+        "affreux"
+      ],
+      [
+        "porque",
+        "parce que"
+      ],
+      [
+        "así que",
+        "donc"
+      ],
+      [
+        "pero",
+        "mais"
+      ],
+      [
+        "a causa de",
+        "à cause de"
+      ],
+      [
+        "gracias a",
+        "grâce à"
+      ],
+      [
+        "como (causa)",
+        "comme"
+      ],
+      [
+        "por qué",
+        "pourquoi"
+      ],
+      [
+        "más… que",
+        "plus… que"
+      ],
+      [
+        "menos… que",
+        "moins… que"
+      ],
+      [
+        "tan… como",
+        "aussi… que"
+      ],
+      [
+        "mejor (adj.)",
+        "meilleur"
+      ],
+      [
+        "mejor (adv.)",
+        "mieux"
+      ],
+      [
+        "el mejor",
+        "le meilleur"
+      ],
+      [
+        "la opinión",
+        "l'avis"
+      ],
+      [
+        "en mi opinión",
+        "à mon avis"
+      ],
+      [
+        "creo que",
+        "je pense que"
+      ],
+      [
+        "estar de acuerdo",
+        "être d'accord"
+      ],
+      [
+        "tener razón",
+        "avoir raison"
+      ],
+      [
+        "estar equivocado",
+        "avoir tort"
+      ],
+      [
+        "en absoluto",
+        "pas du tout"
+      ],
+      [
+        "totalmente",
+        "tout à fait"
+      ],
+      [
+        "quizá",
+        "peut-être"
+      ],
+      [
+        "claro",
+        "bien sûr"
+      ],
+      [
+        "a mí también",
+        "moi aussi"
+      ],
+      [
+        "a mí tampoco",
+        "moi non plus"
+      ],
+      [
+        "el cómic",
+        "la bande dessinée"
+      ],
+      [
+        "la novela",
+        "le roman"
+      ],
+      [
+        "la escalada",
+        "l'escalade"
+      ],
+      [
+        "el ajedrez",
+        "les échecs"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u10.r-francesa.p001",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Je préfère le théâtre."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p002",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Tu as raison, je suis d'accord."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p003",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Le train est rapide."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p004",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Mon frère adore la musique."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p005",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Il est trois heures et quart."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p006",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Je reste à Paris."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p007",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "La rue est très grande."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p008",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Pierre arrive mardi soir."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p009",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "J'ai rendez-vous avec Robert."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p010",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Bonjour, madame Renard."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p011",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Il pleure parce qu'il a peur."
+    },
+    {
+      "id": "fr-a2.u10.r-francesa.p012",
+      "conceptId": "fr-a2.u10.r-francesa",
+      "sentence": "Prends un verre d'eau fraîche."
+    },
+    {
+      "id": "fr-a2.u10.gustos.p001",
+      "conceptId": "fr-a2.u10.gustos",
+      "sentence": "J'adore lire mais je déteste faire la cuisine."
+    },
+    {
+      "id": "fr-a2.u10.gustos.p002",
+      "conceptId": "fr-a2.u10.gustos",
+      "sentence": "Je n'aime pas le bruit. — Moi non plus."
+    },
+    {
+      "id": "fr-a2.u10.gustos.p003",
+      "conceptId": "fr-a2.u10.gustos",
+      "sentence": "Qu'est-ce que tu aimes faire ?"
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.p001",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "sentence": "Je reste à la maison parce qu'il pleut ; donc, je lis."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.p002",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "sentence": "Le match est annulé à cause de la neige."
+    },
+    {
+      "id": "fr-a2.u10.causa-consecuencia.p003",
+      "conceptId": "fr-a2.u10.causa-consecuencia",
+      "sentence": "Il est tard, alors je pars."
+    },
+    {
+      "id": "fr-a2.u10.comparar.p001",
+      "conceptId": "fr-a2.u10.comparar",
+      "sentence": "Le train est plus rapide que le bus."
+    },
+    {
+      "id": "fr-a2.u10.comparar.p002",
+      "conceptId": "fr-a2.u10.comparar",
+      "sentence": "Ce gâteau est meilleur que l'autre."
+    },
+    {
+      "id": "fr-a2.u10.comparar.p003",
+      "conceptId": "fr-a2.u10.comparar",
+      "sentence": "Elle chante mieux que moi."
+    },
+    {
+      "id": "fr-a2.u10.comparar.p004",
+      "conceptId": "fr-a2.u10.comparar",
+      "sentence": "C'est la plus belle ville de France."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.p001",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "sentence": "À mon avis, c'est intéressant. — Je suis d'accord !"
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.p002",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "sentence": "Je ne suis pas de ton avis."
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.p003",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "sentence": "Qu'est-ce que tu penses de ce livre ?"
+    },
+    {
+      "id": "fr-a2.u10.opinion-acuerdo.p004",
+      "conceptId": "fr-a2.u10.opinion-acuerdo",
+      "sentence": "Tu as tort, ce n'est pas vrai."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u10.w01",
+      "prompt": "Preséntate en un foro de intercambio: habla de tus gustos y aficiones, de lo que te encanta y de lo que odias, y explica por qué.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u10.gustos",
+        "fr-a2.u10.causa-consecuencia"
+      ]
+    },
+    {
+      "id": "fr-a2.u10.w02",
+      "prompt": "Compara dos ciudades que conozcas (tamaño, precios, ambiente, clima) y di cuál prefieres.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u10.comparar",
+        "fr-a2.u10.gustos",
+        "fr-a2.u10.causa-consecuencia"
+      ]
+    },
+    {
+      "id": "fr-a2.u10.w03",
+      "prompt": "Escribe tu opinión sobre una película o una serie que has visto: qué te gustó, qué no y si la recomiendas.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u10.opinion-acuerdo",
+        "fr-a2.u10.gustos",
+        "fr-a2.u10.causa-consecuencia"
+      ]
+    },
+    {
+      "id": "fr-a2.u10.w04",
+      "prompt": "Un amigo dice que «es mejor vivir en el campo que en la ciudad». Respóndele: di si estás de acuerdo o no y por qué.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u10.opinion-acuerdo",
+        "fr-a2.u10.comparar",
+        "fr-a2.u10.causa-consecuencia"
+      ]
+    },
+    {
+      "id": "fr-a2.u10.x01",
+      "prompt": "Examen. Una revista francesa pregunta a sus lectores: «¿Qué es mejor para las vacaciones: el mar o la montaña?». Escribe tu respuesta comparando las dos opciones y dando tu opinión con argumentos.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u10.comparar",
+        "fr-a2.u10.opinion-acuerdo",
+        "fr-a2.u10.causa-consecuencia",
+        "fr-a2.u10.gustos"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u10.x02",
+      "prompt": "Examen. Escribe un comentario en un blog sobre el uso del móvil: da tu opinión, explica las causas y las consecuencias, y di con qué estás de acuerdo y con qué no.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u10.opinion-acuerdo",
+        "fr-a2.u10.causa-consecuencia",
+        "fr-a2.u10.comparar",
+        "fr-a2.u10.gustos"
+      ],
+      "exam": true
+    }
+  ]
+}
