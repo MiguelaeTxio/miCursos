@@ -133,6 +133,35 @@ deduce como dice la tabla.
 | `examReference` | Examen oficial que se toma como modelo, tal como se diría en una frase («el DELF A2», «el Cambridge A2 Key»). | «el examen oficial de nivel {level}». |
 | `comprehensionQuestionsIn` | `target`: preguntas y respuestas de comprensión (Escuchar, Leer) en el idioma del curso, como en su examen oficial; las faltas de idioma se señalan como leves y no cuentan. `instruction`: en castellano. | `target`. |
 
+### `content` y archivos de contenido por unidad (hito H15 de miA2F)
+
+Para que la app no tenga que pedir a Gemini cada ejercicio, el
+contenido se escribe una vez, se revisa y queda fijo aquí. `course.json`
+lista un archivo por unidad (campo opcional `content`):
+
+```json
+"content": [
+  {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 1}
+]
+```
+
+Cada archivo (`schemaVersion` 1) lleva `unitId`, `version` (la misma
+que su entrada; se sube al cambiar el archivo para que la app lo baje
+de nuevo) y estas listas, todas opcionales:
+
+| Lista | Contenido |
+|---|---|
+| `exercises` | Banco de ejercicios de la unidad. Cada uno: `id` (prefijo: su concepto), `conceptId`, `type` y `prompt` (enunciado en castellano, con las frases en el idioma del curso). `choice`: `options`, exactamente 4, una con `"correct": true`; cada incorrecta con `why`, la explicación en castellano de por qué no vale. `gap`: el `prompt` lleva un solo hueco `___`; `answers`, las respuestas aceptadas; `explanation`, por qué es esa. |
+| `comprehension` | Textos de Escuchar (`kind`: `listening`, `lines` con `speaker` A o B y `text`; los lee la voz del móvil) y Leer (`reading`, `text`). `id` con prefijo de la unidad, `title` y al menos 3 `questions`, cada una de 4 opciones como `choice`, con `id` (prefijo: el texto), `conceptId` y `prompt`. |
+| `pairs` | Diccionarios de los juegos de parejas: `related` (verbo, sustantivo), `bilingual` (castellano, idioma del curso) y `participles` (infinitivo, participio). Cada pareja es `[izquierda, derecha]`; una palabra puede tener varias parejas y el juego no pone en el tablero dos que choquen. |
+| `pronunciation` | Frases para la práctica de pronunciación: `id` (prefijo: su concepto), `conceptId`, `sentence`. |
+| `writing` | Tareas de redacción (las corrige Gemini): `id` con prefijo de la unidad, `prompt`, `minWords`, `maxWords`, `conceptIds`; `"exam": true` en las del examen de la unidad. |
+
+**Tamaño del banco:** del orden de 40 ejercicios por concepto (salvo
+los de fonética, que se practican con la pronunciación), para que no
+resulte repetitivo. El validador muestra en el log cuántos tiene cada
+concepto.
+
 ---
 
 ## Dar de alta un curso nuevo
@@ -143,6 +172,8 @@ curso nuevo no exige tocar su código.
 1. Crear `{idioma}/{nivel}/course.json` con el formato de arriba: `id`
    del tipo `{idioma}-{nivel}` en minúscula (`fr-b1`, `en-a2`), todos
    los identificadores con ese prefijo, y su ficha `teaching`.
+   Y su contenido por unidad (`content/uNN.json`): banco de ejercicios,
+   comprensión, diccionarios, pronunciación y redacción.
 2. Añadir sus fuentes a la tabla de fuentes de este README (cada
    idioma y nivel tiene su referencial propio; no se copia el del
    francés A2).

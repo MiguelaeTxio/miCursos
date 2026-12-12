@@ -1,9 +1,15 @@
 """
-Validates miCursos files: the root index.json and every course.json
-it lists, against the v1 format documented in README.md.
+Validates miCursos files: the root index.json, every course.json it
+lists and the unit content files (exercise banks, comprehension texts,
+game dictionaries, pronunciation sentences and writing tasks; H15 of
+miA2F) each course lists, against the v1 format documented in
+README.md.
 ---
-Valida los archivos de miCursos: el index.json raíz y cada course.json
-que enumera, contra el formato v1 documentado en README.md.
+Valida los archivos de miCursos: el index.json raíz, cada course.json
+que enumera y los archivos de contenido por unidad (bancos de
+ejercicios, textos de comprensión, diccionarios de juegos, frases de
+pronunciación y tareas de redacción; H15 de miA2F) que lista cada
+curso, contra el formato v1 documentado en README.md.
 
 Uso / Usage:
     python3 tools/validate_course.py [ruta_raiz_del_repositorio]
@@ -20,6 +26,13 @@ LOG_FILE_NAME = "validate_course.log"
 TEACHING_FIELDS = ("languageName", "voiceLocale", "examReference",
                    "comprehensionQuestionsIn")
 QUESTION_LANGUAGES = ("target", "instruction")
+EXERCISE_TYPES = ("choice", "gap")
+CHOICE_OPTIONS = 4
+GAP_MARK = "___"
+COMPREHENSION_KINDS = ("listening", "reading")
+SPEAKERS = ("A", "B")
+MIN_QUESTIONS = 3
+PAIR_GAMES = ("related", "bilingual", "participles")
 
 _log_file = None
 
@@ -131,7 +144,7 @@ def _check_teaching(report, teaching):
                      "'target' o 'instruction'")
 
 
-def validate_course(path, expected):
+def validate_course(path, expected, root):
     """
     Validates one course.json against the index entry that points to
     it. Returns the Report.
@@ -164,6 +177,7 @@ def validate_course(path, expected):
         report.error("curso", "instructionLanguage debe ser 'es': la "
                      "app está en castellano")
     _check_teaching(report, course.get("teaching"))
+    content_entries = course.get("content")
 
     course_id = course.get("id", "")
     source_ids = set()
@@ -230,7 +244,237 @@ def validate_course(path, expected):
                                  "sourceId desconocido '%s'" % source)
         _log("  Unidad %d: %d conceptos revisados"
              % (unit_index, len(concepts)))
+    if content_entries is not None:
+        _check_content_entries(report, course, content_entries, root)
     return report
+
+
+def _check_content_entries(report, course, entries, root):
+    """
+    Checks the optional "content" list of course.json (one entry per
+    unit with its file and version) and validates each file.
+    ---
+    Comprueba la lista opcional «content» de course.json (una entrada
+    por unidad con su archivo y versión) y valida cada archivo.
+    """
+    if not isinstance(entries, list):
+        report.error("content", "debe ser una lista")
+        return
+    units = {u.get("id"): u for u in course.get("units", [])
+             if isinstance(u, dict)}
+    seen = set()
+    for index, entry in enumerate(entries, start=1):
+        where = "content[%d]" % index
+        unit_id = _require(report, entry, "unitId", str, where)
+        rel = _require(report, entry, "path", str, where)
+        version = _require(report, entry, "version", int, where)
+        if unit_id is None or rel is None or version is None:
+            continue
+        if unit_id not in units:
+            report.error(where, "unitId desconocido '%s'" % unit_id)
+            continue
+        if unit_id in seen:
+            report.error(where, "unidad repetida '%s'" % unit_id)
+        seen.add(unit_id)
+        validate_content(report, os.path.join(root, rel), units[unit_id],
+                         version)
+
+
+def _check_choice(report, item, where):
+    """
+    Checks a 4-option question: one right option, distinct texts, and
+    an explanation ("why") on every wrong one.
+    ---
+    Comprueba una pregunta de 4 opciones: una sola correcta, textos
+    distintos y explicación («why») en cada incorrecta.
+    """
+    options = _require(report, item, "options", list, where) or []
+    if options and len(options) != CHOICE_OPTIONS:
+        report.error(where, "debe tener %d opciones" % CHOICE_OPTIONS)
+    texts = set()
+    right = 0
+    for o_index, option in enumerate(options, start=1):
+        o_where = "%s.options[%d]" % (where, o_index)
+        text = _require(report, option, "text", str, o_where)
+        if text is not None:
+            if text.strip().lower() in texts:
+                report.error(o_where, "opción repetida '%s'" % text)
+            texts.add(text.strip().lower())
+        if isinstance(option, dict) and option.get("correct") is True:
+            right += 1
+        else:
+            _require(report, option, "why", str, o_where)
+    if options and right != 1:
+        report.error(where, "debe haber exactamente una opción correcta")
+
+
+def _check_ids(report, item, where, prefix, seen):
+    """
+    Checks an id: present, prefixed and not repeated in the file.
+    ---
+    Comprueba un id: presente, con prefijo y sin repetir en el archivo.
+    """
+    item_id = _require(report, item, "id", str, where)
+    if item_id:
+        if not item_id.startswith(prefix + "."):
+            report.error(where, "el id debe empezar por '%s.'" % prefix)
+        if item_id in seen:
+            report.error(where, "id repetido '%s'" % item_id)
+        seen.add(item_id)
+    return item_id
+
+
+def _check_concept(report, item, where, concept_ids, key="conceptId"):
+    """
+    Checks that item[key] is a concept of the unit.
+    ---
+    Comprueba que item[key] es un concepto de la unidad.
+    """
+    concept = _require(report, item, key, str, where)
+    if concept and concept not in concept_ids:
+        report.error(where, "concepto desconocido '%s'" % concept)
+    return concept
+
+
+def validate_content(report, path, unit, version):
+    """
+    Validates one unit content file. Errors go to the course report;
+    the log shows the bank size per concept.
+    ---
+    Valida un archivo de contenido de unidad. Los errores van al
+    informe del curso; el log muestra el tamaño del banco por concepto.
+    """
+    unit_id = unit.get("id")
+    where_file = os.path.basename(path)
+    _log("  Contenido %s" % path)
+    try:
+        with open(path, encoding="utf-8") as handle:
+            content = json.load(handle)
+    except (OSError, ValueError) as exc:
+        report.error(where_file, "no se puede leer como JSON (%s)" % exc)
+        return
+    if content.get("schemaVersion") != SCHEMA_VERSION:
+        report.error(where_file, "schemaVersion debe ser %d"
+                     % SCHEMA_VERSION)
+    if content.get("unitId") != unit_id:
+        report.error(where_file, "unitId debe ser '%s'" % unit_id)
+    if content.get("version") != version:
+        report.error(where_file, "version no coincide con course.json")
+    concept_ids = {c.get("id") for c in unit.get("concepts", [])
+                   if isinstance(c, dict)}
+    seen = set()
+    per_concept = dict.fromkeys(concept_ids, 0)
+
+    for index, item in enumerate(content.get("exercises", []), start=1):
+        where = "%s.exercises[%d]" % (where_file, index)
+        concept = _check_concept(report, item, where, concept_ids)
+        if concept:
+            _check_ids(report, item, where, concept, seen)
+            per_concept[concept] = per_concept.get(concept, 0) + 1
+        _require(report, item, "prompt", str, where)
+        kind = _require(report, item, "type", str, where)
+        if kind and kind not in EXERCISE_TYPES:
+            report.error(where, "type no válido '%s'" % kind)
+        elif kind == "choice":
+            _check_choice(report, item, where)
+        elif kind == "gap":
+            prompt = item.get("prompt") or ""
+            if prompt.count(GAP_MARK) != 1:
+                report.error(where, "el enunciado debe tener un solo "
+                             "hueco '%s'" % GAP_MARK)
+            answers = _require(report, item, "answers", list, where)
+            if answers:
+                _check_text_list(report, answers, where + ".answers")
+            _require(report, item, "explanation", str, where)
+
+    for index, item in enumerate(content.get("comprehension", []),
+                                 start=1):
+        where = "%s.comprehension[%d]" % (where_file, index)
+        item_id = _check_ids(report, item, where, unit_id, seen)
+        _require(report, item, "title", str, where)
+        kind = _require(report, item, "kind", str, where)
+        if kind and kind not in COMPREHENSION_KINDS:
+            report.error(where, "kind no válido '%s'" % kind)
+        elif kind == "listening":
+            for l_index, line in enumerate(
+                    _require(report, item, "lines", list, where) or [],
+                    start=1):
+                l_where = "%s.lines[%d]" % (where, l_index)
+                speaker = _require(report, line, "speaker", str, l_where)
+                if speaker and speaker not in SPEAKERS:
+                    report.error(l_where, "speaker debe ser A o B")
+                _require(report, line, "text", str, l_where)
+        elif kind == "reading":
+            _require(report, item, "text", str, where)
+        questions = _require(report, item, "questions", list, where) or []
+        if questions and len(questions) < MIN_QUESTIONS:
+            report.error(where, "al menos %d preguntas" % MIN_QUESTIONS)
+        for q_index, question in enumerate(questions, start=1):
+            q_where = "%s.questions[%d]" % (where, q_index)
+            if item_id:
+                _check_ids(report, question, q_where, item_id, seen)
+            _check_concept(report, question, q_where, concept_ids)
+            _require(report, question, "prompt", str, q_where)
+            _check_choice(report, question, q_where)
+
+    pairs = content.get("pairs", {})
+    if not isinstance(pairs, dict):
+        report.error(where_file, "pairs debe ser un objeto")
+        pairs = {}
+    for game, items in pairs.items():
+        where = "%s.pairs.%s" % (where_file, game)
+        if game not in PAIR_GAMES:
+            report.error(where, "juego desconocido")
+            continue
+        # Una palabra puede tener varias parejas (lire: un livre, un
+        # journal); el juego no pone en el tablero dos que choquen.
+        # Solo se prohíbe la pareja repetida.
+        # ---
+        # A word may have several pairs; the game never puts two that
+        # clash on the board. Only repeated pairs are forbidden.
+        seen_pairs = set()
+        for p_index, pair in enumerate(items or [], start=1):
+            p_where = "%s[%d]" % (where, p_index)
+            if not (isinstance(pair, list) and len(pair) == 2 and
+                    all(isinstance(x, str) and x.strip() for x in pair)):
+                report.error(p_where, "debe ser [izquierda, derecha]")
+                continue
+            key = tuple(x.strip().lower() for x in pair)
+            if key in seen_pairs:
+                report.error(p_where, "pareja repetida '%s'" % " / ".join(
+                    key))
+            seen_pairs.add(key)
+
+    for index, item in enumerate(content.get("pronunciation", []),
+                                 start=1):
+        where = "%s.pronunciation[%d]" % (where_file, index)
+        concept = _check_concept(report, item, where, concept_ids)
+        if concept:
+            _check_ids(report, item, where, concept, seen)
+        _require(report, item, "sentence", str, where)
+
+    for index, item in enumerate(content.get("writing", []), start=1):
+        where = "%s.writing[%d]" % (where_file, index)
+        _check_ids(report, item, where, unit_id, seen)
+        _require(report, item, "prompt", str, where)
+        low = _require(report, item, "minWords", int, where)
+        high = _require(report, item, "maxWords", int, where)
+        if low and high and low > high:
+            report.error(where, "minWords mayor que maxWords")
+        for concept in _require(report, item, "conceptIds", list,
+                                where) or []:
+            if concept not in concept_ids:
+                report.error(where, "concepto desconocido '%s'" % concept)
+
+    counts = ", ".join("%s=%d" % (c.rsplit(".", 1)[-1], n)
+                       for c, n in sorted(per_concept.items()))
+    _log("    Ejercicios por concepto: %s" % counts)
+    _log("    Comprensión: %d · parejas: %s · pronunciación: %d · "
+         "redacción: %d" % (
+             len(content.get("comprehension", [])),
+             {g: len(v or []) for g, v in pairs.items()},
+             len(content.get("pronunciation", [])),
+             len(content.get("writing", []))))
 
 
 def main(root):
@@ -267,7 +511,7 @@ def main(root):
         _require(index_report, entry, "version", int, where)
         if isinstance(entry, dict) and isinstance(entry.get("path"), str):
             reports.append(validate_course(
-                os.path.join(root, entry["path"]), entry))
+                os.path.join(root, entry["path"]), entry, root))
 
     total = sum(len(report.errors) for report in reports)
     _log_plain("")
