@@ -1,0 +1,4796 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u11",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u11.invitar.e001",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Estás libre el sábado?» se dice:",
+      "options": [
+        {
+          "text": "Tu es libre samedi ?",
+          "correct": true
+        },
+        {
+          "text": "Tu as libre samedi ?",
+          "why": "Se dice être libre."
+        },
+        {
+          "text": "Tu es libre le samedi prochain de ?",
+          "why": "Se dice tu es libre samedi."
+        },
+        {
+          "text": "Tu es livre samedi ?",
+          "why": "Livre es «libro»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e002",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Te apetece ir al cine?» se dice:",
+      "options": [
+        {
+          "text": "Ça te dit d'aller au cinéma ?",
+          "correct": true
+        },
+        {
+          "text": "Ça te dit aller au cinéma ?",
+          "why": "Ça te dit de + infinitivo."
+        },
+        {
+          "text": "Ça te dis d'aller au cinéma ?",
+          "why": "Con ça: dit."
+        },
+        {
+          "text": "Ça vous dit d'aller au cinéma toi ?",
+          "why": "Mezcla tú y usted."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e003",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Quieres venir a cenar?» se dice:",
+      "options": [
+        {
+          "text": "Tu veux venir dîner ?",
+          "correct": true
+        },
+        {
+          "text": "Tu veux de venir dîner ?",
+          "why": "Vouloir + infinitivo, sin de."
+        },
+        {
+          "text": "Tu veut venir dîner ?",
+          "why": "Con tu: veux."
+        },
+        {
+          "text": "Tu veux venir à dîner ?",
+          "why": "Se dice venir dîner."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e004",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "Aceptar con entusiasmo:",
+      "options": [
+        {
+          "text": "Avec plaisir !",
+          "correct": true
+        },
+        {
+          "text": "Désolé, je ne peux pas.",
+          "why": "Es rechazar."
+        },
+        {
+          "text": "Dommage !",
+          "why": "Expresa pena."
+        },
+        {
+          "text": "Une autre fois.",
+          "why": "Es aplazar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e005",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "Rechazar con educación:",
+      "options": [
+        {
+          "text": "Désolé, je ne peux pas.",
+          "correct": true
+        },
+        {
+          "text": "Avec plaisir !",
+          "why": "Es aceptar."
+        },
+        {
+          "text": "Volontiers !",
+          "why": "Es aceptar."
+        },
+        {
+          "text": "C'est une bonne idée !",
+          "why": "Es aceptar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e006",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¡Con mucho gusto!» se dice:",
+      "options": [
+        {
+          "text": "Volontiers !",
+          "correct": true
+        },
+        {
+          "text": "Voluntiers !",
+          "why": "Se escribe volontiers."
+        },
+        {
+          "text": "Avec gusto !",
+          "why": "Se dice avec plaisir o volontiers."
+        },
+        {
+          "text": "Bon goût !",
+          "why": "No es la fórmula."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e007",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¡Qué pena!» se dice:",
+      "options": [
+        {
+          "text": "Dommage !",
+          "correct": true
+        },
+        {
+          "text": "Domage !",
+          "why": "Se escribe dommage."
+        },
+        {
+          "text": "Quelle peine !",
+          "why": "Se dice dommage o quel dommage."
+        },
+        {
+          "text": "C'est peine !",
+          "why": "Se dice c'est dommage."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e008",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«Otra vez será» se dice:",
+      "options": [
+        {
+          "text": "Ce sera pour une autre fois.",
+          "correct": true
+        },
+        {
+          "text": "Ce sera une autre vez.",
+          "why": "Vez: fois."
+        },
+        {
+          "text": "Une autre temps.",
+          "why": "Se dice une autre fois."
+        },
+        {
+          "text": "Ce sera pour autre fois.",
+          "why": "Falta une."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e009",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«Ya tengo un compromiso» se dice:",
+      "options": [
+        {
+          "text": "J'ai déjà quelque chose de prévu.",
+          "correct": true
+        },
+        {
+          "text": "J'ai déjà un compromis.",
+          "why": "Compromis es «acuerdo»."
+        },
+        {
+          "text": "Je suis déjà prévu.",
+          "why": "Se dice j'ai déjà quelque chose de prévu."
+        },
+        {
+          "text": "J'ai déjà quelque chose prévu de.",
+          "why": "Orden: quelque chose de prévu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e010",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Y si vamos a la playa?» se dice:",
+      "options": [
+        {
+          "text": "Et si on allait à la plage ?",
+          "correct": true
+        },
+        {
+          "text": "Et si on va à la plage ?",
+          "why": "Para proponer: si + imparfait (fórmula fija)."
+        },
+        {
+          "text": "Et si on irait à la plage ?",
+          "why": "Tras si no va condicional."
+        },
+        {
+          "text": "Et si on aller à la plage ?",
+          "why": "Hace falta un verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e011",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿A qué hora quedamos?» se dice:",
+      "options": [
+        {
+          "text": "On se retrouve à quelle heure ?",
+          "correct": true
+        },
+        {
+          "text": "On se retrouve en quelle heure ?",
+          "why": "Hora: à."
+        },
+        {
+          "text": "On retrouve à quelle heure ?",
+          "why": "Pronominal: on se retrouve."
+        },
+        {
+          "text": "On se retrouve quelle l'heure ?",
+          "why": "Se dice à quelle heure."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e012",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Dónde quedamos?» se dice:",
+      "options": [
+        {
+          "text": "On se retrouve où ?",
+          "correct": true
+        },
+        {
+          "text": "On se retrouve quand ?",
+          "why": "Quand es «cuándo»."
+        },
+        {
+          "text": "On se trouve où nous ?",
+          "why": "Se dice on se retrouve où."
+        },
+        {
+          "text": "Où on retrouve ?",
+          "why": "Falta se."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e013",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«Te invito a mi cumpleaños» se dice:",
+      "options": [
+        {
+          "text": "Je t'invite à mon anniversaire.",
+          "correct": true
+        },
+        {
+          "text": "Je t'invite à ma anniversaire.",
+          "why": "Anniversaire es masculino: mon."
+        },
+        {
+          "text": "Je invite toi à mon anniversaire.",
+          "why": "El pronombre va delante: je t'invite."
+        },
+        {
+          "text": "Je t'invite pour mon anniversaire de.",
+          "why": "Se dice à mon anniversaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e014",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¡Buena idea!» se dice:",
+      "options": [
+        {
+          "text": "Bonne idée !",
+          "correct": true
+        },
+        {
+          "text": "Bon idée !",
+          "why": "Idée es femenino."
+        },
+        {
+          "text": "Bonne idea !",
+          "why": "Se escribe idée."
+        },
+        {
+          "text": "Bien idée !",
+          "why": "Se dice bonne idée."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e015",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Qué tal el viernes?» (proponer) se dice:",
+      "options": [
+        {
+          "text": "Qu'est-ce que tu dirais de vendredi ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que tu dis de vendredi de ?",
+          "why": "Se dice tu dirais de vendredi."
+        },
+        {
+          "text": "Comment vendredi ?",
+          "why": "Se dice qu'est-ce que tu dirais de vendredi."
+        },
+        {
+          "text": "Quoi tu dirais vendredi ?",
+          "why": "Se dice qu'est-ce que tu dirais de vendredi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e016",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«Me encantaría, pero…» se dice:",
+      "options": [
+        {
+          "text": "J'aimerais bien, mais…",
+          "correct": true
+        },
+        {
+          "text": "J'aimerai bien, mais…",
+          "why": "Es futuro: j'aimerais."
+        },
+        {
+          "text": "J'aimerais bon, mais…",
+          "why": "Se dice j'aimerais bien."
+        },
+        {
+          "text": "J'aime rais bien, mais…",
+          "why": "Se escribe j'aimerais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e017",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "¿Qué respuesta acepta la invitación?",
+      "options": [
+        {
+          "text": "D'accord, à samedi !",
+          "correct": true
+        },
+        {
+          "text": "Non merci, je suis fatigué.",
+          "why": "Rechaza."
+        },
+        {
+          "text": "Désolé, je travaille.",
+          "why": "Rechaza."
+        },
+        {
+          "text": "Une autre fois, peut-être.",
+          "why": "Aplaza."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e018",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "¿Qué respuesta rechaza la invitación?",
+      "options": [
+        {
+          "text": "Ce n'est pas possible, je suis chez mes parents.",
+          "correct": true
+        },
+        {
+          "text": "Super, j'arrive !",
+          "why": "Acepta."
+        },
+        {
+          "text": "Volontiers !",
+          "why": "Acepta."
+        },
+        {
+          "text": "Avec plaisir !",
+          "why": "Acepta."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e019",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«¿Vienes con nosotros?» se dice:",
+      "options": [
+        {
+          "text": "Tu viens avec nous ?",
+          "correct": true
+        },
+        {
+          "text": "Tu viens avec on ?",
+          "why": "Tras preposición: nous."
+        },
+        {
+          "text": "Tu vienes avec nous ?",
+          "why": "Se dice tu viens."
+        },
+        {
+          "text": "Tu viens avec nos ?",
+          "why": "Tras preposición: nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e020",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "choice",
+      "prompt": "«Gracias por la invitación» se dice:",
+      "options": [
+        {
+          "text": "Merci pour l'invitation.",
+          "correct": true
+        },
+        {
+          "text": "Merci par l'invitation.",
+          "why": "Se dice merci pour."
+        },
+        {
+          "text": "Merci de la invitation.",
+          "why": "Ante vocal: l'."
+        },
+        {
+          "text": "Merci pour l'invitacion.",
+          "why": "Se escribe invitation."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.invitar.e021",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Tu es ___ ce soir ? (libre)",
+      "answers": [
+        "libre"
+      ],
+      "explanation": "Être libre."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e022",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Ça te ___ d'aller au concert ? (apetece)",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Ça te dit de…"
+    },
+    {
+      "id": "fr-a2.u11.invitar.e023",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Avec ___ ! (gusto)",
+      "answers": [
+        "plaisir"
+      ],
+      "explanation": "Avec plaisir."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e024",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: ___, je ne peux pas. (lo siento)",
+      "answers": [
+        "Désolé",
+        "Désolée"
+      ],
+      "explanation": "Désolé(e)."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e025",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: ___ ! Une autre fois, alors. (qué pena)",
+      "answers": [
+        "Dommage"
+      ],
+      "explanation": "Dommage."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e026",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Ce sera pour une autre ___. (vez)",
+      "answers": [
+        "fois"
+      ],
+      "explanation": "Une autre fois."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e027",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: On se ___ devant le cinéma ? (quedamos)",
+      "answers": [
+        "retrouve"
+      ],
+      "explanation": "On se retrouve."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e028",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Je t'___ à dîner samedi. (invito)",
+      "answers": [
+        "invite"
+      ],
+      "explanation": "Je t'invite."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e029",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Bonne ___ ! (idea)",
+      "answers": [
+        "idée"
+      ],
+      "explanation": "Bonne idée."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e030",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ venir avec nous ? (quieres)",
+      "answers": [
+        "veux"
+      ],
+      "explanation": "Tu veux."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e031",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Merci ___ l'invitation !",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Merci pour."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e032",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: ___ ! J'adore cette idée. (con mucho gusto)",
+      "answers": [
+        "Volontiers"
+      ],
+      "explanation": "Volontiers."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e033",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: J'aimerais ___, mais je travaille. (bien)",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "J'aimerais bien."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e034",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Et ___ on allait au restaurant ? (si)",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Et si on allait…"
+    },
+    {
+      "id": "fr-a2.u11.invitar.e035",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Vous êtes libres ___ week-end ? (este)",
+      "answers": [
+        "ce"
+      ],
+      "explanation": "Ce week-end."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e036",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Ça vous ___ de venir chez nous ? (apetece)",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Ça vous dit de…"
+    },
+    {
+      "id": "fr-a2.u11.invitar.e037",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: D'___, à demain ! (de acuerdo)",
+      "answers": [
+        "accord"
+      ],
+      "explanation": "D'accord."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e038",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: J'ai déjà quelque chose de ___. (previsto)",
+      "answers": [
+        "prévu"
+      ],
+      "explanation": "Quelque chose de prévu."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e039",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: On se retrouve à ___ heure ? (qué)",
+      "answers": [
+        "quelle"
+      ],
+      "explanation": "À quelle heure."
+    },
+    {
+      "id": "fr-a2.u11.invitar.e040",
+      "conceptId": "fr-a2.u11.invitar",
+      "type": "gap",
+      "prompt": "Completa: Tu viens avec ___ ? (nosotros)",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Avec nous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e001",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Ce film ? Je ___ regarde ce soir.",
+      "options": [
+        {
+          "text": "le",
+          "correct": true
+        },
+        {
+          "text": "la",
+          "why": "Film es masculino."
+        },
+        {
+          "text": "lui",
+          "why": "Regarder lleva complemento directo: le."
+        },
+        {
+          "text": "les",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e002",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Cette chanson ? Je ___ adore.",
+      "options": [
+        {
+          "text": "l'",
+          "correct": true
+        },
+        {
+          "text": "la",
+          "why": "Ante vocal: l'."
+        },
+        {
+          "text": "le",
+          "why": "Chanson es femenino, y ante vocal: l'."
+        },
+        {
+          "text": "lui",
+          "why": "Adorer lleva complemento directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e003",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Tes clés ? Je ___ ai trouvées.",
+      "options": [
+        {
+          "text": "les",
+          "correct": true
+        },
+        {
+          "text": "leur",
+          "why": "Leur es indirecto."
+        },
+        {
+          "text": "le",
+          "why": "Plural: les."
+        },
+        {
+          "text": "l'",
+          "why": "Plural: les."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e004",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Marie ? Je ___ vois demain.",
+      "options": [
+        {
+          "text": "la",
+          "correct": true
+        },
+        {
+          "text": "lui",
+          "why": "Voir lleva complemento directo: la."
+        },
+        {
+          "text": "le",
+          "why": "Marie es femenino."
+        },
+        {
+          "text": "l'",
+          "why": "Vois empieza por consonante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e005",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "«Te quiero» se dice:",
+      "options": [
+        {
+          "text": "Je t'aime.",
+          "correct": true
+        },
+        {
+          "text": "Je te aime.",
+          "why": "Ante vocal: t'."
+        },
+        {
+          "text": "Je aime toi.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je t'aimes.",
+          "why": "Con je: aime."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e006",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "«Os escucho» (vosotros) se dice:",
+      "options": [
+        {
+          "text": "Je vous écoute.",
+          "correct": true
+        },
+        {
+          "text": "J'écoute vous.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je vos écoute.",
+          "why": "Se dice vous."
+        },
+        {
+          "text": "Je vous écoutez.",
+          "why": "Con je: écoute."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e007",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "«Nos ayuda» (él) se dice:",
+      "options": [
+        {
+          "text": "Il nous aide.",
+          "correct": true
+        },
+        {
+          "text": "Il aide nous.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Il nos aide.",
+          "why": "Se dice nous."
+        },
+        {
+          "text": "Il nous aident.",
+          "why": "Con il: aide."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e008",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "«Me llama» (ella) se dice:",
+      "options": [
+        {
+          "text": "Elle m'appelle.",
+          "correct": true
+        },
+        {
+          "text": "Elle me appelle.",
+          "why": "Ante vocal: m'."
+        },
+        {
+          "text": "Elle appelle moi.",
+          "why": "El pronombre va delante."
+        },
+        {
+          "text": "Elle m'appele.",
+          "why": "Appeler dobla la l: appelle."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e009",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "¿Dónde va el pronombre COD?",
+      "options": [
+        {
+          "text": "Delante del verbo conjugado",
+          "correct": true
+        },
+        {
+          "text": "Detrás del verbo",
+          "why": "En francés va delante (salvo en el imperativo afirmativo)."
+        },
+        {
+          "text": "Al final de la frase",
+          "why": "Va delante del verbo."
+        },
+        {
+          "text": "Delante del sujeto",
+          "why": "Va entre sujeto y verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e010",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Negativo de «Je le connais»:",
+      "options": [
+        {
+          "text": "Je ne le connais pas.",
+          "correct": true
+        },
+        {
+          "text": "Je le ne connais pas.",
+          "why": "Ne va delante del pronombre."
+        },
+        {
+          "text": "Je ne connais le pas.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je ne le pas connais.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e011",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Con infinitivo: «Voy a comprarlo» se dice:",
+      "options": [
+        {
+          "text": "Je vais l'acheter.",
+          "correct": true
+        },
+        {
+          "text": "Je le vais acheter.",
+          "why": "El pronombre va delante del infinitivo."
+        },
+        {
+          "text": "Je vais acheter le.",
+          "why": "El pronombre va delante del infinitivo."
+        },
+        {
+          "text": "Je vais le acheter.",
+          "why": "Ante vocal: l'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e012",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Con passé composé: «La he visto» se dice:",
+      "options": [
+        {
+          "text": "Je l'ai vue.",
+          "correct": true
+        },
+        {
+          "text": "J'ai la vue.",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "Je la ai vue.",
+          "why": "Ante vocal: l'."
+        },
+        {
+          "text": "J'ai vue la.",
+          "why": "El pronombre va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e013",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Imperativo: «¡Cómpralo!» se dice:",
+      "options": [
+        {
+          "text": "Achète-le !",
+          "correct": true
+        },
+        {
+          "text": "Le achète !",
+          "why": "Imperativo afirmativo: pronombre detrás."
+        },
+        {
+          "text": "Achète-lui !",
+          "why": "Lui es indirecto."
+        },
+        {
+          "text": "Achètes-le !",
+          "why": "Verbo en -er: sin s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e014",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Imperativo negativo: «¡No lo compres!» se dice:",
+      "options": [
+        {
+          "text": "Ne l'achète pas !",
+          "correct": true
+        },
+        {
+          "text": "N'achète-le pas !",
+          "why": "En negativo: pronombre delante."
+        },
+        {
+          "text": "Ne achète le pas !",
+          "why": "Ne l'achète pas."
+        },
+        {
+          "text": "Achète-le pas !",
+          "why": "Falta ne y el pronombre va delante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e015",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Tu connais Paul et Luc ? — Oui, je ___ connais bien.",
+      "options": [
+        {
+          "text": "les",
+          "correct": true
+        },
+        {
+          "text": "leur",
+          "why": "Connaître lleva complemento directo."
+        },
+        {
+          "text": "le",
+          "why": "Plural: les."
+        },
+        {
+          "text": "lui",
+          "why": "Directo y plural: les."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e016",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Tu prends le bus ? — Oui, je ___ prends.",
+      "options": [
+        {
+          "text": "le",
+          "correct": true
+        },
+        {
+          "text": "la",
+          "why": "Bus es masculino."
+        },
+        {
+          "text": "lui",
+          "why": "Prendre lleva complemento directo."
+        },
+        {
+          "text": "l'",
+          "why": "Prends empieza por consonante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e017",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Vous regardez la télé ? — Non, nous ne ___ regardons pas.",
+      "options": [
+        {
+          "text": "la",
+          "correct": true
+        },
+        {
+          "text": "le",
+          "why": "Télé es femenino."
+        },
+        {
+          "text": "lui",
+          "why": "Regarder lleva complemento directo."
+        },
+        {
+          "text": "les",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e018",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "¿Qué pronombre sustituye a «mes amis» como COD?",
+      "options": [
+        {
+          "text": "les",
+          "correct": true
+        },
+        {
+          "text": "leur",
+          "why": "Leur es indirecto."
+        },
+        {
+          "text": "eux",
+          "why": "Eux es tónico."
+        },
+        {
+          "text": "ils",
+          "why": "Ils es sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e019",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Tu m'attends ? — Oui, je ___ attends.",
+      "options": [
+        {
+          "text": "t'",
+          "correct": true
+        },
+        {
+          "text": "te",
+          "why": "Ante vocal: t'."
+        },
+        {
+          "text": "m'",
+          "why": "Respondes a tú: t'."
+        },
+        {
+          "text": "vous",
+          "why": "La pregunta usa tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e020",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "choice",
+      "prompt": "Vous nous invitez ? — Oui, je ___ invite.",
+      "options": [
+        {
+          "text": "vous",
+          "correct": true
+        },
+        {
+          "text": "nous",
+          "why": "Respondes a vosotros: vous."
+        },
+        {
+          "text": "les",
+          "why": "Se habla a vosotros: vous."
+        },
+        {
+          "text": "leur",
+          "why": "Inviter lleva complemento directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e021",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Le pain ? Je ___ achète tous les jours.",
+      "answers": [
+        "l'"
+      ],
+      "explanation": "Ante vocal: l'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e022",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: La voiture ? Je ___ prends demain.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "Femenino: la."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e023",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Les livres ? Je ___ lis le soir.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Plural: les."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e024",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Ce film ? Je ne ___ connais pas.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Masculino: le."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e025",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ aimes ? (a mí)",
+      "answers": [
+        "m'"
+      ],
+      "explanation": "Ante vocal: m'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e026",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Je ___ appelle ce soir. (a ti)",
+      "answers": [
+        "t'"
+      ],
+      "explanation": "Ante vocal: t'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e027",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Il ___ attend à la gare. (a nosotros)",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Nous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e028",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Je ___ remercie, madame. (a usted)",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Vous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e029",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Ta sœur ? Je ___ vois souvent.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "Femenino: la."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e030",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Ces chaussures ? Je vais ___ acheter.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Delante del infinitivo: les."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e031",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Mon portable ? Je ___'ai perdu !",
+      "answers": [
+        "l"
+      ],
+      "explanation": "Ante vocal: l'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e032",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Regarde-___ ! (a él)",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Imperativo afirmativo: -le."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e033",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Écoutez-___ ! (a mí)",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Imperativo afirmativo: -moi."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e034",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Ne ___ regarde pas ! (a mí)",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Imperativo negativo: ne me regarde pas."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e035",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Tes parents ? Je ___ connais.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Plural: les."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e036",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Cette robe ? Je ___ trouve jolie.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "Femenino: la."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e037",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Le journal ? Je ne ___ lis jamais.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Masculino: le."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e038",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Ton numéro ? Je ___ ai noté.",
+      "answers": [
+        "l'"
+      ],
+      "explanation": "Ante vocal: l'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e039",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Les enfants ? Je ___ emmène à l'école.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Plural: les."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.e040",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "type": "gap",
+      "prompt": "Completa: Cette lettre ? Je vais ___ envoyer demain.",
+      "answers": [
+        "l'"
+      ],
+      "explanation": "Ante vocal: l'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e001",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Te llamo esta noche» se dice:",
+      "options": [
+        {
+          "text": "Je te téléphone ce soir.",
+          "correct": true
+        },
+        {
+          "text": "Je téléphone te ce soir.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je t'téléphone ce soir.",
+          "why": "Téléphone empieza por consonante: te."
+        },
+        {
+          "text": "Je téléphone à toi ce soir.",
+          "why": "Lo natural es el pronombre: je te téléphone."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e002",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Nos escribe cada mes» (él) se dice:",
+      "options": [
+        {
+          "text": "Il nous écrit chaque mois.",
+          "correct": true
+        },
+        {
+          "text": "Il écrit nous chaque mois.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Il nos écrit chaque mois.",
+          "why": "Se dice nous."
+        },
+        {
+          "text": "Il nous écrivent chaque mois.",
+          "why": "Con il: écrit."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e003",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Me dices la verdad» se dice:",
+      "options": [
+        {
+          "text": "Tu me dis la vérité.",
+          "correct": true
+        },
+        {
+          "text": "Tu dis me la vérité.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Tu moi dis la vérité.",
+          "why": "Delante del verbo: me."
+        },
+        {
+          "text": "Tu me dit la vérité.",
+          "why": "Con tu: dis."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e004",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Os doy las llaves» se dice:",
+      "options": [
+        {
+          "text": "Je vous donne les clés.",
+          "correct": true
+        },
+        {
+          "text": "Je donne vous les clés.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je vous donnez les clés.",
+          "why": "Con je: donne."
+        },
+        {
+          "text": "Je vos donne les clés.",
+          "why": "Se dice vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e005",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Téléphoner à quelqu'un: el complemento es…",
+      "options": [
+        {
+          "text": "indirecto (con à)",
+          "correct": true
+        },
+        {
+          "text": "directo",
+          "why": "Téléphoner lleva à: indirecto."
+        },
+        {
+          "text": "no lleva complemento",
+          "why": "Lleva complemento con à."
+        },
+        {
+          "text": "reflexivo",
+          "why": "No es pronominal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e006",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "¿Qué verbos llevan complemento indirecto (à)?",
+      "options": [
+        {
+          "text": "parler, téléphoner, écrire, donner à quelqu'un",
+          "correct": true
+        },
+        {
+          "text": "voir, regarder, aimer",
+          "why": "Llevan directo."
+        },
+        {
+          "text": "attendre, écouter, chercher",
+          "why": "Llevan directo."
+        },
+        {
+          "text": "connaître, inviter, aider",
+          "why": "Llevan directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e007",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«¿Me prestas tu bici?» se dice:",
+      "options": [
+        {
+          "text": "Tu me prêtes ton vélo ?",
+          "correct": true
+        },
+        {
+          "text": "Tu prêtes moi ton vélo ?",
+          "why": "El pronombre va delante."
+        },
+        {
+          "text": "Tu m'prêtes ton vélo ?",
+          "why": "Prêtes empieza por consonante: me."
+        },
+        {
+          "text": "Tu me prête ton vélo ?",
+          "why": "Con tu: prêtes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e008",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Te mando un mensaje» se dice:",
+      "options": [
+        {
+          "text": "Je t'envoie un message.",
+          "correct": true
+        },
+        {
+          "text": "Je te envoie un message.",
+          "why": "Ante vocal: t'."
+        },
+        {
+          "text": "Je envoie toi un message.",
+          "why": "El pronombre va delante."
+        },
+        {
+          "text": "Je t'envoies un message.",
+          "why": "Con je: envoie."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e009",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«No nos habla» (él) se dice:",
+      "options": [
+        {
+          "text": "Il ne nous parle pas.",
+          "correct": true
+        },
+        {
+          "text": "Il nous ne parle pas.",
+          "why": "Ne va delante del pronombre."
+        },
+        {
+          "text": "Il ne parle pas nous.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Il ne nous pas parle.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e010",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Voy a escribirte» se dice:",
+      "options": [
+        {
+          "text": "Je vais t'écrire.",
+          "correct": true
+        },
+        {
+          "text": "Je te vais écrire.",
+          "why": "El pronombre va delante del infinitivo."
+        },
+        {
+          "text": "Je vais écrire te.",
+          "why": "Delante del infinitivo."
+        },
+        {
+          "text": "Je vais te écrire.",
+          "why": "Ante vocal: t'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e011",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Me ha regalado un libro» (ella) se dice:",
+      "options": [
+        {
+          "text": "Elle m'a offert un livre.",
+          "correct": true
+        },
+        {
+          "text": "Elle a m'offert un livre.",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "Elle me a offert un livre.",
+          "why": "Ante vocal: m'."
+        },
+        {
+          "text": "Elle m'a offri un livre.",
+          "why": "Participio: offert."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e012",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Imperativo: «¡Llámame!» se dice:",
+      "options": [
+        {
+          "text": "Téléphone-moi !",
+          "correct": true
+        },
+        {
+          "text": "Me téléphone !",
+          "why": "Imperativo afirmativo: pronombre detrás."
+        },
+        {
+          "text": "Téléphone-me !",
+          "why": "Detrás: moi."
+        },
+        {
+          "text": "Téléphones-moi !",
+          "why": "Verbo en -er: sin s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e013",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Imperativo: «¡Escribidnos!» se dice:",
+      "options": [
+        {
+          "text": "Écrivez-nous !",
+          "correct": true
+        },
+        {
+          "text": "Nous écrivez !",
+          "why": "Imperativo afirmativo: pronombre detrás."
+        },
+        {
+          "text": "Écrivez-vous !",
+          "why": "Nosotros: nous."
+        },
+        {
+          "text": "Écrivez à nous !",
+          "why": "Lo natural: écrivez-nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e014",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Imperativo negativo: «¡No me digas eso!» se dice:",
+      "options": [
+        {
+          "text": "Ne me dis pas ça !",
+          "correct": true
+        },
+        {
+          "text": "Ne dis-moi pas ça !",
+          "why": "En negativo, pronombre delante."
+        },
+        {
+          "text": "Dis-moi pas ça !",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Ne moi dis pas ça !",
+          "why": "Delante del verbo: me."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e015",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Tu parles à ta mère ? — Oui, je ___ parle tous les jours. (a ella)",
+      "options": [
+        {
+          "text": "lui",
+          "correct": true
+        },
+        {
+          "text": "la",
+          "why": "Parler à: indirecto, lui."
+        },
+        {
+          "text": "leur",
+          "why": "Singular: lui."
+        },
+        {
+          "text": "elle",
+          "why": "Delante del verbo: lui."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e016",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Tu écris à tes amis ? — Oui, je ___ écris souvent.",
+      "options": [
+        {
+          "text": "leur",
+          "correct": true
+        },
+        {
+          "text": "les",
+          "why": "Écrire à: indirecto, leur."
+        },
+        {
+          "text": "lui",
+          "why": "Plural: leur."
+        },
+        {
+          "text": "leurs",
+          "why": "El pronombre es invariable: leur."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e017",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Il te répond ? — Oui, il ___ répond vite.",
+      "options": [
+        {
+          "text": "me",
+          "correct": true
+        },
+        {
+          "text": "te",
+          "why": "Respondes sobre ti: me."
+        },
+        {
+          "text": "m'",
+          "why": "Répond empieza por consonante: me."
+        },
+        {
+          "text": "lui",
+          "why": "Se refiere a mí: me."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e018",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "Vous nous téléphonez demain ? — Oui, je ___ téléphone.",
+      "options": [
+        {
+          "text": "vous",
+          "correct": true
+        },
+        {
+          "text": "nous",
+          "why": "Respondes a vosotros: vous."
+        },
+        {
+          "text": "leur",
+          "why": "Se habla a vosotros: vous."
+        },
+        {
+          "text": "te",
+          "why": "Plural: vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e019",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "¿En qué personas coinciden COD y COI?",
+      "options": [
+        {
+          "text": "me, te, nous, vous",
+          "correct": true
+        },
+        {
+          "text": "le, la, les",
+          "why": "Esos son solo directos."
+        },
+        {
+          "text": "lui, leur",
+          "why": "Esos son solo indirectos."
+        },
+        {
+          "text": "en ninguna",
+          "why": "Me, te, nous, vous valen para los dos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e020",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "choice",
+      "prompt": "«Le pregunto la hora» (a ella) se dice:",
+      "options": [
+        {
+          "text": "Je lui demande l'heure.",
+          "correct": true
+        },
+        {
+          "text": "Je la demande l'heure.",
+          "why": "Demander à: indirecto, lui."
+        },
+        {
+          "text": "Je demande lui l'heure.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je lui demandes l'heure.",
+          "why": "Con je: demande."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e021",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Je ___ téléphone demain. (a ti)",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Te."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e022",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Il ___ écrit une lettre. (a mí)",
+      "answers": [
+        "m'"
+      ],
+      "explanation": "Ante vocal: m'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e023",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Elle ___ parle en français. (a nosotros)",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Nous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e024",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Je ___ donne mon adresse. (a vosotros)",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Vous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e025",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ prêtes ton stylo ? (a mí)",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Me."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e026",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Je ___'envoie une photo. (a ti)",
+      "answers": [
+        "t"
+      ],
+      "explanation": "Ante vocal: t'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e027",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Ils ___ ont offert des fleurs. (a nosotros)",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Nous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e028",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Je vais ___ répondre ce soir. (a ti)",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Delante del infinitivo: te."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e029",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Il ne ___ dit jamais bonjour. (a mí)",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Me."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e030",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Téléphone-___ ce soir ! (a mí)",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Imperativo afirmativo: -moi."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e031",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Donnez-___ votre avis ! (a nosotros)",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Imperativo: -nous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e032",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Ne ___ parle pas comme ça ! (a mí)",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Imperativo negativo: ne me parle pas."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e033",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Je ___ explique la leçon, d'accord ? (a ti)",
+      "answers": [
+        "t'"
+      ],
+      "explanation": "Ante vocal: t'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e034",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Elle ___ a téléphoné hier. (a mí)",
+      "answers": [
+        "m'"
+      ],
+      "explanation": "Ante vocal: m'."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e035",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Je ___ souhaite un bon anniversaire ! (a ti)",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Te."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e036",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ écrivons de Paris. (a vosotros)",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Vous."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e037",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Ta grand-mère ? Je ___ rends visite le dimanche. (a ella)",
+      "answers": [
+        "lui"
+      ],
+      "explanation": "Rendre visite à: lui."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e038",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Tes cousins ? Je ___ téléphone souvent. (a ellos)",
+      "answers": [
+        "leur"
+      ],
+      "explanation": "Plural: leur."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e039",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Tu peux ___ passer le sel ? (a mí)",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Delante del infinitivo: me."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.e040",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "type": "gap",
+      "prompt": "Completa: Il ___ a demandé de venir. (a nosotros)",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Nous."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e001",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "C'est l'ami ___ habite à Paris.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Sujeto del verbo habite: qui."
+        },
+        {
+          "text": "où",
+          "why": "Où es de lugar o tiempo."
+        },
+        {
+          "text": "qu'",
+          "why": "Sujeto: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e002",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "C'est le livre ___ je lis.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Complemento de lis (el sujeto es je): que."
+        },
+        {
+          "text": "où",
+          "why": "Où es de lugar."
+        },
+        {
+          "text": "quoi",
+          "why": "No es relativo aquí."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e003",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "La ville ___ je suis né est petite.",
+      "options": [
+        {
+          "text": "où",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "qui",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "dont",
+          "why": "Lugar: où."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e004",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "C'est la femme ___ j'aime.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Complemento de aime: que."
+        },
+        {
+          "text": "où",
+          "why": "No es lugar."
+        },
+        {
+          "text": "qu'",
+          "why": "Ante consonante: que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e005",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "Le jour ___ je t'ai rencontré, il pleuvait.",
+      "options": [
+        {
+          "text": "où",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Con un momento se usa où."
+        },
+        {
+          "text": "qui",
+          "why": "Con un momento: où."
+        },
+        {
+          "text": "quand",
+          "why": "Tras le jour, el relativo es où."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e006",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "C'est un restaurant ___ est très cher.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Sujeto de est: qui."
+        },
+        {
+          "text": "où",
+          "why": "Aquí el restaurante es sujeto."
+        },
+        {
+          "text": "qu'",
+          "why": "Sujeto: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e007",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "Le film ___ on a vu hier était génial.",
+      "options": [
+        {
+          "text": "qu'",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Complemento: que, y ante vocal qu'."
+        },
+        {
+          "text": "que",
+          "why": "Ante vocal: qu'."
+        },
+        {
+          "text": "où",
+          "why": "No es lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e008",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "Regla: qui va seguido normalmente de…",
+      "options": [
+        {
+          "text": "un verbo (qui es sujeto)",
+          "correct": true
+        },
+        {
+          "text": "un sujeto",
+          "why": "Eso es que."
+        },
+        {
+          "text": "un lugar",
+          "why": "Eso es où."
+        },
+        {
+          "text": "un nombre propio siempre",
+          "why": "Va seguido del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e009",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "Regla: que va seguido normalmente de…",
+      "options": [
+        {
+          "text": "un sujeto y un verbo (que es complemento)",
+          "correct": true
+        },
+        {
+          "text": "directamente un verbo",
+          "why": "Eso es qui."
+        },
+        {
+          "text": "una preposición",
+          "why": "No."
+        },
+        {
+          "text": "nada",
+          "why": "Siempre va seguido de sujeto + verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e010",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "¿Se apostrofa qui?",
+      "options": [
+        {
+          "text": "No, nunca",
+          "correct": true
+        },
+        {
+          "text": "Sí, ante vocal",
+          "why": "Qui nunca se apostrofa."
+        },
+        {
+          "text": "Solo ante h",
+          "why": "Qui nunca se apostrofa."
+        },
+        {
+          "text": "Solo en plural",
+          "why": "Qui nunca se apostrofa."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e011",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'ai un frère qui travaille à Lyon.",
+          "correct": true
+        },
+        {
+          "text": "J'ai un frère que travaille à Lyon.",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "J'ai un frère qu'il travaille à Lyon.",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "J'ai un frère où travaille à Lyon.",
+          "why": "Où es de lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e012",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Voici la maison où j'habite.",
+          "correct": true
+        },
+        {
+          "text": "Voici la maison que j'habite.",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "Voici la maison qui j'habite.",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "Voici la maison où j'habite dedans.",
+          "why": "Sin dedans."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e013",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "La robe que tu portes est jolie.",
+          "correct": true
+        },
+        {
+          "text": "La robe qui tu portes est jolie.",
+          "why": "Complemento: que."
+        },
+        {
+          "text": "La robe où tu portes est jolie.",
+          "why": "No es lugar."
+        },
+        {
+          "text": "La robe que tu porte est jolie.",
+          "why": "Con tu: portes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e014",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "«El chico que canta» se dice:",
+      "options": [
+        {
+          "text": "le garçon qui chante",
+          "correct": true
+        },
+        {
+          "text": "le garçon que chante",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "le garçon qu'il chante",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "le garçon où chante",
+          "why": "No es lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e015",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "«El pastel que he hecho» se dice:",
+      "options": [
+        {
+          "text": "le gâteau que j'ai fait",
+          "correct": true
+        },
+        {
+          "text": "le gâteau qui j'ai fait",
+          "why": "Complemento: que."
+        },
+        {
+          "text": "le gâteau où j'ai fait",
+          "why": "No es lugar."
+        },
+        {
+          "text": "le gâteau que je ai fait",
+          "why": "Ante vocal: j'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e016",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "«El país donde vive» se dice:",
+      "options": [
+        {
+          "text": "le pays où il habite",
+          "correct": true
+        },
+        {
+          "text": "le pays que il habite",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "le pays qui il habite",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "le pays ou il habite",
+          "why": "Où lleva acento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e017",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "Une ville ___ il y a beaucoup de touristes.",
+      "options": [
+        {
+          "text": "où",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "qui",
+          "why": "Lugar: où."
+        },
+        {
+          "text": "dont",
+          "why": "Lugar: où."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e018",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "Les enfants ___ jouent dans le parc sont mes neveux.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "où",
+          "why": "Aquí los niños son sujeto."
+        },
+        {
+          "text": "qu'",
+          "why": "Sujeto: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e019",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "La chanson ___ elle chante est triste.",
+      "options": [
+        {
+          "text": "qu'",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Ante vocal: qu'."
+        },
+        {
+          "text": "qui",
+          "why": "Complemento: que/qu'."
+        },
+        {
+          "text": "où",
+          "why": "No es lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e020",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "choice",
+      "prompt": "L'été ___ nous sommes allés en Italie, il a fait très chaud.",
+      "options": [
+        {
+          "text": "où",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Con un momento: où."
+        },
+        {
+          "text": "qui",
+          "why": "Con un momento: où."
+        },
+        {
+          "text": "quand",
+          "why": "Tras l'été, el relativo es où."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.relativos.e021",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: C'est une collègue ___ parle quatre langues.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e022",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Voici le stylo ___ tu cherches.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento: que."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e023",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: C'est le café ___ on se retrouve.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Lugar: où."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e024",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le bus ___ va à la gare est le 12.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e025",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: La maison ___ j'ai achetée est vieille.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento: que."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e026",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le village ___ ma mère est née est en Galice.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Lugar: où."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e027",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: J'ai un ami ___ adore le jazz.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e028",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le gâteau ___ nous avons mangé était délicieux.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento: que."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e029",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le jour ___ il est parti, j'étais triste.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Momento: où."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e030",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa: C'est l'homme ___'on a vu hier.",
+      "answers": [
+        "qu"
+      ],
+      "explanation": "Ante vocal: qu'."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e031",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: La fille ___ chante est ma sœur.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e032",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le pays ___ je préfère, c'est l'Italie.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento: que."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e033",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: La plage ___ nous allons est magnifique.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Lugar: où."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e034",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Les livres ___ sont sur la table sont à moi.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e035",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le film ___ tu m'as conseillé est super.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento: que."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e036",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: L'hôtel ___ on a dormi était calme.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Lugar: où."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e037",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: C'est un professeur ___ explique bien.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e038",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa: Le cadeau ___'elle a reçu est beau.",
+      "answers": [
+        "qu"
+      ],
+      "explanation": "Ante vocal: qu'."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e039",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le moment ___ je préfère, c'est le matin.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento de préfère: que."
+    },
+    {
+      "id": "fr-a2.u11.relativos.e040",
+      "conceptId": "fr-a2.u11.relativos",
+      "type": "gap",
+      "prompt": "Completa con qui, que u où: Le restaurant ___ je travaille ferme le lundi.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Lugar: où."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e001",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "Saludo informal para empezar un mensaje a una amiga:",
+      "options": [
+        {
+          "text": "Salut Marie !",
+          "correct": true
+        },
+        {
+          "text": "Madame Marie,",
+          "why": "Es formal."
+        },
+        {
+          "text": "Monsieur,",
+          "why": "Es formal y masculino."
+        },
+        {
+          "text": "Cordialement,",
+          "why": "Es una despedida formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e002",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "Despedida informal típica:",
+      "options": [
+        {
+          "text": "Bises !",
+          "correct": true
+        },
+        {
+          "text": "Cordialement.",
+          "why": "Es formal."
+        },
+        {
+          "text": "Veuillez agréer…",
+          "why": "Es muy formal."
+        },
+        {
+          "text": "Monsieur,",
+          "why": "Es un saludo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e003",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "Saludo formal para empezar un correo:",
+      "options": [
+        {
+          "text": "Madame, Monsieur,",
+          "correct": true
+        },
+        {
+          "text": "Salut !",
+          "why": "Es informal."
+        },
+        {
+          "text": "Coucou !",
+          "why": "Es muy familiar."
+        },
+        {
+          "text": "Bisous,",
+          "why": "Es una despedida familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e004",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "Despedida formal en un correo:",
+      "options": [
+        {
+          "text": "Cordialement,",
+          "correct": true
+        },
+        {
+          "text": "Bisous !",
+          "why": "Es familiar."
+        },
+        {
+          "text": "À plus !",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Grosses bises,",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e005",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Hasta el sábado» en un mensaje se dice:",
+      "options": [
+        {
+          "text": "À samedi !",
+          "correct": true
+        },
+        {
+          "text": "Au samedi !",
+          "why": "Sin artículo: à samedi."
+        },
+        {
+          "text": "Jusqu'à samedi !",
+          "why": "Para despedirse: à samedi."
+        },
+        {
+          "text": "En samedi !",
+          "why": "Se dice à samedi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e006",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Gracias por la invitación» se dice:",
+      "options": [
+        {
+          "text": "Merci pour l'invitation !",
+          "correct": true
+        },
+        {
+          "text": "Merci de l'invitacion !",
+          "why": "Se escribe invitation."
+        },
+        {
+          "text": "Gracias pour l'invitation !",
+          "why": "Gracias: merci."
+        },
+        {
+          "text": "Merci à l'invitation !",
+          "why": "Se dice merci pour."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e007",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Hasta luego» abreviado (familiar) se escribe:",
+      "options": [
+        {
+          "text": "À plus !",
+          "correct": true
+        },
+        {
+          "text": "À pluss !",
+          "why": "Se escribe à plus."
+        },
+        {
+          "text": "Au plus !",
+          "why": "Se dice à plus."
+        },
+        {
+          "text": "Plus à !",
+          "why": "Se dice à plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e008",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Besos» (familiar) se dice:",
+      "options": [
+        {
+          "text": "Bisous",
+          "correct": true
+        },
+        {
+          "text": "Baisers",
+          "why": "Es muy íntimo o literario."
+        },
+        {
+          "text": "Besos",
+          "why": "Se dice bisous o bises."
+        },
+        {
+          "text": "Bisoux",
+          "why": "Se escribe bisous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e009",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Llego tarde, lo siento» en un mensaje se dice:",
+      "options": [
+        {
+          "text": "Désolé, je suis en retard !",
+          "correct": true
+        },
+        {
+          "text": "Désolé, je suis à retard !",
+          "why": "Se dice en retard."
+        },
+        {
+          "text": "Désolé, je suis tarde !",
+          "why": "Se dice en retard."
+        },
+        {
+          "text": "Désolé, j'ai retard !",
+          "why": "Se dice être en retard."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e010",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Llámame» en un mensaje se dice:",
+      "options": [
+        {
+          "text": "Appelle-moi !",
+          "correct": true
+        },
+        {
+          "text": "Appelle-me !",
+          "why": "Imperativo afirmativo: -moi."
+        },
+        {
+          "text": "Me appelle !",
+          "why": "Imperativo afirmativo: pronombre detrás."
+        },
+        {
+          "text": "Appelles-moi !",
+          "why": "Verbo en -er: sin s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e011",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«¿Qué tal?» (informal) se dice:",
+      "options": [
+        {
+          "text": "Ça va ?",
+          "correct": true
+        },
+        {
+          "text": "Comment allez-vous ?",
+          "why": "Es formal."
+        },
+        {
+          "text": "Qué tal ?",
+          "why": "Se dice ça va."
+        },
+        {
+          "text": "Ça vas ?",
+          "why": "Se escribe ça va."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e012",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Un abrazo» (despedida amistosa) se dice:",
+      "options": [
+        {
+          "text": "Je t'embrasse",
+          "correct": true
+        },
+        {
+          "text": "Un embrasse",
+          "why": "Se dice je t'embrasse."
+        },
+        {
+          "text": "Je t'abrasse",
+          "why": "Se escribe embrasse."
+        },
+        {
+          "text": "Une étreinte",
+          "why": "No es fórmula de despedida."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e013",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "En un mensaje informal a un amigo se usa:",
+      "options": [
+        {
+          "text": "tu",
+          "correct": true
+        },
+        {
+          "text": "vous",
+          "why": "Vous es formal o plural."
+        },
+        {
+          "text": "il",
+          "why": "No se habla en tercera persona."
+        },
+        {
+          "text": "on",
+          "why": "On no sustituye a tu para hablar al otro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e014",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "¿Qué mensaje es informal y correcto?",
+      "options": [
+        {
+          "text": "Salut Léo ! Merci pour hier soir, c'était super. À bientôt ! Bises, Ana",
+          "correct": true
+        },
+        {
+          "text": "Monsieur Léo, merci pour hier. Cordialement, Ana",
+          "why": "Es formal."
+        },
+        {
+          "text": "Salut Léo ! Merci pour hier. Veuillez agréer mes salutations.",
+          "why": "Mezcla registros."
+        },
+        {
+          "text": "Madame, je vous remercie pour hier. Bisous.",
+          "why": "Mezcla registros."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e015",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Te espero a las 8 delante del cine» se dice:",
+      "options": [
+        {
+          "text": "Je t'attends à 8 h devant le cinéma.",
+          "correct": true
+        },
+        {
+          "text": "Je attends toi à 8 h devant le cinéma.",
+          "why": "Je t'attends."
+        },
+        {
+          "text": "Je t'attends en 8 h devant le cinéma.",
+          "why": "Hora: à."
+        },
+        {
+          "text": "Je t'attends à 8 h derrière du cinéma.",
+          "why": "Delante: devant le cinéma."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e016",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Dime si vienes» se dice:",
+      "options": [
+        {
+          "text": "Dis-moi si tu viens.",
+          "correct": true
+        },
+        {
+          "text": "Dis-me si tu viens.",
+          "why": "Imperativo afirmativo: -moi."
+        },
+        {
+          "text": "Dites-moi si tu viens.",
+          "why": "Mezcla vous y tu."
+        },
+        {
+          "text": "Dis-moi si tu viendras.",
+          "why": "Tras si no va futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e017",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«¡Feliz cumpleaños!» se dice:",
+      "options": [
+        {
+          "text": "Joyeux anniversaire !",
+          "correct": true
+        },
+        {
+          "text": "Joyeuse anniversaire !",
+          "why": "Anniversaire es masculino."
+        },
+        {
+          "text": "Bon anniversaire de !",
+          "why": "Se dice bon anniversaire o joyeux anniversaire."
+        },
+        {
+          "text": "Heureux cumpleaños !",
+          "why": "Se dice joyeux anniversaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e018",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«¡Buen fin de semana!» se dice:",
+      "options": [
+        {
+          "text": "Bon week-end !",
+          "correct": true
+        },
+        {
+          "text": "Bonne week-end !",
+          "why": "Week-end es masculino."
+        },
+        {
+          "text": "Bien week-end !",
+          "why": "Se dice bon week-end."
+        },
+        {
+          "text": "Bon fin de semaine !",
+          "why": "En Francia: bon week-end."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e019",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Que te mejores» se dice:",
+      "options": [
+        {
+          "text": "Bon rétablissement !",
+          "correct": true
+        },
+        {
+          "text": "Bonne santé de !",
+          "why": "Se dice bon rétablissement."
+        },
+        {
+          "text": "Bon rétablissment !",
+          "why": "Se escribe rétablissement."
+        },
+        {
+          "text": "Meilleure santé !",
+          "why": "Se dice bon rétablissement."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e020",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "choice",
+      "prompt": "«Nos vemos pronto» se dice:",
+      "options": [
+        {
+          "text": "À bientôt !",
+          "correct": true
+        },
+        {
+          "text": "À tôt !",
+          "why": "Tôt es «temprano»."
+        },
+        {
+          "text": "Au bientôt !",
+          "why": "Sin artículo."
+        },
+        {
+          "text": "Bientôt à !",
+          "why": "Se dice à bientôt."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e021",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: ___ Paul ! Ça va ? (hola, informal)",
+      "answers": [
+        "Salut"
+      ],
+      "explanation": "Salut."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e022",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Merci ___ ton message !",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Merci pour."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e023",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: À ___ ! (hasta mañana)",
+      "answers": [
+        "demain"
+      ],
+      "explanation": "À demain."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e024",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Grosses ___ ! (besos)",
+      "answers": [
+        "bises"
+      ],
+      "explanation": "Grosses bises."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e025",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: ___, Marie (despedida formal)",
+      "answers": [
+        "Cordialement"
+      ],
+      "explanation": "Cordialement."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e026",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Je t'___. (un abrazo)",
+      "answers": [
+        "embrasse"
+      ],
+      "explanation": "Je t'embrasse."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e027",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Appelle-___ ce soir !",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Appelle-moi."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e028",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Je suis en ___, j'arrive ! (tarde)",
+      "answers": [
+        "retard"
+      ],
+      "explanation": "En retard."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e029",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: À ___ ! (hasta luego, abreviado)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "À plus."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e030",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Bon ___ ! (fin de semana)",
+      "answers": [
+        "week-end"
+      ],
+      "explanation": "Bon week-end."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e031",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Joyeux ___ ! (cumpleaños)",
+      "answers": [
+        "anniversaire"
+      ],
+      "explanation": "Joyeux anniversaire."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e032",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Dis-moi ___ tu viens. (si)",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Si."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e033",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: ___, Monsieur, (saludo formal: señora)",
+      "answers": [
+        "Madame"
+      ],
+      "explanation": "Madame, Monsieur."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e034",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Ça ___ ? (qué tal)",
+      "answers": [
+        "va"
+      ],
+      "explanation": "Ça va."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e035",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: À ___ ! (pronto)",
+      "answers": [
+        "bientôt"
+      ],
+      "explanation": "À bientôt."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e036",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Bon ___ ! (que te mejores)",
+      "answers": [
+        "rétablissement"
+      ],
+      "explanation": "Bon rétablissement."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e037",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Je t'attends ___ la gare. (delante de)",
+      "answers": [
+        "devant"
+      ],
+      "explanation": "Devant."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e038",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Désolé, je ne peux ___ venir. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne… pas."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e039",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: C'était ___ ! Merci encore. (genial)",
+      "answers": [
+        "super",
+        "génial"
+      ],
+      "explanation": "Super o génial."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.e040",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "type": "gap",
+      "prompt": "Completa: Coucou ! Tu es ___ ce soir ? (libre)",
+      "answers": [
+        "libre"
+      ],
+      "explanation": "Être libre."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u11.l01",
+      "kind": "listening",
+      "title": "Une invitation au téléphone",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Salut Julie ! Tu es libre samedi soir ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Samedi ? Oui, pourquoi ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Je fais une fête pour mon anniversaire. Ça te dit de venir ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Avec plaisir ! C'est à quelle heure ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À partir de vingt heures, chez moi. Tu peux venir avec ton copain, si tu veux."
+        },
+        {
+          "speaker": "B",
+          "text": "Super ! Je t'apporte quelque chose ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Un dessert, si tu veux. À samedi !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u11.l01.q1",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Pourquoi A téléphone-t-il ?",
+          "options": [
+            {
+              "text": "Pour inviter Julie à une fête",
+              "correct": true
+            },
+            {
+              "text": "Pour annuler un rendez-vous",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Pour demander un service",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Pour lui souhaiter son anniversaire",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l01.q2",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Julie accepte-t-elle ?",
+          "options": [
+            {
+              "text": "Oui, avec plaisir",
+              "correct": true
+            },
+            {
+              "text": "Non, elle travaille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle ne sait pas",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Oui, mais elle arrivera tard",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l01.q3",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "À quelle heure commence la fête ?",
+          "options": [
+            {
+              "text": "À vingt heures",
+              "correct": true
+            },
+            {
+              "text": "À dix-huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À vingt et une heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À minuit",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l01.q4",
+          "conceptId": "fr-a2.u11.pronombres-cod",
+          "prompt": "Qu'est-ce que Julie va apporter ?",
+          "options": [
+            {
+              "text": "Un dessert",
+              "correct": true
+            },
+            {
+              "text": "Une boisson",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un cadeau",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.l02",
+      "kind": "listening",
+      "title": "Désolé, je ne peux pas",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Marc, on va au concert vendredi. Tu viens avec nous ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Vendredi ? Dommage, je ne peux pas. Je dois aller chez mes parents."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, c'est dommage ! C'est le groupe que tu adores."
+        },
+        {
+          "speaker": "B",
+          "text": "Je sais… Vous pourriez m'envoyer des photos ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Bien sûr, je t'envoie des photos et des vidéos."
+        },
+        {
+          "speaker": "B",
+          "text": "Merci ! Ce sera pour une autre fois."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u11.l02.q1",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Où vont les amis vendredi ?",
+          "options": [
+            {
+              "text": "Au concert",
+              "correct": true
+            },
+            {
+              "text": "Au cinéma",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au restaurant",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Chez les parents de Marc",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l02.q2",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Pourquoi Marc ne peut-il pas venir ?",
+          "options": [
+            {
+              "text": "Il doit aller chez ses parents",
+              "correct": true
+            },
+            {
+              "text": "Il travaille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est malade",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il n'aime pas le groupe",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l02.q3",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Quel groupe joue ?",
+          "options": [
+            {
+              "text": "Celui que Marc adore",
+              "correct": true
+            },
+            {
+              "text": "Un groupe que Marc ne connaît pas",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un groupe qu'il déteste",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le groupe de son frère",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l02.q4",
+          "conceptId": "fr-a2.u11.pronombres-coi",
+          "prompt": "Qu'est-ce que A va lui envoyer ?",
+          "options": [
+            {
+              "text": "Des photos et des vidéos",
+              "correct": true
+            },
+            {
+              "text": "Un billet",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un message",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un disque",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.l03",
+      "kind": "listening",
+      "title": "Un message sur le répondeur",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour Madame Leroy, c'est Paul Martin, le voisin qui habite au troisième."
+        },
+        {
+          "speaker": "A",
+          "text": "Je vous appelle parce que j'ai reçu un colis qui est pour vous."
+        },
+        {
+          "speaker": "A",
+          "text": "Je le garde chez moi. Vous pouvez passer le chercher ce soir, après dix-huit heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Sinon, rappelez-moi au 06 45 22 18 90. Merci et bonne journée !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u11.l03.q1",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Qui est Paul Martin ?",
+          "options": [
+            {
+              "text": "Le voisin qui habite au troisième",
+              "correct": true
+            },
+            {
+              "text": "Le facteur",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un collègue",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le frère de Mme Leroy",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l03.q2",
+          "conceptId": "fr-a2.u11.pronombres-cod",
+          "prompt": "Pourquoi appelle-t-il ?",
+          "options": [
+            {
+              "text": "Il a reçu un colis pour elle",
+              "correct": true
+            },
+            {
+              "text": "Il veut l'inviter",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a perdu ses clés",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il y a un problème d'eau",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l03.q3",
+          "conceptId": "fr-a2.u11.pronombres-cod",
+          "prompt": "Quand peut-elle passer ?",
+          "options": [
+            {
+              "text": "Ce soir, après dix-huit heures",
+              "correct": true
+            },
+            {
+              "text": "Demain matin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À midi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Avant dix-huit heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l03.q4",
+          "conceptId": "fr-a2.u11.mensaje-corto",
+          "prompt": "Comment finit-il le message ?",
+          "options": [
+            {
+              "text": "Merci et bonne journée",
+              "correct": true
+            },
+            {
+              "text": "Bises",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À plus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Cordialement",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.l04",
+      "kind": "listening",
+      "title": "On se retrouve où ?",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "On se retrouve où pour le cinéma ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Devant le café où on a pris un verre la semaine dernière ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Le café qui est en face de la gare ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, celui-là. À dix-neuf heures trente, ça te va ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Parfait. Si je suis en retard, je t'envoie un message."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. À tout à l'heure !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u11.l04.q1",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Où se retrouvent-ils ?",
+          "options": [
+            {
+              "text": "Devant un café",
+              "correct": true
+            },
+            {
+              "text": "Devant le cinéma",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la gare",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Chez A",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l04.q2",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Où est le café ?",
+          "options": [
+            {
+              "text": "En face de la gare",
+              "correct": true
+            },
+            {
+              "text": "À côté du cinéma",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Derrière la gare",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans le centre commercial",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l04.q3",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "À quelle heure se retrouvent-ils ?",
+          "options": [
+            {
+              "text": "À dix-neuf heures trente",
+              "correct": true
+            },
+            {
+              "text": "À dix-neuf heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À vingt heures trente",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À dix-sept heures trente",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.l04.q4",
+          "conceptId": "fr-a2.u11.pronombres-coi",
+          "prompt": "Que fera A s'il est en retard ?",
+          "options": [
+            {
+              "text": "Il enverra un message",
+              "correct": true
+            },
+            {
+              "text": "Il téléphonera",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il ne viendra pas",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il prendra un taxi",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.r01",
+      "kind": "reading",
+      "title": "Une invitation",
+      "text": "Chers amis, nous avons le plaisir de vous inviter à notre mariage, le samedi 14 juin à quinze heures, à la mairie de Toulouse. Ensuite, nous vous attendons au restaurant La Belle Époque, où il y aura un dîner et une soirée dansante. Pourriez-vous nous répondre avant le 15 mai ? Vous pouvez nous écrire à l'adresse que vous trouverez au dos de la carte. Nous espérons vous voir nombreux ! Claire et Antoine.",
+      "questions": [
+        {
+          "id": "fr-a2.u11.r01.q1",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "À quoi Claire et Antoine invitent-ils ?",
+          "options": [
+            {
+              "text": "À leur mariage",
+              "correct": true
+            },
+            {
+              "text": "À un anniversaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À une crémaillère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À un baptême",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r01.q2",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Où a lieu la cérémonie ?",
+          "options": [
+            {
+              "text": "À la mairie de Toulouse",
+              "correct": true
+            },
+            {
+              "text": "Au restaurant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'église",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chez eux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r01.q3",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Que se passe-t-il au restaurant ?",
+          "options": [
+            {
+              "text": "Un dîner et une soirée dansante",
+              "correct": true
+            },
+            {
+              "text": "Un déjeuner",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un concert",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La cérémonie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r01.q4",
+          "conceptId": "fr-a2.u11.pronombres-coi",
+          "prompt": "Avant quand faut-il répondre ?",
+          "options": [
+            {
+              "text": "Avant le 15 mai",
+              "correct": true
+            },
+            {
+              "text": "Avant le 14 juin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avant le 15 juin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avant le 14 mai",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.r02",
+      "kind": "reading",
+      "title": "Deux messages",
+      "text": "Message 1 : « Coucou Inès ! Tu es libre mercredi après-midi ? Il y a une expo de photos au musée qui a l'air géniale. Ça te dit ? On pourrait prendre un café après. Bises, Sam » — Message 2 : « Salut Sam ! Merci pour l'invitation, j'adorerais venir, mais mercredi je travaille jusqu'à dix-huit heures. Et samedi matin ? Le musée est ouvert. Je t'appelle ce soir pour en parler. À plus ! Inès »",
+      "questions": [
+        {
+          "id": "fr-a2.u11.r02.q1",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Qu'est-ce que Sam propose ?",
+          "options": [
+            {
+              "text": "Une exposition de photos",
+              "correct": true
+            },
+            {
+              "text": "Un concert",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un film",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un restaurant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r02.q2",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Pourquoi Inès ne peut-elle pas mercredi ?",
+          "options": [
+            {
+              "text": "Elle travaille jusqu'à dix-huit heures",
+              "correct": true
+            },
+            {
+              "text": "Elle est malade",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le musée est fermé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle n'aime pas la photo",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r02.q3",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Quel jour propose-t-elle ?",
+          "options": [
+            {
+              "text": "Samedi matin",
+              "correct": true
+            },
+            {
+              "text": "Mercredi soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dimanche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vendredi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r02.q4",
+          "conceptId": "fr-a2.u11.pronombres-coi",
+          "prompt": "Qu'est-ce qu'Inès va faire ce soir ?",
+          "options": [
+            {
+              "text": "Appeler Sam",
+              "correct": true
+            },
+            {
+              "text": "Aller au musée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Écrire un e-mail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prendre un café",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.r03",
+      "kind": "reading",
+      "title": "Petites annonces d'échange",
+      "text": "Annonce 1 : Je m'appelle Laura, j'ai vingt-trois ans et je cherche quelqu'un qui parle espagnol pour faire un échange de conversation. Je peux vous aider en français ! Écrivez-moi. — Annonce 2 : Club de randonnée de Grenoble : vous aimez la montagne ? Venez avec nous ! Nous partons tous les dimanches matin de la place où il y a la fontaine. C'est gratuit pour les nouveaux. Téléphonez-nous au 04 76 12 34 56.",
+      "questions": [
+        {
+          "id": "fr-a2.u11.r03.q1",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Que cherche Laura ?",
+          "options": [
+            {
+              "text": "Quelqu'un qui parle espagnol",
+              "correct": true
+            },
+            {
+              "text": "Un professeur de français",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un appartement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un travail",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r03.q2",
+          "conceptId": "fr-a2.u11.pronombres-coi",
+          "prompt": "Comment contacter Laura ?",
+          "options": [
+            {
+              "text": "En lui écrivant",
+              "correct": true
+            },
+            {
+              "text": "En téléphonant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En allant chez elle",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au club",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r03.q3",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "D'où part le club de randonnée ?",
+          "options": [
+            {
+              "text": "De la place où il y a la fontaine",
+              "correct": true
+            },
+            {
+              "text": "De la gare",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la mairie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du parking",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r03.q4",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Combien ça coûte pour les nouveaux ?",
+          "options": [
+            {
+              "text": "C'est gratuit",
+              "correct": true
+            },
+            {
+              "text": "Dix euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt euros par an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On ne sait pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u11.r04",
+      "kind": "reading",
+      "title": "Carte de remerciement",
+      "text": "Chère Madame Dubois, je vous écris pour vous remercier de votre gentillesse pendant mon séjour à Lyon. Le repas que vous avez préparé dimanche était délicieux, et la ville où vous habitez est magnifique ! Je vous envoie quelques photos que j'ai prises pendant la promenade au bord du Rhône. J'espère vous revoir bientôt en Espagne : vous êtes toujours la bienvenue chez nous. Je vous embrasse. Carmen.",
+      "questions": [
+        {
+          "id": "fr-a2.u11.r04.q1",
+          "conceptId": "fr-a2.u11.mensaje-corto",
+          "prompt": "Pourquoi Carmen écrit-elle ?",
+          "options": [
+            {
+              "text": "Pour remercier Mme Dubois",
+              "correct": true
+            },
+            {
+              "text": "Pour l'inviter à Lyon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour s'excuser",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour réserver une chambre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r04.q2",
+          "conceptId": "fr-a2.u11.relativos",
+          "prompt": "Qu'est-ce qui était délicieux ?",
+          "options": [
+            {
+              "text": "Le repas de dimanche",
+              "correct": true
+            },
+            {
+              "text": "Le gâteau d'anniversaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le dîner au restaurant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le petit déjeuner",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r04.q3",
+          "conceptId": "fr-a2.u11.pronombres-coi",
+          "prompt": "Qu'est-ce que Carmen envoie ?",
+          "options": [
+            {
+              "text": "Des photos",
+              "correct": true
+            },
+            {
+              "text": "Un cadeau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une invitation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une lettre de sa mère",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u11.r04.q4",
+          "conceptId": "fr-a2.u11.invitar",
+          "prompt": "Qu'est-ce que Carmen espère ?",
+          "options": [
+            {
+              "text": "Revoir Mme Dubois en Espagne",
+              "correct": true
+            },
+            {
+              "text": "Retourner à Lyon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Recevoir des photos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Apprendre la cuisine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "inviter",
+        "l'invitation"
+      ],
+      [
+        "accepter",
+        "avec plaisir"
+      ],
+      [
+        "refuser",
+        "désolé"
+      ],
+      [
+        "remercier",
+        "merci"
+      ],
+      [
+        "répondre",
+        "la réponse"
+      ],
+      [
+        "envoyer",
+        "le message"
+      ],
+      [
+        "écrire",
+        "la lettre"
+      ],
+      [
+        "téléphoner",
+        "le portable"
+      ],
+      [
+        "fêter",
+        "l'anniversaire"
+      ],
+      [
+        "se marier",
+        "le mariage"
+      ],
+      [
+        "organiser",
+        "la fête"
+      ],
+      [
+        "apporter",
+        "le dessert"
+      ],
+      [
+        "offrir",
+        "le cadeau"
+      ],
+      [
+        "donner",
+        "rendez-vous"
+      ],
+      [
+        "se retrouver",
+        "le lieu"
+      ],
+      [
+        "annuler",
+        "le rendez-vous"
+      ],
+      [
+        "prévenir",
+        "le retard"
+      ],
+      [
+        "rappeler",
+        "le numéro"
+      ],
+      [
+        "laisser",
+        "un message vocal"
+      ],
+      [
+        "souhaiter",
+        "bon anniversaire"
+      ],
+      [
+        "embrasser",
+        "les bises"
+      ],
+      [
+        "saluer",
+        "bonjour"
+      ],
+      [
+        "prêter",
+        "le livre"
+      ],
+      [
+        "emprunter",
+        "la bibliothèque"
+      ],
+      [
+        "demander",
+        "la question"
+      ],
+      [
+        "expliquer",
+        "la leçon"
+      ],
+      [
+        "présenter",
+        "les amis"
+      ],
+      [
+        "recevoir",
+        "le colis"
+      ],
+      [
+        "attendre",
+        "l'arrêt de bus"
+      ],
+      [
+        "rencontrer",
+        "le voisin"
+      ]
+    ],
+    "bilingual": [
+      [
+        "invitar",
+        "inviter"
+      ],
+      [
+        "aceptar",
+        "accepter"
+      ],
+      [
+        "rechazar",
+        "refuser"
+      ],
+      [
+        "con gusto",
+        "avec plaisir"
+      ],
+      [
+        "lo siento",
+        "désolé"
+      ],
+      [
+        "qué pena",
+        "dommage"
+      ],
+      [
+        "otra vez será",
+        "une autre fois"
+      ],
+      [
+        "estar libre",
+        "être libre"
+      ],
+      [
+        "quedar",
+        "se retrouver"
+      ],
+      [
+        "la cita",
+        "le rendez-vous"
+      ],
+      [
+        "la fiesta",
+        "la fête"
+      ],
+      [
+        "el cumpleaños",
+        "l'anniversaire"
+      ],
+      [
+        "el regalo",
+        "le cadeau"
+      ],
+      [
+        "la invitación",
+        "l'invitation"
+      ],
+      [
+        "el mensaje",
+        "le message"
+      ],
+      [
+        "el correo",
+        "le courriel"
+      ],
+      [
+        "besos",
+        "bisous"
+      ],
+      [
+        "un abrazo",
+        "je t'embrasse"
+      ],
+      [
+        "hasta luego",
+        "à plus"
+      ],
+      [
+        "saludos cordiales",
+        "cordialement"
+      ],
+      [
+        "querido",
+        "cher"
+      ],
+      [
+        "hola",
+        "salut"
+      ],
+      [
+        "el plan",
+        "le projet"
+      ],
+      [
+        "el colega",
+        "le copain"
+      ],
+      [
+        "lo (a él)",
+        "le"
+      ],
+      [
+        "a mí (imperativo)",
+        "moi"
+      ],
+      [
+        "los",
+        "les"
+      ],
+      [
+        "le (a él)",
+        "lui"
+      ],
+      [
+        "les (a ellos)",
+        "leur"
+      ],
+      [
+        "que (sujeto)",
+        "qui"
+      ],
+      [
+        "el contestador",
+        "le répondeur"
+      ],
+      [
+        "donde",
+        "où"
+      ],
+      [
+        "llamar",
+        "appeler"
+      ],
+      [
+        "escribir",
+        "écrire"
+      ],
+      [
+        "enviar",
+        "envoyer"
+      ],
+      [
+        "responder",
+        "répondre"
+      ],
+      [
+        "prestar",
+        "prêter"
+      ],
+      [
+        "agradecer",
+        "remercier"
+      ],
+      [
+        "el vecino",
+        "le voisin"
+      ],
+      [
+        "el paquete",
+        "le colis"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u11.invitar.p001",
+      "conceptId": "fr-a2.u11.invitar",
+      "sentence": "Tu es libre samedi ? — Désolé, je ne peux pas."
+    },
+    {
+      "id": "fr-a2.u11.invitar.p002",
+      "conceptId": "fr-a2.u11.invitar",
+      "sentence": "Ça te dit d'aller au cinéma ?"
+    },
+    {
+      "id": "fr-a2.u11.invitar.p003",
+      "conceptId": "fr-a2.u11.invitar",
+      "sentence": "Avec plaisir !"
+    },
+    {
+      "id": "fr-a2.u11.invitar.p004",
+      "conceptId": "fr-a2.u11.invitar",
+      "sentence": "Dommage, ce sera pour une autre fois."
+    },
+    {
+      "id": "fr-a2.u11.invitar.p005",
+      "conceptId": "fr-a2.u11.invitar",
+      "sentence": "On se retrouve devant la gare ?"
+    },
+    {
+      "id": "fr-a2.u11.invitar.p006",
+      "conceptId": "fr-a2.u11.invitar",
+      "sentence": "Merci pour l'invitation !"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.p001",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "sentence": "Ce film ? Je le regarde ce soir."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.p002",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "sentence": "Je vous écoute."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.p003",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "sentence": "Tes clés ? Je les ai trouvées."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.p004",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "sentence": "Je t'aime beaucoup."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.p005",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "sentence": "Appelle-moi demain !"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.p001",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "sentence": "Je te téléphone ce soir."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.p002",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "sentence": "Il nous écrit chaque mois."
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.p003",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "sentence": "Tu me prêtes ton stylo ?"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.p004",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "sentence": "Je vous envoie les photos."
+    },
+    {
+      "id": "fr-a2.u11.relativos.p001",
+      "conceptId": "fr-a2.u11.relativos",
+      "sentence": "C'est l'ami qui habite à Paris."
+    },
+    {
+      "id": "fr-a2.u11.relativos.p002",
+      "conceptId": "fr-a2.u11.relativos",
+      "sentence": "La ville où je suis né est petite."
+    },
+    {
+      "id": "fr-a2.u11.relativos.p003",
+      "conceptId": "fr-a2.u11.relativos",
+      "sentence": "Le livre que je lis est génial."
+    },
+    {
+      "id": "fr-a2.u11.relativos.p004",
+      "conceptId": "fr-a2.u11.relativos",
+      "sentence": "Le jour où je t'ai rencontré, il pleuvait."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p001",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Salut Marie, merci pour l'invitation ! À samedi. Bises."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p002",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Je t'embrasse très fort."
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p003",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Désolé, je suis en retard, j'arrive !"
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p004",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Joyeux anniversaire !"
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p005",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Bon week-end et à bientôt !"
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p006",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Madame, Monsieur, je vous écris pour…"
+    },
+    {
+      "id": "fr-a2.u11.mensaje-corto.p007",
+      "conceptId": "fr-a2.u11.mensaje-corto",
+      "sentence": "Cordialement, Pierre Durand."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u11.w01",
+      "prompt": "Escribe un mensaje a un amigo para invitarlo a tu cumpleaños: día, hora, lugar y qué puede traer.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u11.invitar",
+        "fr-a2.u11.mensaje-corto"
+      ]
+    },
+    {
+      "id": "fr-a2.u11.w02",
+      "prompt": "Un compañero te invita a una cena pero no puedes ir. Respóndele: agradece, rechaza, explica por qué y propone otro día.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u11.invitar",
+        "fr-a2.u11.mensaje-corto",
+        "fr-a2.u11.pronombres-coi"
+      ]
+    },
+    {
+      "id": "fr-a2.u11.w03",
+      "prompt": "Escribe una nota de agradecimiento a una familia francesa que te alojó: lo que hicieron por ti, lo que te gustó y lo que les envías.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u11.mensaje-corto",
+        "fr-a2.u11.relativos",
+        "fr-a2.u11.pronombres-coi"
+      ]
+    },
+    {
+      "id": "fr-a2.u11.w04",
+      "prompt": "Describe a tres personas importantes para ti usando qui, que y où (quiénes son, qué hacen, dónde las conociste).",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u11.relativos",
+        "fr-a2.u11.pronombres-cod"
+      ]
+    },
+    {
+      "id": "fr-a2.u11.x01",
+      "prompt": "Examen. Organizas una excursión el sábado con tu clase de francés. Escribe un correo a tus compañeros: invítalos, explica el plan (lugar, hora, punto de encuentro) y pídeles que te respondan.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u11.invitar",
+        "fr-a2.u11.mensaje-corto",
+        "fr-a2.u11.pronombres-coi",
+        "fr-a2.u11.relativos"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u11.x02",
+      "prompt": "Examen. Un amigo francés te ha invitado a pasar un fin de semana en su casa. Respóndele: acepta, agradece, propón actividades y explica qué le llevarás.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u11.invitar",
+        "fr-a2.u11.mensaje-corto",
+        "fr-a2.u11.pronombres-cod",
+        "fr-a2.u11.pronombres-coi",
+        "fr-a2.u11.relativos"
+      ],
+      "exam": true
+    }
+  ]
+}
