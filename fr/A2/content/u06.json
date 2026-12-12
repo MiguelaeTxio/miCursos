@@ -1,0 +1,4805 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u06",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u06.partitivos.e001",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: Je voudrais ___ pain.",
+      "options": [
+        {
+          "text": "du",
+          "correct": true
+        },
+        {
+          "text": "de la",
+          "why": "Pain es masculino: du."
+        },
+        {
+          "text": "des",
+          "why": "Pain en singular: du."
+        },
+        {
+          "text": "de l'",
+          "why": "Pain empieza por consonante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e002",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: Tu veux ___ confiture ?",
+      "options": [
+        {
+          "text": "de la",
+          "correct": true
+        },
+        {
+          "text": "du",
+          "why": "Confiture es femenino: de la."
+        },
+        {
+          "text": "de l'",
+          "why": "Confiture empieza por consonante."
+        },
+        {
+          "text": "des",
+          "why": "Singular: de la."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e003",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: Il boit ___ eau.",
+      "options": [
+        {
+          "text": "de l'",
+          "correct": true
+        },
+        {
+          "text": "de la",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "du",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "des",
+          "why": "Singular: de l'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e004",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: J'achète ___ tomates.",
+      "options": [
+        {
+          "text": "des",
+          "correct": true
+        },
+        {
+          "text": "du",
+          "why": "Plural: des."
+        },
+        {
+          "text": "de la",
+          "why": "Plural: des."
+        },
+        {
+          "text": "de l'",
+          "why": "Plural: des."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e005",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: On mange ___ poisson le vendredi.",
+      "options": [
+        {
+          "text": "du",
+          "correct": true
+        },
+        {
+          "text": "de la",
+          "why": "Poisson es masculino."
+        },
+        {
+          "text": "des",
+          "why": "Singular: du."
+        },
+        {
+          "text": "le",
+          "why": "Cantidad no contada: du."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e006",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: Elle met ___ huile dans la salade.",
+      "options": [
+        {
+          "text": "de l'",
+          "correct": true
+        },
+        {
+          "text": "de la",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "du",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e007",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: Vous avez ___ salade ?",
+      "options": [
+        {
+          "text": "de la",
+          "correct": true
+        },
+        {
+          "text": "du",
+          "why": "Salade es femenino."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        },
+        {
+          "text": "de l'",
+          "why": "Salade empieza por consonante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e008",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Completa: Il y a ___ fromage dans le frigo.",
+      "options": [
+        {
+          "text": "du",
+          "correct": true
+        },
+        {
+          "text": "de la",
+          "why": "Fromage es masculino."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        },
+        {
+          "text": "de",
+          "why": "Afirmativo: du."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e009",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Diferencia entre «J'aime le café» y «Je bois du café»:",
+      "options": [
+        {
+          "text": "Con aimer se usa le (en general); con boire, du (una cantidad)",
+          "correct": true
+        },
+        {
+          "text": "Son iguales",
+          "why": "Los gustos llevan artículo definido; consumir, partitivo."
+        },
+        {
+          "text": "Con aimer se usa du",
+          "why": "Con aimer: le, la, les."
+        },
+        {
+          "text": "Con boire se usa le",
+          "why": "Con boire una cantidad: du."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e010",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'adore le chocolat.",
+          "correct": true
+        },
+        {
+          "text": "J'adore du chocolat.",
+          "why": "Con adorer (gusto) se usa le."
+        },
+        {
+          "text": "J'adore de chocolat.",
+          "why": "Con adorer se usa le."
+        },
+        {
+          "text": "J'adore des chocolat.",
+          "why": "Singular, y con artículo definido."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e011",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je prends du sucre dans mon café.",
+          "correct": true
+        },
+        {
+          "text": "Je prends le sucre dans mon café.",
+          "why": "Una cantidad: du."
+        },
+        {
+          "text": "Je prends de sucre dans mon café.",
+          "why": "Afirmativo: du."
+        },
+        {
+          "text": "Je prends de la sucre dans mon café.",
+          "why": "Sucre es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e012",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je ne mange pas de viande.",
+          "correct": true
+        },
+        {
+          "text": "Je ne mange pas de la viande.",
+          "why": "Tras la negación: de."
+        },
+        {
+          "text": "Je ne mange pas la viande.",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "Je ne mange pas du viande.",
+          "why": "Tras la negación: de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e013",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Negativo de «Il y a du lait»:",
+      "options": [
+        {
+          "text": "Il n'y a pas de lait.",
+          "correct": true
+        },
+        {
+          "text": "Il n'y a pas du lait.",
+          "why": "Du pasa a de."
+        },
+        {
+          "text": "Il n'y a pas le lait.",
+          "why": "Du pasa a de."
+        },
+        {
+          "text": "Il n'y a pas lait.",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e014",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "Negativo de «J'ai de l'argent»:",
+      "options": [
+        {
+          "text": "Je n'ai pas d'argent.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai pas de l'argent.",
+          "why": "De l' pasa a d'."
+        },
+        {
+          "text": "Je n'ai pas l'argent.",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "Je n'ai pas de argent.",
+          "why": "Ante vocal: d'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e015",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "«Quiero agua» se dice:",
+      "options": [
+        {
+          "text": "Je veux de l'eau.",
+          "correct": true
+        },
+        {
+          "text": "Je veux l'eau.",
+          "why": "Una cantidad: de l'eau."
+        },
+        {
+          "text": "Je veux de la eau.",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "Je veux du eau.",
+          "why": "Eau es femenino y empieza por vocal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e016",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "«Comemos fruta» se dice:",
+      "options": [
+        {
+          "text": "Nous mangeons des fruits.",
+          "correct": true
+        },
+        {
+          "text": "Nous mangeons fruits.",
+          "why": "En francés hace falta artículo."
+        },
+        {
+          "text": "Nous mangeons les fruits.",
+          "why": "Una cantidad: des."
+        },
+        {
+          "text": "Nous mangeons du fruits.",
+          "why": "Plural: des."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e017",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "«¿Quieres sopa?» se dice:",
+      "options": [
+        {
+          "text": "Tu veux de la soupe ?",
+          "correct": true
+        },
+        {
+          "text": "Tu veux du soupe ?",
+          "why": "Soupe es femenino."
+        },
+        {
+          "text": "Tu veux soupe ?",
+          "why": "Hace falta artículo."
+        },
+        {
+          "text": "Tu veux des soupe ?",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e018",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "«Tiene paciencia» (él) se dice:",
+      "options": [
+        {
+          "text": "Il a de la patience.",
+          "correct": true
+        },
+        {
+          "text": "Il a du patience.",
+          "why": "Patience es femenino."
+        },
+        {
+          "text": "Il a patience.",
+          "why": "Hace falta artículo."
+        },
+        {
+          "text": "Il a la patience.",
+          "why": "Cantidad no contable: de la."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e019",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "«Hago deporte» se dice:",
+      "options": [
+        {
+          "text": "Je fais du sport.",
+          "correct": true
+        },
+        {
+          "text": "Je fais le sport.",
+          "why": "Actividad: du sport."
+        },
+        {
+          "text": "Je fais de sport.",
+          "why": "Afirmativo: du."
+        },
+        {
+          "text": "Je fais sport.",
+          "why": "Hace falta artículo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e020",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "choice",
+      "prompt": "«Toco la guitarra» se dice:",
+      "options": [
+        {
+          "text": "Je joue de la guitare.",
+          "correct": true
+        },
+        {
+          "text": "Je joue la guitare.",
+          "why": "Jouer de + instrumento."
+        },
+        {
+          "text": "Je joue du guitare.",
+          "why": "Guitare es femenino."
+        },
+        {
+          "text": "Je joue à la guitare.",
+          "why": "Jouer à es para juegos y deportes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e021",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Je mange ___ riz.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Riz es masculino: du."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e022",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Elle boit ___ bière.",
+      "answers": [
+        "de la"
+      ],
+      "explanation": "Bière es femenino: de la."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e023",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: On achète ___ œufs.",
+      "answers": [
+        "des"
+      ],
+      "explanation": "Plural: des."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e024",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Tu veux ___ eau gazeuse ?",
+      "answers": [
+        "de l'"
+      ],
+      "explanation": "Ante vocal: de l'."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e025",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Il y a ___ beurre.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Beurre es masculino: du."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e026",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Mets ___ sel !",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Sel es masculino: du."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e027",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Je voudrais ___ moutarde.",
+      "answers": [
+        "de la"
+      ],
+      "explanation": "Moutarde es femenino: de la."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e028",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Nous avons ___ chance.",
+      "answers": [
+        "de la"
+      ],
+      "explanation": "Chance es femenino: de la."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e029",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Il fait ___ vélo le dimanche.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Faire du vélo."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e030",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Elle joue ___ piano.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Jouer du piano."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e031",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: J'ai acheté ___ légumes.",
+      "answers": [
+        "des"
+      ],
+      "explanation": "Plural: des."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e032",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Vous prenez ___ ail ?",
+      "answers": [
+        "de l'"
+      ],
+      "explanation": "Ante vocal: de l'."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e033",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa en negativo: Je ne bois pas ___ alcool.",
+      "answers": [
+        "d'"
+      ],
+      "explanation": "Tras la negación y ante vocal: d'."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e034",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa en negativo: Il n'y a plus ___ pain.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras la negación: de."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e035",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa en negativo: Nous ne mangeons jamais ___ porc.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras la negación: de."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e036",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el artículo: J'aime ___ fromage.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Gusto: artículo definido."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e037",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el artículo: Je déteste ___ bière.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "Gusto: artículo definido."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e038",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el artículo: Il préfère ___ pâtes.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Gusto: artículo definido."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e039",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Le matin, je prends ___ thé.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Thé es masculino: du."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.e040",
+      "conceptId": "fr-a2.u06.partitivos",
+      "type": "gap",
+      "prompt": "Completa con el partitivo: Il faut ___ farine pour le gâteau.",
+      "answers": [
+        "de la"
+      ],
+      "explanation": "Farine es femenino: de la."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e001",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Un kilo de tomates» se dice:",
+      "options": [
+        {
+          "text": "un kilo de tomates",
+          "correct": true
+        },
+        {
+          "text": "un kilo des tomates",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "un kilo du tomates",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "un kilo tomates",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e002",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Una botella de agua» se dice:",
+      "options": [
+        {
+          "text": "une bouteille d'eau",
+          "correct": true
+        },
+        {
+          "text": "une bouteille de l'eau",
+          "why": "Tras una cantidad: d'."
+        },
+        {
+          "text": "une bouteille de eau",
+          "why": "Ante vocal: d'."
+        },
+        {
+          "text": "une bouteille du eau",
+          "why": "Tras una cantidad: d'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e003",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Mucha gente» se dice:",
+      "options": [
+        {
+          "text": "beaucoup de monde",
+          "correct": true
+        },
+        {
+          "text": "beaucoup du monde",
+          "why": "Tras beaucoup: de."
+        },
+        {
+          "text": "beaucoup monde",
+          "why": "Falta de."
+        },
+        {
+          "text": "beaucoup des mondes",
+          "why": "Se dice beaucoup de monde."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e004",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Un poco de azúcar» se dice:",
+      "options": [
+        {
+          "text": "un peu de sucre",
+          "correct": true
+        },
+        {
+          "text": "un peu du sucre",
+          "why": "Tras un peu: de."
+        },
+        {
+          "text": "un peu sucre",
+          "why": "Falta de."
+        },
+        {
+          "text": "un petit de sucre",
+          "why": "Se dice un peu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e005",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Un trozo de pastel» se dice:",
+      "options": [
+        {
+          "text": "un morceau de gâteau",
+          "correct": true
+        },
+        {
+          "text": "un morceau du gâteau",
+          "why": "Como cantidad: de."
+        },
+        {
+          "text": "un pièce de gâteau",
+          "why": "Se dice un morceau."
+        },
+        {
+          "text": "un morceau gâteau",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e006",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Demasiada sal» se dice:",
+      "options": [
+        {
+          "text": "trop de sel",
+          "correct": true
+        },
+        {
+          "text": "trop du sel",
+          "why": "Tras trop: de."
+        },
+        {
+          "text": "trop sel",
+          "why": "Falta de."
+        },
+        {
+          "text": "très de sel",
+          "why": "Très va con adjetivos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e007",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Bastante dinero» se dice:",
+      "options": [
+        {
+          "text": "assez d'argent",
+          "correct": true
+        },
+        {
+          "text": "assez de l'argent",
+          "why": "Tras assez: d'."
+        },
+        {
+          "text": "assez de argent",
+          "why": "Ante vocal: d'."
+        },
+        {
+          "text": "assez argent",
+          "why": "Falta d'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e008",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Doscientos gramos de jamón» se dice:",
+      "options": [
+        {
+          "text": "deux cents grammes de jambon",
+          "correct": true
+        },
+        {
+          "text": "deux cents grammes du jambon",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "deux cent grammes de jambon",
+          "why": "Cent multiplicado y sin otro número detrás lleva s: deux cents."
+        },
+        {
+          "text": "deux cents gramos de jambon",
+          "why": "Gramo es gramme."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e009",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Una docena de huevos» se dice:",
+      "options": [
+        {
+          "text": "une douzaine d'œufs",
+          "correct": true
+        },
+        {
+          "text": "une douzaine des œufs",
+          "why": "Tras una cantidad: d'."
+        },
+        {
+          "text": "une douzaine de œufs",
+          "why": "Ante vocal: d'."
+        },
+        {
+          "text": "un douzaine d'œufs",
+          "why": "Douzaine es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e010",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Un litro de leche» se dice:",
+      "options": [
+        {
+          "text": "un litre de lait",
+          "correct": true
+        },
+        {
+          "text": "un litre du lait",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "une litre de lait",
+          "why": "Litre es masculino."
+        },
+        {
+          "text": "un litre lait",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e011",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Una lata de atún» se dice:",
+      "options": [
+        {
+          "text": "une boîte de thon",
+          "correct": true
+        },
+        {
+          "text": "une boîte du thon",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "une lata de thon",
+          "why": "Lata es boîte."
+        },
+        {
+          "text": "une boîte thon",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e012",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Un paquete de galletas» se dice:",
+      "options": [
+        {
+          "text": "un paquet de biscuits",
+          "correct": true
+        },
+        {
+          "text": "un paquet des biscuits",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "un paquet du biscuits",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "une paquet de biscuits",
+          "why": "Paquet es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e013",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Medio kilo de cerezas» se dice:",
+      "options": [
+        {
+          "text": "un demi-kilo de cerises",
+          "correct": true
+        },
+        {
+          "text": "un demi kilo des cerises",
+          "why": "De sin artículo y con guion: demi-kilo."
+        },
+        {
+          "text": "une demi-kilo de cerises",
+          "why": "Kilo es masculino."
+        },
+        {
+          "text": "un demi-kilo cerises",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e014",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Un vaso de vino» se dice:",
+      "options": [
+        {
+          "text": "un verre de vin",
+          "correct": true
+        },
+        {
+          "text": "un vase de vin",
+          "why": "Vase es «jarrón»."
+        },
+        {
+          "text": "un verre du vin",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "un verre vin",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e015",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Muchos amigos» se dice:",
+      "options": [
+        {
+          "text": "beaucoup d'amis",
+          "correct": true
+        },
+        {
+          "text": "beaucoup des amis",
+          "why": "Tras beaucoup: d'."
+        },
+        {
+          "text": "beaucoup de amis",
+          "why": "Ante vocal: d'."
+        },
+        {
+          "text": "beaucoup amis",
+          "why": "Falta d'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e016",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Poco tiempo» se dice:",
+      "options": [
+        {
+          "text": "peu de temps",
+          "correct": true
+        },
+        {
+          "text": "peu du temps",
+          "why": "Tras peu: de."
+        },
+        {
+          "text": "un peu temps",
+          "why": "Falta de."
+        },
+        {
+          "text": "poco de temps",
+          "why": "Se dice peu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e017",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il y a trop de voitures.",
+          "correct": true
+        },
+        {
+          "text": "Il y a trop des voitures.",
+          "why": "Tras trop: de."
+        },
+        {
+          "text": "Il y a trop voitures.",
+          "why": "Falta de."
+        },
+        {
+          "text": "Il y a très de voitures.",
+          "why": "Se dice trop de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e018",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je voudrais une tranche de jambon.",
+          "correct": true
+        },
+        {
+          "text": "Je voudrais une tranche du jambon.",
+          "why": "Tras una cantidad: de."
+        },
+        {
+          "text": "Je voudrais un tranche de jambon.",
+          "why": "Tranche es femenino."
+        },
+        {
+          "text": "Je voudrais une tranche jambon.",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e019",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Combien de pommes voulez-vous ?",
+          "correct": true
+        },
+        {
+          "text": "Combien des pommes voulez-vous ?",
+          "why": "Tras combien: de."
+        },
+        {
+          "text": "Combien pommes voulez-vous ?",
+          "why": "Falta de."
+        },
+        {
+          "text": "Combien de la pommes voulez-vous ?",
+          "why": "Tras combien: de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e020",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "choice",
+      "prompt": "«Nada de pan» (no hay) se dice:",
+      "options": [
+        {
+          "text": "pas de pain",
+          "correct": true
+        },
+        {
+          "text": "pas du pain",
+          "why": "Tras la negación: de."
+        },
+        {
+          "text": "rien du pain",
+          "why": "Se dice pas de pain."
+        },
+        {
+          "text": "pas pain",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e021",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: un kilo ___ pommes",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras una cantidad: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e022",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: une bouteille ___'huile",
+      "answers": [
+        "d"
+      ],
+      "explanation": "Ante vocal: d'."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e023",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: beaucoup ___ travail",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras beaucoup: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e024",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: un peu ___ lait",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras un peu: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e025",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: trop ___ bruit",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras trop: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e026",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: assez ___ temps",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras assez: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e027",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: une tasse ___ café",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras una cantidad: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e028",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: un paquet ___ riz",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras una cantidad: de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e029",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: Combien ___ personnes ?",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Combien de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e030",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: un ___ de pain (trozo)",
+      "answers": [
+        "morceau"
+      ],
+      "explanation": "Un morceau de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e031",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: une ___ d'œufs (docena)",
+      "answers": [
+        "douzaine"
+      ],
+      "explanation": "Une douzaine de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e032",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: cinq cents ___ de fromage (gramos)",
+      "answers": [
+        "grammes"
+      ],
+      "explanation": "Grammes."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e033",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: un ___ de lait (litro)",
+      "answers": [
+        "litre"
+      ],
+      "explanation": "Un litre de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e034",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: une ___ de sardines (lata)",
+      "answers": [
+        "boîte"
+      ],
+      "explanation": "Une boîte de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e035",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: Il a ___ d'amis. (muchos)",
+      "answers": [
+        "beaucoup"
+      ],
+      "explanation": "Beaucoup de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e036",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: J'ai ___ de patience. (poca)",
+      "answers": [
+        "peu"
+      ],
+      "explanation": "Peu de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e037",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: Il y a ___ de sel ! (demasiada)",
+      "answers": [
+        "trop"
+      ],
+      "explanation": "Trop de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e038",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: Tu as ___ d'argent ? (bastante)",
+      "answers": [
+        "assez"
+      ],
+      "explanation": "Assez de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e039",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: une ___ de jambon (loncha)",
+      "answers": [
+        "tranche"
+      ],
+      "explanation": "Une tranche de."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.e040",
+      "conceptId": "fr-a2.u06.cantidades",
+      "type": "gap",
+      "prompt": "Completa: un ___ de vin (vaso)",
+      "answers": [
+        "verre"
+      ],
+      "explanation": "Un verre de."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e001",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ pull est joli.",
+      "options": [
+        {
+          "text": "Ce",
+          "correct": true
+        },
+        {
+          "text": "Cette",
+          "why": "Pull es masculino."
+        },
+        {
+          "text": "Cet",
+          "why": "Cet solo ante vocal o h muda."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e002",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ robe est chère.",
+      "options": [
+        {
+          "text": "Cette",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Robe es femenino."
+        },
+        {
+          "text": "Cet",
+          "why": "Robe es femenino."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e003",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ hôtel est calme.",
+      "options": [
+        {
+          "text": "Cet",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Ante h muda: cet."
+        },
+        {
+          "text": "Cette",
+          "why": "Hôtel es masculino."
+        },
+        {
+          "text": "C'",
+          "why": "El demostrativo es cet."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e004",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ chaussures sont confortables.",
+      "options": [
+        {
+          "text": "Ces",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Plural: ces."
+        },
+        {
+          "text": "Cette",
+          "why": "Plural: ces."
+        },
+        {
+          "text": "Ses",
+          "why": "Ses es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e005",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ arbre est très vieux.",
+      "options": [
+        {
+          "text": "Cet",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Ante vocal: cet."
+        },
+        {
+          "text": "Cette",
+          "why": "Arbre es masculino."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e006",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ enfant est sage.",
+      "options": [
+        {
+          "text": "Cet",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Ante vocal: cet."
+        },
+        {
+          "text": "Cette",
+          "why": "Para un niño: cet."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e007",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ semaine, je travaille beaucoup.",
+      "options": [
+        {
+          "text": "Cette",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Semaine es femenino."
+        },
+        {
+          "text": "Cet",
+          "why": "Semaine es femenino."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e008",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ matin, il fait froid.",
+      "options": [
+        {
+          "text": "Ce",
+          "correct": true
+        },
+        {
+          "text": "Cette",
+          "why": "Matin es masculino."
+        },
+        {
+          "text": "Cet",
+          "why": "Matin empieza por consonante."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e009",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: ___ après-midi, on va au parc.",
+      "options": [
+        {
+          "text": "Cet",
+          "correct": true
+        },
+        {
+          "text": "Ce",
+          "why": "Ante vocal: cet."
+        },
+        {
+          "text": "Cette",
+          "why": "Après-midi es masculino."
+        },
+        {
+          "text": "Ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e010",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "«Esta tienda» se dice:",
+      "options": [
+        {
+          "text": "ce magasin",
+          "correct": true
+        },
+        {
+          "text": "cette magasin",
+          "why": "Magasin es masculino."
+        },
+        {
+          "text": "cet magasin",
+          "why": "Magasin empieza por consonante."
+        },
+        {
+          "text": "ces magasin",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e011",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "«Estos libros» se dice:",
+      "options": [
+        {
+          "text": "ces livres",
+          "correct": true
+        },
+        {
+          "text": "ce livres",
+          "why": "Plural: ces."
+        },
+        {
+          "text": "ses livres",
+          "why": "Ses es «sus»."
+        },
+        {
+          "text": "cettes livres",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e012",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: Je prends ce pull ? Non, je préfère ___. (este de aquí)",
+      "options": [
+        {
+          "text": "celui-ci",
+          "correct": true
+        },
+        {
+          "text": "celle-ci",
+          "why": "Pull es masculino."
+        },
+        {
+          "text": "ceux-ci",
+          "why": "Singular."
+        },
+        {
+          "text": "ce-ci",
+          "why": "El pronombre es celui-ci."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e013",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: Quelle robe ? ___, la rouge. (esa de allí)",
+      "options": [
+        {
+          "text": "Celle-là",
+          "correct": true
+        },
+        {
+          "text": "Celui-là",
+          "why": "Robe es femenino."
+        },
+        {
+          "text": "Celles-là",
+          "why": "Singular."
+        },
+        {
+          "text": "Cette-là",
+          "why": "El pronombre es celle-là."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e014",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: Tu veux quelles chaussures ? ___. (estas)",
+      "options": [
+        {
+          "text": "Celles-ci",
+          "correct": true
+        },
+        {
+          "text": "Ceux-ci",
+          "why": "Chaussures es femenino."
+        },
+        {
+          "text": "Celle-ci",
+          "why": "Plural."
+        },
+        {
+          "text": "Ces-ci",
+          "why": "El pronombre es celles-ci."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e015",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: Quels gâteaux ? ___, au chocolat. (esos)",
+      "options": [
+        {
+          "text": "Ceux-là",
+          "correct": true
+        },
+        {
+          "text": "Celles-là",
+          "why": "Gâteaux es masculino."
+        },
+        {
+          "text": "Celui-là",
+          "why": "Plural."
+        },
+        {
+          "text": "Ces-là",
+          "why": "El pronombre es ceux-là."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e016",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "¿Para qué sirve -ci / -là?",
+      "options": [
+        {
+          "text": "Para distinguir lo cercano (-ci) de lo lejano (-là)",
+          "correct": true
+        },
+        {
+          "text": "Para el plural",
+          "why": "El plural lo marcan ces, ceux, celles."
+        },
+        {
+          "text": "Para el femenino",
+          "why": "El femenino lo marca cette, celle."
+        },
+        {
+          "text": "Para el pasado",
+          "why": "No tiene valor de tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e017",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Cet été, je vais en Grèce.",
+          "correct": true
+        },
+        {
+          "text": "Cette été, je vais en Grèce.",
+          "why": "Été es masculino: cet."
+        },
+        {
+          "text": "Ce été, je vais en Grèce.",
+          "why": "Ante vocal: cet."
+        },
+        {
+          "text": "Ces été, je vais en Grèce.",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e018",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ces fraises sont délicieuses.",
+          "correct": true
+        },
+        {
+          "text": "Cettes fraises sont délicieuses.",
+          "why": "Plural: ces."
+        },
+        {
+          "text": "Ce fraises sont délicieuses.",
+          "why": "Plural: ces."
+        },
+        {
+          "text": "Ses fraises sont délicieuses.",
+          "why": "Ses es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e019",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je n'aime pas cet homme.",
+          "correct": true
+        },
+        {
+          "text": "Je n'aime pas ce homme.",
+          "why": "Ante h muda: cet."
+        },
+        {
+          "text": "Je n'aime pas cette homme.",
+          "why": "Homme es masculino."
+        },
+        {
+          "text": "Je n'aime pas c'homme.",
+          "why": "El demostrativo es cet."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e020",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "choice",
+      "prompt": "Completa: Combien coûte ___ montre ?",
+      "options": [
+        {
+          "text": "cette",
+          "correct": true
+        },
+        {
+          "text": "ce",
+          "why": "Montre es femenino."
+        },
+        {
+          "text": "cet",
+          "why": "Montre es femenino."
+        },
+        {
+          "text": "ces",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e021",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ livre est intéressant.",
+      "answers": [
+        "Ce"
+      ],
+      "explanation": "Masculino: ce."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e022",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ maison est grande.",
+      "answers": [
+        "Cette"
+      ],
+      "explanation": "Femenino: cette."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e023",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ ordinateur est neuf.",
+      "answers": [
+        "Cet"
+      ],
+      "explanation": "Ante vocal: cet."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e024",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ fleurs sont belles.",
+      "answers": [
+        "Ces"
+      ],
+      "explanation": "Plural: ces."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e025",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ année, je commence le français.",
+      "answers": [
+        "Cette"
+      ],
+      "explanation": "Année es femenino: cette."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e026",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ soir, on sort.",
+      "answers": [
+        "Ce"
+      ],
+      "explanation": "Soir es masculino: ce."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e027",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ hiver, il a beaucoup neigé.",
+      "answers": [
+        "Cet"
+      ],
+      "explanation": "Ante vocal: cet."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e028",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: Tu connais ___ garçon ?",
+      "answers": [
+        "ce"
+      ],
+      "explanation": "Masculino: ce."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e029",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: J'adore ___ chanson.",
+      "answers": [
+        "cette"
+      ],
+      "explanation": "Femenino: cette."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e030",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: Regarde ___ oiseaux !",
+      "answers": [
+        "ces"
+      ],
+      "explanation": "Plural: ces."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e031",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ appartement a trois chambres.",
+      "answers": [
+        "Cet"
+      ],
+      "explanation": "Ante vocal: cet."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e032",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: Je voudrais ___ fromage, s'il vous plaît.",
+      "answers": [
+        "ce"
+      ],
+      "explanation": "Masculino: ce."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e033",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Quel pantalon ? ___-ci. (masc. sing.)",
+      "answers": [
+        "Celui"
+      ],
+      "explanation": "Celui-ci."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e034",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Quelle veste ? ___-là. (fem. sing.)",
+      "answers": [
+        "Celle"
+      ],
+      "explanation": "Celle-là."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e035",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Quels fruits ? ___-ci. (masc. pl.)",
+      "answers": [
+        "Ceux"
+      ],
+      "explanation": "Ceux-ci."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e036",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Quelles pommes ? ___-là. (fem. pl.)",
+      "answers": [
+        "Celles"
+      ],
+      "explanation": "Celles-là."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e037",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa: Je préfère celui-___. (de aquí)",
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Cercano: -ci."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e038",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa: Donnez-moi celle-___. (de allí)",
+      "answers": [
+        "là"
+      ],
+      "explanation": "Lejano: -là."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e039",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ hôtel est complet.",
+      "answers": [
+        "Cet"
+      ],
+      "explanation": "Ante h muda: cet."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.e040",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "type": "gap",
+      "prompt": "Completa con el demostrativo: ___ enfants sont mes neveux.",
+      "answers": [
+        "Ces"
+      ],
+      "explanation": "Plural: ces."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e001",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«¿Cuánto cuesta?» se dice:",
+      "options": [
+        {
+          "text": "Combien ça coûte ?",
+          "correct": true
+        },
+        {
+          "text": "Combien ça vaut cher ?",
+          "why": "Se dice combien ça coûte."
+        },
+        {
+          "text": "Quel ça coûte ?",
+          "why": "Se pregunta con combien."
+        },
+        {
+          "text": "Comment ça coûte ?",
+          "why": "Comment es «cómo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e002",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«¿Cuánto es?» se dice:",
+      "options": [
+        {
+          "text": "C'est combien ?",
+          "correct": true
+        },
+        {
+          "text": "C'est comment ?",
+          "why": "Comment es «cómo»."
+        },
+        {
+          "text": "C'est quel ?",
+          "why": "Se pregunta con combien."
+        },
+        {
+          "text": "Combien c'est cher ?",
+          "why": "Se dice c'est combien."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e003",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "Completa: Combien ___ ce pull ?",
+      "options": [
+        {
+          "text": "coûte",
+          "correct": true
+        },
+        {
+          "text": "coûtent",
+          "why": "Ce pull es singular."
+        },
+        {
+          "text": "coûtes",
+          "why": "Con ce pull: coûte."
+        },
+        {
+          "text": "coûté",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e004",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "Completa: Combien ___ ces chaussures ?",
+      "options": [
+        {
+          "text": "coûtent",
+          "correct": true
+        },
+        {
+          "text": "coûte",
+          "why": "Ces chaussures es plural."
+        },
+        {
+          "text": "coûtez",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "coûtons",
+          "why": "-ons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e005",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "Respuesta a «Combien coûte ce livre ?»:",
+      "options": [
+        {
+          "text": "Il coûte quinze euros.",
+          "correct": true
+        },
+        {
+          "text": "Il coûte quinze euro.",
+          "why": "Plural: euros."
+        },
+        {
+          "text": "Il coûte de quinze euros.",
+          "why": "Sin de."
+        },
+        {
+          "text": "Il est quinze euros cher.",
+          "why": "Se dice il coûte quinze euros."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e006",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«Es caro» se dice:",
+      "options": [
+        {
+          "text": "C'est cher.",
+          "correct": true
+        },
+        {
+          "text": "C'est chère.",
+          "why": "C'est + adjetivo masculino: cher."
+        },
+        {
+          "text": "C'est caro.",
+          "why": "Caro es cher."
+        },
+        {
+          "text": "Il est cher de.",
+          "why": "Se dice c'est cher."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e007",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«Es barato» se dice:",
+      "options": [
+        {
+          "text": "Ce n'est pas cher.",
+          "correct": true
+        },
+        {
+          "text": "C'est pas barato.",
+          "why": "Barato: pas cher o bon marché."
+        },
+        {
+          "text": "C'est bas.",
+          "why": "Bas es «bajo»."
+        },
+        {
+          "text": "C'est pauvre.",
+          "why": "Pauvre es «pobre»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e008",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«Está de rebajas» se dice:",
+      "options": [
+        {
+          "text": "C'est en solde.",
+          "correct": true
+        },
+        {
+          "text": "C'est en rebajas.",
+          "why": "Rebajas: soldes."
+        },
+        {
+          "text": "C'est à solde.",
+          "why": "Se dice en solde."
+        },
+        {
+          "text": "C'est le solde.",
+          "why": "Se dice en solde."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e009",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "¿Cómo se lee 2,50 € en voz alta?",
+      "options": [
+        {
+          "text": "deux euros cinquante",
+          "correct": true
+        },
+        {
+          "text": "deux cinquante euros",
+          "why": "Se dice deux euros cinquante."
+        },
+        {
+          "text": "deux virgule cinquante euro",
+          "why": "Con precios no se dice virgule."
+        },
+        {
+          "text": "vingt-cinq euros",
+          "why": "Son dos euros con cincuenta."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e010",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "¿Cómo se dice 70 €?",
+      "options": [
+        {
+          "text": "soixante-dix euros",
+          "correct": true
+        },
+        {
+          "text": "septante euros",
+          "why": "Septante se usa en Bélgica y Suiza; en Francia, soixante-dix."
+        },
+        {
+          "text": "sept dix euros",
+          "why": "Se dice soixante-dix."
+        },
+        {
+          "text": "soixante et dix euros",
+          "why": "Sin et: soixante-dix."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e011",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "¿Cómo se dice 80 €?",
+      "options": [
+        {
+          "text": "quatre-vingts euros",
+          "correct": true
+        },
+        {
+          "text": "huitante euros",
+          "why": "En Francia: quatre-vingts."
+        },
+        {
+          "text": "quatre-vingt euros",
+          "why": "Quatre-vingts lleva s si no le sigue número."
+        },
+        {
+          "text": "quatre-dix euros",
+          "why": "Se dice quatre-vingts."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e012",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "¿Cómo se dice 95 €?",
+      "options": [
+        {
+          "text": "quatre-vingt-quinze euros",
+          "correct": true
+        },
+        {
+          "text": "quatre-vingts-quinze euros",
+          "why": "Si sigue otro número, vingt no lleva s."
+        },
+        {
+          "text": "nonante-cinq euros",
+          "why": "En Francia: quatre-vingt-quinze."
+        },
+        {
+          "text": "quatre-vingt-cinq euros",
+          "why": "Eso es 85."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e013",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«¿Puedo pagar con tarjeta?» se dice:",
+      "options": [
+        {
+          "text": "Je peux payer par carte ?",
+          "correct": true
+        },
+        {
+          "text": "Je peux payer avec la tarjeta ?",
+          "why": "Tarjeta: carte."
+        },
+        {
+          "text": "Je peux payer en carte ?",
+          "why": "Se dice par carte."
+        },
+        {
+          "text": "Je peux pagar par carte ?",
+          "why": "Pagar: payer."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e014",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«En efectivo» se dice:",
+      "options": [
+        {
+          "text": "en espèces",
+          "correct": true
+        },
+        {
+          "text": "en efectif",
+          "why": "Se dice en espèces."
+        },
+        {
+          "text": "par argent",
+          "why": "Se dice en espèces o en liquide."
+        },
+        {
+          "text": "avec monnaie",
+          "why": "Se dice en espèces."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e015",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«¿Cuánto le debo?» se dice:",
+      "options": [
+        {
+          "text": "Je vous dois combien ?",
+          "correct": true
+        },
+        {
+          "text": "Je vous doit combien ?",
+          "why": "Con je: dois."
+        },
+        {
+          "text": "Combien je dois vous ?",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Je vous dois comment ?",
+          "why": "Se pregunta con combien."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e016",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«Es demasiado caro» se dice:",
+      "options": [
+        {
+          "text": "C'est trop cher.",
+          "correct": true
+        },
+        {
+          "text": "C'est très cher de trop.",
+          "why": "Se dice trop cher."
+        },
+        {
+          "text": "C'est trop de cher.",
+          "why": "Ante adjetivo: trop, sin de."
+        },
+        {
+          "text": "C'est beaucoup cher.",
+          "why": "Ante adjetivo: trop o très."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e017",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«Aquí tiene» (al dar el dinero) se dice:",
+      "options": [
+        {
+          "text": "Voilà.",
+          "correct": true
+        },
+        {
+          "text": "Ici a.",
+          "why": "Se dice voilà."
+        },
+        {
+          "text": "Ici vous avez.",
+          "why": "Se dice voilà."
+        },
+        {
+          "text": "Tenez ici.",
+          "why": "Se dice voilà o tenez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e018",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "«El cambio» (dinero que devuelven) se dice:",
+      "options": [
+        {
+          "text": "la monnaie",
+          "correct": true
+        },
+        {
+          "text": "le change",
+          "why": "Le change es el cambio de divisas."
+        },
+        {
+          "text": "l'échange",
+          "why": "L'échange es un intercambio."
+        },
+        {
+          "text": "le retour",
+          "why": "Se dice la monnaie."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e019",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "Completa: Le kilo de pommes ___ trois euros.",
+      "options": [
+        {
+          "text": "fait",
+          "correct": true
+        },
+        {
+          "text": "font",
+          "why": "Le kilo es singular."
+        },
+        {
+          "text": "est de",
+          "why": "Se dice fait o coûte."
+        },
+        {
+          "text": "a",
+          "why": "Se dice fait o coûte."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e020",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "choice",
+      "prompt": "Completa: Ça fait combien, ___ ?",
+      "options": [
+        {
+          "text": "en tout",
+          "correct": true
+        },
+        {
+          "text": "tout en",
+          "why": "Se dice en tout."
+        },
+        {
+          "text": "dans tout",
+          "why": "Se dice en tout."
+        },
+        {
+          "text": "à tout",
+          "why": "Se dice en tout."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e021",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: ___ coûte ce sac ? (cuánto)",
+      "answers": [
+        "Combien"
+      ],
+      "explanation": "Combien coûte."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e022",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: C'est ___ ? (cuánto)",
+      "answers": [
+        "combien"
+      ],
+      "explanation": "C'est combien ?"
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e023",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Ces lunettes ___ cent euros. (cuestan)",
+      "answers": [
+        "coûtent"
+      ],
+      "explanation": "Plural: coûtent."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e024",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Ce stylo ___ deux euros. (cuesta)",
+      "answers": [
+        "coûte"
+      ],
+      "explanation": "Singular: coûte."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e025",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: C'est trop ___ pour moi. (caro)",
+      "answers": [
+        "cher"
+      ],
+      "explanation": "C'est cher."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e026",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Je peux payer ___ carte ?",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Par carte."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e027",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Je paie en ___. (efectivo)",
+      "answers": [
+        "espèces",
+        "liquide"
+      ],
+      "explanation": "En espèces o en liquide."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e028",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Je vous ___ combien ? (debo)",
+      "answers": [
+        "dois"
+      ],
+      "explanation": "Je vous dois."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e029",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Ça ___ dix euros en tout. (hace)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Ça fait."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e030",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Voici votre ___. (cambio)",
+      "answers": [
+        "monnaie"
+      ],
+      "explanation": "La monnaie."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e031",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Ce manteau est en ___. (rebajas)",
+      "answers": [
+        "solde"
+      ],
+      "explanation": "En solde."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e032",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Escribe en letras: 70 → ___",
+      "answers": [
+        "soixante-dix"
+      ],
+      "explanation": "Soixante-dix."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e033",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Escribe en letras: 80 → ___",
+      "answers": [
+        "quatre-vingts"
+      ],
+      "explanation": "Quatre-vingts, con s."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e034",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Escribe en letras: 90 → ___",
+      "answers": [
+        "quatre-vingt-dix"
+      ],
+      "explanation": "Quatre-vingt-dix."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e035",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Escribe en letras: 21 → ___",
+      "answers": [
+        "vingt et un"
+      ],
+      "explanation": "Vingt et un."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e036",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Escribe en letras: 100 → ___",
+      "answers": [
+        "cent"
+      ],
+      "explanation": "Cent."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e037",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Escribe en letras: 75 → ___",
+      "answers": [
+        "soixante-quinze"
+      ],
+      "explanation": "Soixante-quinze."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e038",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Ce n'est pas ___ : seulement cinq euros ! (caro)",
+      "answers": [
+        "cher"
+      ],
+      "explanation": "Pas cher = barato."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e039",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Ça fait combien ___ tout ?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En tout."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.e040",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "type": "gap",
+      "prompt": "Completa: Il coûte ___ euros cinquante. (dos)",
+      "answers": [
+        "deux"
+      ],
+      "explanation": "Deux euros cinquante."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e001",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Una mesa para dos, por favor» se dice:",
+      "options": [
+        {
+          "text": "Une table pour deux, s'il vous plaît.",
+          "correct": true
+        },
+        {
+          "text": "Une table par deux, s'il vous plaît.",
+          "why": "Se dice pour deux."
+        },
+        {
+          "text": "Un table pour deux, s'il vous plaît.",
+          "why": "Table es femenino."
+        },
+        {
+          "text": "Une table pour deux, merci beaucoup.",
+          "why": "Al pedir: s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e002",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Para mí, una ensalada» se dice:",
+      "options": [
+        {
+          "text": "Pour moi, une salade.",
+          "correct": true
+        },
+        {
+          "text": "Pour je, une salade.",
+          "why": "Tras preposición: moi."
+        },
+        {
+          "text": "À moi, une salade.",
+          "why": "Se dice pour moi."
+        },
+        {
+          "text": "Pour me, une salade.",
+          "why": "Tras preposición: moi."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e003",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«La cuenta, por favor» se dice:",
+      "options": [
+        {
+          "text": "L'addition, s'il vous plaît.",
+          "correct": true
+        },
+        {
+          "text": "La compte, s'il vous plaît.",
+          "why": "En el restaurante: l'addition."
+        },
+        {
+          "text": "La facture, s'il vous plaît.",
+          "why": "En el restaurante se pide l'addition."
+        },
+        {
+          "text": "La cuenta, s'il vous plaît.",
+          "why": "Se dice l'addition."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e004",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Quisiera el menú» se dice:",
+      "options": [
+        {
+          "text": "Je voudrais la carte.",
+          "correct": true
+        },
+        {
+          "text": "Je voudrais la menu.",
+          "why": "Menu es masculino, y la carta es la carte."
+        },
+        {
+          "text": "Je voudrais la lettre.",
+          "why": "La lettre es una carta postal."
+        },
+        {
+          "text": "Je veux le carte.",
+          "why": "Carte es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e005",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "El camarero pregunta «Vous avez choisi ?». Significa:",
+      "options": [
+        {
+          "text": "¿Han elegido?",
+          "correct": true
+        },
+        {
+          "text": "¿Han pagado?",
+          "why": "Payer es pagar."
+        },
+        {
+          "text": "¿Tienen reserva?",
+          "why": "Eso es vous avez réservé ?"
+        },
+        {
+          "text": "¿Están solos?",
+          "why": "Eso es vous êtes seuls ?"
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e006",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«¿Qué nos recomienda?» se dice:",
+      "options": [
+        {
+          "text": "Qu'est-ce que vous nous conseillez ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que vous conseillez nous ?",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Qu'est-ce que vous recommandez à nous ?",
+          "why": "El pronombre va delante: vous nous recommandez."
+        },
+        {
+          "text": "Quoi vous conseillez ?",
+          "why": "Se dice qu'est-ce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e007",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«De primero» se dice:",
+      "options": [
+        {
+          "text": "en entrée",
+          "correct": true
+        },
+        {
+          "text": "en premier",
+          "why": "En el menú: en entrée."
+        },
+        {
+          "text": "comme premier",
+          "why": "Se dice en entrée."
+        },
+        {
+          "text": "au premier",
+          "why": "Se dice en entrée."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e008",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«De segundo» (plato principal) se dice:",
+      "options": [
+        {
+          "text": "comme plat principal",
+          "correct": true
+        },
+        {
+          "text": "comme deuxième",
+          "why": "Se dice plat principal."
+        },
+        {
+          "text": "en second",
+          "why": "Se dice comme plat principal."
+        },
+        {
+          "text": "pour le seconde",
+          "why": "Se dice plat principal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e009",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«De postre» se dice:",
+      "options": [
+        {
+          "text": "en dessert",
+          "correct": true
+        },
+        {
+          "text": "de postre",
+          "why": "Se dice en dessert."
+        },
+        {
+          "text": "dans le dessert",
+          "why": "Se dice en dessert."
+        },
+        {
+          "text": "pour le désert",
+          "why": "Désert es «desierto»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e010",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "El camarero pregunta «Et comme boisson ?». Significa:",
+      "options": [
+        {
+          "text": "¿Y de beber?",
+          "correct": true
+        },
+        {
+          "text": "¿Y de postre?",
+          "why": "Dessert es postre."
+        },
+        {
+          "text": "¿Y de primero?",
+          "why": "Entrée es primero."
+        },
+        {
+          "text": "¿Y para llevar?",
+          "why": "Para llevar: à emporter."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e011",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Poco hecha» (la carne) se dice:",
+      "options": [
+        {
+          "text": "saignante",
+          "correct": true
+        },
+        {
+          "text": "bien cuite",
+          "why": "Bien cuite es «muy hecha»."
+        },
+        {
+          "text": "à point",
+          "why": "À point es «al punto»."
+        },
+        {
+          "text": "crue",
+          "why": "Crue es «cruda»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e012",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Muy hecha» (la carne) se dice:",
+      "options": [
+        {
+          "text": "bien cuite",
+          "correct": true
+        },
+        {
+          "text": "saignante",
+          "why": "Saignante es «poco hecha»."
+        },
+        {
+          "text": "bleue",
+          "why": "Bleue es «casi cruda»."
+        },
+        {
+          "text": "très faite",
+          "why": "Se dice bien cuite."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e013",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Una jarra de agua» se dice:",
+      "options": [
+        {
+          "text": "une carafe d'eau",
+          "correct": true
+        },
+        {
+          "text": "une jarre d'eau",
+          "why": "En el restaurante: une carafe."
+        },
+        {
+          "text": "une carafe de l'eau",
+          "why": "Tras una cantidad: d'."
+        },
+        {
+          "text": "un carafe d'eau",
+          "why": "Carafe es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e014",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«¿Está incluido el servicio?» se dice:",
+      "options": [
+        {
+          "text": "Le service est compris ?",
+          "correct": true
+        },
+        {
+          "text": "Le service est inclus dedans ?",
+          "why": "Se dice le service est compris."
+        },
+        {
+          "text": "Le service est comprend ?",
+          "why": "Hace falta el participio: compris."
+        },
+        {
+          "text": "Le servicio est compris ?",
+          "why": "Servicio: service."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e015",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Estaba delicioso» se dice:",
+      "options": [
+        {
+          "text": "C'était délicieux.",
+          "correct": true
+        },
+        {
+          "text": "C'est été délicieux.",
+          "why": "Se dice c'était."
+        },
+        {
+          "text": "Il était délicieuse.",
+          "why": "Con c'était, adjetivo masculino."
+        },
+        {
+          "text": "C'était délicieuse.",
+          "why": "Tras c'était: délicieux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e016",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«¿Me trae un poco más de pan?» se dice:",
+      "options": [
+        {
+          "text": "Vous pouvez m'apporter encore un peu de pain ?",
+          "correct": true
+        },
+        {
+          "text": "Vous pouvez apporter moi encore un peu de pain ?",
+          "why": "El pronombre va delante del infinitivo: m'apporter."
+        },
+        {
+          "text": "Vous pouvez m'apporter encore un peu du pain ?",
+          "why": "Tras un peu: de."
+        },
+        {
+          "text": "Vous pouvez me apporter encore un peu de pain ?",
+          "why": "Ante vocal: m'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e017",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«He reservado a nombre de Pérez» se dice:",
+      "options": [
+        {
+          "text": "J'ai réservé au nom de Pérez.",
+          "correct": true
+        },
+        {
+          "text": "J'ai réservé à nom de Pérez.",
+          "why": "Se dice au nom de."
+        },
+        {
+          "text": "J'ai réservé sur le nom de Pérez.",
+          "why": "Se dice au nom de."
+        },
+        {
+          "text": "Je suis réservé au nom de Pérez.",
+          "why": "Réserver va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e018",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Soy vegetariano» se dice:",
+      "options": [
+        {
+          "text": "Je suis végétarien.",
+          "correct": true
+        },
+        {
+          "text": "J'ai végétarien.",
+          "why": "Se dice je suis."
+        },
+        {
+          "text": "Je suis végétal.",
+          "why": "Végétal es «vegetal»."
+        },
+        {
+          "text": "Je suis végétariens.",
+          "why": "Singular: végétarien."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e019",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "«Un café, por favor» (en la barra) se dice:",
+      "options": [
+        {
+          "text": "Un café, s'il vous plaît.",
+          "correct": true
+        },
+        {
+          "text": "Un café, si vous plaît.",
+          "why": "Se dice s'il vous plaît."
+        },
+        {
+          "text": "Une café, s'il vous plaît.",
+          "why": "Café es masculino."
+        },
+        {
+          "text": "Un café, pour favor.",
+          "why": "Se dice s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e020",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "choice",
+      "prompt": "El camarero dice «Bon appétit !». Se responde:",
+      "options": [
+        {
+          "text": "Merci !",
+          "correct": true
+        },
+        {
+          "text": "De rien !",
+          "why": "De rien responde a merci."
+        },
+        {
+          "text": "Bonne nuit !",
+          "why": "No corresponde."
+        },
+        {
+          "text": "Je vous en prie !",
+          "why": "Responde a un agradecimiento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e021",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Une table pour quatre, s'il vous ___.",
+      "answers": [
+        "plaît"
+      ],
+      "explanation": "S'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e022",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: ___ moi, le poulet. (para)",
+      "answers": [
+        "Pour"
+      ],
+      "explanation": "Pour moi."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e023",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: L'___, s'il vous plaît. (la cuenta)",
+      "answers": [
+        "addition"
+      ],
+      "explanation": "L'addition."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e024",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais voir la ___. (carta)",
+      "answers": [
+        "carte"
+      ],
+      "explanation": "La carte."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e025",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Vous avez ___ ? (elegido)",
+      "answers": [
+        "choisi"
+      ],
+      "explanation": "Vous avez choisi ?"
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e026",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: En ___, je prends une soupe. (de primero)",
+      "answers": [
+        "entrée"
+      ],
+      "explanation": "En entrée."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e027",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Comme plat ___, un steak frites. (principal)",
+      "answers": [
+        "principal"
+      ],
+      "explanation": "Plat principal."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e028",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: En ___, une mousse au chocolat. (de postre)",
+      "answers": [
+        "dessert"
+      ],
+      "explanation": "En dessert."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e029",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Et comme ___ ? — Une bouteille de vin rouge. (bebida)",
+      "answers": [
+        "boisson"
+      ],
+      "explanation": "Comme boisson."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e030",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Une ___ d'eau, s'il vous plaît. (jarra)",
+      "answers": [
+        "carafe"
+      ],
+      "explanation": "Une carafe d'eau."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e031",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Le steak, ___ cuit, s'il vous plaît. (muy hecho)",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "Bien cuit."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e032",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Le service est ___ ? (incluido)",
+      "answers": [
+        "compris"
+      ],
+      "explanation": "Le service est compris."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e033",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: J'ai ___ au nom de Martin. (reservado)",
+      "answers": [
+        "réservé"
+      ],
+      "explanation": "J'ai réservé."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e034",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: C'___ délicieux ! (estaba)",
+      "answers": [
+        "était"
+      ],
+      "explanation": "C'était."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e035",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Bon ___ ! (que aproveche)",
+      "answers": [
+        "appétit"
+      ],
+      "explanation": "Bon appétit."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e036",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce que vous nous ___ ? (recomienda)",
+      "answers": [
+        "conseillez",
+        "recommandez"
+      ],
+      "explanation": "Conseillez o recommandez."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e037",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Je suis ___, je ne mange pas de viande. (vegetariano)",
+      "answers": [
+        "végétarien"
+      ],
+      "explanation": "Végétarien."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e038",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais un ___ du jour. (plato)",
+      "answers": [
+        "plat"
+      ],
+      "explanation": "Le plat du jour."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e039",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: À ___ ou sur place ? (para llevar)",
+      "answers": [
+        "emporter"
+      ],
+      "explanation": "À emporter."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.e040",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "type": "gap",
+      "prompt": "Completa: Je peux payer ___ carte ?",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Par carte."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u06.l01",
+      "kind": "listening",
+      "title": "Au marché",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour madame, qu'est-ce que je vous sers ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bonjour. Je voudrais un kilo de tomates et des courgettes."
+        },
+        {
+          "speaker": "A",
+          "text": "Combien de courgettes ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Trois, s'il vous plaît. Et ces fraises, elles coûtent combien ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Quatre euros la barquette."
+        },
+        {
+          "speaker": "B",
+          "text": "Je prends deux barquettes. Ça fait combien en tout ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ça fait douze euros cinquante."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u06.l01.q1",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien de tomates achète la cliente ?",
+          "options": [
+            {
+              "text": "Un kilo",
+              "correct": true
+            },
+            {
+              "text": "Deux kilos",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un demi-kilo",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trois tomates",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l01.q2",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien de courgettes prend-elle ?",
+          "options": [
+            {
+              "text": "Trois",
+              "correct": true
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quatre",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un kilo",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l01.q3",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien coûte une barquette de fraises ?",
+          "options": [
+            {
+              "text": "Quatre euros",
+              "correct": true
+            },
+            {
+              "text": "Deux euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Douze euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Cinq euros",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l01.q4",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien paie-t-elle en tout ?",
+          "options": [
+            {
+              "text": "Douze euros cinquante",
+              "correct": true
+            },
+            {
+              "text": "Quatre euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Huit euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux euros cinquante",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.l02",
+      "kind": "listening",
+      "title": "Au restaurant",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonsoir. Vous avez choisi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui. En entrée, une soupe à l'oignon, et comme plat, le poisson du jour."
+        },
+        {
+          "speaker": "A",
+          "text": "Très bien. Et pour monsieur ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pour lui, un steak frites, bien cuit, s'il vous plaît."
+        },
+        {
+          "speaker": "A",
+          "text": "Et comme boisson ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Une carafe d'eau et un verre de vin blanc."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u06.l02.q1",
+          "conceptId": "fr-a2.u06.pedir-en-restaurante",
+          "prompt": "Que prend la femme en entrée ?",
+          "options": [
+            {
+              "text": "Une soupe à l'oignon",
+              "correct": true
+            },
+            {
+              "text": "Une salade",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du poisson",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un steak",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l02.q2",
+          "conceptId": "fr-a2.u06.pedir-en-restaurante",
+          "prompt": "Quel est son plat ?",
+          "options": [
+            {
+              "text": "Le poisson du jour",
+              "correct": true
+            },
+            {
+              "text": "Un steak frites",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une omelette",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du poulet",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l02.q3",
+          "conceptId": "fr-a2.u06.pedir-en-restaurante",
+          "prompt": "Comment l'homme veut-il son steak ?",
+          "options": [
+            {
+              "text": "Bien cuit",
+              "correct": true
+            },
+            {
+              "text": "Saignant",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À point",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Bleu",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l02.q4",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Qu'est-ce qu'ils boivent ?",
+          "options": [
+            {
+              "text": "De l'eau et un verre de vin blanc",
+              "correct": true
+            },
+            {
+              "text": "Une bouteille de vin rouge",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "De la bière",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du jus d'orange",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.l03",
+      "kind": "listening",
+      "title": "Dans une boutique",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, je peux vous aider ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, combien coûte cette veste ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Celle-ci ? Quatre-vingts euros. Mais celle-là est en solde : cinquante euros."
+        },
+        {
+          "speaker": "B",
+          "text": "J'aime bien celle-là. Vous l'avez en taille M ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, voilà. Vous payez comment ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Par carte, s'il vous plaît."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u06.l03.q1",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien coûte la première veste ?",
+          "options": [
+            {
+              "text": "Quatre-vingts euros",
+              "correct": true
+            },
+            {
+              "text": "Cinquante euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Soixante-dix euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quatre-vingt-dix euros",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l03.q2",
+          "conceptId": "fr-a2.u06.demostrativos",
+          "prompt": "Quelle veste est en solde ?",
+          "options": [
+            {
+              "text": "Celle-là",
+              "correct": true
+            },
+            {
+              "text": "Celle-ci",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Les deux",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aucune",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l03.q3",
+          "conceptId": "fr-a2.u06.demostrativos",
+          "prompt": "Quelle taille veut la cliente ?",
+          "options": [
+            {
+              "text": "M",
+              "correct": true
+            },
+            {
+              "text": "S",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "L",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "XL",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l03.q4",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Comment paie-t-elle ?",
+          "options": [
+            {
+              "text": "Par carte",
+              "correct": true
+            },
+            {
+              "text": "En espèces",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Par chèque",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle ne paie pas",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.l04",
+      "kind": "listening",
+      "title": "La liste de courses",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Chéri, tu vas au supermarché ? Il n'y a plus de lait."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. Il faut autre chose ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, du pain, du beurre et de la confiture pour le petit déjeuner."
+        },
+        {
+          "speaker": "B",
+          "text": "On a encore des œufs ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non, prends une douzaine d'œufs. Et une bouteille d'huile d'olive."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est tout ? Pas de fromage ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Si, un morceau de comté !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u06.l04.q1",
+          "conceptId": "fr-a2.u06.partitivos",
+          "prompt": "Qu'est-ce qui manque ?",
+          "options": [
+            {
+              "text": "Du lait",
+              "correct": true
+            },
+            {
+              "text": "Du pain",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du café",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "De l'eau",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l04.q2",
+          "conceptId": "fr-a2.u06.partitivos",
+          "prompt": "Que faut-il pour le petit déjeuner ?",
+          "options": [
+            {
+              "text": "Du pain, du beurre et de la confiture",
+              "correct": true
+            },
+            {
+              "text": "Des croissants",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Des céréales",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du jus d'orange",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l04.q3",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien d'œufs doit-il acheter ?",
+          "options": [
+            {
+              "text": "Une douzaine",
+              "correct": true
+            },
+            {
+              "text": "Six",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux douzaines",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Aucun",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.l04.q4",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Quel fromage prend-il ?",
+          "options": [
+            {
+              "text": "Un morceau de comté",
+              "correct": true
+            },
+            {
+              "text": "Du camembert",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Pas de fromage",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Du gruyère râpé",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.r01",
+      "kind": "reading",
+      "title": "Recette des crêpes",
+      "text": "Pour faire des crêpes, il faut deux cent cinquante grammes de farine, quatre œufs, un demi-litre de lait, une pincée de sel et un peu de beurre. Mettez la farine dans un saladier, ajoutez les œufs et mélangez. Ensuite, versez le lait petit à petit. Laissez reposer la pâte pendant une heure. Faites chauffer une poêle avec un peu de beurre et versez une louche de pâte. On peut manger les crêpes avec du sucre, de la confiture ou du chocolat.",
+      "questions": [
+        {
+          "id": "fr-a2.u06.r01.q1",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien de farine faut-il ?",
+          "options": [
+            {
+              "text": "Deux cent cinquante grammes",
+              "correct": true
+            },
+            {
+              "text": "Un kilo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq cents grammes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux cents grammes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r01.q2",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien de lait faut-il ?",
+          "options": [
+            {
+              "text": "Un demi-litre",
+              "correct": true
+            },
+            {
+              "text": "Un litre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un verre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux litres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r01.q3",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien de temps laisse-t-on reposer la pâte ?",
+          "options": [
+            {
+              "text": "Une heure",
+              "correct": true
+            },
+            {
+              "text": "Dix minutes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une nuit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une demi-heure",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r01.q4",
+          "conceptId": "fr-a2.u06.partitivos",
+          "prompt": "Avec quoi peut-on manger les crêpes ?",
+          "options": [
+            {
+              "text": "Du sucre, de la confiture ou du chocolat",
+              "correct": true
+            },
+            {
+              "text": "Du fromage seulement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du miel seulement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la crème",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.r02",
+      "kind": "reading",
+      "title": "Le menu du jour",
+      "text": "Restaurant Chez Marcel — Menu du jour à 18 euros. Entrée : salade de chèvre chaud ou soupe de légumes. Plat : poulet rôti avec des pommes de terre ou saumon avec du riz. Dessert : tarte aux pommes ou mousse au chocolat. Boisson non comprise. Le menu est servi du lundi au vendredi, à midi seulement. Le service est compris. Nous acceptons les cartes bancaires à partir de dix euros.",
+      "questions": [
+        {
+          "id": "fr-a2.u06.r02.q1",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien coûte le menu ?",
+          "options": [
+            {
+              "text": "Dix-huit euros",
+              "correct": true
+            },
+            {
+              "text": "Dix euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Huit euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt-huit euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r02.q2",
+          "conceptId": "fr-a2.u06.pedir-en-restaurante",
+          "prompt": "Que peut-on prendre comme plat ?",
+          "options": [
+            {
+              "text": "Du poulet ou du saumon",
+              "correct": true
+            },
+            {
+              "text": "Du steak ou du poisson",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la soupe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une salade",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r02.q3",
+          "conceptId": "fr-a2.u06.pedir-en-restaurante",
+          "prompt": "Quand est servi le menu ?",
+          "options": [
+            {
+              "text": "En semaine, à midi",
+              "correct": true
+            },
+            {
+              "text": "Tous les soirs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le week-end",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r02.q4",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Qu'est-ce qui n'est pas compris ?",
+          "options": [
+            {
+              "text": "La boisson",
+              "correct": true
+            },
+            {
+              "text": "Le dessert",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le service",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le pain",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.r03",
+      "kind": "reading",
+      "title": "Les Français et le pain",
+      "text": "Le pain est un symbole de la France. Chaque jour, les Français achètent environ dix millions de baguettes ! Une baguette coûte en moyenne un euro dix. Beaucoup de gens vont à la boulangerie tous les matins pour avoir du pain frais. Il y a environ trente-cinq mille boulangeries en France. Mais aujourd'hui, les jeunes mangent moins de pain que leurs grands-parents : ils préfèrent les céréales au petit déjeuner.",
+      "questions": [
+        {
+          "id": "fr-a2.u06.r03.q1",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien de baguettes achètent les Français chaque jour ?",
+          "options": [
+            {
+              "text": "Environ dix millions",
+              "correct": true
+            },
+            {
+              "text": "Un million",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cent mille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trente-cinq mille",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r03.q2",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien coûte une baguette en moyenne ?",
+          "options": [
+            {
+              "text": "Un euro dix",
+              "correct": true
+            },
+            {
+              "text": "Dix euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinquante centimes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r03.q3",
+          "conceptId": "fr-a2.u06.cantidades",
+          "prompt": "Combien y a-t-il de boulangeries ?",
+          "options": [
+            {
+              "text": "Environ trente-cinq mille",
+              "correct": true
+            },
+            {
+              "text": "Dix mille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois mille cinq cents",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dix millions",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r03.q4",
+          "conceptId": "fr-a2.u06.partitivos",
+          "prompt": "Que préfèrent les jeunes au petit déjeuner ?",
+          "options": [
+            {
+              "text": "Des céréales",
+              "correct": true
+            },
+            {
+              "text": "Du pain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des croissants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des œufs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u06.r04",
+      "kind": "reading",
+      "title": "Une annonce de soldes",
+      "text": "Grandes soldes chez Mode&Co ! Du 8 janvier au 4 février, tout le magasin est à moins trente pour cent. Ces pulls en laine coûtaient soixante euros : maintenant, ils coûtent quarante-deux euros. Cette veste en cuir passe de deux cents à cent quarante euros. Et pour les enfants, ce manteau d'hiver est à seulement vingt-cinq euros ! Attention : les articles en solde ne sont ni repris ni échangés.",
+      "questions": [
+        {
+          "id": "fr-a2.u06.r04.q1",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien de réduction y a-t-il ?",
+          "options": [
+            {
+              "text": "Trente pour cent",
+              "correct": true
+            },
+            {
+              "text": "Vingt pour cent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinquante pour cent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quarante pour cent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r04.q2",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Combien coûtent maintenant les pulls ?",
+          "options": [
+            {
+              "text": "Quarante-deux euros",
+              "correct": true
+            },
+            {
+              "text": "Soixante euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trente euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt-cinq euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r04.q3",
+          "conceptId": "fr-a2.u06.demostrativos",
+          "prompt": "Combien coûtait la veste en cuir ?",
+          "options": [
+            {
+              "text": "Deux cents euros",
+              "correct": true
+            },
+            {
+              "text": "Cent quarante euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cent euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Soixante euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u06.r04.q4",
+          "conceptId": "fr-a2.u06.precio-combien",
+          "prompt": "Peut-on échanger les articles en solde ?",
+          "options": [
+            {
+              "text": "Non",
+              "correct": true
+            },
+            {
+              "text": "Oui, pendant un mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Oui, avec le ticket",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seulement les manteaux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "la boulangerie",
+        "le pain"
+      ],
+      [
+        "la boucherie",
+        "la viande"
+      ],
+      [
+        "la poissonnerie",
+        "le poisson"
+      ],
+      [
+        "la fromagerie",
+        "le fromage"
+      ],
+      [
+        "la pâtisserie",
+        "les gâteaux"
+      ],
+      [
+        "l'épicerie",
+        "les conserves"
+      ],
+      [
+        "la pharmacie",
+        "les médicaments"
+      ],
+      [
+        "la librairie",
+        "les livres"
+      ],
+      [
+        "le marché",
+        "les légumes"
+      ],
+      [
+        "le supermarché",
+        "le chariot"
+      ],
+      [
+        "la caisse",
+        "le ticket"
+      ],
+      [
+        "le porte-monnaie",
+        "les pièces"
+      ],
+      [
+        "la bouteille",
+        "le vin"
+      ],
+      [
+        "le paquet",
+        "les biscuits"
+      ],
+      [
+        "la boîte",
+        "le thon"
+      ],
+      [
+        "la tranche",
+        "le jambon"
+      ],
+      [
+        "la douzaine",
+        "les œufs"
+      ],
+      [
+        "le kilo",
+        "les pommes"
+      ],
+      [
+        "le litre",
+        "le lait"
+      ],
+      [
+        "la tasse",
+        "le café"
+      ],
+      [
+        "le verre",
+        "l'eau"
+      ],
+      [
+        "la carafe",
+        "l'eau du robinet"
+      ],
+      [
+        "le couteau",
+        "couper"
+      ],
+      [
+        "la fourchette",
+        "piquer"
+      ],
+      [
+        "la cuillère",
+        "la soupe"
+      ],
+      [
+        "l'assiette",
+        "le plat"
+      ],
+      [
+        "le serveur",
+        "le restaurant"
+      ],
+      [
+        "l'addition",
+        "payer"
+      ],
+      [
+        "la carte",
+        "choisir"
+      ],
+      [
+        "le pourboire",
+        "le service"
+      ]
+    ],
+    "bilingual": [
+      [
+        "el pan",
+        "le pain"
+      ],
+      [
+        "la leche",
+        "le lait"
+      ],
+      [
+        "el queso",
+        "le fromage"
+      ],
+      [
+        "la mantequilla",
+        "le beurre"
+      ],
+      [
+        "los huevos",
+        "les œufs"
+      ],
+      [
+        "la carne",
+        "la viande"
+      ],
+      [
+        "el pollo",
+        "le poulet"
+      ],
+      [
+        "el pescado",
+        "le poisson"
+      ],
+      [
+        "la manzana",
+        "la pomme"
+      ],
+      [
+        "la patata",
+        "la pomme de terre"
+      ],
+      [
+        "la fresa",
+        "la fraise"
+      ],
+      [
+        "el ajo",
+        "l'ail"
+      ],
+      [
+        "la cebolla",
+        "l'oignon"
+      ],
+      [
+        "el aceite",
+        "l'huile"
+      ],
+      [
+        "la sal",
+        "le sel"
+      ],
+      [
+        "el azúcar",
+        "le sucre"
+      ],
+      [
+        "la harina",
+        "la farine"
+      ],
+      [
+        "el arroz",
+        "le riz"
+      ],
+      [
+        "la cerveza",
+        "la bière"
+      ],
+      [
+        "el zumo",
+        "le jus"
+      ],
+      [
+        "la mermelada",
+        "la confiture"
+      ],
+      [
+        "el jamón",
+        "le jambon"
+      ],
+      [
+        "las verduras",
+        "les légumes"
+      ],
+      [
+        "la fruta",
+        "les fruits"
+      ],
+      [
+        "el primer plato",
+        "l'entrée"
+      ],
+      [
+        "el segundo plato",
+        "le plat principal"
+      ],
+      [
+        "el postre",
+        "le dessert"
+      ],
+      [
+        "la cuenta",
+        "l'addition"
+      ],
+      [
+        "la carta",
+        "la carte"
+      ],
+      [
+        "el camarero",
+        "le serveur"
+      ],
+      [
+        "la propina",
+        "le pourboire"
+      ],
+      [
+        "caro",
+        "cher"
+      ],
+      [
+        "barato",
+        "bon marché"
+      ],
+      [
+        "las rebajas",
+        "les soldes"
+      ],
+      [
+        "el cambio",
+        "la monnaie"
+      ],
+      [
+        "la tarjeta",
+        "la carte bancaire"
+      ],
+      [
+        "en efectivo",
+        "en espèces"
+      ],
+      [
+        "la barra de pan",
+        "la baguette"
+      ],
+      [
+        "el trozo",
+        "le morceau"
+      ],
+      [
+        "la loncha",
+        "la tranche"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u06.vocales-nasales.p001",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Nous avons pris un bon vin blanc."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p002",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Un pain blanc, c'est combien ?"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p003",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Mon enfant a cinq ans."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p004",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "On mange du jambon le dimanche."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p005",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Il y a un grand magasin en ville."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p006",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Le pantalon marron est en solde."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p007",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "J'ai faim : on prend un sandwich ?"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p008",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Mon cousin est content."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p009",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "C'est un bon restaurant italien."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p010",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Il fait du vent ce matin."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p011",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Cent cinquante grammes de jambon."
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.p012",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "sentence": "Un oncle et une tante."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.p001",
+      "conceptId": "fr-a2.u06.partitivos",
+      "sentence": "Je voudrais du pain, de la confiture et de l'eau."
+    },
+    {
+      "id": "fr-a2.u06.partitivos.p002",
+      "conceptId": "fr-a2.u06.partitivos",
+      "sentence": "On mange du poisson le vendredi."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.p001",
+      "conceptId": "fr-a2.u06.cantidades",
+      "sentence": "Un kilo de tomates, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.p002",
+      "conceptId": "fr-a2.u06.cantidades",
+      "sentence": "Je ne mange pas de viande."
+    },
+    {
+      "id": "fr-a2.u06.cantidades.p003",
+      "conceptId": "fr-a2.u06.cantidades",
+      "sentence": "Il y a trop de sel."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.p001",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "sentence": "Je prends ce pull ? Non, je préfère celui-ci."
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.p002",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "sentence": "Cette robe est très jolie."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.p001",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "sentence": "Combien coûte ce pull ? — Il coûte trente euros."
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.p002",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "sentence": "Ça fait combien en tout ?"
+    },
+    {
+      "id": "fr-a2.u06.precio-combien.p003",
+      "conceptId": "fr-a2.u06.precio-combien",
+      "sentence": "Je peux payer par carte ?"
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.p001",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "sentence": "Pour moi, une salade, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.p002",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "sentence": "L'addition, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.p003",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "sentence": "Une table pour deux personnes."
+    },
+    {
+      "id": "fr-a2.u06.pedir-en-restaurante.p004",
+      "conceptId": "fr-a2.u06.pedir-en-restaurante",
+      "sentence": "Qu'est-ce que vous nous conseillez ?"
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u06.w01",
+      "prompt": "Escribe la lista de la compra para una cena con amigos y explica a tu compañero de piso qué cantidades hay que comprar.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u06.partitivos",
+        "fr-a2.u06.cantidades"
+      ]
+    },
+    {
+      "id": "fr-a2.u06.w02",
+      "prompt": "Escribe la receta de un plato típico de tu región: ingredientes con sus cantidades y los pasos.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u06.partitivos",
+        "fr-a2.u06.cantidades"
+      ]
+    },
+    {
+      "id": "fr-a2.u06.w03",
+      "prompt": "Cuenta a un amigo francés una cena en un restaurante: qué pedisteis de primero, segundo y postre, cuánto costó y qué te pareció.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u06.pedir-en-restaurante",
+        "fr-a2.u06.precio-combien"
+      ]
+    },
+    {
+      "id": "fr-a2.u06.w04",
+      "prompt": "Escribe un mensaje a una amiga para contarle unas compras en las rebajas: qué compraste, cuánto costaba antes y cuánto ahora.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u06.demostrativos",
+        "fr-a2.u06.precio-combien"
+      ]
+    },
+    {
+      "id": "fr-a2.u06.x01",
+      "prompt": "Examen. Organizas una comida en tu casa para tus compañeros de clase de francés. Escríbeles un correo con el menú, lo que tiene que traer cada uno (con cantidades) y lo que costará.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u06.partitivos",
+        "fr-a2.u06.cantidades",
+        "fr-a2.u06.precio-combien",
+        "fr-a2.u06.demostrativos"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u06.x02",
+      "prompt": "Examen. Escribe una reseña para una web de restaurantes: describe el lugar, los platos que pediste, el servicio y el precio, y di si lo recomiendas.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u06.pedir-en-restaurante",
+        "fr-a2.u06.partitivos",
+        "fr-a2.u06.precio-combien",
+        "fr-a2.u06.demostrativos"
+      ],
+      "exam": true
+    }
+  ]
+}
