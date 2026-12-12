@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u05",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u05.futur-proche.e001",
@@ -3852,8 +3852,8 @@
         "le permis de conduire"
       ],
       [
-        "si",
-        "si"
+        "la agencia de viajes",
+        "l'agence de voyages"
       ],
       [
         "quizá",
