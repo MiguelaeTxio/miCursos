@@ -1,0 +1,3450 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u12",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e001",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "Femenino de «un infirmier»:",
+      "options": [
+        {
+          "text": "une infirmière",
+          "correct": true
+        },
+        {
+          "text": "une infirmiere",
+          "why": "Lleva acento grave: infirmière."
+        },
+        {
+          "text": "une infirmiée",
+          "why": "Se dice infirmière."
+        },
+        {
+          "text": "une infirmier",
+          "why": "Hay que cambiar a -ière."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e002",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "Femenino de «un acteur»:",
+      "options": [
+        {
+          "text": "une actrice",
+          "correct": true
+        },
+        {
+          "text": "une acteuse",
+          "why": "-teur → -trice: actrice."
+        },
+        {
+          "text": "une acteure",
+          "why": "Se dice actrice."
+        },
+        {
+          "text": "une acteur",
+          "why": "Hay que cambiar la terminación."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e003",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "Femenino de «un vendeur»:",
+      "options": [
+        {
+          "text": "une vendeuse",
+          "correct": true
+        },
+        {
+          "text": "une vendrice",
+          "why": "-eur → -euse: vendeuse."
+        },
+        {
+          "text": "une vendeure",
+          "why": "Se dice vendeuse."
+        },
+        {
+          "text": "une vendeur",
+          "why": "Hay que cambiar la terminación."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e004",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "Femenino de «un serveur»:",
+      "options": [
+        {
+          "text": "une serveuse",
+          "correct": true
+        },
+        {
+          "text": "une servrice",
+          "why": "-eur → -euse: serveuse."
+        },
+        {
+          "text": "une serveure",
+          "why": "Se dice serveuse."
+        },
+        {
+          "text": "une servante",
+          "why": "Servante es «sirvienta»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e005",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "Femenino de «un boulanger»:",
+      "options": [
+        {
+          "text": "une boulangère",
+          "correct": true
+        },
+        {
+          "text": "une boulangeuse",
+          "why": "-er → -ère: boulangère."
+        },
+        {
+          "text": "une boulangerie",
+          "why": "Boulangerie es la panadería."
+        },
+        {
+          "text": "une boulangere",
+          "why": "Lleva acento: boulangère."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e006",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "Femenino de «un musicien»:",
+      "options": [
+        {
+          "text": "une musicienne",
+          "correct": true
+        },
+        {
+          "text": "une musiciene",
+          "why": "Se dobla la n: musicienne."
+        },
+        {
+          "text": "une musicien",
+          "why": "Hay que añadir -ne."
+        },
+        {
+          "text": "une musicante",
+          "why": "Se dice musicienne."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e007",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "¿Qué profesión no cambia en femenino?",
+      "options": [
+        {
+          "text": "un / une journaliste",
+          "correct": true
+        },
+        {
+          "text": "un / une vendeur",
+          "why": "Vendeur → vendeuse."
+        },
+        {
+          "text": "un / une acteur",
+          "why": "Acteur → actrice."
+        },
+        {
+          "text": "un / une infirmier",
+          "why": "Infirmier → infirmière."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e008",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«Soy enfermera» se dice:",
+      "options": [
+        {
+          "text": "Je suis infirmière.",
+          "correct": true
+        },
+        {
+          "text": "Je suis une infirmière.",
+          "why": "Con être + profesión, sin artículo."
+        },
+        {
+          "text": "J'ai infirmière.",
+          "why": "Se dice je suis."
+        },
+        {
+          "text": "Je suis l'infirmière.",
+          "why": "Para la profesión: sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e009",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«Es ingeniero» (él) se dice:",
+      "options": [
+        {
+          "text": "Il est ingénieur.",
+          "correct": true
+        },
+        {
+          "text": "Il est un ingénieur.",
+          "why": "Con il est + profesión: sin artículo."
+        },
+        {
+          "text": "C'est ingénieur.",
+          "why": "Con c'est: c'est un ingénieur."
+        },
+        {
+          "text": "Il a ingénieur.",
+          "why": "Se dice il est."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e010",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "¿Dónde trabaja un cocinero?",
+      "options": [
+        {
+          "text": "dans une cuisine de restaurant",
+          "correct": true
+        },
+        {
+          "text": "dans une école",
+          "why": "Ahí trabaja el profesor."
+        },
+        {
+          "text": "dans un hôpital (en el quirófano)",
+          "why": "Ahí trabaja el cirujano."
+        },
+        {
+          "text": "dans un garage",
+          "why": "Ahí trabaja el mecánico."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e011",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "¿Dónde trabaja un mecánico?",
+      "options": [
+        {
+          "text": "dans un garage",
+          "correct": true
+        },
+        {
+          "text": "dans une banque",
+          "why": "Ahí trabaja el banquero."
+        },
+        {
+          "text": "dans une pharmacie",
+          "why": "Ahí trabaja el farmacéutico."
+        },
+        {
+          "text": "dans une ferme",
+          "why": "Ahí trabaja el agricultor."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e012",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "¿Quién trabaja en una farmacia?",
+      "options": [
+        {
+          "text": "le pharmacien",
+          "correct": true
+        },
+        {
+          "text": "le facteur",
+          "why": "El cartero reparte correo."
+        },
+        {
+          "text": "le coiffeur",
+          "why": "El peluquero trabaja en la peluquería."
+        },
+        {
+          "text": "le boucher",
+          "why": "El carnicero trabaja en la carnicería."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e013",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "¿Quién reparte las cartas?",
+      "options": [
+        {
+          "text": "le facteur",
+          "correct": true
+        },
+        {
+          "text": "le fermier",
+          "why": "Es el granjero."
+        },
+        {
+          "text": "le policier",
+          "why": "Es el policía."
+        },
+        {
+          "text": "le pompier",
+          "why": "Es el bombero."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e014",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "¿Quién apaga los incendios?",
+      "options": [
+        {
+          "text": "le pompier",
+          "correct": true
+        },
+        {
+          "text": "le pommier",
+          "why": "Pommier es el manzano."
+        },
+        {
+          "text": "le plombier",
+          "why": "Plombier es el fontanero."
+        },
+        {
+          "text": "le policier",
+          "why": "Es el policía."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e015",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«El fontanero» se dice:",
+      "options": [
+        {
+          "text": "le plombier",
+          "correct": true
+        },
+        {
+          "text": "le pompier",
+          "why": "Es el bombero."
+        },
+        {
+          "text": "le fontainier",
+          "why": "Se dice plombier."
+        },
+        {
+          "text": "le plomb",
+          "why": "Plomb es «plomo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e016",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«El abogado» se dice:",
+      "options": [
+        {
+          "text": "l'avocat",
+          "correct": true
+        },
+        {
+          "text": "l'abogat",
+          "why": "Se dice avocat."
+        },
+        {
+          "text": "le juge",
+          "why": "Es el juez."
+        },
+        {
+          "text": "l'avocate",
+          "why": "Es el femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e017",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«Trabajo en una oficina» se dice:",
+      "options": [
+        {
+          "text": "Je travaille dans un bureau.",
+          "correct": true
+        },
+        {
+          "text": "Je travaille en un bureau.",
+          "why": "Se dice dans un bureau."
+        },
+        {
+          "text": "Je travaille à un bureau.",
+          "why": "Se dice dans un bureau."
+        },
+        {
+          "text": "Je travaille dans une oficine.",
+          "why": "Oficina: bureau."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e018",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«Estoy en paro» se dice:",
+      "options": [
+        {
+          "text": "Je suis au chômage.",
+          "correct": true
+        },
+        {
+          "text": "Je suis en chômage.",
+          "why": "Se dice au chômage."
+        },
+        {
+          "text": "Je suis à paro.",
+          "why": "Se dice au chômage."
+        },
+        {
+          "text": "J'ai chômage.",
+          "why": "Se dice être au chômage."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e019",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«Estoy jubilado» se dice:",
+      "options": [
+        {
+          "text": "Je suis retraité.",
+          "correct": true
+        },
+        {
+          "text": "Je suis jubilé.",
+          "why": "Se dice retraité."
+        },
+        {
+          "text": "Je suis en retraite de.",
+          "why": "Se dice retraité o à la retraite."
+        },
+        {
+          "text": "J'ai retraité.",
+          "why": "Se dice je suis retraité."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e020",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "choice",
+      "prompt": "«¿A qué te dedicas?» se dice:",
+      "options": [
+        {
+          "text": "Qu'est-ce que tu fais dans la vie ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que tu dédies ?",
+          "why": "Se dice qu'est-ce que tu fais dans la vie."
+        },
+        {
+          "text": "Quel est ta travail ?",
+          "why": "Travail es masculino: ton travail."
+        },
+        {
+          "text": "Tu fais quoi de profession à ?",
+          "why": "Se dice qu'est-ce que tu fais dans la vie."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e021",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est ___. Elle est infirmière. (enfermero)",
+      "answers": [
+        "infirmier"
+      ],
+      "explanation": "Infirmier."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e022",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est acteur. Elle est ___.",
+      "answers": [
+        "actrice"
+      ],
+      "explanation": "-teur → -trice."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e023",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est coiffeur. Elle est ___.",
+      "answers": [
+        "coiffeuse"
+      ],
+      "explanation": "-eur → -euse."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e024",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est boulanger. Elle est ___.",
+      "answers": [
+        "boulangère"
+      ],
+      "explanation": "-er → -ère."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e025",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est pharmacien. Elle est ___.",
+      "answers": [
+        "pharmacienne"
+      ],
+      "explanation": "-ien → -ienne."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e026",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est cuisinier. Elle est ___.",
+      "answers": [
+        "cuisinière"
+      ],
+      "explanation": "-ier → -ière."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e027",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est directeur. Elle est ___.",
+      "answers": [
+        "directrice"
+      ],
+      "explanation": "-teur → -trice."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e028",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est avocat. Elle est ___.",
+      "answers": [
+        "avocate"
+      ],
+      "explanation": "Se añade -e."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e029",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il est journaliste. Elle est ___.",
+      "answers": [
+        "journaliste"
+      ],
+      "explanation": "No cambia."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e030",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le ___ apporte le courrier. (cartero)",
+      "answers": [
+        "facteur"
+      ],
+      "explanation": "Le facteur."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e031",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le ___ répare les voitures. (mecánico)",
+      "answers": [
+        "mécanicien"
+      ],
+      "explanation": "Le mécanicien."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e032",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le ___ éteint les incendies. (bombero)",
+      "answers": [
+        "pompier"
+      ],
+      "explanation": "Le pompier."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e033",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le ___ répare les fuites d'eau. (fontanero)",
+      "answers": [
+        "plombier"
+      ],
+      "explanation": "Le plombier."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e034",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le professeur travaille dans une ___. (escuela)",
+      "answers": [
+        "école"
+      ],
+      "explanation": "Une école."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e035",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le médecin travaille dans un ___. (hospital)",
+      "answers": [
+        "hôpital"
+      ],
+      "explanation": "Un hôpital."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e036",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Le vendeur travaille dans un ___. (tienda)",
+      "answers": [
+        "magasin"
+      ],
+      "explanation": "Un magasin."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e037",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Je suis au ___ depuis trois mois. (paro)",
+      "answers": [
+        "chômage"
+      ],
+      "explanation": "Au chômage."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e038",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Mon grand-père est ___. (jubilado)",
+      "answers": [
+        "retraité"
+      ],
+      "explanation": "Retraité."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e039",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce que vous faites dans la ___ ? (vida)",
+      "answers": [
+        "vie"
+      ],
+      "explanation": "Dans la vie."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.e040",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Elle est ___ dans une banque. (empleada)",
+      "answers": [
+        "employée"
+      ],
+      "explanation": "Employée."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e001",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Todo va bien» se dice:",
+      "options": [
+        {
+          "text": "Tout va bien.",
+          "correct": true
+        },
+        {
+          "text": "Tous va bien.",
+          "why": "Pronombre singular: tout."
+        },
+        {
+          "text": "Toute va bien.",
+          "why": "Pronombre neutro: tout."
+        },
+        {
+          "text": "Le tout va bien.",
+          "why": "Sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e002",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Nada es fácil» se dice:",
+      "options": [
+        {
+          "text": "Rien n'est facile.",
+          "correct": true
+        },
+        {
+          "text": "Rien est facile.",
+          "why": "Rien sujeto + ne."
+        },
+        {
+          "text": "Rien n'est pas facile.",
+          "why": "Sin pas."
+        },
+        {
+          "text": "Ne rien est facile.",
+          "why": "Rien va primero."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e003",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Nadie sabe» se dice:",
+      "options": [
+        {
+          "text": "Personne ne sait.",
+          "correct": true
+        },
+        {
+          "text": "Personne sait.",
+          "why": "Personne sujeto + ne."
+        },
+        {
+          "text": "Personne ne sait pas.",
+          "why": "Sin pas."
+        },
+        {
+          "text": "Personne ne savent.",
+          "why": "Singular: sait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e004",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Cada día» se dice:",
+      "options": [
+        {
+          "text": "chaque jour",
+          "correct": true
+        },
+        {
+          "text": "chaque jours",
+          "why": "Chaque va con singular."
+        },
+        {
+          "text": "chaques jours",
+          "why": "Chaque es invariable y va con singular."
+        },
+        {
+          "text": "cada jour",
+          "why": "Se dice chaque."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e005",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Varios correos» se dice:",
+      "options": [
+        {
+          "text": "plusieurs e-mails",
+          "correct": true
+        },
+        {
+          "text": "plusieurs e-mail",
+          "why": "Plusieurs va con plural."
+        },
+        {
+          "text": "plusieur e-mails",
+          "why": "Se escribe plusieurs."
+        },
+        {
+          "text": "plusieurs des e-mails",
+          "why": "Sin des."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e006",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Algunos amigos» se dice:",
+      "options": [
+        {
+          "text": "quelques amis",
+          "correct": true
+        },
+        {
+          "text": "quelque amis",
+          "why": "En plural: quelques."
+        },
+        {
+          "text": "quelques ami",
+          "why": "Plural: amis."
+        },
+        {
+          "text": "des quelques amis",
+          "why": "Sin des."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e007",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Todos los días» se dice:",
+      "options": [
+        {
+          "text": "tous les jours",
+          "correct": true
+        },
+        {
+          "text": "tout les jours",
+          "why": "Plural masculino: tous."
+        },
+        {
+          "text": "toutes les jours",
+          "why": "Jour es masculino."
+        },
+        {
+          "text": "tous jours",
+          "why": "Falta les."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e008",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Toda la noche» se dice:",
+      "options": [
+        {
+          "text": "toute la nuit",
+          "correct": true
+        },
+        {
+          "text": "tout la nuit",
+          "why": "Femenino: toute."
+        },
+        {
+          "text": "toutes la nuit",
+          "why": "Singular: toute."
+        },
+        {
+          "text": "tout le nuit",
+          "why": "Nuit es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e009",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Todo el mundo» se dice:",
+      "options": [
+        {
+          "text": "tout le monde",
+          "correct": true
+        },
+        {
+          "text": "tous le monde",
+          "why": "Se dice tout le monde."
+        },
+        {
+          "text": "toute le monde",
+          "why": "Monde es masculino."
+        },
+        {
+          "text": "tout monde",
+          "why": "Falta le."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e010",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Todas las chicas» se dice:",
+      "options": [
+        {
+          "text": "toutes les filles",
+          "correct": true
+        },
+        {
+          "text": "tous les filles",
+          "why": "Femenino plural: toutes."
+        },
+        {
+          "text": "toute les filles",
+          "why": "Plural: toutes."
+        },
+        {
+          "text": "tout les filles",
+          "why": "Femenino plural: toutes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e011",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "Completa: J'écris ___ jour à ma mère.",
+      "options": [
+        {
+          "text": "chaque",
+          "correct": true
+        },
+        {
+          "text": "tous",
+          "why": "Tous necesita les y plural."
+        },
+        {
+          "text": "plusieurs",
+          "why": "Plusieurs va con plural."
+        },
+        {
+          "text": "quelques",
+          "why": "Quelques va con plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e012",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "Completa: Il a ___ voitures.",
+      "options": [
+        {
+          "text": "plusieurs",
+          "correct": true
+        },
+        {
+          "text": "chaque",
+          "why": "Chaque va con singular."
+        },
+        {
+          "text": "tout",
+          "why": "Tout no se usa así."
+        },
+        {
+          "text": "personne",
+          "why": "Personne es pronombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e013",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "Completa: ___ le monde est là ?",
+      "options": [
+        {
+          "text": "Tout",
+          "correct": true
+        },
+        {
+          "text": "Tous",
+          "why": "Se dice tout le monde."
+        },
+        {
+          "text": "Toute",
+          "why": "Monde es masculino."
+        },
+        {
+          "text": "Chaque",
+          "why": "Se dice tout le monde."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e014",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "Completa: Je n'ai ___ mangé.",
+      "options": [
+        {
+          "text": "rien",
+          "correct": true
+        },
+        {
+          "text": "personne",
+          "why": "Personne es «nadie»."
+        },
+        {
+          "text": "tout",
+          "why": "Tout es «todo»."
+        },
+        {
+          "text": "chaque",
+          "why": "Chaque es determinante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e015",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "Completa: Il n'y a ___ dans la salle.",
+      "options": [
+        {
+          "text": "personne",
+          "correct": true
+        },
+        {
+          "text": "rien",
+          "why": "Con personas: personne."
+        },
+        {
+          "text": "chaque",
+          "why": "Chaque es determinante."
+        },
+        {
+          "text": "tout",
+          "why": "Tout es «todo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e016",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Algo» se dice:",
+      "options": [
+        {
+          "text": "quelque chose",
+          "correct": true
+        },
+        {
+          "text": "quelques choses",
+          "why": "Algo: quelque chose, en singular."
+        },
+        {
+          "text": "quelque choses",
+          "why": "Se dice quelque chose."
+        },
+        {
+          "text": "une chose quelque",
+          "why": "Se dice quelque chose."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e017",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«Alguien» se dice:",
+      "options": [
+        {
+          "text": "quelqu'un",
+          "correct": true
+        },
+        {
+          "text": "quelque un",
+          "why": "Se escribe quelqu'un."
+        },
+        {
+          "text": "quelqu'une personne",
+          "why": "Se dice quelqu'un."
+        },
+        {
+          "text": "personne",
+          "why": "Personne es «nadie»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e018",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "«¿Hay alguien?» se dice:",
+      "options": [
+        {
+          "text": "Il y a quelqu'un ?",
+          "correct": true
+        },
+        {
+          "text": "Il y a personne ?",
+          "why": "Personne es «nadie»."
+        },
+        {
+          "text": "Il y a quelque un ?",
+          "why": "Se escribe quelqu'un."
+        },
+        {
+          "text": "Il y a quelque chose un ?",
+          "why": "Se dice quelqu'un."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e019",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Chaque élève a un livre.",
+          "correct": true
+        },
+        {
+          "text": "Chaque élèves ont un livre.",
+          "why": "Chaque va con singular."
+        },
+        {
+          "text": "Chaque les élèves ont un livre.",
+          "why": "Sin les."
+        },
+        {
+          "text": "Tous élève a un livre.",
+          "why": "Se dice chaque élève o tous les élèves."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e020",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'ai quelques questions.",
+          "correct": true
+        },
+        {
+          "text": "J'ai quelque questions.",
+          "why": "Plural: quelques."
+        },
+        {
+          "text": "J'ai des quelques questions.",
+          "why": "Sin des."
+        },
+        {
+          "text": "J'ai quelques question.",
+          "why": "Plural: questions."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e021",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ va bien, merci ! (todo)",
+      "answers": [
+        "Tout"
+      ],
+      "explanation": "Tout."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e022",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ ne sait la réponse. (nadie)",
+      "answers": [
+        "Personne"
+      ],
+      "explanation": "Personne."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e023",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ n'est simple. (nada)",
+      "answers": [
+        "Rien"
+      ],
+      "explanation": "Rien."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e024",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ matin, je bois un café. (cada)",
+      "answers": [
+        "Chaque"
+      ],
+      "explanation": "Chaque + singular."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e025",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: J'ai ___ amis en France. (varios)",
+      "answers": [
+        "plusieurs"
+      ],
+      "explanation": "Plusieurs."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e026",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Il reste ___ minutes. (algunos)",
+      "answers": [
+        "quelques"
+      ],
+      "explanation": "Quelques."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e027",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Je travaille ___ les jours. (todos)",
+      "answers": [
+        "tous"
+      ],
+      "explanation": "Tous les jours."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e028",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Elle a dansé ___ la nuit. (toda)",
+      "answers": [
+        "toute"
+      ],
+      "explanation": "Toute la nuit."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e029",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ le monde est content. (todo)",
+      "answers": [
+        "Tout"
+      ],
+      "explanation": "Tout le monde."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e030",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ les filles sont parties. (todas)",
+      "answers": [
+        "Toutes"
+      ],
+      "explanation": "Toutes les filles."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e031",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais ___ chose à boire. (algo)",
+      "answers": [
+        "quelque"
+      ],
+      "explanation": "Quelque chose."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e032",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___'un a appelé pour toi. (alguien)",
+      "answers": [
+        "Quelqu"
+      ],
+      "explanation": "Quelqu'un."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e033",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Il n'y a ___ dans le frigo. (nada)",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Rien."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e034",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Je ne connais ___ ici. (nadie)",
+      "answers": [
+        "personne"
+      ],
+      "explanation": "Personne."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e035",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Il a ___ mangé ! Il n'y a plus rien. (todo)",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Tout."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e036",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ jour est différent. (cada)",
+      "answers": [
+        "Chaque"
+      ],
+      "explanation": "Chaque."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e037",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: J'ai lu ___ livres de cet auteur. (varios)",
+      "answers": [
+        "plusieurs"
+      ],
+      "explanation": "Plusieurs."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e038",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: ___ les semaines, je vais à la piscine. (todas)",
+      "answers": [
+        "Toutes"
+      ],
+      "explanation": "Toutes les semaines."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e039",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: Il y a ___ personnes devant la porte. (algunas)",
+      "answers": [
+        "quelques"
+      ],
+      "explanation": "Quelques."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.e040",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "type": "gap",
+      "prompt": "Completa: J'ai écrit à ___ mes collègues. (todos)",
+      "answers": [
+        "tous"
+      ],
+      "explanation": "Tous mes collègues."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e001",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "En un formulario, «Nom» significa:",
+      "options": [
+        {
+          "text": "apellido",
+          "correct": true
+        },
+        {
+          "text": "nombre de pila",
+          "why": "Eso es prénom."
+        },
+        {
+          "text": "número",
+          "why": "Número es numéro."
+        },
+        {
+          "text": "nacionalidad",
+          "why": "Eso es nationalité."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e002",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "En un formulario, «Prénom» significa:",
+      "options": [
+        {
+          "text": "nombre de pila",
+          "correct": true
+        },
+        {
+          "text": "apellido",
+          "why": "Eso es nom."
+        },
+        {
+          "text": "profesión",
+          "why": "Eso es profession."
+        },
+        {
+          "text": "pronombre",
+          "why": "No en un formulario."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e003",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Fecha de nacimiento» se dice:",
+      "options": [
+        {
+          "text": "date de naissance",
+          "correct": true
+        },
+        {
+          "text": "date de naissage",
+          "why": "Se dice naissance."
+        },
+        {
+          "text": "jour de né",
+          "why": "Se dice date de naissance."
+        },
+        {
+          "text": "date de nacimiento",
+          "why": "Se dice date de naissance."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e004",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Lugar de nacimiento» se dice:",
+      "options": [
+        {
+          "text": "lieu de naissance",
+          "correct": true
+        },
+        {
+          "text": "place de naissance",
+          "why": "Se dice lieu de naissance."
+        },
+        {
+          "text": "lieu de né",
+          "why": "Se dice lieu de naissance."
+        },
+        {
+          "text": "ville naître",
+          "why": "Se dice lieu de naissance."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e005",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Domicilio / dirección» se dice:",
+      "options": [
+        {
+          "text": "adresse",
+          "correct": true
+        },
+        {
+          "text": "direction",
+          "why": "Direction es «dirección» (sentido)."
+        },
+        {
+          "text": "domicile postal",
+          "why": "En formularios: adresse."
+        },
+        {
+          "text": "adrès",
+          "why": "Se escribe adresse."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e006",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Código postal» se dice:",
+      "options": [
+        {
+          "text": "code postal",
+          "correct": true
+        },
+        {
+          "text": "code de poste",
+          "why": "Se dice code postal."
+        },
+        {
+          "text": "numéro postal",
+          "why": "Se dice code postal."
+        },
+        {
+          "text": "postal code",
+          "why": "En francés: code postal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e007",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Estado civil» se dice:",
+      "options": [
+        {
+          "text": "situation de famille",
+          "correct": true
+        },
+        {
+          "text": "état de famille",
+          "why": "Se dice situation de famille (o état civil)."
+        },
+        {
+          "text": "situation civile mariée",
+          "why": "Se dice situation de famille."
+        },
+        {
+          "text": "statut amoureux",
+          "why": "No en un formulario."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e008",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Soltero» se dice:",
+      "options": [
+        {
+          "text": "célibataire",
+          "correct": true
+        },
+        {
+          "text": "seul",
+          "why": "Seul es «solo»."
+        },
+        {
+          "text": "solitaire",
+          "why": "Solitaire es «solitario»."
+        },
+        {
+          "text": "soltaire",
+          "why": "Se dice célibataire."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e009",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Casado» se dice:",
+      "options": [
+        {
+          "text": "marié",
+          "correct": true
+        },
+        {
+          "text": "casé",
+          "why": "Se dice marié."
+        },
+        {
+          "text": "mariage",
+          "why": "Mariage es la boda."
+        },
+        {
+          "text": "mari",
+          "why": "Mari es «marido»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e010",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Divorciado» se dice:",
+      "options": [
+        {
+          "text": "divorcé",
+          "correct": true
+        },
+        {
+          "text": "divorcié",
+          "why": "Se escribe divorcé."
+        },
+        {
+          "text": "divorce",
+          "why": "Divorce es el divorcio."
+        },
+        {
+          "text": "séparé de divorcé",
+          "why": "Se dice divorcé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e011",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Teléfono móvil» en un formulario se dice:",
+      "options": [
+        {
+          "text": "téléphone portable",
+          "correct": true
+        },
+        {
+          "text": "téléphone mobile mobile",
+          "why": "Se dice téléphone portable."
+        },
+        {
+          "text": "téléphone mouvant",
+          "why": "Se dice portable."
+        },
+        {
+          "text": "cellule",
+          "why": "Se dice portable."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e012",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Correo electrónico» en un formulario se dice:",
+      "options": [
+        {
+          "text": "adresse électronique / e-mail",
+          "correct": true
+        },
+        {
+          "text": "courrier électrique",
+          "why": "Se dice adresse électronique."
+        },
+        {
+          "text": "lettre électronique",
+          "why": "Se dice adresse électronique."
+        },
+        {
+          "text": "e-adresse",
+          "why": "Se dice adresse électronique o e-mail."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e013",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Firma» se dice:",
+      "options": [
+        {
+          "text": "signature",
+          "correct": true
+        },
+        {
+          "text": "firme",
+          "why": "Firme es «empresa»."
+        },
+        {
+          "text": "signe",
+          "why": "Signe es «signo»."
+        },
+        {
+          "text": "nom écrit",
+          "why": "Se dice signature."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e014",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Fecha» (de hoy, al firmar) se dice:",
+      "options": [
+        {
+          "text": "date",
+          "correct": true
+        },
+        {
+          "text": "dater",
+          "why": "Dater es el verbo."
+        },
+        {
+          "text": "jour",
+          "why": "En el formulario: date."
+        },
+        {
+          "text": "fecha",
+          "why": "Se dice date."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e015",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Nacionalidad» se dice:",
+      "options": [
+        {
+          "text": "nationalité",
+          "correct": true
+        },
+        {
+          "text": "nation",
+          "why": "Nation es «nación»."
+        },
+        {
+          "text": "national",
+          "why": "National es adjetivo."
+        },
+        {
+          "text": "nationalidad",
+          "why": "Se dice nationalité."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e016",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "En un formulario, «Profession» significa:",
+      "options": [
+        {
+          "text": "profesión",
+          "correct": true
+        },
+        {
+          "text": "profesor",
+          "why": "Profesor es professeur."
+        },
+        {
+          "text": "promoción",
+          "why": "Promoción es promotion."
+        },
+        {
+          "text": "provincia",
+          "why": "Provincia es province."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e017",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«Rellenar un formulario» se dice:",
+      "options": [
+        {
+          "text": "remplir un formulaire",
+          "correct": true
+        },
+        {
+          "text": "rellener un formulaire",
+          "why": "Se dice remplir."
+        },
+        {
+          "text": "remplir un formulair",
+          "why": "Se escribe formulaire."
+        },
+        {
+          "text": "compléter un formulario",
+          "why": "Se dice formulaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e018",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "«En mayúsculas» se dice:",
+      "options": [
+        {
+          "text": "en majuscules",
+          "correct": true
+        },
+        {
+          "text": "en minuscules",
+          "why": "Minuscules son minúsculas."
+        },
+        {
+          "text": "en mayuscules",
+          "why": "Se escribe majuscules."
+        },
+        {
+          "text": "en grandes lettres",
+          "why": "Se dice en majuscules."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e019",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "Nom : Pérez. Prénom : Ana. ¿Cuál es su apellido?",
+      "options": [
+        {
+          "text": "Pérez",
+          "correct": true
+        },
+        {
+          "text": "Ana",
+          "why": "Ana es el prénom."
+        },
+        {
+          "text": "Ana Pérez",
+          "why": "El nom es solo el apellido."
+        },
+        {
+          "text": "No se sabe",
+          "why": "El nom es Pérez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e020",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "choice",
+      "prompt": "¿Cómo se escribe una fecha de nacimiento en Francia?",
+      "options": [
+        {
+          "text": "15/03/1990 (día/mes/año)",
+          "correct": true
+        },
+        {
+          "text": "03/15/1990 (mes/día/año)",
+          "why": "En Francia: día/mes/año."
+        },
+        {
+          "text": "1990/15/03",
+          "why": "En Francia: día/mes/año."
+        },
+        {
+          "text": "15-1990-03",
+          "why": "En Francia: día/mes/año."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.formularios.e021",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ : Martin (apellido)",
+      "answers": [
+        "Nom"
+      ],
+      "explanation": "Nom."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e022",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ : Sophie (nombre)",
+      "answers": [
+        "Prénom"
+      ],
+      "explanation": "Prénom."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e023",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Date de ___ : 12/04/1985 (nacimiento)",
+      "answers": [
+        "naissance"
+      ],
+      "explanation": "Date de naissance."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e024",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ de naissance : Séville (lugar)",
+      "answers": [
+        "Lieu"
+      ],
+      "explanation": "Lieu de naissance."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e025",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ : 12 rue de la Paix (dirección)",
+      "answers": [
+        "Adresse"
+      ],
+      "explanation": "Adresse."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e026",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Code ___ : 75002",
+      "answers": [
+        "postal"
+      ],
+      "explanation": "Code postal."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e027",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ : espagnole (nacionalidad)",
+      "answers": [
+        "Nationalité"
+      ],
+      "explanation": "Nationalité."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e028",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ : professeure (profesión)",
+      "answers": [
+        "Profession"
+      ],
+      "explanation": "Profession."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e029",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Situation de famille : ___ (soltero)",
+      "answers": [
+        "célibataire"
+      ],
+      "explanation": "Célibataire."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e030",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Situation de famille : ___ (casada)",
+      "answers": [
+        "mariée"
+      ],
+      "explanation": "Mariée."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e031",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Téléphone ___ : 06 12 34 56 78 (móvil)",
+      "answers": [
+        "portable"
+      ],
+      "explanation": "Portable."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e032",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Adresse ___ : ana@mail.com (electrónica)",
+      "answers": [
+        "électronique"
+      ],
+      "explanation": "Adresse électronique."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e033",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: ___ : (firma)",
+      "answers": [
+        "Signature"
+      ],
+      "explanation": "Signature."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e034",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Écrivez votre nom en ___. (mayúsculas)",
+      "answers": [
+        "majuscules"
+      ],
+      "explanation": "En majuscules."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e035",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Je dois ___ ce formulaire. (rellenar)",
+      "answers": [
+        "remplir"
+      ],
+      "explanation": "Remplir."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e036",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Pouvez-vous ___ votre nom, s'il vous plaît ? (deletrear)",
+      "answers": [
+        "épeler"
+      ],
+      "explanation": "Épeler."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e037",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Je suis ___ le 3 mai 1992. (nacido)",
+      "answers": [
+        "né"
+      ],
+      "explanation": "Je suis né."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e038",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: J'___ 12 rue Victor-Hugo, à Lille. (vivo)",
+      "answers": [
+        "habite"
+      ],
+      "explanation": "J'habite."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e039",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Vous êtes de quelle ___ ? (nacionalidad)",
+      "answers": [
+        "nationalité"
+      ],
+      "explanation": "Nationalité."
+    },
+    {
+      "id": "fr-a2.u12.formularios.e040",
+      "conceptId": "fr-a2.u12.formularios",
+      "type": "gap",
+      "prompt": "Completa: Quelle est votre ___ ? — Je suis ingénieur. (profesión)",
+      "answers": [
+        "profession"
+      ],
+      "explanation": "Profession."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u12.l01",
+      "kind": "listening",
+      "title": "Un entretien d'embauche",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, asseyez-vous. Vous vous appelez comment ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ana López. J'ai vingt-huit ans, je suis espagnole."
+        },
+        {
+          "speaker": "A",
+          "text": "Quelle est votre profession ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je suis cuisinière. J'ai travaillé quatre ans dans un restaurant à Madrid."
+        },
+        {
+          "speaker": "A",
+          "text": "Et pourquoi voulez-vous travailler chez nous ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Parce que j'adore la cuisine française et je veux apprendre."
+        },
+        {
+          "speaker": "A",
+          "text": "Très bien. Vous pouvez commencer lundi ?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u12.l01.q1",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Quelle est la nationalité d'Ana ?",
+          "options": [
+            {
+              "text": "Espagnole",
+              "correct": true
+            },
+            {
+              "text": "Française",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Portugaise",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Mexicaine",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l01.q2",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Quelle est sa profession ?",
+          "options": [
+            {
+              "text": "Cuisinière",
+              "correct": true
+            },
+            {
+              "text": "Serveuse",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vendeuse",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Infirmière",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l01.q3",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Où a-t-elle travaillé ?",
+          "options": [
+            {
+              "text": "Dans un restaurant à Madrid",
+              "correct": true
+            },
+            {
+              "text": "Dans un hôtel à Paris",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans une boulangerie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans une école",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l01.q4",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Quand peut-elle commencer ?",
+          "options": [
+            {
+              "text": "Lundi",
+              "correct": true
+            },
+            {
+              "text": "Demain",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans un mois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Samedi",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.l02",
+      "kind": "listening",
+      "title": "À la mairie",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, je voudrais m'inscrire à la bibliothèque."
+        },
+        {
+          "speaker": "B",
+          "text": "Bien sûr. Votre nom, s'il vous plaît ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Dupont, D-U-P-O-N-T. Prénom : Marc."
+        },
+        {
+          "speaker": "B",
+          "text": "Votre date de naissance ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Le 7 octobre 1990."
+        },
+        {
+          "speaker": "B",
+          "text": "Et votre adresse ?"
+        },
+        {
+          "speaker": "A",
+          "text": "15, rue des Lilas, à Nantes. Le code postal, c'est 44000."
+        },
+        {
+          "speaker": "B",
+          "text": "Merci. Signez ici, s'il vous plaît."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u12.l02.q1",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Quel est le nom de famille ?",
+          "options": [
+            {
+              "text": "Dupont",
+              "correct": true
+            },
+            {
+              "text": "Marc",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Lilas",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Nantes",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l02.q2",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Quand est-il né ?",
+          "options": [
+            {
+              "text": "Le 7 octobre 1990",
+              "correct": true
+            },
+            {
+              "text": "Le 17 octobre 1990",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le 7 novembre 1990",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le 7 octobre 1980",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l02.q3",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Quel est le code postal ?",
+          "options": [
+            {
+              "text": "44000",
+              "correct": true
+            },
+            {
+              "text": "15000",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "40400",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "44100",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l02.q4",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Que doit-il faire à la fin ?",
+          "options": [
+            {
+              "text": "Signer",
+              "correct": true
+            },
+            {
+              "text": "Payer",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Revenir demain",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Montrer son passeport",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.l03",
+      "kind": "listening",
+      "title": "Les métiers de la famille",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce qu'ils font, tes parents ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mon père est pompier et ma mère est infirmière à l'hôpital."
+        },
+        {
+          "speaker": "A",
+          "text": "Ils travaillent tous les deux la nuit ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, plusieurs nuits par mois. Et toi ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ma mère est avocate et mon père est au chômage depuis quelques mois."
+        },
+        {
+          "speaker": "B",
+          "text": "Il cherche quelque chose ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, il a envoyé son CV à toutes les entreprises de la ville !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u12.l03.q1",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Que fait le père de B ?",
+          "options": [
+            {
+              "text": "Il est pompier",
+              "correct": true
+            },
+            {
+              "text": "Il est infirmier",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est avocat",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est au chômage",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l03.q2",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Où travaille la mère de B ?",
+          "options": [
+            {
+              "text": "À l'hôpital",
+              "correct": true
+            },
+            {
+              "text": "Au tribunal",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans une école",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la caserne",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l03.q3",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Combien de nuits travaillent-ils ?",
+          "options": [
+            {
+              "text": "Plusieurs nuits par mois",
+              "correct": true
+            },
+            {
+              "text": "Toutes les nuits",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une nuit par an",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l03.q4",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "À qui le père de A a-t-il envoyé son CV ?",
+          "options": [
+            {
+              "text": "À toutes les entreprises de la ville",
+              "correct": true
+            },
+            {
+              "text": "À quelques amis",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À une seule entreprise",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À personne",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.l04",
+      "kind": "listening",
+      "title": "Premier jour au bureau",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bienvenue ! Je vous présente l'équipe. Tout le monde est très sympa."
+        },
+        {
+          "speaker": "B",
+          "text": "Merci ! Je dois faire quelque chose de spécial aujourd'hui ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non, rien de spécial. D'abord, vous allez remplir quelques papiers."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. Et je commence à quelle heure chaque matin ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À neuf heures. Chaque employé a une heure pour déjeuner."
+        },
+        {
+          "speaker": "B",
+          "text": "Parfait. Et s'il y a un problème, je demande à qui ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À moi ! Je suis la directrice."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u12.l04.q1",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Comment est l'équipe ?",
+          "options": [
+            {
+              "text": "Tout le monde est sympa",
+              "correct": true
+            },
+            {
+              "text": "Personne n'est sympa",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quelques personnes sont sympas",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "On ne sait pas",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l04.q2",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Que doit faire B d'abord ?",
+          "options": [
+            {
+              "text": "Remplir quelques papiers",
+              "correct": true
+            },
+            {
+              "text": "Rencontrer le directeur",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Déjeuner",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l04.q3",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "À quelle heure commence-t-il chaque matin ?",
+          "options": [
+            {
+              "text": "À neuf heures",
+              "correct": true
+            },
+            {
+              "text": "À huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À dix heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À neuf heures et demie",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.l04.q4",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Qui est la femme qui parle ?",
+          "options": [
+            {
+              "text": "La directrice",
+              "correct": true
+            },
+            {
+              "text": "Une secrétaire",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une collègue",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La réceptionniste",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.r01",
+      "kind": "reading",
+      "title": "Offre d'emploi",
+      "text": "La boulangerie Au bon pain, à Bordeaux, cherche un vendeur ou une vendeuse pour le samedi et le dimanche, de sept heures à treize heures. Vous êtes souriant, aimable et vous aimez le contact avec les clients. Une première expérience dans le commerce est appréciée, mais pas obligatoire. Envoyez votre CV avec vos nom, prénom, adresse et numéro de téléphone à boulangerie.aubonpain@mail.fr.",
+      "questions": [
+        {
+          "id": "fr-a2.u12.r01.q1",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Que cherche la boulangerie ?",
+          "options": [
+            {
+              "text": "Un vendeur ou une vendeuse",
+              "correct": true
+            },
+            {
+              "text": "Un boulanger",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un livreur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un cuisinier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r01.q2",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Quels jours faut-il travailler ?",
+          "options": [
+            {
+              "text": "Le samedi et le dimanche",
+              "correct": true
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du lundi au vendredi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le mercredi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r01.q3",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "L'expérience est-elle obligatoire ?",
+          "options": [
+            {
+              "text": "Non",
+              "correct": true
+            },
+            {
+              "text": "Oui",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Oui, deux ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On ne sait pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r01.q4",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Qu'est-ce qu'il faut envoyer ?",
+          "options": [
+            {
+              "text": "Un CV avec ses coordonnées",
+              "correct": true
+            },
+            {
+              "text": "Une photo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une lettre de son ancien patron",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son passeport",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.r02",
+      "kind": "reading",
+      "title": "Fiche d'inscription",
+      "text": "Fiche d'inscription — Cours de français pour adultes. Nom : GARCÍA. Prénom : Lucía. Date de naissance : 22/06/1987. Lieu de naissance : Valence (Espagne). Nationalité : espagnole. Adresse : 8, avenue Jean-Jaurès, 69007 Lyon. Profession : infirmière. Situation de famille : mariée, deux enfants. Niveau de français : A2. Cours choisi : le mardi et le jeudi soir. Signature : L. García.",
+      "questions": [
+        {
+          "id": "fr-a2.u12.r02.q1",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Quel est le prénom de la personne ?",
+          "options": [
+            {
+              "text": "Lucía",
+              "correct": true
+            },
+            {
+              "text": "García",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Valence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jean",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r02.q2",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Où est-elle née ?",
+          "options": [
+            {
+              "text": "À Valence",
+              "correct": true
+            },
+            {
+              "text": "À Lyon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Madrid",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r02.q3",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Quelle est sa profession ?",
+          "options": [
+            {
+              "text": "Infirmière",
+              "correct": true
+            },
+            {
+              "text": "Professeure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Médecin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vendeuse",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r02.q4",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Quand a-t-elle cours ?",
+          "options": [
+            {
+              "text": "Le mardi et le jeudi soir",
+              "correct": true
+            },
+            {
+              "text": "Le lundi matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le samedi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.r03",
+      "kind": "reading",
+      "title": "Témoignage : changer de métier",
+      "text": "Je m'appelle Thomas. Pendant dix ans, j'ai été comptable dans une banque. Je travaillais dans un bureau, devant un ordinateur, toute la journée. Chaque matin, j'avais mal au ventre. Un jour, j'ai décidé de tout changer. J'ai fait une formation de quelques mois et maintenant, je suis jardinier ! Je travaille dehors, dans les parcs de la ville. Je gagne moins d'argent, mais je suis beaucoup plus heureux. Rien ne vaut la liberté !",
+      "questions": [
+        {
+          "id": "fr-a2.u12.r03.q1",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Quel était l'ancien métier de Thomas ?",
+          "options": [
+            {
+              "text": "Comptable",
+              "correct": true
+            },
+            {
+              "text": "Jardinier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Banquier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Informaticien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r03.q2",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Comment se sentait-il chaque matin ?",
+          "options": [
+            {
+              "text": "Il avait mal au ventre",
+              "correct": true
+            },
+            {
+              "text": "Il était heureux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il était fatigué",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il avait faim",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r03.q3",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Quel est son métier maintenant ?",
+          "options": [
+            {
+              "text": "Jardinier",
+              "correct": true
+            },
+            {
+              "text": "Comptable",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Professeur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Fleuriste",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r03.q4",
+          "conceptId": "fr-a2.u12.profesiones-lugares",
+          "prompt": "Où travaille-t-il maintenant ?",
+          "options": [
+            {
+              "text": "Dans les parcs de la ville",
+              "correct": true
+            },
+            {
+              "text": "Dans un bureau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une banque",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chez lui",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u12.r04",
+      "kind": "reading",
+      "title": "Le règlement du stage",
+      "text": "Bienvenue dans notre entreprise ! Pendant votre stage, chaque stagiaire a un tuteur qui répond à toutes ses questions. Vous travaillez du lundi au vendredi, de neuf heures à dix-sept heures. Tous les vendredis, il y a une réunion d'équipe. Personne ne doit partir avant la fin de la réunion. Vous recevez plusieurs documents le premier jour : lisez-les bien. À la fin du stage, vous devez écrire un rapport de quelques pages.",
+      "questions": [
+        {
+          "id": "fr-a2.u12.r04.q1",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Qui a un tuteur ?",
+          "options": [
+            {
+              "text": "Chaque stagiaire",
+              "correct": true
+            },
+            {
+              "text": "Quelques stagiaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le directeur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r04.q2",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Quand y a-t-il une réunion ?",
+          "options": [
+            {
+              "text": "Tous les vendredis",
+              "correct": true
+            },
+            {
+              "text": "Tous les lundis",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chaque jour",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une fois par mois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r04.q3",
+          "conceptId": "fr-a2.u12.indefinidos",
+          "prompt": "Qu'est-ce qu'on reçoit le premier jour ?",
+          "options": [
+            {
+              "text": "Plusieurs documents",
+              "correct": true
+            },
+            {
+              "text": "Un ordinateur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un salaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u12.r04.q4",
+          "conceptId": "fr-a2.u12.formularios",
+          "prompt": "Que faut-il écrire à la fin du stage ?",
+          "options": [
+            {
+              "text": "Un rapport de quelques pages",
+              "correct": true
+            },
+            {
+              "text": "Une lettre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un formulaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un CV",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "le médecin",
+        "l'hôpital"
+      ],
+      [
+        "l'infirmière",
+        "les patients"
+      ],
+      [
+        "le professeur",
+        "l'école"
+      ],
+      [
+        "le boulanger",
+        "la boulangerie"
+      ],
+      [
+        "le boucher",
+        "la boucherie"
+      ],
+      [
+        "le pharmacien",
+        "la pharmacie"
+      ],
+      [
+        "le coiffeur",
+        "le salon de coiffure"
+      ],
+      [
+        "le mécanicien",
+        "le garage"
+      ],
+      [
+        "le cuisinier",
+        "la cuisine"
+      ],
+      [
+        "le serveur",
+        "le restaurant"
+      ],
+      [
+        "le vendeur",
+        "le magasin"
+      ],
+      [
+        "le facteur",
+        "le courrier"
+      ],
+      [
+        "le pompier",
+        "l'incendie"
+      ],
+      [
+        "le policier",
+        "le commissariat"
+      ],
+      [
+        "l'avocat",
+        "le tribunal"
+      ],
+      [
+        "l'agriculteur",
+        "la ferme"
+      ],
+      [
+        "le jardinier",
+        "le parc"
+      ],
+      [
+        "le comptable",
+        "les chiffres"
+      ],
+      [
+        "le journaliste",
+        "le journal"
+      ],
+      [
+        "l'acteur",
+        "le théâtre"
+      ],
+      [
+        "le musicien",
+        "l'instrument"
+      ],
+      [
+        "le plombier",
+        "les tuyaux"
+      ],
+      [
+        "l'informaticien",
+        "l'ordinateur"
+      ],
+      [
+        "le pilote",
+        "l'avion"
+      ],
+      [
+        "le chauffeur",
+        "le bus"
+      ],
+      [
+        "le vétérinaire",
+        "les animaux"
+      ],
+      [
+        "le dentiste",
+        "les dents"
+      ],
+      [
+        "l'architecte",
+        "les plans"
+      ],
+      [
+        "le stagiaire",
+        "le stage"
+      ],
+      [
+        "le directeur",
+        "l'entreprise"
+      ]
+    ],
+    "bilingual": [
+      [
+        "el enfermero",
+        "l'infirmier"
+      ],
+      [
+        "la enfermera",
+        "l'infirmière"
+      ],
+      [
+        "el actor",
+        "l'acteur"
+      ],
+      [
+        "la actriz",
+        "l'actrice"
+      ],
+      [
+        "el dependiente",
+        "le vendeur"
+      ],
+      [
+        "la dependienta",
+        "la vendeuse"
+      ],
+      [
+        "el camarero",
+        "le serveur"
+      ],
+      [
+        "la camarera",
+        "la serveuse"
+      ],
+      [
+        "el panadero",
+        "le boulanger"
+      ],
+      [
+        "la panadera",
+        "la boulangère"
+      ],
+      [
+        "el bombero",
+        "le pompier"
+      ],
+      [
+        "el fontanero",
+        "le plombier"
+      ],
+      [
+        "el cartero",
+        "le facteur"
+      ],
+      [
+        "el abogado",
+        "l'avocat"
+      ],
+      [
+        "el mecánico",
+        "le mécanicien"
+      ],
+      [
+        "el peluquero",
+        "le coiffeur"
+      ],
+      [
+        "el contable",
+        "le comptable"
+      ],
+      [
+        "el jardinero",
+        "le jardinier"
+      ],
+      [
+        "el agricultor",
+        "l'agriculteur"
+      ],
+      [
+        "el jubilado",
+        "le retraité"
+      ],
+      [
+        "en paro",
+        "au chômage"
+      ],
+      [
+        "la oficina",
+        "le bureau"
+      ],
+      [
+        "la empresa",
+        "l'entreprise"
+      ],
+      [
+        "las prácticas",
+        "le stage"
+      ],
+      [
+        "el sueldo",
+        "le salaire"
+      ],
+      [
+        "la entrevista",
+        "l'entretien"
+      ],
+      [
+        "el currículum",
+        "le CV"
+      ],
+      [
+        "el apellido",
+        "le nom"
+      ],
+      [
+        "el nombre",
+        "le prénom"
+      ],
+      [
+        "la fecha de nacimiento",
+        "la date de naissance"
+      ],
+      [
+        "la dirección",
+        "l'adresse"
+      ],
+      [
+        "el código postal",
+        "le code postal"
+      ],
+      [
+        "soltero",
+        "célibataire"
+      ],
+      [
+        "casado",
+        "marié"
+      ],
+      [
+        "la firma",
+        "la signature"
+      ],
+      [
+        "rellenar",
+        "remplir"
+      ],
+      [
+        "todo",
+        "tout"
+      ],
+      [
+        "nada",
+        "rien"
+      ],
+      [
+        "nadie",
+        "personne"
+      ],
+      [
+        "cada",
+        "chaque"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p001",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Je suis ingénieur, je travaille dans un bureau."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p002",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Ma sœur est infirmière à l'hôpital."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p003",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Il est boulanger, il se lève à quatre heures."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p004",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Elle est actrice et chanteuse."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p005",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Mon père est retraité."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p006",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Je suis au chômage depuis un mois."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p007",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Qu'est-ce que vous faites dans la vie ?"
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p008",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Le facteur apporte le courrier."
+    },
+    {
+      "id": "fr-a2.u12.profesiones-lugares.p009",
+      "conceptId": "fr-a2.u12.profesiones-lugares",
+      "sentence": "Elle travaille dans une grande entreprise."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p001",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Tout va bien."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p002",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Chaque jour, j'écris plusieurs e-mails."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p003",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Personne ne sait la réponse."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p004",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Rien n'est impossible."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p005",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Tout le monde est là ?"
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p006",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "J'ai quelques questions."
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p007",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Il y a quelqu'un ?"
+    },
+    {
+      "id": "fr-a2.u12.indefinidos.p008",
+      "conceptId": "fr-a2.u12.indefinidos",
+      "sentence": "Je voudrais quelque chose à boire."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p001",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Nom : Pérez. Prénom : Ana. Profession : professeure."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p002",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Je suis née le 15 mars 1990."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p003",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "J'habite 12, rue Victor-Hugo, à Lille."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p004",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Mon code postal, c'est 59000."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p005",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Je suis célibataire."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p006",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Pouvez-vous épeler votre nom ?"
+    },
+    {
+      "id": "fr-a2.u12.formularios.p007",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Signez ici, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p008",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Remplissez le formulaire en majuscules."
+    },
+    {
+      "id": "fr-a2.u12.formularios.p009",
+      "conceptId": "fr-a2.u12.formularios",
+      "sentence": "Quelle est votre nationalité ?"
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u12.w01",
+      "prompt": "Describe tu trabajo o tus estudios: qué haces, dónde, con quién y qué te gusta o no te gusta.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u12.profesiones-lugares",
+        "fr-a2.u12.indefinidos"
+      ]
+    },
+    {
+      "id": "fr-a2.u12.w02",
+      "prompt": "Presenta las profesiones de tu familia: quién hace qué y dónde trabaja cada uno.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u12.profesiones-lugares"
+      ]
+    },
+    {
+      "id": "fr-a2.u12.w03",
+      "prompt": "Rellena con frases completas tu ficha para un curso de francés: nombre, apellido, fecha y lugar de nacimiento, dirección, profesión y situación familiar.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u12.formularios"
+      ]
+    },
+    {
+      "id": "fr-a2.u12.w04",
+      "prompt": "Cuenta un día en tu trabajo o en clase usando todo, nada, nadie, cada, varios y algunos.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u12.indefinidos",
+        "fr-a2.u12.profesiones-lugares"
+      ]
+    },
+    {
+      "id": "fr-a2.u12.x01",
+      "prompt": "Examen. Respondes a una oferta de trabajo en Francia. Escribe un correo de presentación: tus datos, tu profesión, tu experiencia y por qué te interesa el puesto.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u12.profesiones-lugares",
+        "fr-a2.u12.formularios",
+        "fr-a2.u12.indefinidos"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u12.x02",
+      "prompt": "Examen. Una revista francesa pregunta: «¿Cuál es el trabajo de tus sueños?». Explica cuál es, dónde se trabaja, qué se hace cada día y por qué te gustaría.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u12.profesiones-lugares",
+        "fr-a2.u12.indefinidos"
+      ],
+      "exam": true
+    }
+  ]
+}
