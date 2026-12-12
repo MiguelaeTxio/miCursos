@@ -1,0 +1,5633 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u01",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e001",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Je ___ espagnol.",
+      "options": [
+        {
+          "text": "suis",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "«es» es la forma de tu: tu es."
+        },
+        {
+          "text": "est",
+          "why": "«est» es de il/elle/on."
+        },
+        {
+          "text": "ai",
+          "why": "«ai» es de avoir; la nacionalidad va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e002",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Tu ___ fatigué ?",
+      "options": [
+        {
+          "text": "es",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "«est» es de il/elle; con tu se escribe «es»."
+        },
+        {
+          "text": "as",
+          "why": "«as» es avoir; «estar cansado» es être fatigué."
+        },
+        {
+          "text": "suis",
+          "why": "«suis» es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e003",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Elle ___ professeure.",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "«es» es de tu."
+        },
+        {
+          "text": "a",
+          "why": "«a» es de avoir; la profesión va con être."
+        },
+        {
+          "text": "sont",
+          "why": "«sont» es plural (ils/elles)."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e004",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Nous ___ amis depuis longtemps.",
+      "options": [
+        {
+          "text": "sommes",
+          "correct": true
+        },
+        {
+          "text": "avons",
+          "why": "«avons» es de avoir; «ser amigos» es être amis."
+        },
+        {
+          "text": "êtes",
+          "why": "«êtes» es de vous."
+        },
+        {
+          "text": "sont",
+          "why": "«sont» es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e005",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Vous ___ français ?",
+      "options": [
+        {
+          "text": "êtes",
+          "correct": true
+        },
+        {
+          "text": "êtez",
+          "why": "No existe: vous êtes es irregular, sin -ez."
+        },
+        {
+          "text": "sommes",
+          "why": "«sommes» es de nous."
+        },
+        {
+          "text": "avez",
+          "why": "«avez» es de avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e006",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Ils ___ au bureau.",
+      "options": [
+        {
+          "text": "sont",
+          "correct": true
+        },
+        {
+          "text": "ont",
+          "why": "«ont» es de avoir; «estar en la oficina» es être au bureau."
+        },
+        {
+          "text": "est",
+          "why": "«est» es singular."
+        },
+        {
+          "text": "sommes",
+          "why": "«sommes» es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e007",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: J'___ quarante ans.",
+      "options": [
+        {
+          "text": "ai",
+          "correct": true
+        },
+        {
+          "text": "suis",
+          "why": "En francés la edad va con avoir: j'ai quarante ans."
+        },
+        {
+          "text": "as",
+          "why": "«as» es de tu."
+        },
+        {
+          "text": "a",
+          "why": "«a» es de il/elle; con je es «ai»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e008",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Tu ___ des frères ?",
+      "options": [
+        {
+          "text": "as",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "«a» es de il/elle; con tu se escribe «as»."
+        },
+        {
+          "text": "es",
+          "why": "«es» es de être; «tener hermanos» es avoir."
+        },
+        {
+          "text": "ai",
+          "why": "«ai» es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e009",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Il ___ une voiture rouge.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "as",
+          "why": "«as» es de tu."
+        },
+        {
+          "text": "est",
+          "why": "«est» es de être; «tener un coche» es avoir."
+        },
+        {
+          "text": "à",
+          "why": "«à» con acento es la preposición, no el verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e010",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Nous ___ deux enfants.",
+      "options": [
+        {
+          "text": "avons",
+          "correct": true
+        },
+        {
+          "text": "sommes",
+          "why": "«sommes» es de être; «tener hijos» es avoir."
+        },
+        {
+          "text": "avez",
+          "why": "«avez» es de vous."
+        },
+        {
+          "text": "ont",
+          "why": "«ont» es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e011",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Vous ___ faim ?",
+      "options": [
+        {
+          "text": "avez",
+          "correct": true
+        },
+        {
+          "text": "êtes",
+          "why": "«Tener hambre» es avoir faim, no être."
+        },
+        {
+          "text": "avons",
+          "why": "«avons» es de nous."
+        },
+        {
+          "text": "ont",
+          "why": "«ont» es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e012",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Elles ___ un chien.",
+      "options": [
+        {
+          "text": "ont",
+          "correct": true
+        },
+        {
+          "text": "sont",
+          "why": "«sont» es de être; «tener un perro» es avoir."
+        },
+        {
+          "text": "a",
+          "why": "«a» es singular."
+        },
+        {
+          "text": "avons",
+          "why": "«avons» es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e013",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cómo se dice «tengo frío»?",
+      "options": [
+        {
+          "text": "J'ai froid.",
+          "correct": true
+        },
+        {
+          "text": "Je suis froid.",
+          "why": "Las sensaciones (frío, calor, hambre, sed) van con avoir."
+        },
+        {
+          "text": "J'ai le froid.",
+          "why": "Avoir froid va sin artículo."
+        },
+        {
+          "text": "Je froid.",
+          "why": "Falta el verbo avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e014",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cómo se dice «tienen razón» (ellos)?",
+      "options": [
+        {
+          "text": "Ils ont raison.",
+          "correct": true
+        },
+        {
+          "text": "Ils sont raison.",
+          "why": "«Tener razón» es avoir raison."
+        },
+        {
+          "text": "Ils ont la raison.",
+          "why": "Avoir raison va sin artículo."
+        },
+        {
+          "text": "Ils a raison.",
+          "why": "Con ils el verbo es «ont»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e015",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cómo se dice «Somos de Madrid»?",
+      "options": [
+        {
+          "text": "Nous sommes de Madrid.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons de Madrid.",
+          "why": "El origen va con être de."
+        },
+        {
+          "text": "Nous sommes à Madrid.",
+          "why": "«à Madrid» es «en Madrid», no «de Madrid»."
+        },
+        {
+          "text": "Nous êtes de Madrid.",
+          "why": "Con nous es «sommes»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e016",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle a vingt ans.",
+          "correct": true
+        },
+        {
+          "text": "Elle est vingt ans.",
+          "why": "La edad va con avoir."
+        },
+        {
+          "text": "Elle a vingt.",
+          "why": "Falta «ans»: elle a vingt ans."
+        },
+        {
+          "text": "Elle as vingt ans.",
+          "why": "Con elle es «a», sin -s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e017",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Tu es étudiant ?",
+          "correct": true
+        },
+        {
+          "text": "Tu es un étudiant ?",
+          "why": "Con la profesión tras être no se pone artículo."
+        },
+        {
+          "text": "Tu as étudiant ?",
+          "why": "La profesión va con être."
+        },
+        {
+          "text": "Tu est étudiant ?",
+          "why": "Con tu es «es»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e018",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "C'est un médecin.",
+          "correct": true
+        },
+        {
+          "text": "Il est un médecin.",
+          "why": "Con il est la profesión va sin artículo; con artículo se dice c'est un médecin."
+        },
+        {
+          "text": "C'est médecin.",
+          "why": "Tras c'est hace falta el artículo: c'est un médecin."
+        },
+        {
+          "text": "Ce sont un médecin.",
+          "why": "Ce sont es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e019",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Mes parents ___ très gentils.",
+      "options": [
+        {
+          "text": "sont",
+          "correct": true
+        },
+        {
+          "text": "ont",
+          "why": "«ont» es de avoir; «ser amables» es être gentil."
+        },
+        {
+          "text": "est",
+          "why": "Mes parents es plural: sont."
+        },
+        {
+          "text": "sommes",
+          "why": "«sommes» es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e020",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Mon frère et moi, nous ___ mariés.",
+      "options": [
+        {
+          "text": "sommes",
+          "correct": true
+        },
+        {
+          "text": "sont",
+          "why": "El sujeto es nous: sommes."
+        },
+        {
+          "text": "avons",
+          "why": "«Estar casado» es être marié."
+        },
+        {
+          "text": "êtes",
+          "why": "«êtes» es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e021",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Je ___ content de te voir.",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "Je suis: primera persona de être."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e022",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Tu ___ en retard.",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Tu es: segunda persona de être (sin -t)."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e023",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Paul ___ italien.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Il est: tercera persona de être."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e024",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Nous ___ prêts.",
+      "answers": [
+        "sommes"
+      ],
+      "explanation": "Nous sommes: primera del plural de être."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e025",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Vous ___ très gentil.",
+      "answers": [
+        "êtes"
+      ],
+      "explanation": "Vous êtes: con acento circunflejo y sin -ez."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e026",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être: Mes amies ___ là.",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "Elles sont: tercera del plural de être."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e027",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: J'___ une sœur.",
+      "answers": [
+        "ai"
+      ],
+      "explanation": "J'ai: je se apostrofa delante de vocal."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e028",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Tu ___ quel âge ?",
+      "answers": [
+        "as"
+      ],
+      "explanation": "Tu as: segunda persona de avoir, con -s."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e029",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Marie ___ trois enfants.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Elle a: tercera persona de avoir, sin acento."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e030",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Nous ___ un appartement à Lyon.",
+      "answers": [
+        "avons"
+      ],
+      "explanation": "Nous avons: primera del plural de avoir."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e031",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Vous ___ des questions ?",
+      "answers": [
+        "avez"
+      ],
+      "explanation": "Vous avez: segunda del plural de avoir."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e032",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Ils ___ soif.",
+      "answers": [
+        "ont"
+      ],
+      "explanation": "Ils ont soif: «tener sed» es avoir soif."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e033",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Elle ___ trente-cinq ans.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "La edad se dice con avoir: elle a trente-cinq ans."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e034",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Nous ___ chaud, il fait 35 degrés.",
+      "answers": [
+        "avons"
+      ],
+      "explanation": "«Tener calor» es avoir chaud: nous avons chaud."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e035",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Je ___ marié.",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "El estado civil va con être: je suis marié."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e036",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Tu ___ peur des chiens ?",
+      "answers": [
+        "as"
+      ],
+      "explanation": "«Tener miedo» es avoir peur: tu as peur."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e037",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Ils ___ canadiens.",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "La nacionalidad va con être: ils sont canadiens."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e038",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Vous ___ besoin d'aide ?",
+      "answers": [
+        "avez"
+      ],
+      "explanation": "«Necesitar» es avoir besoin de: vous avez besoin d'aide."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e039",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: C'___ mon ami Pierre.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "C'est: ce + est, con apóstrofo."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.e040",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "type": "gap",
+      "prompt": "Completa con être o avoir: Il ___ médecin à l'hôpital.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "La profesión va con être y sin artículo: il est médecin."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e001",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Je ___ à Madrid. (habiter)",
+      "options": [
+        {
+          "text": "habite",
+          "correct": true
+        },
+        {
+          "text": "habites",
+          "why": "-es es la terminación de tu."
+        },
+        {
+          "text": "habitons",
+          "why": "-ons es de nous."
+        },
+        {
+          "text": "habiter",
+          "why": "Es el infinitivo; hay que conjugarlo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e002",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Tu ___ français ? (parler)",
+      "options": [
+        {
+          "text": "parles",
+          "correct": true
+        },
+        {
+          "text": "parle",
+          "why": "Con tu la terminación es -es."
+        },
+        {
+          "text": "parlez",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "parlent",
+          "why": "-ent es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e003",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Elle ___ dans une banque. (travailler)",
+      "options": [
+        {
+          "text": "travaille",
+          "correct": true
+        },
+        {
+          "text": "travailles",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "travaillent",
+          "why": "-ent es plural."
+        },
+        {
+          "text": "travaillé",
+          "why": "Es el participio, no el presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e004",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Nous ___ la télé. (regarder)",
+      "options": [
+        {
+          "text": "regardons",
+          "correct": true
+        },
+        {
+          "text": "regardez",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "regardont",
+          "why": "No existe: la terminación de nous es -ons."
+        },
+        {
+          "text": "regardent",
+          "why": "-ent es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e005",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Vous ___ le café ? (aimer)",
+      "options": [
+        {
+          "text": "aimez",
+          "correct": true
+        },
+        {
+          "text": "aimer",
+          "why": "Es el infinitivo; suena igual pero se escribe -ez."
+        },
+        {
+          "text": "aimé",
+          "why": "Es el participio."
+        },
+        {
+          "text": "aimons",
+          "why": "-ons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e006",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Ils ___ la radio. (écouter)",
+      "options": [
+        {
+          "text": "écoutent",
+          "correct": true
+        },
+        {
+          "text": "écoutes",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "écoutez",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "écoutons",
+          "why": "-ons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e007",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Nous ___ à huit heures. (manger)",
+      "options": [
+        {
+          "text": "mangeons",
+          "correct": true
+        },
+        {
+          "text": "mangons",
+          "why": "Los verbos en -ger conservan la e ante -ons: mangeons."
+        },
+        {
+          "text": "mangez",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "mangent",
+          "why": "-ent es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e008",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Nous ___ le travail lundi. (commencer)",
+      "options": [
+        {
+          "text": "commençons",
+          "correct": true
+        },
+        {
+          "text": "commencons",
+          "why": "Ante -ons la c lleva cedilla para sonar /s/: commençons."
+        },
+        {
+          "text": "commencez",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "commencent",
+          "why": "-ent es de ils/elles."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e009",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Je m'___ Sophie. (s'appeler)",
+      "options": [
+        {
+          "text": "appelle",
+          "correct": true
+        },
+        {
+          "text": "appele",
+          "why": "Appeler dobla la l en je, tu, il, ils: j'appelle."
+        },
+        {
+          "text": "appelles",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "appelons",
+          "why": "-ons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e010",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Vous vous ___ comment ? (s'appeler)",
+      "options": [
+        {
+          "text": "appelez",
+          "correct": true
+        },
+        {
+          "text": "appellez",
+          "why": "Con vous no se dobla la l: vous appelez."
+        },
+        {
+          "text": "appelle",
+          "why": "Es la forma de je o il."
+        },
+        {
+          "text": "appelent",
+          "why": "No existe; ils s'appellent dobla la l."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e011",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Tu ___ un café ? (acheter)",
+      "options": [
+        {
+          "text": "achètes",
+          "correct": true
+        },
+        {
+          "text": "achetes",
+          "why": "Acheter lleva acento grave en tu: tu achètes."
+        },
+        {
+          "text": "achète",
+          "why": "Con tu se añade -s."
+        },
+        {
+          "text": "achetez",
+          "why": "-ez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e012",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "Elige la forma correcta: Ils ___ beaucoup. (voyager)",
+      "options": [
+        {
+          "text": "voyagent",
+          "correct": true
+        },
+        {
+          "text": "voyageont",
+          "why": "No existe; con ils la terminación es -ent."
+        },
+        {
+          "text": "voyages",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "voyagons",
+          "why": "Mal escrito, y además es de nous: voyageons."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e013",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Qué forma suena distinta de las otras tres?",
+      "options": [
+        {
+          "text": "parlons",
+          "correct": true
+        },
+        {
+          "text": "parle",
+          "why": "Parle, parles y parlent suenan igual: /parl/."
+        },
+        {
+          "text": "parles",
+          "why": "Suena igual que parle: la -s no se pronuncia."
+        },
+        {
+          "text": "parlent",
+          "why": "La -ent final no se pronuncia: suena /parl/."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e014",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ils jouent au tennis.",
+          "correct": true
+        },
+        {
+          "text": "Ils jous au tennis.",
+          "why": "Con ils la terminación es -ent."
+        },
+        {
+          "text": "Ils jouez au tennis.",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "Ils joue au tennis.",
+          "why": "Falta -nt: ils jouent."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e015",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'aime la musique.",
+          "correct": true
+        },
+        {
+          "text": "Je aime la musique.",
+          "why": "Je se apostrofa ante vocal: j'aime."
+        },
+        {
+          "text": "J'aimes la musique.",
+          "why": "Con je no hay -s."
+        },
+        {
+          "text": "J'aime musique.",
+          "why": "Con aimer el nombre lleva artículo: la musique."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e016",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Nous habitons ensemble.",
+          "correct": true
+        },
+        {
+          "text": "Nous habitez ensemble.",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "Nous habite ensemble.",
+          "why": "Con nous la terminación es -ons."
+        },
+        {
+          "text": "Nous habitent ensemble.",
+          "why": "-ent es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e017",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Qu'est-ce que tu cherches ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que tu cherche ?",
+          "why": "Con tu la terminación es -es."
+        },
+        {
+          "text": "Qu'est-ce que tu cherchez ?",
+          "why": "-ez es de vous."
+        },
+        {
+          "text": "Qu'est-ce que tu chercher ?",
+          "why": "Hay que conjugar el verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e018",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle préfère le thé.",
+          "correct": true
+        },
+        {
+          "text": "Elle préfére le thé.",
+          "why": "Préférer cambia a acento grave en elle: préfère."
+        },
+        {
+          "text": "Elle préfères le thé.",
+          "why": "Con elle no hay -s."
+        },
+        {
+          "text": "Elle préférent le thé.",
+          "why": "-ent es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e019",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Vous étudiez le français ?",
+          "correct": true
+        },
+        {
+          "text": "Vous étudier le français ?",
+          "why": "Es el infinitivo; con vous se escribe -ez."
+        },
+        {
+          "text": "Vous étudies le français ?",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "Vous étudions le français ?",
+          "why": "-ons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e020",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On travaille le samedi.",
+          "correct": true
+        },
+        {
+          "text": "On travaillons le samedi.",
+          "why": "On se conjuga como il, aunque signifique «nosotros»."
+        },
+        {
+          "text": "On travailles le samedi.",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "On travaillent le samedi.",
+          "why": "-ent es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e021",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con parler: Je ___ un peu français.",
+      "answers": [
+        "parle"
+      ],
+      "explanation": "Je parle: terminación -e."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e022",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con parler: Tu ___ trop vite !",
+      "answers": [
+        "parles"
+      ],
+      "explanation": "Tu parles: terminación -es."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e023",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con parler: Nous ___ espagnol à la maison.",
+      "answers": [
+        "parlons"
+      ],
+      "explanation": "Nous parlons: terminación -ons."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e024",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con parler: Vous ___ anglais ?",
+      "answers": [
+        "parlez"
+      ],
+      "explanation": "Vous parlez: terminación -ez."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e025",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con parler: Ils ___ avec le directeur.",
+      "answers": [
+        "parlent"
+      ],
+      "explanation": "Ils parlent: terminación -ent, que no se pronuncia."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e026",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con habiter: Elle ___ près de la gare.",
+      "answers": [
+        "habite"
+      ],
+      "explanation": "Elle habite: terminación -e."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e027",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con travailler: Nous ___ le matin.",
+      "answers": [
+        "travaillons"
+      ],
+      "explanation": "Nous travaillons: terminación -ons."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e028",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con aimer: Tu ___ le cinéma ?",
+      "answers": [
+        "aimes"
+      ],
+      "explanation": "Tu aimes: terminación -es."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e029",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con écouter: Vous ___ de la musique ?",
+      "answers": [
+        "écoutez"
+      ],
+      "explanation": "Vous écoutez: terminación -ez."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e030",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con regarder: Mes enfants ___ des dessins animés.",
+      "answers": [
+        "regardent"
+      ],
+      "explanation": "Ils regardent: terminación -ent."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e031",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con manger: Nous ___ au restaurant ce soir.",
+      "answers": [
+        "mangeons"
+      ],
+      "explanation": "Manger conserva la e ante -ons: nous mangeons."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e032",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con commencer: Nous ___ à neuf heures.",
+      "answers": [
+        "commençons"
+      ],
+      "explanation": "Commencer lleva ç ante -ons: nous commençons."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e033",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con s'appeler: Je m'___ Lucas.",
+      "answers": [
+        "appelle"
+      ],
+      "explanation": "Appeler dobla la l con je: je m'appelle."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e034",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con s'appeler: Ils s'___ Paul et Marc.",
+      "answers": [
+        "appellent"
+      ],
+      "explanation": "Appeler dobla la l con ils: ils s'appellent."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e035",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con s'appeler: Nous nous ___ Dupont.",
+      "answers": [
+        "appelons"
+      ],
+      "explanation": "Con nous no se dobla la l: nous nous appelons."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e036",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con acheter: J'___ le pain le matin.",
+      "answers": [
+        "achète"
+      ],
+      "explanation": "Acheter lleva acento grave con je: j'achète."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e037",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con préférer: Je ___ le vin rouge.",
+      "answers": [
+        "préfère"
+      ],
+      "explanation": "Préférer pasa a è con je: je préfère."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e038",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con préférer: Vous ___ le thé ou le café ?",
+      "answers": [
+        "préférez"
+      ],
+      "explanation": "Con vous conserva é, é: vous préférez."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e039",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con jouer: Les enfants ___ dans le jardin.",
+      "answers": [
+        "jouent"
+      ],
+      "explanation": "Ils jouent: terminación -ent."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.e040",
+      "conceptId": "fr-a2.u01.presente-er",
+      "type": "gap",
+      "prompt": "Completa con chanter: On ___ ensemble ?",
+      "answers": [
+        "chante"
+      ],
+      "explanation": "On se conjuga como il: on chante."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e001",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: C'est ___ frère. (de mí)",
+      "options": [
+        {
+          "text": "mon",
+          "correct": true
+        },
+        {
+          "text": "ma",
+          "why": "Frère es masculino: mon."
+        },
+        {
+          "text": "mes",
+          "why": "Mes es plural."
+        },
+        {
+          "text": "me",
+          "why": "«Me» es pronombre, no posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e002",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: C'est ___ sœur. (de mí)",
+      "options": [
+        {
+          "text": "ma",
+          "correct": true
+        },
+        {
+          "text": "mon",
+          "why": "Sœur es femenino y empieza por consonante: ma."
+        },
+        {
+          "text": "mes",
+          "why": "Mes es plural."
+        },
+        {
+          "text": "ta",
+          "why": "Ta es «tu», no «mi»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e003",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Voici ___ parents. (de mí)",
+      "options": [
+        {
+          "text": "mes",
+          "correct": true
+        },
+        {
+          "text": "mon",
+          "why": "Parents es plural: mes."
+        },
+        {
+          "text": "ma",
+          "why": "Parents es plural: mes."
+        },
+        {
+          "text": "ses",
+          "why": "Ses es «sus» (de él/ella)."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e004",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: C'est ___ amie Julie. (de mí)",
+      "options": [
+        {
+          "text": "mon",
+          "correct": true
+        },
+        {
+          "text": "ma",
+          "why": "Ante vocal se usa mon aunque el nombre sea femenino: mon amie."
+        },
+        {
+          "text": "m'",
+          "why": "El posesivo no se apostrofa: mon amie."
+        },
+        {
+          "text": "mes",
+          "why": "Mes es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e005",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Où est ___ voiture ? (de ti)",
+      "options": [
+        {
+          "text": "ta",
+          "correct": true
+        },
+        {
+          "text": "ton",
+          "why": "Voiture es femenino y empieza por consonante: ta."
+        },
+        {
+          "text": "tes",
+          "why": "Tes es plural."
+        },
+        {
+          "text": "ma",
+          "why": "Ma es «mi»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e006",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: C'est ___ école ? (de ti)",
+      "options": [
+        {
+          "text": "ton",
+          "correct": true
+        },
+        {
+          "text": "ta",
+          "why": "Ante vocal se usa ton aunque école sea femenino."
+        },
+        {
+          "text": "t'",
+          "why": "El posesivo no se apostrofa."
+        },
+        {
+          "text": "tes",
+          "why": "Tes es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e007",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Pierre aime ___ femme. (de él)",
+      "options": [
+        {
+          "text": "sa",
+          "correct": true
+        },
+        {
+          "text": "son",
+          "why": "Femme es femenino: sa. El posesivo concuerda con lo poseído, no con Pierre."
+        },
+        {
+          "text": "ses",
+          "why": "Ses es plural."
+        },
+        {
+          "text": "leur",
+          "why": "Leur es «de ellos»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e008",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Marie aime ___ mari. (de ella)",
+      "options": [
+        {
+          "text": "son",
+          "correct": true
+        },
+        {
+          "text": "sa",
+          "why": "Mari es masculino: son. Concuerda con lo poseído, no con Marie."
+        },
+        {
+          "text": "ses",
+          "why": "Ses es plural."
+        },
+        {
+          "text": "leur",
+          "why": "Leur es «de ellos»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e009",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Il téléphone à ___ enfants. (de él)",
+      "options": [
+        {
+          "text": "ses",
+          "correct": true
+        },
+        {
+          "text": "son",
+          "why": "Enfants es plural: ses."
+        },
+        {
+          "text": "ces",
+          "why": "Ces es demostrativo («estos»), no posesivo."
+        },
+        {
+          "text": "leurs",
+          "why": "Leurs es «de ellos»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e010",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: C'est ___ maison. (de nosotros)",
+      "options": [
+        {
+          "text": "notre",
+          "correct": true
+        },
+        {
+          "text": "nos",
+          "why": "Nos es plural."
+        },
+        {
+          "text": "nôtre",
+          "why": "Con acento es pronombre (le nôtre); el determinante es notre."
+        },
+        {
+          "text": "votre",
+          "why": "Votre es «vuestra»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e011",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Ce sont ___ enfants. (de nosotros)",
+      "options": [
+        {
+          "text": "nos",
+          "correct": true
+        },
+        {
+          "text": "notre",
+          "why": "Enfants es plural: nos."
+        },
+        {
+          "text": "nous",
+          "why": "Nous es pronombre, no posesivo."
+        },
+        {
+          "text": "vos",
+          "why": "Vos es «vuestros»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e012",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Comment s'appelle ___ fils ? (de usted)",
+      "options": [
+        {
+          "text": "votre",
+          "correct": true
+        },
+        {
+          "text": "vos",
+          "why": "Fils es singular aquí: votre."
+        },
+        {
+          "text": "ton",
+          "why": "Con usted (vous) se usa votre."
+        },
+        {
+          "text": "son",
+          "why": "Son es «su» de él/ella."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e013",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Ce sont ___ clés ? (de vosotros)",
+      "options": [
+        {
+          "text": "vos",
+          "correct": true
+        },
+        {
+          "text": "votre",
+          "why": "Clés es plural: vos."
+        },
+        {
+          "text": "vous",
+          "why": "Vous es pronombre."
+        },
+        {
+          "text": "leurs",
+          "why": "Leurs es «de ellos»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e014",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Les Martin vendent ___ appartement. (de ellos)",
+      "options": [
+        {
+          "text": "leur",
+          "correct": true
+        },
+        {
+          "text": "leurs",
+          "why": "Appartement es singular: leur."
+        },
+        {
+          "text": "son",
+          "why": "Son es de una sola persona."
+        },
+        {
+          "text": "ses",
+          "why": "Ses es de una sola persona y plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e015",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "Completa: Les enfants jouent avec ___ amis. (de ellos)",
+      "options": [
+        {
+          "text": "leurs",
+          "correct": true
+        },
+        {
+          "text": "leur",
+          "why": "Amis es plural: leurs."
+        },
+        {
+          "text": "ses",
+          "why": "Ses es de una sola persona."
+        },
+        {
+          "text": "eux",
+          "why": "Eux es pronombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e016",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'adore mon université.",
+          "correct": true
+        },
+        {
+          "text": "J'adore ma université.",
+          "why": "Ante vocal: mon université."
+        },
+        {
+          "text": "J'adore m'université.",
+          "why": "El posesivo no se apostrofa."
+        },
+        {
+          "text": "J'adore mes université.",
+          "why": "Mes es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e017",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Paul et sa mère",
+          "correct": true
+        },
+        {
+          "text": "Paul et son mère",
+          "why": "Mère es femenino y empieza por consonante: sa."
+        },
+        {
+          "text": "Paul et sa mére",
+          "why": "Mère lleva acento grave: mère."
+        },
+        {
+          "text": "Paul et ses mère",
+          "why": "Ses es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e018",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta? (los padres de ellos)",
+      "options": [
+        {
+          "text": "leurs parents",
+          "correct": true
+        },
+        {
+          "text": "leur parents",
+          "why": "Parents es plural: leurs."
+        },
+        {
+          "text": "ses parents",
+          "why": "Ses es de una sola persona."
+        },
+        {
+          "text": "leurs parent",
+          "why": "Parents va en plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e019",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "«Su casa» (de usted) se dice:",
+      "options": [
+        {
+          "text": "votre maison",
+          "correct": true
+        },
+        {
+          "text": "sa maison",
+          "why": "Sa es «su» de él/ella."
+        },
+        {
+          "text": "ta maison",
+          "why": "Ta es de tú, no de usted."
+        },
+        {
+          "text": "vos maison",
+          "why": "Maison es singular: votre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e020",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "choice",
+      "prompt": "«Sus hijos» (de ella) se dice:",
+      "options": [
+        {
+          "text": "ses enfants",
+          "correct": true
+        },
+        {
+          "text": "leurs enfants",
+          "why": "Leurs es de varios poseedores (ellos)."
+        },
+        {
+          "text": "son enfants",
+          "why": "Enfants es plural: ses."
+        },
+        {
+          "text": "sa enfants",
+          "why": "Sa es femenino singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e021",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con mi: ___ père est médecin.",
+      "answers": [
+        "Mon"
+      ],
+      "explanation": "Père es masculino singular: mon."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e022",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con mi: ___ mère s'appelle Ana.",
+      "answers": [
+        "Ma"
+      ],
+      "explanation": "Mère es femenino singular: ma."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e023",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con mi: ___ cousins habitent à Lyon.",
+      "answers": [
+        "Mes"
+      ],
+      "explanation": "Cousins es plural: mes."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e024",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con mi: C'est ___ adresse.",
+      "answers": [
+        "mon"
+      ],
+      "explanation": "Adresse es femenino pero empieza por vocal: mon adresse."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e025",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con tu: Tu as ___ passeport ?",
+      "answers": [
+        "ton"
+      ],
+      "explanation": "Passeport es masculino: ton."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e026",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con tu: ___ famille est grande ?",
+      "answers": [
+        "Ta"
+      ],
+      "explanation": "Famille es femenino: ta."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e027",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con tu: Tu cherches ___ lunettes ?",
+      "answers": [
+        "tes"
+      ],
+      "explanation": "Lunettes es plural: tes."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e028",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de él): Marc parle avec ___ fille.",
+      "answers": [
+        "sa"
+      ],
+      "explanation": "Fille es femenino: sa."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e029",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de ella): Anne cherche ___ portable.",
+      "answers": [
+        "son"
+      ],
+      "explanation": "Portable es masculino: son, aunque Anne sea mujer."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e030",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de ella): Elle range ___ livres.",
+      "answers": [
+        "ses"
+      ],
+      "explanation": "Livres es plural: ses."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e031",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de ella): Elle habite avec ___ amie Léa.",
+      "answers": [
+        "son"
+      ],
+      "explanation": "Amie empieza por vocal: son amie."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e032",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con nuestro: ___ voisin est sympa.",
+      "answers": [
+        "Notre"
+      ],
+      "explanation": "Singular: notre."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e033",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con nuestros: ___ voisins sont sympas.",
+      "answers": [
+        "Nos"
+      ],
+      "explanation": "Plural: nos."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e034",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con vuestro / de usted: C'est ___ chambre.",
+      "answers": [
+        "votre"
+      ],
+      "explanation": "Singular: votre."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e035",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con vuestros / de usted: Vous avez ___ billets ?",
+      "answers": [
+        "vos"
+      ],
+      "explanation": "Plural: vos."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e036",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de ellos): Ils aiment ___ quartier.",
+      "answers": [
+        "leur"
+      ],
+      "explanation": "Quartier es singular: leur."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e037",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con sus (de ellos): Ils invitent ___ amis.",
+      "answers": [
+        "leurs"
+      ],
+      "explanation": "Amis es plural: leurs."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e038",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con mi: ___ histoire est longue.",
+      "answers": [
+        "Mon"
+      ],
+      "explanation": "Histoire empieza por h muda: mon histoire."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e039",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de él): Il a perdu ___ clés.",
+      "answers": [
+        "ses"
+      ],
+      "explanation": "Clés es plural: ses."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.e040",
+      "conceptId": "fr-a2.u01.posesivos",
+      "type": "gap",
+      "prompt": "Completa con su (de ellas): Elles visitent ___ grand-mère.",
+      "answers": [
+        "leur"
+      ],
+      "explanation": "Una sola abuela de ellas: leur grand-mère."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e001",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: ___, je suis espagnol.",
+      "options": [
+        {
+          "text": "Moi",
+          "correct": true
+        },
+        {
+          "text": "Je",
+          "why": "Para destacar se usa el pronombre tónico: Moi, je…"
+        },
+        {
+          "text": "Me",
+          "why": "Me es pronombre átono (objeto)."
+        },
+        {
+          "text": "Mon",
+          "why": "Mon es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e002",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Et ___, tu viens d'où ?",
+      "options": [
+        {
+          "text": "toi",
+          "correct": true
+        },
+        {
+          "text": "tu",
+          "why": "Tras «et» para preguntar se usa el tónico: et toi ?"
+        },
+        {
+          "text": "te",
+          "why": "Te es átono."
+        },
+        {
+          "text": "ton",
+          "why": "Ton es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e003",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Je travaille avec ___ (Paul).",
+      "options": [
+        {
+          "text": "lui",
+          "correct": true
+        },
+        {
+          "text": "il",
+          "why": "Tras preposición va el tónico: avec lui."
+        },
+        {
+          "text": "le",
+          "why": "Le es complemento directo, no va tras preposición."
+        },
+        {
+          "text": "son",
+          "why": "Son es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e004",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Je dîne chez ___ (Anne).",
+      "options": [
+        {
+          "text": "elle",
+          "correct": true
+        },
+        {
+          "text": "lui",
+          "why": "Lui es masculino; para Anne: elle."
+        },
+        {
+          "text": "la",
+          "why": "La no va tras preposición."
+        },
+        {
+          "text": "sa",
+          "why": "Sa es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e005",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Ce cadeau est pour ___ (Marc et Luc).",
+      "options": [
+        {
+          "text": "eux",
+          "correct": true
+        },
+        {
+          "text": "ils",
+          "why": "Tras preposición: eux."
+        },
+        {
+          "text": "leur",
+          "why": "Leur es complemento indirecto átono o posesivo."
+        },
+        {
+          "text": "les",
+          "why": "Les no va tras preposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e006",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Je pars avec ___ (Julie et Emma).",
+      "options": [
+        {
+          "text": "elles",
+          "correct": true
+        },
+        {
+          "text": "eux",
+          "why": "Eux es masculino; para dos mujeres: elles."
+        },
+        {
+          "text": "les",
+          "why": "Les no va tras preposición."
+        },
+        {
+          "text": "leur",
+          "why": "Leur no va tras preposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e007",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: — Qui est là ? — C'est ___ !",
+      "options": [
+        {
+          "text": "moi",
+          "correct": true
+        },
+        {
+          "text": "je",
+          "why": "Con c'est se usa el tónico: c'est moi."
+        },
+        {
+          "text": "me",
+          "why": "Me es átono."
+        },
+        {
+          "text": "j'",
+          "why": "Je no puede ir solo tras c'est."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e008",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Vous, ___ êtes français ?",
+      "options": [
+        {
+          "text": "vous",
+          "correct": true
+        },
+        {
+          "text": "vos",
+          "why": "Vos es posesivo."
+        },
+        {
+          "text": "votre",
+          "why": "Votre es posesivo."
+        },
+        {
+          "text": "tu",
+          "why": "Si se habla de usted, el sujeto es vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e009",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: ___, nous habitons à Séville.",
+      "options": [
+        {
+          "text": "Nous",
+          "correct": true
+        },
+        {
+          "text": "Nos",
+          "why": "Nos es posesivo."
+        },
+        {
+          "text": "Notre",
+          "why": "Notre es posesivo."
+        },
+        {
+          "text": "On",
+          "why": "On no se usa como tónico para destacar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e010",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: ___, il est médecin, et elle, elle est professeure.",
+      "options": [
+        {
+          "text": "Lui",
+          "correct": true
+        },
+        {
+          "text": "Il",
+          "why": "Para destacar: Lui, il est…"
+        },
+        {
+          "text": "Le",
+          "why": "Le es complemento."
+        },
+        {
+          "text": "Son",
+          "why": "Son es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e011",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: — J'aime le café. — ___ aussi !",
+      "options": [
+        {
+          "text": "Moi",
+          "correct": true
+        },
+        {
+          "text": "Je",
+          "why": "Sin verbo se usa el tónico: moi aussi."
+        },
+        {
+          "text": "Me",
+          "why": "Me es átono."
+        },
+        {
+          "text": "J'",
+          "why": "Je necesita verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e012",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: — Je n'aime pas le thé. — ___ non plus.",
+      "options": [
+        {
+          "text": "Moi",
+          "correct": true
+        },
+        {
+          "text": "Je",
+          "why": "Sin verbo se usa el tónico: moi non plus."
+        },
+        {
+          "text": "Moi aussi",
+          "why": "Para un negativo se dice «non plus», no «aussi»."
+        },
+        {
+          "text": "Mon",
+          "why": "Mon es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e013",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: C'est ___ qui as raison. (tú)",
+      "options": [
+        {
+          "text": "toi",
+          "correct": true
+        },
+        {
+          "text": "tu",
+          "why": "Con c'est… qui se usa el tónico: c'est toi qui…"
+        },
+        {
+          "text": "te",
+          "why": "Te es átono."
+        },
+        {
+          "text": "ta",
+          "why": "Ta es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e014",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Ils sont plus grands que ___. (nosotros)",
+      "options": [
+        {
+          "text": "nous",
+          "correct": true
+        },
+        {
+          "text": "nos",
+          "why": "Nos es posesivo."
+        },
+        {
+          "text": "on",
+          "why": "Tras que comparativo: nous."
+        },
+        {
+          "text": "notre",
+          "why": "Notre es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e015",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "Completa: Tu viens avec ___ ? (yo)",
+      "options": [
+        {
+          "text": "moi",
+          "correct": true
+        },
+        {
+          "text": "me",
+          "why": "Tras preposición: moi."
+        },
+        {
+          "text": "je",
+          "why": "Je es sujeto."
+        },
+        {
+          "text": "mon",
+          "why": "Mon es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e016",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle, elle aime voyager.",
+          "correct": true
+        },
+        {
+          "text": "Elle, lui aime voyager.",
+          "why": "Lui es masculino y aquí falta el sujeto elle."
+        },
+        {
+          "text": "Elle, elle aiment voyager.",
+          "why": "Con elle el verbo va en singular."
+        },
+        {
+          "text": "Elle, la aime voyager.",
+          "why": "La es complemento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e017",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je pense à eux.",
+          "correct": true
+        },
+        {
+          "text": "Je pense à ils.",
+          "why": "Tras preposición: eux."
+        },
+        {
+          "text": "Je pense à leur.",
+          "why": "Leur no va tras preposición."
+        },
+        {
+          "text": "Je pense à les.",
+          "why": "Les no va tras preposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e018",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "C'est lui, mon frère.",
+          "correct": true
+        },
+        {
+          "text": "C'est il, mon frère.",
+          "why": "Con c'est: lui."
+        },
+        {
+          "text": "C'est le, mon frère.",
+          "why": "Le no va tras c'est."
+        },
+        {
+          "text": "C'est son, mon frère.",
+          "why": "Son es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e019",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ce sont elles, les directrices.",
+          "correct": true
+        },
+        {
+          "text": "C'est elles, les directrices.",
+          "why": "En registro cuidado se dice ce sont elles (plural)."
+        },
+        {
+          "text": "Ce sont eux, les directrices.",
+          "why": "Directrices son mujeres: elles."
+        },
+        {
+          "text": "Ce sont leurs, les directrices.",
+          "why": "Leurs es posesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e020",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Toi et moi, nous sommes amis.",
+          "correct": true
+        },
+        {
+          "text": "Tu et je, nous sommes amis.",
+          "why": "En sujetos coordinados se usan tónicos: toi et moi."
+        },
+        {
+          "text": "Toi et moi, vous sommes amis.",
+          "why": "Toi et moi equivale a nous."
+        },
+        {
+          "text": "Toi et moi, sommes amis.",
+          "why": "Falta retomar el sujeto: nous sommes."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e021",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: ___, je m'appelle Ana.",
+      "answers": [
+        "Moi"
+      ],
+      "explanation": "Para destacar el sujeto je: moi."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e022",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Et ___ ? Tu t'appelles comment ?",
+      "answers": [
+        "toi"
+      ],
+      "explanation": "Pregunta de vuelta a tú: et toi ?"
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e023",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Je parle souvent avec ___ (mi hermano).",
+      "answers": [
+        "lui"
+      ],
+      "explanation": "Tras preposición, masculino singular: lui."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e024",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: On va chez ___ (Sophie) ce soir.",
+      "answers": [
+        "elle"
+      ],
+      "explanation": "Tras preposición, femenino singular: elle."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e025",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Ce livre est à ___ (vosotros) ?",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Tras preposición: vous."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e026",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Nous partons sans ___ (ellos).",
+      "answers": [
+        "eux"
+      ],
+      "explanation": "Tras preposición, masculino plural: eux."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e027",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Je travaille pour ___ (ellas).",
+      "answers": [
+        "elles"
+      ],
+      "explanation": "Tras preposición, femenino plural: elles."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e028",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: — Qui parle ? — C'est ___ (yo).",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Con c'est: moi."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e029",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: C'est ___ (él), le professeur.",
+      "answers": [
+        "lui"
+      ],
+      "explanation": "Con c'est, masculino: lui."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e030",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: ___, vous êtes de Paris ?",
+      "answers": [
+        "Vous"
+      ],
+      "explanation": "Para destacar vous: Vous, vous…"
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e031",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: ___, ils sont belges.",
+      "answers": [
+        "Eux"
+      ],
+      "explanation": "Para destacar ils: Eux, ils…"
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e032",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: ___, elles habitent ici.",
+      "answers": [
+        "Elles"
+      ],
+      "explanation": "Para destacar elles: Elles, elles…"
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e033",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa: — J'ai faim. — Moi ___ !",
+      "answers": [
+        "aussi"
+      ],
+      "explanation": "Para coincidir con una afirmación: moi aussi."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e034",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa: — Je ne fume pas. — Moi non ___.",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Para coincidir con una negación: moi non plus."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e035",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Il est plus jeune que ___ (yo).",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Tras que de comparación: moi."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e036",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: C'est pour ___ (tú) !",
+      "answers": [
+        "toi"
+      ],
+      "explanation": "Tras preposición: toi."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e037",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: ___ et moi, nous sommes collègues. (él)",
+      "answers": [
+        "Lui"
+      ],
+      "explanation": "Sujetos coordinados: lui et moi."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e038",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Je pense souvent à ___ (ella).",
+      "answers": [
+        "elle"
+      ],
+      "explanation": "Penser à + persona: à elle."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e039",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: Tu habites près de ___ (nosotros) ?",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Tras preposición: nous."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.e040",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "type": "gap",
+      "prompt": "Completa con el tónico: — Et ___ ? — Moi, je suis italienne. (usted)",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Pregunta de vuelta a usted: et vous ?"
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e001",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ tu habites ? — À Valence.",
+      "options": [
+        {
+          "text": "Où",
+          "correct": true
+        },
+        {
+          "text": "Quand",
+          "why": "Quand pregunta por el momento; la respuesta es un lugar."
+        },
+        {
+          "text": "Comment",
+          "why": "Comment pregunta «cómo»."
+        },
+        {
+          "text": "Qui",
+          "why": "Qui pregunta por una persona."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e002",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ vous appelez-vous ? — Martin.",
+      "options": [
+        {
+          "text": "Comment",
+          "correct": true
+        },
+        {
+          "text": "Quel",
+          "why": "Para el nombre se pregunta comment vous appelez-vous."
+        },
+        {
+          "text": "Qui",
+          "why": "Qui pregunta quién, no cómo te llamas."
+        },
+        {
+          "text": "Où",
+          "why": "Où pregunta dónde."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e003",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ est-ce ? — C'est mon frère.",
+      "options": [
+        {
+          "text": "Qui",
+          "correct": true
+        },
+        {
+          "text": "Que",
+          "why": "Que pregunta por una cosa."
+        },
+        {
+          "text": "Quoi",
+          "why": "Quoi pregunta por una cosa."
+        },
+        {
+          "text": "Où",
+          "why": "Où pregunta dónde."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e004",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: Tu as ___ âge ?",
+      "options": [
+        {
+          "text": "quel",
+          "correct": true
+        },
+        {
+          "text": "quelle",
+          "why": "Âge es masculino: quel."
+        },
+        {
+          "text": "quoi",
+          "why": "Quoi no acompaña a un nombre."
+        },
+        {
+          "text": "combien",
+          "why": "Para la edad: quel âge as-tu ?"
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e005",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ est ta nationalité ?",
+      "options": [
+        {
+          "text": "Quelle",
+          "correct": true
+        },
+        {
+          "text": "Quel",
+          "why": "Nationalité es femenino: quelle."
+        },
+        {
+          "text": "Qu'",
+          "why": "Delante de est se dice quelle est."
+        },
+        {
+          "text": "Comment",
+          "why": "Se pregunta quelle est ta nationalité ?"
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e006",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ d'enfants avez-vous ?",
+      "options": [
+        {
+          "text": "Combien",
+          "correct": true
+        },
+        {
+          "text": "Quel",
+          "why": "Para una cantidad: combien de."
+        },
+        {
+          "text": "Comment",
+          "why": "Comment pregunta «cómo»."
+        },
+        {
+          "text": "Quand",
+          "why": "Quand pregunta «cuándo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e007",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ tu apprends le français ? — Pour mon travail.",
+      "options": [
+        {
+          "text": "Pourquoi",
+          "correct": true
+        },
+        {
+          "text": "Comment",
+          "why": "La respuesta da un motivo: pourquoi."
+        },
+        {
+          "text": "Quand",
+          "why": "Quand pregunta el momento."
+        },
+        {
+          "text": "Où",
+          "why": "Où pregunta el lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e008",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ est-ce que tu arrives ? — Demain.",
+      "options": [
+        {
+          "text": "Quand",
+          "correct": true
+        },
+        {
+          "text": "Où",
+          "why": "La respuesta es un momento: quand."
+        },
+        {
+          "text": "Qui",
+          "why": "Qui pregunta por una persona."
+        },
+        {
+          "text": "Combien",
+          "why": "Combien pregunta cantidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e009",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: Tu fais ___ ce week-end ?",
+      "options": [
+        {
+          "text": "quoi",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Al final de la frase se usa quoi: tu fais quoi ?"
+        },
+        {
+          "text": "quel",
+          "why": "Quel acompaña a un nombre."
+        },
+        {
+          "text": "qui",
+          "why": "Qui pregunta por una persona."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e010",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ est-ce que tu fais ?",
+      "options": [
+        {
+          "text": "Qu'",
+          "correct": true
+        },
+        {
+          "text": "Quoi",
+          "why": "Delante de est-ce que: qu'est-ce que."
+        },
+        {
+          "text": "Quel",
+          "why": "Quel acompaña a un nombre."
+        },
+        {
+          "text": "Qui",
+          "why": "Qui est-ce que pregunta por una persona."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e011",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es la pregunta con est-ce que?",
+      "options": [
+        {
+          "text": "Est-ce que tu es marié ?",
+          "correct": true
+        },
+        {
+          "text": "Tu es marié ?",
+          "why": "Es la pregunta por entonación."
+        },
+        {
+          "text": "Es-tu marié ?",
+          "why": "Es la pregunta por inversión."
+        },
+        {
+          "text": "Est-ce tu es marié ?",
+          "why": "Falta «que»: est-ce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e012",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es la pregunta por inversión?",
+      "options": [
+        {
+          "text": "Parlez-vous anglais ?",
+          "correct": true
+        },
+        {
+          "text": "Vous parlez anglais ?",
+          "why": "Es la pregunta por entonación."
+        },
+        {
+          "text": "Est-ce que vous parlez anglais ?",
+          "why": "Es la pregunta con est-ce que."
+        },
+        {
+          "text": "Parlez vous anglais ?",
+          "why": "En la inversión verbo y sujeto van unidos por guion."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e013",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Habite-t-il à Paris ?",
+          "correct": true
+        },
+        {
+          "text": "Habite-il à Paris ?",
+          "why": "Entre dos vocales se añade -t-: habite-t-il."
+        },
+        {
+          "text": "Habite il à Paris ?",
+          "why": "Falta el guion y la -t-."
+        },
+        {
+          "text": "Habitent-t-il à Paris ?",
+          "why": "Con il el verbo es habite: habite-t-il."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e014",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Où est-ce que vous travaillez ?",
+          "correct": true
+        },
+        {
+          "text": "Où est-ce vous travaillez ?",
+          "why": "Falta «que»: où est-ce que."
+        },
+        {
+          "text": "Est-ce que où vous travaillez ?",
+          "why": "La palabra interrogativa va delante: où est-ce que."
+        },
+        {
+          "text": "Où vous est-ce que travaillez ?",
+          "why": "Orden: où est-ce que + sujeto + verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e015",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Qu'est-ce qu'il aime ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que il aime ?",
+          "why": "Que se apostrofa ante vocal: qu'il."
+        },
+        {
+          "text": "Quoi est-ce qu'il aime ?",
+          "why": "Se dice qu'est-ce que."
+        },
+        {
+          "text": "Qu'est-ce qui il aime ?",
+          "why": "Para preguntar por el complemento: qu'est-ce que, apostrofado ante il."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e016",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Comment allez-vous ?",
+          "correct": true
+        },
+        {
+          "text": "Comment vous allez-vous ?",
+          "why": "En la inversión no se repite el sujeto."
+        },
+        {
+          "text": "Comment allez vous ?",
+          "why": "Falta el guion de la inversión."
+        },
+        {
+          "text": "Comment allé-vous ?",
+          "why": "Es vous allez: allez-vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e017",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "¿Cuál es la más formal?",
+      "options": [
+        {
+          "text": "Où habitez-vous ?",
+          "correct": true
+        },
+        {
+          "text": "Vous habitez où ?",
+          "why": "Es la más coloquial."
+        },
+        {
+          "text": "Où est-ce que vous habitez ?",
+          "why": "Es neutra, ni coloquial ni formal."
+        },
+        {
+          "text": "Où vous habitez ?",
+          "why": "Es coloquial."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e018",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ heure est-il ?",
+      "options": [
+        {
+          "text": "Quelle",
+          "correct": true
+        },
+        {
+          "text": "Quel",
+          "why": "Heure es femenino: quelle."
+        },
+        {
+          "text": "Combien",
+          "why": "Para la hora: quelle heure est-il ?"
+        },
+        {
+          "text": "Quand",
+          "why": "Quand no acompaña a un nombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e019",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ sont tes films préférés ?",
+      "options": [
+        {
+          "text": "Quels",
+          "correct": true
+        },
+        {
+          "text": "Quel",
+          "why": "Films es masculino plural: quels."
+        },
+        {
+          "text": "Quelles",
+          "why": "Films es masculino: quels."
+        },
+        {
+          "text": "Qui",
+          "why": "Para cosas: quels sont…"
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e020",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "choice",
+      "prompt": "Completa: ___ langues parlez-vous ?",
+      "options": [
+        {
+          "text": "Quelles",
+          "correct": true
+        },
+        {
+          "text": "Quels",
+          "why": "Langues es femenino plural: quelles."
+        },
+        {
+          "text": "Quelle",
+          "why": "Langues es plural: quelles."
+        },
+        {
+          "text": "Combien",
+          "why": "Combien de langues… sería «cuántas»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e021",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: ___ vas-tu ? — Je vais bien.",
+      "answers": [
+        "Comment"
+      ],
+      "explanation": "Para preguntar cómo está alguien: comment."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e022",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: ___ habitez-vous ? — À Lille.",
+      "answers": [
+        "Où"
+      ],
+      "explanation": "La respuesta es un lugar: où."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e023",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: ___ est ton professeur ? — Madame Leroy.",
+      "answers": [
+        "Qui"
+      ],
+      "explanation": "La respuesta es una persona: qui."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e024",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: ___ coûte ce livre ? — Dix euros.",
+      "answers": [
+        "Combien"
+      ],
+      "explanation": "La respuesta es un precio: combien."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e025",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: ___ commence le cours ? — À neuf heures.",
+      "answers": [
+        "Quand"
+      ],
+      "explanation": "La respuesta es un momento: quand."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e026",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: ___ tu ris ? — Parce que c'est drôle.",
+      "answers": [
+        "Pourquoi"
+      ],
+      "explanation": "La respuesta empieza por parce que: pourquoi."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e027",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa: Est-ce ___ tu viens ce soir ?",
+      "answers": [
+        "que"
+      ],
+      "explanation": "La fórmula es est-ce que."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e028",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce ___ vous voulez ?",
+      "answers": [
+        "que"
+      ],
+      "explanation": "La fórmula es qu'est-ce que."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e029",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa: Qu'est-ce qu'___ fait, ton père ?",
+      "answers": [
+        "il"
+      ],
+      "explanation": "Qu'est-ce que se apostrofa ante il: qu'est-ce qu'il."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e030",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con quel, quelle, quels o quelles: ___ est ton prénom ?",
+      "answers": [
+        "Quel"
+      ],
+      "explanation": "Prénom es masculino singular: quel."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e031",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con quel, quelle, quels o quelles: ___ est ton adresse ?",
+      "answers": [
+        "Quelle"
+      ],
+      "explanation": "Adresse es femenino singular: quelle."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e032",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con quel, quelle, quels o quelles: ___ sports pratiques-tu ?",
+      "answers": [
+        "Quels"
+      ],
+      "explanation": "Sports es masculino plural: quels."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e033",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con quel, quelle, quels o quelles: ___ villes as-tu visitées ?",
+      "answers": [
+        "Quelles"
+      ],
+      "explanation": "Villes es femenino plural: quelles."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e034",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa la inversión: Parles-___ espagnol ? (tú)",
+      "answers": [
+        "tu"
+      ],
+      "explanation": "Inversión con tu: parles-tu."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e035",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa la inversión: Avez-___ des enfants ? (usted)",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Inversión con vous: avez-vous."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e036",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa la inversión: Aime-___-il le sport ?",
+      "answers": [
+        "t"
+      ],
+      "explanation": "Entre dos vocales se añade -t-: aime-t-il."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e037",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa la inversión: Où travaille-t-___ ? (ella)",
+      "answers": [
+        "elle"
+      ],
+      "explanation": "Inversión con elle y -t-: travaille-t-elle."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e038",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa la inversión: ___-vous français ? (être)",
+      "answers": [
+        "Êtes"
+      ],
+      "explanation": "Vous êtes → êtes-vous."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e039",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: Tu habites ___ ? — À Bilbao.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Al final en la pregunta coloquial: tu habites où ?"
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.e040",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "type": "gap",
+      "prompt": "Completa con una palabra interrogativa: Il arrive ___ ? — Lundi.",
+      "answers": [
+        "quand"
+      ],
+      "explanation": "Al final en la pregunta coloquial: il arrive quand ?"
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e001",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "El padre de mi padre es mi…",
+      "options": [
+        {
+          "text": "grand-père",
+          "correct": true
+        },
+        {
+          "text": "oncle",
+          "why": "L'oncle es el hermano del padre o de la madre."
+        },
+        {
+          "text": "beau-père",
+          "why": "Le beau-père es el suegro o el padrastro."
+        },
+        {
+          "text": "petit-fils",
+          "why": "Le petit-fils es el nieto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e002",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "La hermana de mi madre es mi…",
+      "options": [
+        {
+          "text": "tante",
+          "correct": true
+        },
+        {
+          "text": "cousine",
+          "why": "La cousine es la prima."
+        },
+        {
+          "text": "nièce",
+          "why": "La nièce es la sobrina."
+        },
+        {
+          "text": "belle-mère",
+          "why": "La belle-mère es la suegra o la madrastra."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e003",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "El hijo de mi hermano es mi…",
+      "options": [
+        {
+          "text": "neveu",
+          "correct": true
+        },
+        {
+          "text": "cousin",
+          "why": "Le cousin es el primo."
+        },
+        {
+          "text": "petit-fils",
+          "why": "Le petit-fils es el nieto."
+        },
+        {
+          "text": "oncle",
+          "why": "L'oncle es el tío."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e004",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "La hija de mi tío es mi…",
+      "options": [
+        {
+          "text": "cousine",
+          "correct": true
+        },
+        {
+          "text": "nièce",
+          "why": "La nièce es la hija de mi hermano o hermana."
+        },
+        {
+          "text": "tante",
+          "why": "La tante es la tía."
+        },
+        {
+          "text": "sœur",
+          "why": "La sœur es la hermana."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e005",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Los padres de mi mujer son mis…",
+      "options": [
+        {
+          "text": "beaux-parents",
+          "correct": true
+        },
+        {
+          "text": "grands-parents",
+          "why": "Les grands-parents son los abuelos."
+        },
+        {
+          "text": "parents",
+          "why": "Les parents son mis padres."
+        },
+        {
+          "text": "cousins",
+          "why": "Les cousins son los primos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e006",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "«Mi marido» se dice:",
+      "options": [
+        {
+          "text": "mon mari",
+          "correct": true
+        },
+        {
+          "text": "mon marié",
+          "why": "Le marié es el novio el día de la boda."
+        },
+        {
+          "text": "mon homme",
+          "why": "Es coloquial; lo neutro es mon mari."
+        },
+        {
+          "text": "ma mari",
+          "why": "Mari es masculino: mon."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e007",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "«Hijo único» se dice:",
+      "options": [
+        {
+          "text": "fils unique",
+          "correct": true
+        },
+        {
+          "text": "fils seul",
+          "why": "La expresión es fils unique."
+        },
+        {
+          "text": "fils solitaire",
+          "why": "Solitaire es «solitario»."
+        },
+        {
+          "text": "fil unique",
+          "why": "Fil es «hilo»; hijo es fils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e008",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "«Los nietos» se dice:",
+      "options": [
+        {
+          "text": "les petits-enfants",
+          "correct": true
+        },
+        {
+          "text": "les neveux",
+          "why": "Les neveux son los sobrinos."
+        },
+        {
+          "text": "les petits enfants",
+          "why": "Sin guion significa «los niños pequeños»."
+        },
+        {
+          "text": "les grands-enfants",
+          "why": "No existe; es petits-enfants."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e009",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Elle est née en Italie. Elle est…",
+      "options": [
+        {
+          "text": "italienne",
+          "correct": true
+        },
+        {
+          "text": "italien",
+          "why": "Para una mujer se añade -ne: italienne."
+        },
+        {
+          "text": "italianne",
+          "why": "Se escribe con e: italienne."
+        },
+        {
+          "text": "italiene",
+          "why": "Se dobla la n: italienne."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e010",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Il est né au Portugal. Il est…",
+      "options": [
+        {
+          "text": "portugais",
+          "correct": true
+        },
+        {
+          "text": "portugaise",
+          "why": "Portugaise es el femenino."
+        },
+        {
+          "text": "portuguais",
+          "why": "Se escribe portugais, sin u."
+        },
+        {
+          "text": "Portugal",
+          "why": "Portugal es el país."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e011",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Elle est née en Allemagne. Elle est…",
+      "options": [
+        {
+          "text": "allemande",
+          "correct": true
+        },
+        {
+          "text": "allemand",
+          "why": "Para una mujer se añade -e: allemande."
+        },
+        {
+          "text": "alemande",
+          "why": "Se escribe con dos l: allemande."
+        },
+        {
+          "text": "Allemagne",
+          "why": "Allemagne es el país."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e012",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Ils sont nés au Mexique. Ils sont…",
+      "options": [
+        {
+          "text": "mexicains",
+          "correct": true
+        },
+        {
+          "text": "mexicans",
+          "why": "Se escribe mexicains."
+        },
+        {
+          "text": "mexicaines",
+          "why": "Mexicaines es femenino plural."
+        },
+        {
+          "text": "mexicain",
+          "why": "Ils es plural: mexicains."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e013",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Elle est née en Belgique. Elle est…",
+      "options": [
+        {
+          "text": "belge",
+          "correct": true
+        },
+        {
+          "text": "belgue",
+          "why": "Se escribe belge."
+        },
+        {
+          "text": "belgienne",
+          "why": "No existe; es belge para los dos géneros."
+        },
+        {
+          "text": "belges",
+          "why": "Elle es singular: belge."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e014",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Il est né en Suisse. Il est…",
+      "options": [
+        {
+          "text": "suisse",
+          "correct": true
+        },
+        {
+          "text": "suisseux",
+          "why": "No existe; es suisse."
+        },
+        {
+          "text": "suissien",
+          "why": "No existe; es suisse."
+        },
+        {
+          "text": "suissais",
+          "why": "No existe; es suisse."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e015",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je suis infirmière.",
+          "correct": true
+        },
+        {
+          "text": "Je suis une infirmière.",
+          "why": "Tras être la profesión va sin artículo."
+        },
+        {
+          "text": "Je suis infirmièr.",
+          "why": "El femenino es infirmière."
+        },
+        {
+          "text": "J'ai infirmière.",
+          "why": "La profesión va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e016",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Una mujer que da clase en un colegio es…",
+      "options": [
+        {
+          "text": "institutrice",
+          "correct": true
+        },
+        {
+          "text": "instituteur",
+          "why": "Instituteur es el masculino."
+        },
+        {
+          "text": "institutrise",
+          "why": "Se escribe institutrice."
+        },
+        {
+          "text": "étudiante",
+          "why": "Étudiante es «estudiante»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e017",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Una persona que trabaja en un restaurante sirviendo mesas es…",
+      "options": [
+        {
+          "text": "serveur",
+          "correct": true
+        },
+        {
+          "text": "cuisinier",
+          "why": "Le cuisinier cocina."
+        },
+        {
+          "text": "vendeur",
+          "why": "Le vendeur trabaja en una tienda."
+        },
+        {
+          "text": "facteur",
+          "why": "Le facteur reparte el correo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e018",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "Una persona que vende en una tienda es…",
+      "options": [
+        {
+          "text": "vendeuse",
+          "correct": true
+        },
+        {
+          "text": "venderesse",
+          "why": "No existe; es vendeuse."
+        },
+        {
+          "text": "vendeure",
+          "why": "No existe; es vendeuse."
+        },
+        {
+          "text": "ventrice",
+          "why": "No existe; es vendeuse."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e019",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "«Jubilado» se dice:",
+      "options": [
+        {
+          "text": "retraité",
+          "correct": true
+        },
+        {
+          "text": "jubilé",
+          "why": "Jubilé es «jubileo»."
+        },
+        {
+          "text": "retiré",
+          "why": "Retiré es «retirado» en general, no de un empleo."
+        },
+        {
+          "text": "pensionné",
+          "why": "Se usa en Bélgica; en Francia: retraité."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e020",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "choice",
+      "prompt": "«Está en paro» se dice:",
+      "options": [
+        {
+          "text": "Il est au chômage.",
+          "correct": true
+        },
+        {
+          "text": "Il est en chômage.",
+          "why": "La expresión es au chômage."
+        },
+        {
+          "text": "Il a chômage.",
+          "why": "Se dice être au chômage."
+        },
+        {
+          "text": "Il est chômé.",
+          "why": "No existe con ese sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e021",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: Le frère de ma mère, c'est mon ___.",
+      "answers": [
+        "oncle"
+      ],
+      "explanation": "El hermano de la madre: l'oncle."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e022",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: La mère de mon père, c'est ma ___.",
+      "answers": [
+        "grand-mère"
+      ],
+      "explanation": "La madre del padre: la grand-mère."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e023",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: La fille de ma sœur, c'est ma ___.",
+      "answers": [
+        "nièce"
+      ],
+      "explanation": "La hija de mi hermana: la nièce."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e024",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: Le fils de mon oncle, c'est mon ___.",
+      "answers": [
+        "cousin"
+      ],
+      "explanation": "El hijo del tío: le cousin."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e025",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: Mon père et ma mère sont mes ___.",
+      "answers": [
+        "parents"
+      ],
+      "explanation": "Padre y madre: les parents."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e026",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: Je n'ai pas de frère ni de sœur, je suis fille ___.",
+      "answers": [
+        "unique"
+      ],
+      "explanation": "Sin hermanos: fille unique."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e027",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: Le mari de ma fille, c'est mon ___.",
+      "answers": [
+        "gendre",
+        "beau-fils"
+      ],
+      "explanation": "El yerno: le gendre (o le beau-fils)."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e028",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa: Paul est marié avec Anne : Anne est sa ___.",
+      "answers": [
+        "femme"
+      ],
+      "explanation": "La esposa: sa femme."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e029",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Elle vient de France, elle est ___.",
+      "answers": [
+        "française"
+      ],
+      "explanation": "Femenino de français: française."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e030",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Il vient d'Espagne, il est ___.",
+      "answers": [
+        "espagnol"
+      ],
+      "explanation": "Masculino: espagnol."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e031",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Elle vient d'Espagne, elle est ___.",
+      "answers": [
+        "espagnole"
+      ],
+      "explanation": "Femenino: espagnole."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e032",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Il vient d'Angleterre, il est ___.",
+      "answers": [
+        "anglais"
+      ],
+      "explanation": "Masculino: anglais."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e033",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Elle vient du Canada, elle est ___.",
+      "answers": [
+        "canadienne"
+      ],
+      "explanation": "Femenino de canadien, con nn: canadienne."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e034",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Ils viennent de Chine, ils sont ___.",
+      "answers": [
+        "chinois"
+      ],
+      "explanation": "Masculino plural: chinois (no cambia)."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e035",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la nacionalidad: Elles viennent du Maroc, elles sont ___.",
+      "answers": [
+        "marocaines"
+      ],
+      "explanation": "Femenino plural: marocaines."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e036",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la profesión: Il soigne les malades à l'hôpital, il est ___.",
+      "answers": [
+        "médecin",
+        "infirmier"
+      ],
+      "explanation": "Médecin o infirmier."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e037",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la profesión: Elle prépare les repas au restaurant, elle est ___.",
+      "answers": [
+        "cuisinière"
+      ],
+      "explanation": "Femenino de cuisinier: cuisinière."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e038",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la profesión: Il défend ses clients au tribunal, il est ___.",
+      "answers": [
+        "avocat"
+      ],
+      "explanation": "El abogado: avocat."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e039",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la profesión: Elle travaille à la banque avec les chiffres, elle est ___.",
+      "answers": [
+        "comptable"
+      ],
+      "explanation": "La contable: comptable."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.e040",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "type": "gap",
+      "prompt": "Completa con la profesión: Il conduit un taxi, il est ___ de taxi.",
+      "answers": [
+        "chauffeur"
+      ],
+      "explanation": "El conductor: chauffeur de taxi."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u01.l01",
+      "kind": "listening",
+      "title": "En una fiesta",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonsoir ! Je m'appelle Julien. Et toi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Moi, c'est Carmen. Enchantée."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu n'es pas française ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, je suis espagnole, de Séville. J'habite à Lyon depuis deux ans."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah, super ! Qu'est-ce que tu fais à Lyon ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je travaille dans un hôpital, je suis infirmière."
+        },
+        {
+          "speaker": "A",
+          "text": "Moi, je suis professeur de musique. Tu aimes la musique ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, j'adore le jazz !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u01.l01.q1",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "D'où vient Carmen ?",
+          "options": [
+            {
+              "text": "De Séville",
+              "correct": true
+            },
+            {
+              "text": "De Lyon",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "De Paris",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "De Madrid",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l01.q2",
+          "conceptId": "fr-a2.u01.presente-etre-avoir",
+          "prompt": "Depuis combien de temps habite-t-elle à Lyon ?",
+          "options": [
+            {
+              "text": "Deux ans",
+              "correct": true
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dix ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux mois",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l01.q3",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Quel est le métier de Carmen ?",
+          "options": [
+            {
+              "text": "Infirmière",
+              "correct": true
+            },
+            {
+              "text": "Professeure",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Médecin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Musicienne",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l01.q4",
+          "conceptId": "fr-a2.u01.presente-er",
+          "prompt": "Quelle musique aime Carmen ?",
+          "options": [
+            {
+              "text": "Le jazz",
+              "correct": true
+            },
+            {
+              "text": "Le rock",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La musique classique",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le rap",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.l02",
+      "kind": "listening",
+      "title": "La famille de Paul",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "C'est qui, sur la photo ?"
+        },
+        {
+          "speaker": "B",
+          "text": "C'est ma famille. Là, ce sont mes parents. Mon père est retraité."
+        },
+        {
+          "speaker": "A",
+          "text": "Et la fille à côté de toi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "C'est ma sœur, Léa. Elle a vingt-cinq ans, elle est étudiante."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le petit garçon ?"
+        },
+        {
+          "speaker": "B",
+          "text": "C'est mon neveu, Hugo. C'est le fils de mon frère."
+        },
+        {
+          "speaker": "A",
+          "text": "Il est mignon ! Ton frère n'est pas sur la photo ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, lui, il habite au Canada avec sa femme."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u01.l02.q1",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Que fait le père de Paul ?",
+          "options": [
+            {
+              "text": "Il est retraité",
+              "correct": true
+            },
+            {
+              "text": "Il est étudiant",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est au chômage",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est professeur",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l02.q2",
+          "conceptId": "fr-a2.u01.presente-etre-avoir",
+          "prompt": "Quel âge a Léa ?",
+          "options": [
+            {
+              "text": "Vingt-cinq ans",
+              "correct": true
+            },
+            {
+              "text": "Quinze ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vingt ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trente-cinq ans",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l02.q3",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Qui est Hugo ?",
+          "options": [
+            {
+              "text": "Le neveu de Paul",
+              "correct": true
+            },
+            {
+              "text": "Le fils de Paul",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le cousin de Paul",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le frère de Paul",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l02.q4",
+          "conceptId": "fr-a2.u01.pronombres-tonicos",
+          "prompt": "Où habite le frère de Paul ?",
+          "options": [
+            {
+              "text": "Au Canada",
+              "correct": true
+            },
+            {
+              "text": "En France",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En Belgique",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En Suisse",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.l03",
+      "kind": "listening",
+      "title": "Au secrétariat de l'école",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, madame. Je voudrais m'inscrire au cours d'anglais."
+        },
+        {
+          "speaker": "B",
+          "text": "Bien sûr. Comment vous appelez-vous ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Martin, Sophie Martin."
+        },
+        {
+          "speaker": "B",
+          "text": "Quel âge avez-vous ?"
+        },
+        {
+          "speaker": "A",
+          "text": "J'ai trente-deux ans."
+        },
+        {
+          "speaker": "B",
+          "text": "Et quelle est votre profession ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Je suis vendeuse dans une librairie."
+        },
+        {
+          "speaker": "B",
+          "text": "Parfait. Le cours commence lundi à dix-huit heures."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u01.l03.q1",
+          "conceptId": "fr-a2.u01.interrogacion",
+          "prompt": "Pourquoi Sophie va au secrétariat ?",
+          "options": [
+            {
+              "text": "Pour s'inscrire à un cours d'anglais",
+              "correct": true
+            },
+            {
+              "text": "Pour acheter un livre",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Pour chercher un travail",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Pour parler avec un professeur",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l03.q2",
+          "conceptId": "fr-a2.u01.presente-etre-avoir",
+          "prompt": "Quel âge a Sophie ?",
+          "options": [
+            {
+              "text": "Trente-deux ans",
+              "correct": true
+            },
+            {
+              "text": "Vingt-deux ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trente ans",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quarante-deux ans",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l03.q3",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Où travaille Sophie ?",
+          "options": [
+            {
+              "text": "Dans une librairie",
+              "correct": true
+            },
+            {
+              "text": "Dans une école",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans une banque",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans un hôpital",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l03.q4",
+          "conceptId": "fr-a2.u01.interrogacion",
+          "prompt": "Quand commence le cours ?",
+          "options": [
+            {
+              "text": "Lundi à dix-huit heures",
+              "correct": true
+            },
+            {
+              "text": "Mardi à dix-huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Lundi à huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Samedi à dix heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.l04",
+      "kind": "listening",
+      "title": "Nouveaux voisins",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour ! Vous êtes les nouveaux voisins ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, nous habitons au troisième étage. Nous sommes belges."
+        },
+        {
+          "speaker": "A",
+          "text": "Bienvenue ! Vous avez des enfants ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, deux filles. Elles ont huit et dix ans."
+        },
+        {
+          "speaker": "A",
+          "text": "Moi aussi, j'ai une fille de dix ans ! Elle s'appelle Chloé."
+        },
+        {
+          "speaker": "B",
+          "text": "Super, elles vont jouer ensemble. Et vous, vous travaillez ici ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, je suis boulanger, la boulangerie au coin de la rue, c'est moi !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u01.l04.q1",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Quelle est la nationalité des nouveaux voisins ?",
+          "options": [
+            {
+              "text": "Belges",
+              "correct": true
+            },
+            {
+              "text": "Suisses",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Canadiens",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Français",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l04.q2",
+          "conceptId": "fr-a2.u01.presente-etre-avoir",
+          "prompt": "Combien d'enfants ont les voisins ?",
+          "options": [
+            {
+              "text": "Deux filles",
+              "correct": true
+            },
+            {
+              "text": "Une fille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux garçons",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trois enfants",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l04.q3",
+          "conceptId": "fr-a2.u01.posesivos",
+          "prompt": "Comment s'appelle la fille de l'homme ?",
+          "options": [
+            {
+              "text": "Chloé",
+              "correct": true
+            },
+            {
+              "text": "Claire",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Camille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Charlotte",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.l04.q4",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Quel est le métier de l'homme ?",
+          "options": [
+            {
+              "text": "Boulanger",
+              "correct": true
+            },
+            {
+              "text": "Boucher",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Facteur",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Serveur",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.r01",
+      "kind": "reading",
+      "title": "Un message de présentation",
+      "text": "Bonjour à tous ! Je m'appelle Thomas, j'ai vingt-huit ans et je suis ingénieur. Je suis français, mais ma mère est italienne, alors je parle aussi italien.\n\nJ'habite à Marseille avec ma copine, Inès. Elle est photographe. Le week-end, nous aimons beaucoup marcher dans les calanques.\n\nJe cherche des personnes pour pratiquer l'espagnol. Vous parlez espagnol ? Écrivez-moi !",
+      "questions": [
+        {
+          "id": "fr-a2.u01.r01.q1",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Quelle est la profession de Thomas ?",
+          "options": [
+            {
+              "text": "Ingénieur",
+              "correct": true
+            },
+            {
+              "text": "Photographe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Professeur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Médecin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r01.q2",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Pourquoi Thomas parle italien ?",
+          "options": [
+            {
+              "text": "Parce que sa mère est italienne",
+              "correct": true
+            },
+            {
+              "text": "Parce qu'il habite en Italie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce que sa copine est italienne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce qu'il travaille en Italie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r01.q3",
+          "conceptId": "fr-a2.u01.posesivos",
+          "prompt": "Qui est Inès ?",
+          "options": [
+            {
+              "text": "Sa copine",
+              "correct": true
+            },
+            {
+              "text": "Sa sœur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa mère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa collègue",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r01.q4",
+          "conceptId": "fr-a2.u01.presente-er",
+          "prompt": "Qu'est-ce que Thomas cherche ?",
+          "options": [
+            {
+              "text": "Des personnes pour pratiquer l'espagnol",
+              "correct": true
+            },
+            {
+              "text": "Un appartement à Marseille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un travail d'ingénieur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des photos des calanques",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.r02",
+      "kind": "reading",
+      "title": "Fiche d'inscription",
+      "text": "Nom : DUBOIS\nPrénom : Camille\nÂge : 19 ans\nNationalité : suisse\nAdresse : 12, rue des Lilas, Genève\nProfession : étudiante en médecine\nLangues parlées : français, allemand, un peu d'anglais\nLoisirs : la natation et le cinéma",
+      "questions": [
+        {
+          "id": "fr-a2.u01.r02.q1",
+          "conceptId": "fr-a2.u01.presente-etre-avoir",
+          "prompt": "Quel âge a Camille ?",
+          "options": [
+            {
+              "text": "Dix-neuf ans",
+              "correct": true
+            },
+            {
+              "text": "Douze ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Neuf ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt-neuf ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r02.q2",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Quelle est sa nationalité ?",
+          "options": [
+            {
+              "text": "Suisse",
+              "correct": true
+            },
+            {
+              "text": "Française",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Belge",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Allemande",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r02.q3",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Qu'est-ce qu'elle étudie ?",
+          "options": [
+            {
+              "text": "La médecine",
+              "correct": true
+            },
+            {
+              "text": "Les langues",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le cinéma",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le sport",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r02.q4",
+          "conceptId": "fr-a2.u01.presente-er",
+          "prompt": "Quelles langues parle-t-elle ?",
+          "options": [
+            {
+              "text": "Français, allemand et un peu d'anglais",
+              "correct": true
+            },
+            {
+              "text": "Français et anglais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Allemand et italien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Français, espagnol et allemand",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.r03",
+      "kind": "reading",
+      "title": "Ma famille",
+      "text": "Je m'appelle Lucie et j'ai une grande famille. Mes parents habitent à la campagne, près de Tours. Mon père est agriculteur et ma mère est institutrice.\n\nJ'ai deux frères. Le plus âgé, Nicolas, est marié et il a trois enfants : je suis tante trois fois ! Mon petit frère, Théo, a seize ans. Lui, il habite encore chez nos parents.\n\nMoi, je suis célibataire et j'habite à Paris. Je travaille dans une agence de voyages.",
+      "questions": [
+        {
+          "id": "fr-a2.u01.r03.q1",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Que fait la mère de Lucie ?",
+          "options": [
+            {
+              "text": "Elle est institutrice",
+              "correct": true
+            },
+            {
+              "text": "Elle est agricultrice",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est retraitée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle travaille dans une agence",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r03.q2",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "Combien de neveux ou nièces a Lucie ?",
+          "options": [
+            {
+              "text": "Trois",
+              "correct": true
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seize",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r03.q3",
+          "conceptId": "fr-a2.u01.pronombres-tonicos",
+          "prompt": "Qui habite chez les parents ?",
+          "options": [
+            {
+              "text": "Théo",
+              "correct": true
+            },
+            {
+              "text": "Nicolas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Lucie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les enfants de Nicolas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r03.q4",
+          "conceptId": "fr-a2.u01.presente-er",
+          "prompt": "Où travaille Lucie ?",
+          "options": [
+            {
+              "text": "Dans une agence de voyages",
+              "correct": true
+            },
+            {
+              "text": "À la campagne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une ferme",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u01.r04",
+      "kind": "reading",
+      "title": "Questions à une nouvelle collègue",
+      "text": "— Bienvenue dans l'équipe ! Comment est-ce que tu t'appelles ?\n— Je m'appelle Aïcha.\n— Tu es d'où ?\n— Je suis marocaine, de Casablanca, mais j'habite en France depuis dix ans.\n— Pourquoi est-ce que tu travailles ici ?\n— Parce que j'adore l'informatique ! Avant, je travaillais à Lille.\n— Et tu parles quelles langues ?\n— L'arabe, le français et l'anglais.",
+      "questions": [
+        {
+          "id": "fr-a2.u01.r04.q1",
+          "conceptId": "fr-a2.u01.familia-nacionalidades",
+          "prompt": "De quelle ville est Aïcha ?",
+          "options": [
+            {
+              "text": "Casablanca",
+              "correct": true
+            },
+            {
+              "text": "Lille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rabat",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Paris",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r04.q2",
+          "conceptId": "fr-a2.u01.presente-etre-avoir",
+          "prompt": "Depuis quand habite-t-elle en France ?",
+          "options": [
+            {
+              "text": "Depuis dix ans",
+              "correct": true
+            },
+            {
+              "text": "Depuis deux ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis toujours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r04.q3",
+          "conceptId": "fr-a2.u01.interrogacion",
+          "prompt": "Pourquoi travaille-t-elle dans cette entreprise ?",
+          "options": [
+            {
+              "text": "Parce qu'elle adore l'informatique",
+              "correct": true
+            },
+            {
+              "text": "Parce qu'elle habite à côté",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce que sa famille travaille ici",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce qu'elle parle arabe",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u01.r04.q4",
+          "conceptId": "fr-a2.u01.presente-er",
+          "prompt": "Combien de langues parle Aïcha ?",
+          "options": [
+            {
+              "text": "Trois",
+              "correct": true
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "parler",
+        "une langue"
+      ],
+      [
+        "habiter",
+        "un appartement"
+      ],
+      [
+        "travailler",
+        "un bureau"
+      ],
+      [
+        "écouter",
+        "la radio"
+      ],
+      [
+        "regarder",
+        "la télévision"
+      ],
+      [
+        "manger",
+        "un sandwich"
+      ],
+      [
+        "acheter",
+        "le pain"
+      ],
+      [
+        "chanter",
+        "une chanson"
+      ],
+      [
+        "jouer",
+        "au football"
+      ],
+      [
+        "étudier",
+        "la leçon"
+      ],
+      [
+        "téléphoner",
+        "un portable"
+      ],
+      [
+        "cuisiner",
+        "un repas"
+      ],
+      [
+        "danser",
+        "la salsa"
+      ],
+      [
+        "voyager",
+        "une valise"
+      ],
+      [
+        "dessiner",
+        "un crayon"
+      ],
+      [
+        "nager",
+        "une piscine"
+      ],
+      [
+        "marcher",
+        "les chaussures"
+      ],
+      [
+        "visiter",
+        "un musée"
+      ],
+      [
+        "lire",
+        "un livre"
+      ],
+      [
+        "écrire",
+        "une lettre"
+      ],
+      [
+        "boire",
+        "un café"
+      ],
+      [
+        "conduire",
+        "une voiture"
+      ],
+      [
+        "dormir",
+        "un lit"
+      ],
+      [
+        "laver",
+        "le linge"
+      ],
+      [
+        "fermer",
+        "la porte"
+      ],
+      [
+        "allumer",
+        "la lumière"
+      ],
+      [
+        "préparer",
+        "le dîner"
+      ],
+      [
+        "envoyer",
+        "un message"
+      ],
+      [
+        "payer",
+        "l'addition"
+      ],
+      [
+        "réserver",
+        "une table"
+      ]
+    ],
+    "bilingual": [
+      [
+        "el padre",
+        "le père"
+      ],
+      [
+        "la madre",
+        "la mère"
+      ],
+      [
+        "el hermano",
+        "le frère"
+      ],
+      [
+        "la hermana",
+        "la sœur"
+      ],
+      [
+        "el hijo",
+        "le fils"
+      ],
+      [
+        "la hija",
+        "la fille"
+      ],
+      [
+        "el abuelo",
+        "le grand-père"
+      ],
+      [
+        "la abuela",
+        "la grand-mère"
+      ],
+      [
+        "el tío",
+        "l'oncle"
+      ],
+      [
+        "la tía",
+        "la tante"
+      ],
+      [
+        "el primo",
+        "le cousin"
+      ],
+      [
+        "la prima",
+        "la cousine"
+      ],
+      [
+        "el sobrino",
+        "le neveu"
+      ],
+      [
+        "la sobrina",
+        "la nièce"
+      ],
+      [
+        "el marido",
+        "le mari"
+      ],
+      [
+        "la esposa",
+        "la femme"
+      ],
+      [
+        "los padres",
+        "les parents"
+      ],
+      [
+        "el nieto",
+        "le petit-fils"
+      ],
+      [
+        "la suegra",
+        "la belle-mère"
+      ],
+      [
+        "el yerno",
+        "le gendre"
+      ],
+      [
+        "el médico",
+        "le médecin"
+      ],
+      [
+        "la enfermera",
+        "l'infirmière"
+      ],
+      [
+        "el abogado",
+        "l'avocat"
+      ],
+      [
+        "el camarero",
+        "le serveur"
+      ],
+      [
+        "el cocinero",
+        "le cuisinier"
+      ],
+      [
+        "el panadero",
+        "le boulanger"
+      ],
+      [
+        "el cartero",
+        "le facteur"
+      ],
+      [
+        "el jubilado",
+        "le retraité"
+      ],
+      [
+        "el estudiante",
+        "l'étudiant"
+      ],
+      [
+        "el ingeniero",
+        "l'ingénieur"
+      ],
+      [
+        "español",
+        "espagnol"
+      ],
+      [
+        "inglés",
+        "anglais"
+      ],
+      [
+        "alemán",
+        "allemand"
+      ],
+      [
+        "italiano",
+        "italien"
+      ],
+      [
+        "portugués",
+        "portugais"
+      ],
+      [
+        "belga",
+        "belge"
+      ],
+      [
+        "suizo",
+        "suisse"
+      ],
+      [
+        "chino",
+        "chinois"
+      ],
+      [
+        "marroquí",
+        "marocain"
+      ],
+      [
+        "canadiense",
+        "canadien"
+      ]
+    ],
+    "participles": [
+      [
+        "être",
+        "été"
+      ],
+      [
+        "avoir",
+        "eu"
+      ],
+      [
+        "faire",
+        "fait"
+      ],
+      [
+        "prendre",
+        "pris"
+      ],
+      [
+        "mettre",
+        "mis"
+      ],
+      [
+        "dire",
+        "dit"
+      ],
+      [
+        "écrire",
+        "écrit"
+      ],
+      [
+        "lire",
+        "lu"
+      ],
+      [
+        "voir",
+        "vu"
+      ],
+      [
+        "boire",
+        "bu"
+      ],
+      [
+        "venir",
+        "venu"
+      ],
+      [
+        "tenir",
+        "tenu"
+      ],
+      [
+        "vouloir",
+        "voulu"
+      ],
+      [
+        "pouvoir",
+        "pu"
+      ],
+      [
+        "devoir",
+        "dû"
+      ],
+      [
+        "savoir",
+        "su"
+      ],
+      [
+        "connaître",
+        "connu"
+      ],
+      [
+        "ouvrir",
+        "ouvert"
+      ],
+      [
+        "offrir",
+        "offert"
+      ],
+      [
+        "mourir",
+        "mort"
+      ],
+      [
+        "naître",
+        "né"
+      ],
+      [
+        "recevoir",
+        "reçu"
+      ],
+      [
+        "croire",
+        "cru"
+      ],
+      [
+        "vivre",
+        "vécu"
+      ],
+      [
+        "courir",
+        "couru"
+      ],
+      [
+        "comprendre",
+        "compris"
+      ],
+      [
+        "apprendre",
+        "appris"
+      ],
+      [
+        "devenir",
+        "devenu"
+      ],
+      [
+        "conduire",
+        "conduit"
+      ],
+      [
+        "peindre",
+        "peint"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p001",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Je m'appelle Miguel."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p002",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Il est italien."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p003",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Nous habitons à Madrid."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p004",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Elle travaille à l'hôpital."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p005",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Mon frère est marié."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p006",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "J'ai deux enfants."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p007",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Ma sœur est professeure."
+    },
+    {
+      "id": "fr-a2.u01.ritmo-acento-final.p008",
+      "conceptId": "fr-a2.u01.ritmo-acento-final",
+      "sentence": "Nous sommes espagnols."
+    },
+    {
+      "id": "fr-a2.u01.entonacion-pregunta.p001",
+      "conceptId": "fr-a2.u01.entonacion-pregunta",
+      "sentence": "Tu es français ?"
+    },
+    {
+      "id": "fr-a2.u01.entonacion-pregunta.p002",
+      "conceptId": "fr-a2.u01.entonacion-pregunta",
+      "sentence": "Vous habitez ici ?"
+    },
+    {
+      "id": "fr-a2.u01.entonacion-pregunta.p003",
+      "conceptId": "fr-a2.u01.entonacion-pregunta",
+      "sentence": "Il a des enfants ?"
+    },
+    {
+      "id": "fr-a2.u01.entonacion-pregunta.p004",
+      "conceptId": "fr-a2.u01.entonacion-pregunta",
+      "sentence": "Elle parle anglais ?"
+    },
+    {
+      "id": "fr-a2.u01.entonacion-pregunta.p005",
+      "conceptId": "fr-a2.u01.entonacion-pregunta",
+      "sentence": "Tu travailles demain ?"
+    },
+    {
+      "id": "fr-a2.u01.entonacion-pregunta.p006",
+      "conceptId": "fr-a2.u01.entonacion-pregunta",
+      "sentence": "C'est ta sœur ?"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.p001",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "sentence": "Je suis content et j'ai faim."
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.p002",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "sentence": "Vous avez quel âge ?"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.p001",
+      "conceptId": "fr-a2.u01.presente-er",
+      "sentence": "Ils parlent et ils chantent."
+    },
+    {
+      "id": "fr-a2.u01.presente-er.p002",
+      "conceptId": "fr-a2.u01.presente-er",
+      "sentence": "Nous mangeons ensemble."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.p001",
+      "conceptId": "fr-a2.u01.posesivos",
+      "sentence": "Voici mon amie Claire."
+    },
+    {
+      "id": "fr-a2.u01.posesivos.p002",
+      "conceptId": "fr-a2.u01.posesivos",
+      "sentence": "C'est leur maison."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.p001",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "sentence": "Moi, je travaille ; lui, il étudie."
+    },
+    {
+      "id": "fr-a2.u01.pronombres-tonicos.p002",
+      "conceptId": "fr-a2.u01.pronombres-tonicos",
+      "sentence": "C'est pour toi."
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.p001",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "sentence": "Comment vous appelez-vous ?"
+    },
+    {
+      "id": "fr-a2.u01.interrogacion.p002",
+      "conceptId": "fr-a2.u01.interrogacion",
+      "sentence": "Où est-ce que tu habites ?"
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.p001",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "sentence": "Mon oncle est boulanger."
+    },
+    {
+      "id": "fr-a2.u01.familia-nacionalidades.p002",
+      "conceptId": "fr-a2.u01.familia-nacionalidades",
+      "sentence": "Ma cousine est canadienne."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u01.w01",
+      "prompt": "Escribe un mensaje para presentarte a un nuevo grupo de clase: tu nombre, tu edad, tu nacionalidad, dónde vives, tu profesión y lo que te gusta hacer.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u01.presente-etre-avoir",
+        "fr-a2.u01.presente-er",
+        "fr-a2.u01.familia-nacionalidades"
+      ]
+    },
+    {
+      "id": "fr-a2.u01.w02",
+      "prompt": "Describe a tu familia a un amigo francés: quiénes son, cómo se llaman, qué edad tienen, dónde viven y a qué se dedican.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u01.presente-etre-avoir",
+        "fr-a2.u01.posesivos",
+        "fr-a2.u01.familia-nacionalidades"
+      ]
+    },
+    {
+      "id": "fr-a2.u01.w03",
+      "prompt": "Vas a alojarte en casa de una familia francesa. Escríbeles un correo para presentarte y hazles tres preguntas sobre ellos.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u01.interrogacion",
+        "fr-a2.u01.presente-etre-avoir",
+        "fr-a2.u01.presente-er"
+      ]
+    },
+    {
+      "id": "fr-a2.u01.w04",
+      "prompt": "Escribe un mensaje a un compañero de trabajo nuevo: preséntate y presenta a dos personas de tu equipo (qué hacen, de dónde son).",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u01.pronombres-tonicos",
+        "fr-a2.u01.familia-nacionalidades",
+        "fr-a2.u01.presente-er"
+      ]
+    },
+    {
+      "id": "fr-a2.u01.x01",
+      "prompt": "Examen. Te has inscrito en un foro para practicar francés. Escribe tu presentación: quién eres, tu familia, tu trabajo o estudios, dónde vives y por qué aprendes francés. Termina con una pregunta a los demás miembros.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u01.presente-etre-avoir",
+        "fr-a2.u01.presente-er",
+        "fr-a2.u01.posesivos",
+        "fr-a2.u01.interrogacion",
+        "fr-a2.u01.familia-nacionalidades"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u01.x02",
+      "prompt": "Examen. Escribe un correo a un amigo francés para presentarle a tu familia antes de su visita: quién vive en casa, qué hace cada uno y qué les gusta. Pregúntale por su familia.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u01.presente-etre-avoir",
+        "fr-a2.u01.posesivos",
+        "fr-a2.u01.pronombres-tonicos",
+        "fr-a2.u01.interrogacion",
+        "fr-a2.u01.familia-nacionalidades"
+      ],
+      "exam": true
+    }
+  ]
+}

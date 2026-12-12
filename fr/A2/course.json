@@ -4,8 +4,11 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 3,
+  "version": 4,
   "title": "Francés A2 (MCER)",
+  "content": [
+    {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 1}
+  ],
   "teaching": {
     "languageName": "francés",
     "voiceLocale": "fr-FR",
