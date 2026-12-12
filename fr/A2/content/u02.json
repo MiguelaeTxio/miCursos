@@ -1,0 +1,4830 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u02",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e001",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con aller: Je ___ au travail en bus.",
+      "options": [
+        {
+          "text": "vais",
+          "correct": true
+        },
+        {
+          "text": "va",
+          "why": "Va es de il/elle."
+        },
+        {
+          "text": "vas",
+          "why": "Vas es de tu."
+        },
+        {
+          "text": "allons",
+          "why": "Allons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e002",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con aller: Nous ___ au cinéma.",
+      "options": [
+        {
+          "text": "allons",
+          "correct": true
+        },
+        {
+          "text": "vont",
+          "why": "Vont es de ils."
+        },
+        {
+          "text": "allez",
+          "why": "Allez es de vous."
+        },
+        {
+          "text": "vais",
+          "why": "Vais es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e003",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con aller: Ils ___ à la plage.",
+      "options": [
+        {
+          "text": "vont",
+          "correct": true
+        },
+        {
+          "text": "allent",
+          "why": "No existe; aller es irregular: ils vont."
+        },
+        {
+          "text": "vas",
+          "why": "Vas es de tu."
+        },
+        {
+          "text": "vais",
+          "why": "Vais es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e004",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con venir: Tu ___ ce soir ?",
+      "options": [
+        {
+          "text": "viens",
+          "correct": true
+        },
+        {
+          "text": "vient",
+          "why": "Vient es de il."
+        },
+        {
+          "text": "venez",
+          "why": "Venez es de vous."
+        },
+        {
+          "text": "venir",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e005",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con venir: Ils ___ d'Espagne.",
+      "options": [
+        {
+          "text": "viennent",
+          "correct": true
+        },
+        {
+          "text": "venent",
+          "why": "Se dobla la n: viennent."
+        },
+        {
+          "text": "vient",
+          "why": "Vient es singular."
+        },
+        {
+          "text": "venons",
+          "why": "Venons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e006",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con faire: Qu'est-ce que vous ___ ?",
+      "options": [
+        {
+          "text": "faites",
+          "correct": true
+        },
+        {
+          "text": "faisez",
+          "why": "No existe; vous faites es irregular."
+        },
+        {
+          "text": "faites-vous",
+          "why": "Con est-ce que no hay inversión."
+        },
+        {
+          "text": "font",
+          "why": "Font es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e007",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con faire: Ils ___ du sport.",
+      "options": [
+        {
+          "text": "font",
+          "correct": true
+        },
+        {
+          "text": "faisent",
+          "why": "No existe; ils font."
+        },
+        {
+          "text": "faites",
+          "why": "Faites es de vous."
+        },
+        {
+          "text": "fait",
+          "why": "Fait es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e008",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con vouloir: Je ___ un café.",
+      "options": [
+        {
+          "text": "veux",
+          "correct": true
+        },
+        {
+          "text": "veut",
+          "why": "Veut es de il."
+        },
+        {
+          "text": "voulons",
+          "why": "Voulons es de nous."
+        },
+        {
+          "text": "voule",
+          "why": "No existe; je veux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e009",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con vouloir: Ils ___ partir.",
+      "options": [
+        {
+          "text": "veulent",
+          "correct": true
+        },
+        {
+          "text": "voulent",
+          "why": "La raíz cambia: ils veulent."
+        },
+        {
+          "text": "veut",
+          "why": "Veut es singular."
+        },
+        {
+          "text": "voulez",
+          "why": "Voulez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e010",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con pouvoir: Tu ___ m'aider ?",
+      "options": [
+        {
+          "text": "peux",
+          "correct": true
+        },
+        {
+          "text": "peut",
+          "why": "Peut es de il."
+        },
+        {
+          "text": "pouves",
+          "why": "No existe; tu peux."
+        },
+        {
+          "text": "pouvez",
+          "why": "Pouvez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e011",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con pouvoir: Nous ne ___ pas venir.",
+      "options": [
+        {
+          "text": "pouvons",
+          "correct": true
+        },
+        {
+          "text": "peuvons",
+          "why": "Con nous la raíz es pouv-: pouvons."
+        },
+        {
+          "text": "peuvent",
+          "why": "Peuvent es de ils."
+        },
+        {
+          "text": "pouvez",
+          "why": "Pouvez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e012",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con devoir: Je ___ partir à cinq heures.",
+      "options": [
+        {
+          "text": "dois",
+          "correct": true
+        },
+        {
+          "text": "doit",
+          "why": "Doit es de il."
+        },
+        {
+          "text": "devons",
+          "why": "Devons es de nous."
+        },
+        {
+          "text": "deve",
+          "why": "No existe; je dois."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e013",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con savoir: Tu ___ nager ?",
+      "options": [
+        {
+          "text": "sais",
+          "correct": true
+        },
+        {
+          "text": "sait",
+          "why": "Sait es de il."
+        },
+        {
+          "text": "savez",
+          "why": "Savez es de vous."
+        },
+        {
+          "text": "connais",
+          "why": "Para una habilidad se usa savoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e014",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa: Je ___ bien Marie. (conocer a una persona)",
+      "options": [
+        {
+          "text": "connais",
+          "correct": true
+        },
+        {
+          "text": "sais",
+          "why": "Para conocer a una persona se usa connaître."
+        },
+        {
+          "text": "connaît",
+          "why": "Connaît es de il."
+        },
+        {
+          "text": "connaissons",
+          "why": "Connaissons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e015",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con dire: Qu'est-ce que vous ___ ?",
+      "options": [
+        {
+          "text": "dites",
+          "correct": true
+        },
+        {
+          "text": "disez",
+          "why": "No existe; vous dites."
+        },
+        {
+          "text": "dit",
+          "why": "Dit es de il."
+        },
+        {
+          "text": "disent",
+          "why": "Disent es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e016",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con comprendre: Je ne ___ pas.",
+      "options": [
+        {
+          "text": "comprends",
+          "correct": true
+        },
+        {
+          "text": "comprend",
+          "why": "Con je se escribe -ds."
+        },
+        {
+          "text": "comprenons",
+          "why": "Comprenons es de nous."
+        },
+        {
+          "text": "comprendre",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e017",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "Completa con comprendre: Ils ___ le français.",
+      "options": [
+        {
+          "text": "comprennent",
+          "correct": true
+        },
+        {
+          "text": "comprendent",
+          "why": "La raíz cambia: ils comprennent."
+        },
+        {
+          "text": "comprenent",
+          "why": "Se dobla la n: comprennent."
+        },
+        {
+          "text": "comprend",
+          "why": "Comprend es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e018",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle fait la cuisine.",
+          "correct": true
+        },
+        {
+          "text": "Elle faite la cuisine.",
+          "why": "Con elle: fait."
+        },
+        {
+          "text": "Elle fais la cuisine.",
+          "why": "Fais es de je o tu."
+        },
+        {
+          "text": "Elle font la cuisine.",
+          "why": "Font es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e019",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Vous venez avec nous ?",
+          "correct": true
+        },
+        {
+          "text": "Vous venir avec nous ?",
+          "why": "Hay que conjugar: vous venez."
+        },
+        {
+          "text": "Vous viennez avec nous ?",
+          "why": "Con vous: venez."
+        },
+        {
+          "text": "Vous venons avec nous ?",
+          "why": "Venons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e020",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On va au marché.",
+          "correct": true
+        },
+        {
+          "text": "On allons au marché.",
+          "why": "On se conjuga como il: on va."
+        },
+        {
+          "text": "On vont au marché.",
+          "why": "On va en singular."
+        },
+        {
+          "text": "On vas au marché.",
+          "why": "Vas es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e021",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con aller: Tu ___ où ?",
+      "answers": [
+        "vas"
+      ],
+      "explanation": "Aller con tu: vas."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e022",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con aller: Vous ___ bien ?",
+      "answers": [
+        "allez"
+      ],
+      "explanation": "Aller con vous: allez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e023",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con aller: Elle ___ à l'école à pied.",
+      "answers": [
+        "va"
+      ],
+      "explanation": "Aller con elle: va."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e024",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con venir: Je ___ de Bilbao.",
+      "answers": [
+        "viens"
+      ],
+      "explanation": "Venir con je: viens."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e025",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con venir: Nous ___ demain.",
+      "answers": [
+        "venons"
+      ],
+      "explanation": "Venir con nous: venons."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e026",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con faire: Je ___ mes devoirs.",
+      "answers": [
+        "fais"
+      ],
+      "explanation": "Faire con je: fais."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e027",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con faire: Nous ___ les courses le samedi.",
+      "answers": [
+        "faisons"
+      ],
+      "explanation": "Faire con nous: faisons."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e028",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con faire: Vous ___ quoi dans la vie ?",
+      "answers": [
+        "faites"
+      ],
+      "explanation": "Faire con vous: faites."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e029",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con vouloir: Vous ___ du thé ?",
+      "answers": [
+        "voulez"
+      ],
+      "explanation": "Vouloir con vous: voulez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e030",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con vouloir: Elle ___ un chien.",
+      "answers": [
+        "veut"
+      ],
+      "explanation": "Vouloir con elle: veut."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e031",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con pouvoir: Je ne ___ pas, je travaille.",
+      "answers": [
+        "peux"
+      ],
+      "explanation": "Pouvoir con je: peux."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e032",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con pouvoir: Ils ___ venir samedi.",
+      "answers": [
+        "peuvent"
+      ],
+      "explanation": "Pouvoir con ils: peuvent."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e033",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con devoir: Nous ___ travailler demain.",
+      "answers": [
+        "devons"
+      ],
+      "explanation": "Devoir con nous: devons."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e034",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con devoir: Ils ___ partir tôt.",
+      "answers": [
+        "doivent"
+      ],
+      "explanation": "Devoir con ils: doivent."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e035",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con savoir: Je ne ___ pas où il habite.",
+      "answers": [
+        "sais"
+      ],
+      "explanation": "Savoir con je: sais."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e036",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con savoir: Vous ___ conduire ?",
+      "answers": [
+        "savez"
+      ],
+      "explanation": "Savoir con vous: savez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e037",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con connaître: Tu ___ ce restaurant ?",
+      "answers": [
+        "connais"
+      ],
+      "explanation": "Connaître con tu: connais."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e038",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con dire: Il ___ bonjour à tout le monde.",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Dire con il: dit."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e039",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con comprendre: Vous ___ la question ?",
+      "answers": [
+        "comprenez"
+      ],
+      "explanation": "Comprendre con vous: comprenez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.e040",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "type": "gap",
+      "prompt": "Completa con venir: Elles ___ en train.",
+      "answers": [
+        "viennent"
+      ],
+      "explanation": "Venir con elles: viennent."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e001",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Negativo de «Je travaille le dimanche»:",
+      "options": [
+        {
+          "text": "Je ne travaille pas le dimanche.",
+          "correct": true
+        },
+        {
+          "text": "Je travaille pas le dimanche.",
+          "why": "En francés escrito falta ne."
+        },
+        {
+          "text": "Je ne pas travaille le dimanche.",
+          "why": "Pas va detrás del verbo."
+        },
+        {
+          "text": "Je pas travaille le dimanche.",
+          "why": "El orden es ne + verbo + pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e002",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Negativo de «Elle aime le café»:",
+      "options": [
+        {
+          "text": "Elle n'aime pas le café.",
+          "correct": true
+        },
+        {
+          "text": "Elle ne aime pas le café.",
+          "why": "Ante vocal ne se apostrofa: n'aime."
+        },
+        {
+          "text": "Elle n'aime pas de café.",
+          "why": "Con aimer se mantiene el artículo definido: le café."
+        },
+        {
+          "text": "Elle n'aime le café pas.",
+          "why": "Pas va justo detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e003",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Negativo de «J'ai une voiture»:",
+      "options": [
+        {
+          "text": "Je n'ai pas de voiture.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai pas une voiture.",
+          "why": "Tras la negación, un/une/des pasa a de."
+        },
+        {
+          "text": "Je n'ai pas la voiture.",
+          "why": "Cambia el sentido: «no tengo el coche»."
+        },
+        {
+          "text": "Je ne ai pas de voiture.",
+          "why": "Ante vocal: n'ai."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e004",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Negativo de «Il y a des enfants»:",
+      "options": [
+        {
+          "text": "Il n'y a pas d'enfants.",
+          "correct": true
+        },
+        {
+          "text": "Il n'y a pas des enfants.",
+          "why": "Des pasa a de, y ante vocal d'."
+        },
+        {
+          "text": "Il n'y a pas de enfants.",
+          "why": "Ante vocal de se apostrofa: d'enfants."
+        },
+        {
+          "text": "Il y a pas d'enfants.",
+          "why": "En francés escrito falta n'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e005",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "«Nunca como carne» se dice:",
+      "options": [
+        {
+          "text": "Je ne mange jamais de viande.",
+          "correct": true
+        },
+        {
+          "text": "Je ne mange pas jamais de viande.",
+          "why": "Jamais sustituye a pas, no se suman."
+        },
+        {
+          "text": "Je jamais mange de viande.",
+          "why": "Falta ne y el orden es ne + verbo + jamais."
+        },
+        {
+          "text": "Je ne mange jamais la viande.",
+          "why": "Con jamais el partitivo pasa a de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e006",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "«Ya no fumo» se dice:",
+      "options": [
+        {
+          "text": "Je ne fume plus.",
+          "correct": true
+        },
+        {
+          "text": "Je ne fume pas plus.",
+          "why": "Ne… plus ya es la negación completa."
+        },
+        {
+          "text": "Je ne fume encore.",
+          "why": "Encore no es negación."
+        },
+        {
+          "text": "Je fume ne plus.",
+          "why": "Ne va delante del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e007",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "«No hago nada» se dice:",
+      "options": [
+        {
+          "text": "Je ne fais rien.",
+          "correct": true
+        },
+        {
+          "text": "Je ne fais pas rien.",
+          "why": "Rien sustituye a pas."
+        },
+        {
+          "text": "Je fais rien ne.",
+          "why": "El orden es ne + verbo + rien."
+        },
+        {
+          "text": "Je ne rien fais.",
+          "why": "Con un tiempo simple, rien va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e008",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "«No veo a nadie» se dice:",
+      "options": [
+        {
+          "text": "Je ne vois personne.",
+          "correct": true
+        },
+        {
+          "text": "Je ne vois pas personne.",
+          "why": "Personne sustituye a pas."
+        },
+        {
+          "text": "Je vois ne personne.",
+          "why": "Ne va delante del verbo."
+        },
+        {
+          "text": "Je ne personne vois.",
+          "why": "Personne va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e009",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "«Nadie llama» se dice:",
+      "options": [
+        {
+          "text": "Personne n'appelle.",
+          "correct": true
+        },
+        {
+          "text": "Personne appelle pas.",
+          "why": "Personne sujeto va con ne, sin pas."
+        },
+        {
+          "text": "Personne ne appelle.",
+          "why": "Ante vocal: n'appelle."
+        },
+        {
+          "text": "Ne personne appelle.",
+          "why": "Personne va delante, como sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e010",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "«Nada me interesa» se dice:",
+      "options": [
+        {
+          "text": "Rien ne m'intéresse.",
+          "correct": true
+        },
+        {
+          "text": "Rien m'intéresse pas.",
+          "why": "Rien sujeto va con ne, sin pas."
+        },
+        {
+          "text": "Ne rien m'intéresse.",
+          "why": "Rien va primero, como sujeto."
+        },
+        {
+          "text": "Rien ne pas m'intéresse.",
+          "why": "No se añade pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e011",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Responde en negativo: Tu bois du lait ?",
+      "options": [
+        {
+          "text": "Non, je ne bois pas de lait.",
+          "correct": true
+        },
+        {
+          "text": "Non, je ne bois pas du lait.",
+          "why": "Du pasa a de tras la negación."
+        },
+        {
+          "text": "Non, je bois pas lait.",
+          "why": "Falta ne y el de."
+        },
+        {
+          "text": "Non, je ne bois de lait pas.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e012",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Responde en negativo: Vous avez des frères ?",
+      "options": [
+        {
+          "text": "Non, je n'ai pas de frères.",
+          "correct": true
+        },
+        {
+          "text": "Non, je n'ai pas des frères.",
+          "why": "Des pasa a de."
+        },
+        {
+          "text": "Non, je ne ai pas de frères.",
+          "why": "Ante vocal: n'ai."
+        },
+        {
+          "text": "Non, je n'ai pas les frères.",
+          "why": "No se usa el artículo definido aquí."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e013",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ce n'est pas un problème.",
+          "correct": true
+        },
+        {
+          "text": "Ce n'est pas de problème.",
+          "why": "Con être el artículo se mantiene: pas un problème."
+        },
+        {
+          "text": "Ce ne est pas un problème.",
+          "why": "Ante vocal: n'est."
+        },
+        {
+          "text": "C'est ne pas un problème.",
+          "why": "Ne va delante del verbo: ce n'est."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e014",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il ne se lève jamais avant huit heures.",
+          "correct": true
+        },
+        {
+          "text": "Il ne lève se jamais avant huit heures.",
+          "why": "El pronombre va pegado delante del verbo."
+        },
+        {
+          "text": "Il se ne lève jamais avant huit heures.",
+          "why": "Ne va delante del pronombre."
+        },
+        {
+          "text": "Il ne se lève pas jamais avant huit heures.",
+          "why": "Jamais sustituye a pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e015",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "En la lengua hablada coloquial, «Je sais pas» significa:",
+      "options": [
+        {
+          "text": "No lo sé.",
+          "correct": true
+        },
+        {
+          "text": "Lo sé.",
+          "why": "Pas indica negación aunque se omita ne al hablar."
+        },
+        {
+          "text": "Ya no lo sé.",
+          "why": "Eso sería je ne sais plus."
+        },
+        {
+          "text": "No sé nada.",
+          "why": "Eso sería je ne sais rien."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e016",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Negativo de «Nous mangeons de la viande»:",
+      "options": [
+        {
+          "text": "Nous ne mangeons pas de viande.",
+          "correct": true
+        },
+        {
+          "text": "Nous ne mangeons pas de la viande.",
+          "why": "De la pasa a de."
+        },
+        {
+          "text": "Nous mangeons pas de viande.",
+          "why": "En francés escrito falta ne."
+        },
+        {
+          "text": "Nous ne mangeons de viande pas.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e017",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "¿Cuál significa «ya no vive aquí»?",
+      "options": [
+        {
+          "text": "Il n'habite plus ici.",
+          "correct": true
+        },
+        {
+          "text": "Il n'habite pas ici.",
+          "why": "Pas solo niega, sin el matiz de «ya no»."
+        },
+        {
+          "text": "Il n'habite jamais ici.",
+          "why": "Jamais es «nunca»."
+        },
+        {
+          "text": "Il n'habite rien ici.",
+          "why": "Rien es «nada»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e018",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "¿Cuál significa «nunca sale»?",
+      "options": [
+        {
+          "text": "Elle ne sort jamais.",
+          "correct": true
+        },
+        {
+          "text": "Elle ne sort plus.",
+          "why": "Plus es «ya no»."
+        },
+        {
+          "text": "Elle ne sort personne.",
+          "why": "Personne es «nadie» y no encaja."
+        },
+        {
+          "text": "Elle ne sort pas encore.",
+          "why": "Pas encore es «todavía no»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e019",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Completa: Je n'ai ___ temps le matin.",
+      "options": [
+        {
+          "text": "pas de",
+          "correct": true
+        },
+        {
+          "text": "pas du",
+          "why": "Tras la negación se usa de."
+        },
+        {
+          "text": "pas le",
+          "why": "Con avoir negado no se usa el artículo definido."
+        },
+        {
+          "text": "de pas",
+          "why": "El orden es pas de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e020",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "choice",
+      "prompt": "Completa: Il ne mange ___ le soir. (nada)",
+      "options": [
+        {
+          "text": "rien",
+          "correct": true
+        },
+        {
+          "text": "personne",
+          "why": "Personne es «nadie»."
+        },
+        {
+          "text": "plus",
+          "why": "Plus es «ya no»."
+        },
+        {
+          "text": "jamais",
+          "why": "Jamais es «nunca»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.negacion.e021",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Je ___ parle pas allemand.",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "La negación tiene dos partes: ne… pas."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e022",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Tu ___'écoutes pas !",
+      "answers": [
+        "n"
+      ],
+      "explanation": "Ante vocal ne se apostrofa: tu n'écoutes pas."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e023",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Il ne travaille ___ le samedi. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne… pas."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e024",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Nous ne sortons ___ le soir. (nunca)",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Ne… jamais = nunca."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e025",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Elle ne fume ___. (ya no)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Ne… plus = ya no."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e026",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Je ne comprends ___. (nada)",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Ne… rien = nada."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e027",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Il ne connaît ___ ici. (nadie)",
+      "answers": [
+        "personne"
+      ],
+      "explanation": "Ne… personne = nadie."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e028",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Je n'ai pas ___ chien.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Un pasa a de tras la negación."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e029",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Ils n'ont pas ___'enfants.",
+      "answers": [
+        "d"
+      ],
+      "explanation": "Des pasa a de, ante vocal d'."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e030",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Je ne bois jamais ___ café le soir.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Du pasa a de tras la negación."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e031",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Nous n'achetons plus ___ pain ici.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Du pasa a de tras la negación."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e032",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: ___ ne répond au téléphone. (nadie)",
+      "answers": [
+        "Personne"
+      ],
+      "explanation": "Personne como sujeto va delante, con ne."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e033",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: ___ ne change dans ce village. (nada)",
+      "answers": [
+        "Rien"
+      ],
+      "explanation": "Rien como sujeto va delante, con ne."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e034",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Ce ___'est pas facile.",
+      "answers": [
+        "n"
+      ],
+      "explanation": "Ante vocal: ce n'est pas."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e035",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Je ne me couche ___ avant minuit. (nunca)",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Ne + pronombre + verbo + jamais."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e036",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Vous ne ___ levez pas tôt ?",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "El pronombre reflexivo va entre ne y el verbo."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e037",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Il n'y a ___ de lait dans le frigo. (ya no)",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Ne… plus = ya no."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e038",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Elle n'a pas ___ voiture.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Une pasa a de tras la negación."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e039",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: Je ne veux ___ manger. (nada)",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Ne… rien; con infinitivo detrás, rien va tras el verbo conjugado."
+    },
+    {
+      "id": "fr-a2.u02.negacion.e040",
+      "conceptId": "fr-a2.u02.negacion",
+      "type": "gap",
+      "prompt": "Completa: On ___ travaille pas le lundi.",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Ne… pas."
+    },
+    {
+      "id": "fr-a2.u02.on.e001",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ au cinéma ce soir ? (aller)",
+      "options": [
+        {
+          "text": "va",
+          "correct": true
+        },
+        {
+          "text": "allons",
+          "why": "On se conjuga en tercera persona del singular: on va."
+        },
+        {
+          "text": "vont",
+          "why": "On va en singular."
+        },
+        {
+          "text": "vas",
+          "why": "Vas es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e002",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: En France, on ___ beaucoup de pain. (manger)",
+      "options": [
+        {
+          "text": "mange",
+          "correct": true
+        },
+        {
+          "text": "mangeons",
+          "why": "On lleva el verbo en singular: on mange."
+        },
+        {
+          "text": "mangent",
+          "why": "On va en singular."
+        },
+        {
+          "text": "manges",
+          "why": "Manges es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e003",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ contents de vous voir. (être)",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "sommes",
+          "why": "Aunque signifique «nosotros», on va con est."
+        },
+        {
+          "text": "sont",
+          "why": "On va en singular."
+        },
+        {
+          "text": "es",
+          "why": "Es es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e004",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ deux enfants. (avoir)",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "avons",
+          "why": "On se conjuga como il: on a."
+        },
+        {
+          "text": "ont",
+          "why": "On va en singular."
+        },
+        {
+          "text": "as",
+          "why": "As es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e005",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "«Aquí se habla francés» se dice:",
+      "options": [
+        {
+          "text": "Ici, on parle français.",
+          "correct": true
+        },
+        {
+          "text": "Ici, on parlons français.",
+          "why": "On va con el verbo en singular."
+        },
+        {
+          "text": "Ici, se parle français.",
+          "why": "La forma natural es on parle."
+        },
+        {
+          "text": "Ici, ils parle français.",
+          "why": "Ils lleva -ent y no tiene sentido general."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e006",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "«Nosotros vivimos en Lyon» en lenguaje corriente:",
+      "options": [
+        {
+          "text": "On habite à Lyon.",
+          "correct": true
+        },
+        {
+          "text": "On habitons à Lyon.",
+          "why": "On va en singular: on habite."
+        },
+        {
+          "text": "On habitent à Lyon.",
+          "why": "On va en singular."
+        },
+        {
+          "text": "On habites à Lyon.",
+          "why": "Habites es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e007",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "¿Qué significa «On frappe à la porte»?",
+      "options": [
+        {
+          "text": "Llaman a la puerta.",
+          "correct": true
+        },
+        {
+          "text": "Llamamos a la puerta.",
+          "why": "Aquí on es un sujeto general e indeterminado."
+        },
+        {
+          "text": "Llamo a la puerta.",
+          "why": "On no es «yo»."
+        },
+        {
+          "text": "Llamáis a la puerta.",
+          "why": "On no es «vosotros»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e008",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ partir maintenant ? (pouvoir)",
+      "options": [
+        {
+          "text": "peut",
+          "correct": true
+        },
+        {
+          "text": "pouvons",
+          "why": "On va en singular: on peut."
+        },
+        {
+          "text": "peuvent",
+          "why": "On va en singular."
+        },
+        {
+          "text": "peux",
+          "why": "Peux es de je o tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e009",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ quoi ce week-end ? (faire)",
+      "options": [
+        {
+          "text": "fait",
+          "correct": true
+        },
+        {
+          "text": "faisons",
+          "why": "On va en singular: on fait."
+        },
+        {
+          "text": "font",
+          "why": "On va en singular."
+        },
+        {
+          "text": "fais",
+          "why": "Fais es de je o tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e010",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On se ___ à huit heures. (retrouver)",
+      "options": [
+        {
+          "text": "retrouve",
+          "correct": true
+        },
+        {
+          "text": "retrouvons",
+          "why": "On va en singular."
+        },
+        {
+          "text": "retrouvent",
+          "why": "On va en singular."
+        },
+        {
+          "text": "retrouves",
+          "why": "Retrouves es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e011",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On ne sait jamais.",
+          "correct": true
+        },
+        {
+          "text": "On ne savons jamais.",
+          "why": "On va en singular: sait."
+        },
+        {
+          "text": "On ne sais jamais.",
+          "why": "Sais es de je o tu."
+        },
+        {
+          "text": "On sait ne jamais.",
+          "why": "Ne… jamais rodea el verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e012",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Chez nous, on dîne à neuf heures.",
+          "correct": true
+        },
+        {
+          "text": "Chez nous, on dînons à neuf heures.",
+          "why": "On va en singular."
+        },
+        {
+          "text": "Chez nous, nous dîne à neuf heures.",
+          "why": "Con nous: dînons."
+        },
+        {
+          "text": "Chez nous, on dînent à neuf heures.",
+          "why": "On va en singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e013",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "¿Qué pronombre tónico corresponde a on (= nosotros)?",
+      "options": [
+        {
+          "text": "nous",
+          "correct": true
+        },
+        {
+          "text": "lui",
+          "why": "Lui es «él»."
+        },
+        {
+          "text": "soi",
+          "why": "Soi es para on general, no para «nosotros»."
+        },
+        {
+          "text": "on",
+          "why": "On no es pronombre tónico."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e014",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: Nous, on ___ français. (parler)",
+      "options": [
+        {
+          "text": "parle",
+          "correct": true
+        },
+        {
+          "text": "parlons",
+          "why": "El verbo concuerda con on, no con nous: parle."
+        },
+        {
+          "text": "parlent",
+          "why": "On va en singular."
+        },
+        {
+          "text": "parles",
+          "why": "Parles es de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e015",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "¿Cuál es más coloquial?",
+      "options": [
+        {
+          "text": "On y va ?",
+          "correct": true
+        },
+        {
+          "text": "Nous y allons ?",
+          "why": "Nous es más cuidado."
+        },
+        {
+          "text": "Y allons-nous ?",
+          "why": "La inversión es formal."
+        },
+        {
+          "text": "Allons-y nous ?",
+          "why": "No es correcta."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e016",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "«Se dice que va a llover» se traduce:",
+      "options": [
+        {
+          "text": "On dit qu'il va pleuvoir.",
+          "correct": true
+        },
+        {
+          "text": "Se dit qu'il va pleuvoir.",
+          "why": "Para «se dice» se usa on dit."
+        },
+        {
+          "text": "On disons qu'il va pleuvoir.",
+          "why": "On va en singular."
+        },
+        {
+          "text": "Il dit qu'il va pleuvoir.",
+          "why": "Il dit es «él dice»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e017",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ souvent au restaurant. (sortir)",
+      "options": [
+        {
+          "text": "sort",
+          "correct": true
+        },
+        {
+          "text": "sortons",
+          "why": "On va en singular."
+        },
+        {
+          "text": "sortent",
+          "why": "On va en singular."
+        },
+        {
+          "text": "sors",
+          "why": "Sors es de je o tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e018",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ prendre le métro. (devoir)",
+      "options": [
+        {
+          "text": "doit",
+          "correct": true
+        },
+        {
+          "text": "devons",
+          "why": "On va en singular."
+        },
+        {
+          "text": "doivent",
+          "why": "On va en singular."
+        },
+        {
+          "text": "dois",
+          "why": "Dois es de je o tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e019",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ à la plage ? (aller)",
+      "options": [
+        {
+          "text": "va",
+          "correct": true
+        },
+        {
+          "text": "vas",
+          "why": "Vas es de tu."
+        },
+        {
+          "text": "allons",
+          "why": "On va en singular."
+        },
+        {
+          "text": "vont",
+          "why": "Vont es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e020",
+      "conceptId": "fr-a2.u02.on",
+      "type": "choice",
+      "prompt": "Completa: On ___ fatigués. (être)",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "sommes",
+          "why": "On va con est; el adjetivo puede ir en plural."
+        },
+        {
+          "text": "sont",
+          "why": "On va en singular."
+        },
+        {
+          "text": "êtes",
+          "why": "Êtes es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.on.e021",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ au marché le samedi. (aller)",
+      "answers": [
+        "va"
+      ],
+      "explanation": "On + tercera persona: on va."
+    },
+    {
+      "id": "fr-a2.u02.on.e022",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ ensemble ? (déjeuner)",
+      "answers": [
+        "déjeune"
+      ],
+      "explanation": "On + tercera persona: on déjeune."
+    },
+    {
+      "id": "fr-a2.u02.on.e023",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ tard le dimanche. (se lever)",
+      "answers": [
+        "se lève"
+      ],
+      "explanation": "On + se + tercera persona: on se lève."
+    },
+    {
+      "id": "fr-a2.u02.on.e024",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Ici, on ___ espagnol et anglais. (parler)",
+      "answers": [
+        "parle"
+      ],
+      "explanation": "On + tercera persona: on parle."
+    },
+    {
+      "id": "fr-a2.u02.on.e025",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ en vacances en août. (partir)",
+      "answers": [
+        "part"
+      ],
+      "explanation": "Partir con on: on part."
+    },
+    {
+      "id": "fr-a2.u02.on.e026",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ une maison à la campagne. (avoir)",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Avoir con on: on a."
+    },
+    {
+      "id": "fr-a2.u02.on.e027",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ très heureux ici. (être)",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Être con on: on est."
+    },
+    {
+      "id": "fr-a2.u02.on.e028",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ venir avec vous ? (pouvoir)",
+      "answers": [
+        "peut"
+      ],
+      "explanation": "Pouvoir con on: on peut."
+    },
+    {
+      "id": "fr-a2.u02.on.e029",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ du vélo le dimanche. (faire)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Faire con on: on fait."
+    },
+    {
+      "id": "fr-a2.u02.on.e030",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ne ___ jamais tout. (savoir)",
+      "answers": [
+        "sait"
+      ],
+      "explanation": "Savoir con on: on sait."
+    },
+    {
+      "id": "fr-a2.u02.on.e031",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ le bus devant la poste. (prendre)",
+      "answers": [
+        "prend"
+      ],
+      "explanation": "Prendre con on: on prend."
+    },
+    {
+      "id": "fr-a2.u02.on.e032",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ quelque chose ? (boire)",
+      "answers": [
+        "boit"
+      ],
+      "explanation": "Boire con on: on boit."
+    },
+    {
+      "id": "fr-a2.u02.on.e033",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ demain, d'accord ? (se voir)",
+      "answers": [
+        "se voit"
+      ],
+      "explanation": "Se voir con on: on se voit."
+    },
+    {
+      "id": "fr-a2.u02.on.e034",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ les enfants à l'école à huit heures. (emmener)",
+      "answers": [
+        "emmène"
+      ],
+      "explanation": "Emmener lleva è: on emmène."
+    },
+    {
+      "id": "fr-a2.u02.on.e035",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ partir à six heures. (vouloir)",
+      "answers": [
+        "veut"
+      ],
+      "explanation": "Vouloir con on: on veut."
+    },
+    {
+      "id": "fr-a2.u02.on.e036",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ au bureau à neuf heures. (arriver)",
+      "answers": [
+        "arrive"
+      ],
+      "explanation": "On + tercera persona: on arrive."
+    },
+    {
+      "id": "fr-a2.u02.on.e037",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: ___, on habite à Valence.",
+      "answers": [
+        "Nous"
+      ],
+      "explanation": "On = nosotros lleva el tónico nous."
+    },
+    {
+      "id": "fr-a2.u02.on.e038",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ la télé le soir. (regarder)",
+      "answers": [
+        "regarde"
+      ],
+      "explanation": "On + tercera persona: on regarde."
+    },
+    {
+      "id": "fr-a2.u02.on.e039",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: On ___ le train de 8 heures. (attendre)",
+      "answers": [
+        "attend"
+      ],
+      "explanation": "Attendre con on: on attend."
+    },
+    {
+      "id": "fr-a2.u02.on.e040",
+      "conceptId": "fr-a2.u02.on",
+      "type": "gap",
+      "prompt": "Completa con el verbo: En été, on ___ dehors. (dîner)",
+      "answers": [
+        "dîne"
+      ],
+      "explanation": "On + tercera persona: on dîne."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e001",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Je ___ lève à sept heures.",
+      "options": [
+        {
+          "text": "me",
+          "correct": true
+        },
+        {
+          "text": "se",
+          "why": "Con je el pronombre es me."
+        },
+        {
+          "text": "te",
+          "why": "Te es de tu."
+        },
+        {
+          "text": "m'",
+          "why": "Me se apostrofa solo ante vocal; lève empieza por consonante."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e002",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ couches tard ?",
+      "options": [
+        {
+          "text": "te",
+          "correct": true
+        },
+        {
+          "text": "se",
+          "why": "Con tu el pronombre es te."
+        },
+        {
+          "text": "me",
+          "why": "Me es de je."
+        },
+        {
+          "text": "t'",
+          "why": "Couches empieza por consonante: te."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e003",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Il ___ rase tous les matins.",
+      "options": [
+        {
+          "text": "se",
+          "correct": true
+        },
+        {
+          "text": "le",
+          "why": "El pronombre reflexivo de il es se."
+        },
+        {
+          "text": "me",
+          "why": "Me es de je."
+        },
+        {
+          "text": "s'",
+          "why": "Rase empieza por consonante: se."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e004",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ promenons au parc.",
+      "options": [
+        {
+          "text": "nous",
+          "correct": true
+        },
+        {
+          "text": "se",
+          "why": "Con nous el pronombre es nous."
+        },
+        {
+          "text": "vous",
+          "why": "Vous es de vous."
+        },
+        {
+          "text": "on",
+          "why": "On no es pronombre reflexivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e005",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ appelez comment ?",
+      "options": [
+        {
+          "text": "vous",
+          "correct": true
+        },
+        {
+          "text": "se",
+          "why": "Con vous el pronombre es vous."
+        },
+        {
+          "text": "nous",
+          "why": "Nous es de nous."
+        },
+        {
+          "text": "v'",
+          "why": "Vous no se apostrofa."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e006",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Ils ___ habillent vite.",
+      "options": [
+        {
+          "text": "s'",
+          "correct": true
+        },
+        {
+          "text": "se",
+          "why": "Ante vocal o h muda se apostrofa: s'habillent."
+        },
+        {
+          "text": "les",
+          "why": "El reflexivo de ils es se."
+        },
+        {
+          "text": "leur",
+          "why": "Leur no es reflexivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e007",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Je ___ appelle Inès.",
+      "options": [
+        {
+          "text": "m'",
+          "correct": true
+        },
+        {
+          "text": "me",
+          "why": "Ante vocal se apostrofa: je m'appelle."
+        },
+        {
+          "text": "se",
+          "why": "Con je es me."
+        },
+        {
+          "text": "je",
+          "why": "Falta el pronombre reflexivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e008",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle se maquille.",
+          "correct": true
+        },
+        {
+          "text": "Elle me maquille.",
+          "why": "Me maquille significa que ella me maquilla a mí."
+        },
+        {
+          "text": "Elle se maquilles.",
+          "why": "Con elle no hay -s."
+        },
+        {
+          "text": "Elle s'maquille.",
+          "why": "Maquille empieza por consonante: se."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e009",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Nous nous reposons le dimanche.",
+          "correct": true
+        },
+        {
+          "text": "Nous se reposons le dimanche.",
+          "why": "Con nous el reflexivo es nous."
+        },
+        {
+          "text": "Nous reposons le dimanche.",
+          "why": "Se reposer necesita el pronombre: nous nous reposons."
+        },
+        {
+          "text": "Nous nous reposez le dimanche.",
+          "why": "-ez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e010",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Tu te lèves tôt.",
+          "correct": true
+        },
+        {
+          "text": "Tu te lèvent tôt.",
+          "why": "-ent es de ils."
+        },
+        {
+          "text": "Tu se lèves tôt.",
+          "why": "Con tu es te."
+        },
+        {
+          "text": "Tu te lève tôt.",
+          "why": "Con tu el verbo lleva -s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e011",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Negativo de «Je me lève tôt»:",
+      "options": [
+        {
+          "text": "Je ne me lève pas tôt.",
+          "correct": true
+        },
+        {
+          "text": "Je me ne lève pas tôt.",
+          "why": "Ne va delante del pronombre: je ne me lève pas."
+        },
+        {
+          "text": "Je ne lève me pas tôt.",
+          "why": "El pronombre va pegado al verbo."
+        },
+        {
+          "text": "Je ne me pas lève tôt.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e012",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Negativo de «Ils se couchent tard»:",
+      "options": [
+        {
+          "text": "Ils ne se couchent pas tard.",
+          "correct": true
+        },
+        {
+          "text": "Ils se ne couchent pas tard.",
+          "why": "Ne va delante del pronombre."
+        },
+        {
+          "text": "Ils ne couchent pas se tard.",
+          "why": "El pronombre va delante del verbo."
+        },
+        {
+          "text": "Ils ne se pas couchent tard.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e013",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "«Me ducho por la mañana» se dice:",
+      "options": [
+        {
+          "text": "Je me douche le matin.",
+          "correct": true
+        },
+        {
+          "text": "Je douche le matin.",
+          "why": "Falta el pronombre: je me douche."
+        },
+        {
+          "text": "Je me douche la matin.",
+          "why": "Matin es masculino: le matin."
+        },
+        {
+          "text": "Je me doucher le matin.",
+          "why": "Hay que conjugar: je me douche."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e014",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "«Se aburren» (ellos) se dice:",
+      "options": [
+        {
+          "text": "Ils s'ennuient.",
+          "correct": true
+        },
+        {
+          "text": "Ils se ennuient.",
+          "why": "Ante vocal: s'ennuient."
+        },
+        {
+          "text": "Ils s'ennuyent.",
+          "why": "Ennuyer cambia y por i: ils s'ennuient."
+        },
+        {
+          "text": "Ils ennuient.",
+          "why": "Falta el pronombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e015",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: On ___ retrouve devant le cinéma ?",
+      "options": [
+        {
+          "text": "se",
+          "correct": true
+        },
+        {
+          "text": "nous",
+          "why": "On lleva el reflexivo de tercera persona: se."
+        },
+        {
+          "text": "s'",
+          "why": "Retrouve empieza por consonante."
+        },
+        {
+          "text": "on",
+          "why": "On no es reflexivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e016",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Vous vous ___ à quelle heure ? (se réveiller)",
+      "options": [
+        {
+          "text": "réveillez",
+          "correct": true
+        },
+        {
+          "text": "réveiller",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "réveille",
+          "why": "Con vous la terminación es -ez."
+        },
+        {
+          "text": "réveillons",
+          "why": "-ons es de nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e017",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Je me ___ les dents. (se brosser)",
+      "options": [
+        {
+          "text": "brosse",
+          "correct": true
+        },
+        {
+          "text": "brosses",
+          "why": "-es es de tu."
+        },
+        {
+          "text": "brosser",
+          "why": "Hay que conjugar."
+        },
+        {
+          "text": "brossé",
+          "why": "Es el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e018",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Tu t'___ comment ? (s'appeler)",
+      "options": [
+        {
+          "text": "appelles",
+          "correct": true
+        },
+        {
+          "text": "appeles",
+          "why": "Appeler dobla la l: tu t'appelles."
+        },
+        {
+          "text": "appelle",
+          "why": "Con tu se añade -s."
+        },
+        {
+          "text": "appelez",
+          "why": "-ez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e019",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "¿Qué frase NO es pronominal?",
+      "options": [
+        {
+          "text": "Je lave la voiture.",
+          "correct": true
+        },
+        {
+          "text": "Je me lave.",
+          "why": "Es pronominal: se laver."
+        },
+        {
+          "text": "Je me promène.",
+          "why": "Es pronominal: se promener."
+        },
+        {
+          "text": "Je m'habille.",
+          "why": "Es pronominal: s'habiller."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e020",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál significa «nos vemos mañana»?",
+      "options": [
+        {
+          "text": "On se voit demain.",
+          "correct": true
+        },
+        {
+          "text": "On voit demain.",
+          "why": "Falta el pronombre recíproco se."
+        },
+        {
+          "text": "On nous voit demain.",
+          "why": "Significa «nos ven mañana»."
+        },
+        {
+          "text": "On se voient demain.",
+          "why": "On va con el verbo en singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e021",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Je ___ réveille à six heures.",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Con je: me."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e022",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Tu ___ habilles ?",
+      "answers": [
+        "t'"
+      ],
+      "explanation": "Ante vocal o h muda: t'habilles."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e023",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Elle ___ couche à minuit.",
+      "answers": [
+        "se"
+      ],
+      "explanation": "Con elle: se."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e024",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Nous ___ levons tôt.",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Con nous: nous nous levons."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e025",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Vous ___ reposez ce week-end ?",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Con vous: vous vous reposez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e026",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Ils ___ promènent au bord de la mer.",
+      "answers": [
+        "se"
+      ],
+      "explanation": "Con ils: se."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e027",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Je ___ occupe de mes enfants.",
+      "answers": [
+        "m'"
+      ],
+      "explanation": "Ante vocal: je m'occupe."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e028",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Je me ___ à sept heures. (se lever)",
+      "answers": [
+        "lève"
+      ],
+      "explanation": "Se lever lleva è con je: je me lève."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e029",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Nous nous ___ à sept heures. (se lever)",
+      "answers": [
+        "levons"
+      ],
+      "explanation": "Con nous sin acento: nous nous levons."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e030",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Tu te ___ tous les jours ? (se raser)",
+      "answers": [
+        "rases"
+      ],
+      "explanation": "Con tu: rases."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e031",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Elle se ___ devant le miroir. (se maquiller)",
+      "answers": [
+        "maquille"
+      ],
+      "explanation": "Con elle: maquille."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e032",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Ils se ___ à la plage. (se baigner)",
+      "answers": [
+        "baignent"
+      ],
+      "explanation": "Con ils: baignent."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e033",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Vous vous ___ bien ici ? (s'amuser)",
+      "answers": [
+        "amusez"
+      ],
+      "explanation": "Con vous: amusez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e034",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Je m'___ à la fac. (s'inscrire)",
+      "answers": [
+        "inscris"
+      ],
+      "explanation": "S'inscrire es irregular: je m'inscris."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e035",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa en negativo: Je ne me ___ pas le samedi. (se lever)",
+      "answers": [
+        "lève"
+      ],
+      "explanation": "Ne… pas rodea el pronombre y el verbo: je ne me lève pas."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e036",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa en negativo: Ils ne ___ disputent jamais.",
+      "answers": [
+        "se"
+      ],
+      "explanation": "El pronombre va entre ne y el verbo."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e037",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa: Vous ___ appelez comment ?",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Con vous: vous vous appelez."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e038",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa: On ___ dépêche, le train part !",
+      "answers": [
+        "se"
+      ],
+      "explanation": "On lleva se: on se dépêche."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e039",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Je me ___ très vite le matin. (se préparer)",
+      "answers": [
+        "prépare"
+      ],
+      "explanation": "Con je: prépare."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.e040",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el verbo: Nous nous ___ le samedi soir. (se retrouver)",
+      "answers": [
+        "retrouvons"
+      ],
+      "explanation": "Con nous: retrouvons."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e001",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Son las ocho y media» se dice:",
+      "options": [
+        {
+          "text": "Il est huit heures et demie.",
+          "correct": true
+        },
+        {
+          "text": "C'est huit heures et demie.",
+          "why": "Para dar la hora se usa il est."
+        },
+        {
+          "text": "Il est huit heures et demi.",
+          "why": "Tras heures se escribe demie."
+        },
+        {
+          "text": "Il est huit et demie.",
+          "why": "Falta heures."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e002",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Son las tres y cuarto» se dice:",
+      "options": [
+        {
+          "text": "Il est trois heures et quart.",
+          "correct": true
+        },
+        {
+          "text": "Il est trois heures et quarte.",
+          "why": "Se escribe quart."
+        },
+        {
+          "text": "Il est trois heures quart.",
+          "why": "Falta et: et quart."
+        },
+        {
+          "text": "Il est trois heures moins le quart.",
+          "why": "Moins le quart es «menos cuarto»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e003",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Son las seis menos cuarto» se dice:",
+      "options": [
+        {
+          "text": "Il est six heures moins le quart.",
+          "correct": true
+        },
+        {
+          "text": "Il est six heures moins quart.",
+          "why": "Falta le: moins le quart."
+        },
+        {
+          "text": "Il est six heures et quart.",
+          "why": "Et quart es «y cuarto»."
+        },
+        {
+          "text": "Il est cinq heures moins le quart.",
+          "why": "Eso son las cinco menos cuarto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e004",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Son las doce del mediodía» se dice:",
+      "options": [
+        {
+          "text": "Il est midi.",
+          "correct": true
+        },
+        {
+          "text": "Il est minuit.",
+          "why": "Minuit es medianoche."
+        },
+        {
+          "text": "Il est douze heure.",
+          "why": "Heure va en plural: heures; además se dice midi."
+        },
+        {
+          "text": "C'est midi heures.",
+          "why": "Midi no lleva heures."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e005",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Es medianoche» se dice:",
+      "options": [
+        {
+          "text": "Il est minuit.",
+          "correct": true
+        },
+        {
+          "text": "Il est midi.",
+          "why": "Midi es mediodía."
+        },
+        {
+          "text": "Il est zéro heure.",
+          "why": "En la lengua corriente se dice minuit."
+        },
+        {
+          "text": "C'est minuit heures.",
+          "why": "Minuit no lleva heures."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e006",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "¿Qué hora es «Il est dix heures moins cinq»?",
+      "options": [
+        {
+          "text": "Las diez menos cinco",
+          "correct": true
+        },
+        {
+          "text": "Las diez y cinco",
+          "why": "Moins es «menos»."
+        },
+        {
+          "text": "Las nueve menos cinco",
+          "why": "La base es dix: las diez."
+        },
+        {
+          "text": "Las cinco menos diez",
+          "why": "El orden es hora + moins + minutos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e007",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "¿Qué hora es 17 h 30 en un horario?",
+      "options": [
+        {
+          "text": "Dix-sept heures trente",
+          "correct": true
+        },
+        {
+          "text": "Sept heures trente",
+          "why": "17 h es dix-sept heures."
+        },
+        {
+          "text": "Dix-sept heures et quart",
+          "why": "Trente son treinta minutos."
+        },
+        {
+          "text": "Cinq heures trente du matin",
+          "why": "17 h es por la tarde."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e008",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«¿Qué hora es?» se dice:",
+      "options": [
+        {
+          "text": "Quelle heure est-il ?",
+          "correct": true
+        },
+        {
+          "text": "Quelle heure c'est il ?",
+          "why": "La forma correcta es quelle heure est-il."
+        },
+        {
+          "text": "Quel heure est-il ?",
+          "why": "Heure es femenino: quelle."
+        },
+        {
+          "text": "Combien d'heures est-il ?",
+          "why": "Combien pregunta cantidad, no la hora."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e009",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«¿A qué hora empieza?» se dice:",
+      "options": [
+        {
+          "text": "Ça commence à quelle heure ?",
+          "correct": true
+        },
+        {
+          "text": "Ça commence en quelle heure ?",
+          "why": "Con la hora se usa à."
+        },
+        {
+          "text": "Ça commence quelle heure ?",
+          "why": "Falta à."
+        },
+        {
+          "text": "Ça commence dans quelle heure ?",
+          "why": "Con la hora se usa à."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e010",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Por la mañana» se dice:",
+      "options": [
+        {
+          "text": "le matin",
+          "correct": true
+        },
+        {
+          "text": "la matin",
+          "why": "Matin es masculino."
+        },
+        {
+          "text": "en matin",
+          "why": "Se dice le matin."
+        },
+        {
+          "text": "du matin",
+          "why": "Du matin se usa tras una hora: huit heures du matin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e011",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Las ocho de la tarde» se dice:",
+      "options": [
+        {
+          "text": "huit heures du soir",
+          "correct": true
+        },
+        {
+          "text": "huit heures de la soir",
+          "why": "Soir es masculino: du soir."
+        },
+        {
+          "text": "huit heures le soir",
+          "why": "Tras la hora se dice du soir."
+        },
+        {
+          "text": "huit heures de l'après-midi",
+          "why": "A las ocho ya es la noche: du soir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e012",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Siempre» se dice:",
+      "options": [
+        {
+          "text": "toujours",
+          "correct": true
+        },
+        {
+          "text": "souvent",
+          "why": "Souvent es «a menudo»."
+        },
+        {
+          "text": "parfois",
+          "why": "Parfois es «a veces»."
+        },
+        {
+          "text": "jamais",
+          "why": "Jamais es «nunca»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e013",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«A veces» se dice:",
+      "options": [
+        {
+          "text": "parfois",
+          "correct": true
+        },
+        {
+          "text": "toujours",
+          "why": "Toujours es «siempre»."
+        },
+        {
+          "text": "rarement",
+          "why": "Rarement es «raramente»."
+        },
+        {
+          "text": "souvent",
+          "why": "Souvent es «a menudo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e014",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Todos los días» se dice:",
+      "options": [
+        {
+          "text": "tous les jours",
+          "correct": true
+        },
+        {
+          "text": "toutes les jours",
+          "why": "Jour es masculino: tous."
+        },
+        {
+          "text": "tout les jours",
+          "why": "En plural: tous."
+        },
+        {
+          "text": "chaque les jours",
+          "why": "Chaque va con singular: chaque jour."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e015",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Una vez por semana» se dice:",
+      "options": [
+        {
+          "text": "une fois par semaine",
+          "correct": true
+        },
+        {
+          "text": "une fois pour semaine",
+          "why": "Se dice par semaine."
+        },
+        {
+          "text": "une vez par semaine",
+          "why": "Vez es fois."
+        },
+        {
+          "text": "un temps par semaine",
+          "why": "Para «vez» se usa fois."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e016",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Los lunes» (cada lunes) se dice:",
+      "options": [
+        {
+          "text": "le lundi",
+          "correct": true
+        },
+        {
+          "text": "les lundi",
+          "why": "Le lundi en singular ya indica costumbre."
+        },
+        {
+          "text": "en lundi",
+          "why": "No se usa en con los días."
+        },
+        {
+          "text": "lundi",
+          "why": "Sin artículo significa «este lunes»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e017",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "¿Dónde va souvent? «Je vais ___ au cinéma.»",
+      "options": [
+        {
+          "text": "Je vais souvent au cinéma.",
+          "correct": true
+        },
+        {
+          "text": "Je souvent vais au cinéma.",
+          "why": "El adverbio va detrás del verbo conjugado."
+        },
+        {
+          "text": "Souvent je vais souvent au cinéma.",
+          "why": "Se repite el adverbio."
+        },
+        {
+          "text": "Je vais au souvent cinéma.",
+          "why": "No va dentro del complemento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e018",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«Normalmente me levanto a las siete» se dice:",
+      "options": [
+        {
+          "text": "D'habitude, je me lève à sept heures.",
+          "correct": true
+        },
+        {
+          "text": "D'habitude, je me lève en sept heures.",
+          "why": "Con la hora se usa à."
+        },
+        {
+          "text": "Normalement, je lève à sept heures.",
+          "why": "Falta el pronombre: je me lève."
+        },
+        {
+          "text": "D'habitude, je me lève à sept heure.",
+          "why": "Heures va en plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e019",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "«De vez en cuando» se dice:",
+      "options": [
+        {
+          "text": "de temps en temps",
+          "correct": true
+        },
+        {
+          "text": "de temps à temps",
+          "why": "Se dice de temps en temps."
+        },
+        {
+          "text": "de fois en fois",
+          "why": "La expresión usa temps."
+        },
+        {
+          "text": "des fois en fois",
+          "why": "La expresión es de temps en temps."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e020",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "choice",
+      "prompt": "¿Qué significa «rarement»?",
+      "options": [
+        {
+          "text": "raramente",
+          "correct": true
+        },
+        {
+          "text": "raro",
+          "why": "Raro es bizarre o rare."
+        },
+        {
+          "text": "rápidamente",
+          "why": "Rápidamente es rapidement."
+        },
+        {
+          "text": "realmente",
+          "why": "Realmente es vraiment."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e021",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il ___ neuf heures. (es la hora)",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Para la hora: il est."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e022",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est sept heures et ___. (y media)",
+      "answers": [
+        "demie"
+      ],
+      "explanation": "Tras heures: et demie."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e023",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est quatre heures et ___. (y cuarto)",
+      "answers": [
+        "quart"
+      ],
+      "explanation": "Et quart."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e024",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est onze heures moins le ___. (menos cuarto)",
+      "answers": [
+        "quart"
+      ],
+      "explanation": "Moins le quart."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e025",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est ___. (las 12 h del mediodía)",
+      "answers": [
+        "midi"
+      ],
+      "explanation": "Mediodía: midi."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e026",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est ___. (las 0 h)",
+      "answers": [
+        "minuit"
+      ],
+      "explanation": "Medianoche: minuit."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e027",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Le cours commence ___ dix heures.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Con la hora se usa à."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e028",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je travaille ___ lundi au vendredi.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "De + le = du: du lundi au vendredi."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e029",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je travaille du lundi ___ vendredi.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "À + le = au."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e030",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Quelle heure est-___ ?",
+      "answers": [
+        "il"
+      ],
+      "explanation": "Quelle heure est-il ?"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e031",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je fais du sport deux fois ___ semaine.",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Fois par semaine."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e032",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je vais ___ au marché le samedi. (a menudo)",
+      "answers": [
+        "souvent"
+      ],
+      "explanation": "A menudo: souvent."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e033",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est ___ en retard ! (siempre)",
+      "answers": [
+        "toujours"
+      ],
+      "explanation": "Siempre: toujours."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e034",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je lis ___ le journal. (a veces)",
+      "answers": [
+        "parfois",
+        "quelquefois"
+      ],
+      "explanation": "A veces: parfois o quelquefois."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e035",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je me lève tôt tous ___ jours.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "Tous les jours."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e036",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est huit heures ___ matin.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Tras una hora: du matin."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e037",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est trois heures de l'___. (de la tarde)",
+      "answers": [
+        "après-midi"
+      ],
+      "explanation": "De la tarde (hasta las 18 h aprox.): de l'après-midi."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e038",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Il est dix heures ___ soir.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "Tras una hora: du soir."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e039",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Le magasin est ouvert ___ 9 h à 19 h.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "De… à…: de 9 h à 19 h."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.e040",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "type": "gap",
+      "prompt": "Completa: Je vois mes parents de temps ___ temps.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "De temps en temps."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u02.l01",
+      "kind": "listening",
+      "title": "La journée de Thomas",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu te lèves à quelle heure le matin ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je me lève à six heures et demie. Je prends une douche et je pars à sept heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Si tôt ! Tu vas au travail comment ?"
+        },
+        {
+          "speaker": "B",
+          "text": "En train. Le trajet dure quarante minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le soir ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je rentre vers dix-neuf heures. Je fais la cuisine et je me couche à onze heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le week-end ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Le week-end, je ne me lève jamais avant dix heures !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u02.l01.q1",
+          "conceptId": "fr-a2.u02.verbos-pronominales",
+          "prompt": "À quelle heure se lève Thomas ?",
+          "options": [
+            {
+              "text": "À six heures et demie",
+              "correct": true
+            },
+            {
+              "text": "À sept heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À six heures moins le quart",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À dix heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l01.q2",
+          "conceptId": "fr-a2.u02.verbos-irregulares",
+          "prompt": "Comment va-t-il au travail ?",
+          "options": [
+            {
+              "text": "En train",
+              "correct": true
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En voiture",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À pied",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l01.q3",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Combien de temps dure le trajet ?",
+          "options": [
+            {
+              "text": "Quarante minutes",
+              "correct": true
+            },
+            {
+              "text": "Quatorze minutes",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une heure",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vingt minutes",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l01.q4",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Que fait-il le week-end ?",
+          "options": [
+            {
+              "text": "Il se lève après dix heures",
+              "correct": true
+            },
+            {
+              "text": "Il se lève à six heures et demie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il travaille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il se couche à onze heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.l02",
+      "kind": "listening",
+      "title": "Une invitation",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Salut Léa ! On va au cinéma samedi soir ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Samedi, je ne peux pas. Je dois travailler jusqu'à vingt heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Et dimanche après-midi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Dimanche, c'est possible. Le film commence à quelle heure ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À seize heures quinze."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. On se retrouve devant le cinéma à quatre heures ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Parfait. Tu viens avec ton frère ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, il ne vient pas, il est en vacances."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u02.l02.q1",
+          "conceptId": "fr-a2.u02.verbos-irregulares",
+          "prompt": "Pourquoi Léa ne peut pas samedi ?",
+          "options": [
+            {
+              "text": "Elle doit travailler",
+              "correct": true
+            },
+            {
+              "text": "Elle est malade",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle part en vacances",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle va chez ses parents",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l02.q2",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "À quelle heure commence le film ?",
+          "options": [
+            {
+              "text": "À seize heures quinze",
+              "correct": true
+            },
+            {
+              "text": "À seize heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À vingt heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À six heures et quart",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l02.q3",
+          "conceptId": "fr-a2.u02.on",
+          "prompt": "Où est-ce qu'ils se retrouvent ?",
+          "options": [
+            {
+              "text": "Devant le cinéma",
+              "correct": true
+            },
+            {
+              "text": "Chez Léa",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au café",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la gare",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l02.q4",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Pourquoi le frère de Léa ne vient pas ?",
+          "options": [
+            {
+              "text": "Il est en vacances",
+              "correct": true
+            },
+            {
+              "text": "Il travaille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il n'aime pas le cinéma",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il est fatigué",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.l03",
+      "kind": "listening",
+      "title": "Les habitudes de Mme Durand",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Madame Durand, vous faites du sport ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, je nage deux fois par semaine, le mardi et le jeudi."
+        },
+        {
+          "speaker": "A",
+          "text": "Et vous allez souvent au restaurant ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, rarement. Je préfère cuisiner à la maison."
+        },
+        {
+          "speaker": "A",
+          "text": "Vous regardez la télévision le soir ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, je ne regarde plus la télé. Je lis ou j'écoute la radio."
+        },
+        {
+          "speaker": "A",
+          "text": "Et vous voyez vos enfants ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, ils viennent déjeuner tous les dimanches."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u02.l03.q1",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Combien de fois par semaine nage Mme Durand ?",
+          "options": [
+            {
+              "text": "Deux fois",
+              "correct": true
+            },
+            {
+              "text": "Une fois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trois fois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l03.q2",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Elle va souvent au restaurant ?",
+          "options": [
+            {
+              "text": "Rarement",
+              "correct": true
+            },
+            {
+              "text": "Toujours",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Souvent",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Tous les samedis",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l03.q3",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Que fait-elle le soir ?",
+          "options": [
+            {
+              "text": "Elle lit ou elle écoute la radio",
+              "correct": true
+            },
+            {
+              "text": "Elle regarde la télévision",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle va au cinéma",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elle nage",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l03.q4",
+          "conceptId": "fr-a2.u02.verbos-irregulares",
+          "prompt": "Quand est-ce que ses enfants viennent ?",
+          "options": [
+            {
+              "text": "Tous les dimanches",
+              "correct": true
+            },
+            {
+              "text": "Le mardi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le jeudi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une fois par mois",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.l04",
+      "kind": "listening",
+      "title": "Le matin chez les Martin",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Paul, dépêche-toi ! Il est déjà huit heures moins le quart !"
+        },
+        {
+          "speaker": "B",
+          "text": "Maman, je ne trouve pas mes chaussures !"
+        },
+        {
+          "speaker": "A",
+          "text": "Elles sont dans ta chambre, sous le lit. Tu te brosses les dents ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, j'arrive ! On part à quelle heure ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À huit heures. L'école commence à huit heures et quart."
+        },
+        {
+          "speaker": "B",
+          "text": "Papa nous emmène en voiture ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non, aujourd'hui on y va à pied. Papa est déjà parti."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u02.l04.q1",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Quelle heure est-il au début ?",
+          "options": [
+            {
+              "text": "Huit heures moins le quart",
+              "correct": true
+            },
+            {
+              "text": "Huit heures et quart",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Sept heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l04.q2",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Que cherche Paul ?",
+          "options": [
+            {
+              "text": "Ses chaussures",
+              "correct": true
+            },
+            {
+              "text": "Son sac",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Sa brosse à dents",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Ses livres",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l04.q3",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "À quelle heure commence l'école ?",
+          "options": [
+            {
+              "text": "À huit heures et quart",
+              "correct": true
+            },
+            {
+              "text": "À huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À huit heures moins le quart",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À neuf heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.l04.q4",
+          "conceptId": "fr-a2.u02.on",
+          "prompt": "Comment vont-ils à l'école aujourd'hui ?",
+          "options": [
+            {
+              "text": "À pied",
+              "correct": true
+            },
+            {
+              "text": "En voiture",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À vélo",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.r01",
+      "kind": "reading",
+      "title": "Une journée d'infirmière",
+      "text": "Je m'appelle Nadia et je suis infirmière dans un hôpital de Marseille. Je travaille de nuit trois fois par semaine. Ces jours-là, je me lève à quinze heures, je fais les courses et je prépare le dîner pour ma famille. Je commence mon travail à vingt et une heures et je finis à sept heures du matin. Quand je rentre, je prends le petit déjeuner avec mes enfants et je me couche. Ce n'est pas facile, mais j'aime mon métier. Le week-end, je ne travaille jamais : on se promène au bord de la mer ou on va chez mes parents.",
+      "questions": [
+        {
+          "id": "fr-a2.u02.r01.q1",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Combien de fois par semaine Nadia travaille-t-elle de nuit ?",
+          "options": [
+            {
+              "text": "Trois fois",
+              "correct": true
+            },
+            {
+              "text": "Deux fois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq fois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r01.q2",
+          "conceptId": "fr-a2.u02.verbos-pronominales",
+          "prompt": "À quelle heure se lève-t-elle les jours de travail ?",
+          "options": [
+            {
+              "text": "À quinze heures",
+              "correct": true
+            },
+            {
+              "text": "À sept heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À vingt et une heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À cinq heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r01.q3",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "À quelle heure finit-elle son travail ?",
+          "options": [
+            {
+              "text": "À sept heures du matin",
+              "correct": true
+            },
+            {
+              "text": "À vingt et une heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À minuit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À quinze heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r01.q4",
+          "conceptId": "fr-a2.u02.on",
+          "prompt": "Que fait la famille le week-end ?",
+          "options": [
+            {
+              "text": "Elle se promène ou va chez les parents de Nadia",
+              "correct": true
+            },
+            {
+              "text": "Elle reste à la maison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle va à l'hôpital",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle part à la montagne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.r02",
+      "kind": "reading",
+      "title": "Le blog de Hugo",
+      "text": "Salut ! Moi, c'est Hugo, j'ai vingt ans et je suis étudiant à Toulouse. Ma semaine est très organisée. Le matin, je vais à la fac à vélo. Je ne mange jamais à la cantine : je prépare mon déjeuner à la maison. L'après-midi, je travaille dans une librairie de quatorze heures à dix-huit heures. Le soir, je fais mes devoirs ou je sors avec mes amis. On va souvent dans un petit bar près de la place du Capitole. Le dimanche, je dors beaucoup et je téléphone à mes parents, qui habitent à Paris.",
+      "questions": [
+        {
+          "id": "fr-a2.u02.r02.q1",
+          "conceptId": "fr-a2.u02.verbos-irregulares",
+          "prompt": "Comment Hugo va-t-il à la fac ?",
+          "options": [
+            {
+              "text": "À vélo",
+              "correct": true
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À pied",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En métro",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r02.q2",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Où mange-t-il à midi ?",
+          "options": [
+            {
+              "text": "Il apporte son déjeuner de la maison",
+              "correct": true
+            },
+            {
+              "text": "À la cantine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au restaurant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chez ses parents",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r02.q3",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Quand travaille-t-il à la librairie ?",
+          "options": [
+            {
+              "text": "De quatorze heures à dix-huit heures",
+              "correct": true
+            },
+            {
+              "text": "Le matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le dimanche",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r02.q4",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Que fait-il le dimanche ?",
+          "options": [
+            {
+              "text": "Il dort et téléphone à ses parents",
+              "correct": true
+            },
+            {
+              "text": "Il travaille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il va au bar",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il va à Paris",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.r03",
+      "kind": "reading",
+      "title": "Les Français et le dîner",
+      "text": "En France, on dîne en général entre dix-neuf heures trente et vingt heures trente, plus tard qu'en Allemagne mais plus tôt qu'en Espagne. Le dîner est un moment important : on mange en famille et on parle de la journée. Beaucoup de familles ne regardent pas la télévision pendant le repas. Le week-end, on prend plus de temps : le déjeuner du dimanche peut durer deux ou trois heures. Aujourd'hui, les jeunes mangent souvent plus vite et parfois devant un écran.",
+      "questions": [
+        {
+          "id": "fr-a2.u02.r03.q1",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "À quelle heure dîne-t-on en général en France ?",
+          "options": [
+            {
+              "text": "Entre dix-neuf heures trente et vingt heures trente",
+              "correct": true
+            },
+            {
+              "text": "Vers dix-huit heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Après vingt-deux heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À midi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r03.q2",
+          "conceptId": "fr-a2.u02.on",
+          "prompt": "Avec qui mange-t-on le soir ?",
+          "options": [
+            {
+              "text": "En famille",
+              "correct": true
+            },
+            {
+              "text": "Avec des collègues",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seul",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au restaurant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r03.q3",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Que ne font pas beaucoup de familles pendant le repas ?",
+          "options": [
+            {
+              "text": "Regarder la télévision",
+              "correct": true
+            },
+            {
+              "text": "Parler",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Manger ensemble",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Boire de l'eau",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r03.q4",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Combien de temps peut durer le déjeuner du dimanche ?",
+          "options": [
+            {
+              "text": "Deux ou trois heures",
+              "correct": true
+            },
+            {
+              "text": "Une demi-heure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une heure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toute la journée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u02.r04",
+      "kind": "reading",
+      "title": "Petite annonce",
+      "text": "Famille cherche baby-sitter pour deux enfants de six et neuf ans, à Lille. Horaires : du lundi au vendredi, de seize heures trente à dix-neuf heures. Vous allez chercher les enfants à l'école, vous les aidez à faire leurs devoirs et vous préparez le goûter. Vous ne devez pas faire le ménage. Il faut savoir nager : le mercredi, les enfants vont à la piscine. Expérience nécessaire. Contact : 06 12 34 56 78, après dix-huit heures.",
+      "questions": [
+        {
+          "id": "fr-a2.u02.r04.q1",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Quels jours faut-il travailler ?",
+          "options": [
+            {
+              "text": "Du lundi au vendredi",
+              "correct": true
+            },
+            {
+              "text": "Le week-end",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le mercredi seulement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r04.q2",
+          "conceptId": "fr-a2.u02.verbos-irregulares",
+          "prompt": "Qu'est-ce que la baby-sitter doit savoir faire ?",
+          "options": [
+            {
+              "text": "Nager",
+              "correct": true
+            },
+            {
+              "text": "Conduire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Faire le ménage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parler anglais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r04.q3",
+          "conceptId": "fr-a2.u02.negacion",
+          "prompt": "Qu'est-ce que la baby-sitter ne doit pas faire ?",
+          "options": [
+            {
+              "text": "Le ménage",
+              "correct": true
+            },
+            {
+              "text": "Les devoirs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le goûter",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aller à l'école",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u02.r04.q4",
+          "conceptId": "fr-a2.u02.hora-frecuencia",
+          "prompt": "Quand peut-on téléphoner ?",
+          "options": [
+            {
+              "text": "Après dix-huit heures",
+              "correct": true
+            },
+            {
+              "text": "Le matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avant seize heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le mercredi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "se laver",
+        "le savon"
+      ],
+      [
+        "se brosser les dents",
+        "le dentifrice"
+      ],
+      [
+        "se raser",
+        "le rasoir"
+      ],
+      [
+        "se coiffer",
+        "le peigne"
+      ],
+      [
+        "se maquiller",
+        "le rouge à lèvres"
+      ],
+      [
+        "se coucher",
+        "le lit"
+      ],
+      [
+        "se réveiller",
+        "le réveil"
+      ],
+      [
+        "se doucher",
+        "la salle de bains"
+      ],
+      [
+        "s'habiller",
+        "les vêtements"
+      ],
+      [
+        "se promener",
+        "le parc"
+      ],
+      [
+        "se baigner",
+        "la mer"
+      ],
+      [
+        "se reposer",
+        "le canapé"
+      ],
+      [
+        "prendre",
+        "le petit déjeuner"
+      ],
+      [
+        "faire",
+        "les courses"
+      ],
+      [
+        "aller",
+        "au travail"
+      ],
+      [
+        "boire",
+        "un café"
+      ],
+      [
+        "lire",
+        "le journal"
+      ],
+      [
+        "regarder",
+        "la télé"
+      ],
+      [
+        "écouter",
+        "la radio"
+      ],
+      [
+        "faire",
+        "la vaisselle"
+      ],
+      [
+        "sortir",
+        "le chien"
+      ],
+      [
+        "dîner",
+        "le soir"
+      ],
+      [
+        "déjeuner",
+        "midi"
+      ],
+      [
+        "dormir",
+        "la nuit"
+      ],
+      [
+        "mettre",
+        "la table"
+      ],
+      [
+        "ranger",
+        "la chambre"
+      ],
+      [
+        "attendre",
+        "le bus"
+      ],
+      [
+        "rentrer",
+        "à la maison"
+      ],
+      [
+        "partir",
+        "au bureau"
+      ],
+      [
+        "faire",
+        "du sport"
+      ]
+    ],
+    "bilingual": [
+      [
+        "levantarse",
+        "se lever"
+      ],
+      [
+        "acostarse",
+        "se coucher"
+      ],
+      [
+        "despertarse",
+        "se réveiller"
+      ],
+      [
+        "ducharse",
+        "se doucher"
+      ],
+      [
+        "vestirse",
+        "s'habiller"
+      ],
+      [
+        "peinarse",
+        "se coiffer"
+      ],
+      [
+        "afeitarse",
+        "se raser"
+      ],
+      [
+        "pasearse",
+        "se promener"
+      ],
+      [
+        "descansar",
+        "se reposer"
+      ],
+      [
+        "darse prisa",
+        "se dépêcher"
+      ],
+      [
+        "aburrirse",
+        "s'ennuyer"
+      ],
+      [
+        "divertirse",
+        "s'amuser"
+      ],
+      [
+        "encontrarse",
+        "se retrouver"
+      ],
+      [
+        "ocuparse de",
+        "s'occuper de"
+      ],
+      [
+        "siempre",
+        "toujours"
+      ],
+      [
+        "a menudo",
+        "souvent"
+      ],
+      [
+        "a veces",
+        "parfois"
+      ],
+      [
+        "raramente",
+        "rarement"
+      ],
+      [
+        "nunca",
+        "jamais"
+      ],
+      [
+        "ya no",
+        "ne… plus"
+      ],
+      [
+        "nada",
+        "rien"
+      ],
+      [
+        "nadie",
+        "personne"
+      ],
+      [
+        "la mañana",
+        "le matin"
+      ],
+      [
+        "la tarde",
+        "l'après-midi"
+      ],
+      [
+        "la noche",
+        "la nuit"
+      ],
+      [
+        "el mediodía",
+        "midi"
+      ],
+      [
+        "la medianoche",
+        "minuit"
+      ],
+      [
+        "el cuarto de hora",
+        "le quart d'heure"
+      ],
+      [
+        "la media hora",
+        "la demi-heure"
+      ],
+      [
+        "temprano",
+        "tôt"
+      ],
+      [
+        "tarde",
+        "tard"
+      ],
+      [
+        "el lunes",
+        "lundi"
+      ],
+      [
+        "el martes",
+        "mardi"
+      ],
+      [
+        "el miércoles",
+        "mercredi"
+      ],
+      [
+        "el jueves",
+        "jeudi"
+      ],
+      [
+        "el viernes",
+        "vendredi"
+      ],
+      [
+        "el sábado",
+        "samedi"
+      ],
+      [
+        "el domingo",
+        "dimanche"
+      ],
+      [
+        "el fin de semana",
+        "le week-end"
+      ],
+      [
+        "el despertador",
+        "le réveil"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u02.vocales-y-u.p001",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Tu as vu la rue ?"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p002",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Il habite dans une tour."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p003",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Vous êtes sûr ?"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p004",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Tout le monde est sur la plage."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p005",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Je bois du jus."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p006",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Le bus part à douze heures."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p007",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Tu joues tous les jours ?"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p008",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Nous nous levons tôt."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p009",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Une minute, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p010",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Il fait du sport le jeudi."
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p011",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Où est la rue du Louvre ?"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.p012",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "sentence": "Je suis russe, et vous ?"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.p001",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "sentence": "Je me lève à sept heures."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.p002",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "sentence": "Ils se couchent tard le samedi."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.p003",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "sentence": "Elle s'habille vite."
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.p004",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "sentence": "Nous nous promenons au parc."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.p001",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "sentence": "Je vais au travail en bus."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.p002",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "sentence": "Ils viennent ce soir."
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.p003",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "sentence": "Vous faites du sport ?"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.p004",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "sentence": "Je ne peux pas, je dois travailler."
+    },
+    {
+      "id": "fr-a2.u02.on.p001",
+      "conceptId": "fr-a2.u02.on",
+      "sentence": "On se voit demain ?"
+    },
+    {
+      "id": "fr-a2.u02.on.p002",
+      "conceptId": "fr-a2.u02.on",
+      "sentence": "On va au cinéma ce soir."
+    },
+    {
+      "id": "fr-a2.u02.negacion.p001",
+      "conceptId": "fr-a2.u02.negacion",
+      "sentence": "Je ne fume plus."
+    },
+    {
+      "id": "fr-a2.u02.negacion.p002",
+      "conceptId": "fr-a2.u02.negacion",
+      "sentence": "Il ne comprend rien."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.p001",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "sentence": "Il est huit heures et demie."
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.p002",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "sentence": "Je nage deux fois par semaine."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u02.w01",
+      "prompt": "Cuenta a un amigo francés un día normal de tu semana: a qué hora te levantas, qué haces por la mañana, por la tarde y por la noche, y a qué hora te acuestas.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u02.verbos-pronominales",
+        "fr-a2.u02.hora-frecuencia",
+        "fr-a2.u02.verbos-irregulares"
+      ]
+    },
+    {
+      "id": "fr-a2.u02.w02",
+      "prompt": "Describe tus costumbres del fin de semana: qué haces siempre, a menudo, a veces y nunca.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u02.hora-frecuencia",
+        "fr-a2.u02.negacion",
+        "fr-a2.u02.on"
+      ]
+    },
+    {
+      "id": "fr-a2.u02.w03",
+      "prompt": "Escribe un mensaje a un compañero de piso nuevo para explicarle los horarios de la casa: a qué hora os levantáis, quién usa el baño primero, a qué hora cenáis y qué no se hace por la noche.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u02.verbos-pronominales",
+        "fr-a2.u02.on",
+        "fr-a2.u02.negacion"
+      ]
+    },
+    {
+      "id": "fr-a2.u02.w04",
+      "prompt": "Un amigo te invita a salir el sábado pero no puedes. Escríbele para rechazar la invitación, explicar por qué y proponer otro día y otra hora.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u02.verbos-irregulares",
+        "fr-a2.u02.hora-frecuencia",
+        "fr-a2.u02.negacion"
+      ]
+    },
+    {
+      "id": "fr-a2.u02.x01",
+      "prompt": "Examen. Una revista francesa busca testimonios sobre «la vida diaria en Europa». Escribe un texto contando tu rutina de un día laborable y de un domingo, y di qué cosas ya no haces o no haces nunca.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u02.verbos-pronominales",
+        "fr-a2.u02.verbos-irregulares",
+        "fr-a2.u02.negacion",
+        "fr-a2.u02.hora-frecuencia",
+        "fr-a2.u02.on"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u02.x02",
+      "prompt": "Examen. Vas a pasar una semana en casa de una familia francesa. Escríbeles un correo explicando tus costumbres (horarios, comidas, deporte) y pregúntales por los horarios de la casa.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u02.verbos-pronominales",
+        "fr-a2.u02.verbos-irregulares",
+        "fr-a2.u02.on",
+        "fr-a2.u02.negacion",
+        "fr-a2.u02.hora-frecuencia"
+      ],
+      "exam": true
+    }
+  ]
+}
