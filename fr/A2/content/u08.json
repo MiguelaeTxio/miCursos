@@ -1,0 +1,4120 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u08",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e001",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: J'habite ___ Madrid.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Con ciudades: à."
+        },
+        {
+          "text": "au",
+          "why": "Con ciudades: à."
+        },
+        {
+          "text": "dans",
+          "why": "Con ciudades: à."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e002",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Je vais ___ France.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "País femenino: en."
+        },
+        {
+          "text": "au",
+          "why": "France es femenino."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e003",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Il habite ___ Portugal.",
+      "options": [
+        {
+          "text": "au",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Portugal es masculino: au."
+        },
+        {
+          "text": "à",
+          "why": "Con países se usa en/au/aux."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e004",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Elle travaille ___ États-Unis.",
+      "options": [
+        {
+          "text": "aux",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "en",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "à",
+          "why": "Con países plurales: aux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e005",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Nous partons ___ Italie.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "Italie es femenino."
+        },
+        {
+          "text": "à",
+          "why": "Con países: en."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e006",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Ils vivent ___ Canada.",
+      "options": [
+        {
+          "text": "au",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Canada es masculino."
+        },
+        {
+          "text": "à",
+          "why": "Con países: au."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e007",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: On va ___ Japon cet été.",
+      "options": [
+        {
+          "text": "au",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Japon es masculino."
+        },
+        {
+          "text": "à",
+          "why": "Con países: au."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e008",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Mon frère est ___ Pays-Bas.",
+      "options": [
+        {
+          "text": "aux",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "en",
+          "why": "Plural: aux."
+        },
+        {
+          "text": "à",
+          "why": "Con países plurales: aux."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e009",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Je suis né ___ Iran.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "au",
+          "why": "País masculino que empieza por vocal: en."
+        },
+        {
+          "text": "à",
+          "why": "Con países: en."
+        },
+        {
+          "text": "aux",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e010",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "¿Qué países son femeninos?",
+      "options": [
+        {
+          "text": "Los que acaban en -e (con excepciones como le Mexique)",
+          "correct": true
+        },
+        {
+          "text": "Todos",
+          "why": "Hay masculinos: le Portugal, le Canada."
+        },
+        {
+          "text": "Ninguno",
+          "why": "La France, l'Espagne son femeninos."
+        },
+        {
+          "text": "Los que empiezan por vocal",
+          "why": "El género no depende de la primera letra."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e011",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Il revient ___ Espagne.",
+      "options": [
+        {
+          "text": "d'",
+          "correct": true
+        },
+        {
+          "text": "de l'",
+          "why": "Con países femeninos: de / d'."
+        },
+        {
+          "text": "du",
+          "why": "Espagne es femenino."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e012",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Elle arrive ___ Maroc.",
+      "options": [
+        {
+          "text": "du",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Maroc es masculino: du."
+        },
+        {
+          "text": "d'",
+          "why": "Maroc empieza por consonante."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e013",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Nous rentrons ___ États-Unis.",
+      "options": [
+        {
+          "text": "des",
+          "correct": true
+        },
+        {
+          "text": "du",
+          "why": "Plural: des."
+        },
+        {
+          "text": "de",
+          "why": "Plural con artículo: des."
+        },
+        {
+          "text": "aux",
+          "why": "Para la procedencia: des."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e014",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "Completa: Je viens ___ Paris.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "du",
+          "why": "Con ciudades: de."
+        },
+        {
+          "text": "à",
+          "why": "Venir de."
+        },
+        {
+          "text": "des",
+          "why": "Con ciudades: de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e015",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je vais en Allemagne, à Berlin.",
+          "correct": true
+        },
+        {
+          "text": "Je vais à l'Allemagne, en Berlin.",
+          "why": "País femenino: en; ciudad: à."
+        },
+        {
+          "text": "Je vais au Allemagne, à Berlin.",
+          "why": "Allemagne es femenino."
+        },
+        {
+          "text": "Je vais en Allemagne, en Berlin.",
+          "why": "Con ciudades: à."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e016",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il habite au Mexique.",
+          "correct": true
+        },
+        {
+          "text": "Il habite en Mexique.",
+          "why": "Le Mexique es masculino, aunque acabe en -e."
+        },
+        {
+          "text": "Il habite à Mexique.",
+          "why": "Con países: au."
+        },
+        {
+          "text": "Il habite aux Mexique.",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e017",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ils ont voyagé en Grèce et au Brésil.",
+          "correct": true
+        },
+        {
+          "text": "Ils ont voyagé au Grèce et en Brésil.",
+          "why": "Grèce es femenino; Brésil, masculino."
+        },
+        {
+          "text": "Ils ont voyagé à Grèce et à Brésil.",
+          "why": "Con países: en/au."
+        },
+        {
+          "text": "Ils ont voyagé en Grèce et en Brésil.",
+          "why": "Brésil es masculino: au."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e018",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "«Estoy en Bélgica» se dice:",
+      "options": [
+        {
+          "text": "Je suis en Belgique.",
+          "correct": true
+        },
+        {
+          "text": "Je suis au Belgique.",
+          "why": "Belgique es femenino."
+        },
+        {
+          "text": "Je suis à la Belgique.",
+          "why": "Se dice en Belgique."
+        },
+        {
+          "text": "Je suis dans Belgique.",
+          "why": "Se dice en Belgique."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e019",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "«Voy a Londres» se dice:",
+      "options": [
+        {
+          "text": "Je vais à Londres.",
+          "correct": true
+        },
+        {
+          "text": "Je vais en Londres.",
+          "why": "Con ciudades: à."
+        },
+        {
+          "text": "Je vais au Londres.",
+          "why": "Con ciudades: à."
+        },
+        {
+          "text": "Je vais à Londre.",
+          "why": "Se escribe Londres."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e020",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "choice",
+      "prompt": "«Vivo en el campo» se dice:",
+      "options": [
+        {
+          "text": "J'habite à la campagne.",
+          "correct": true
+        },
+        {
+          "text": "J'habite en la campagne.",
+          "why": "Se dice à la campagne."
+        },
+        {
+          "text": "J'habite au campagne.",
+          "why": "Campagne es femenino."
+        },
+        {
+          "text": "J'habite dans campagne.",
+          "why": "Se dice à la campagne."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e021",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Je travaille ___ Lyon.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Ciudad: à."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e022",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Elle habite ___ Suisse.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "País femenino: en."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e023",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Nous allons ___ Danemark.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "País masculino: au."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e024",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il étudie ___ Philippines.",
+      "answers": [
+        "aux"
+      ],
+      "explanation": "Plural: aux."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e025",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Ils partent ___ Chine.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "País femenino: en."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e026",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Je suis allé ___ Pérou.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "País masculino: au."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e027",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: On passe les vacances ___ Irlande.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "País femenino: en."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e028",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Mon cousin habite ___ Brésil.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "País masculino: au."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e029",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Elle est ___ Rome.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Ciudad: à."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e030",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Je reviens ___ Allemagne.",
+      "answers": [
+        "d'"
+      ],
+      "explanation": "País femenino con vocal: d'."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e031",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il arrive ___ Japon.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "País masculino: du."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e032",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Nous venons ___ Séville.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Ciudad: de."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e033",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Ils rentrent ___ États-Unis.",
+      "answers": [
+        "des"
+      ],
+      "explanation": "Plural: des."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e034",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Tu vas ___ Angleterre ?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "País femenino: en."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e035",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: On a vécu ___ Sénégal.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "País masculino: au."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e036",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: J'ai des amis ___ Marseille.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Ciudad: à."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e037",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Il fait chaud ___ Égypte.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "País femenino: en."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e038",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Elle voyage ___ Maroc.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "País masculino: au."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e039",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Nous habitons ___ montagne. (en la)",
+      "answers": [
+        "à la"
+      ],
+      "explanation": "À la montagne."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.e040",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "type": "gap",
+      "prompt": "Completa: Ils partent ___ mer. (a la)",
+      "answers": [
+        "à la"
+      ],
+      "explanation": "À la mer."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e001",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En tren» se dice:",
+      "options": [
+        {
+          "text": "en train",
+          "correct": true
+        },
+        {
+          "text": "à train",
+          "why": "Medios cerrados: en."
+        },
+        {
+          "text": "par train",
+          "why": "Se dice en train."
+        },
+        {
+          "text": "au train",
+          "why": "Se dice en train."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e002",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«A pie» se dice:",
+      "options": [
+        {
+          "text": "à pied",
+          "correct": true
+        },
+        {
+          "text": "en pied",
+          "why": "A pie: à pied."
+        },
+        {
+          "text": "par pied",
+          "why": "Se dice à pied."
+        },
+        {
+          "text": "au pied",
+          "why": "Se dice à pied."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e003",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En bici» se dice:",
+      "options": [
+        {
+          "text": "à vélo",
+          "correct": true
+        },
+        {
+          "text": "en vélo",
+          "why": "La norma recomienda à vélo (en vélo se oye mucho, pero aquí trabajamos la forma de referencia)."
+        },
+        {
+          "text": "par vélo",
+          "why": "Se dice à vélo."
+        },
+        {
+          "text": "au vélo",
+          "why": "Se dice à vélo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e004",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En avión» se dice:",
+      "options": [
+        {
+          "text": "en avion",
+          "correct": true
+        },
+        {
+          "text": "à avion",
+          "why": "Medios cerrados: en."
+        },
+        {
+          "text": "par avion",
+          "why": "Par avion se usa para el correo."
+        },
+        {
+          "text": "dans avion",
+          "why": "Se dice en avion."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e005",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En coche» se dice:",
+      "options": [
+        {
+          "text": "en voiture",
+          "correct": true
+        },
+        {
+          "text": "à voiture",
+          "why": "Medios cerrados: en."
+        },
+        {
+          "text": "dans voiture",
+          "why": "Se dice en voiture."
+        },
+        {
+          "text": "par voiture",
+          "why": "Se dice en voiture."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e006",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En moto» se dice:",
+      "options": [
+        {
+          "text": "à moto",
+          "correct": true
+        },
+        {
+          "text": "dans moto",
+          "why": "Se dice à moto."
+        },
+        {
+          "text": "par moto",
+          "why": "Se dice à moto."
+        },
+        {
+          "text": "au moto",
+          "why": "Moto es femenino; se dice à moto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e007",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En autobús» se dice:",
+      "options": [
+        {
+          "text": "en bus",
+          "correct": true
+        },
+        {
+          "text": "à bus",
+          "why": "Se dice en bus."
+        },
+        {
+          "text": "par le bus",
+          "why": "Se dice en bus."
+        },
+        {
+          "text": "dans bus",
+          "why": "Se dice en bus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e008",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«A caballo» se dice:",
+      "options": [
+        {
+          "text": "à cheval",
+          "correct": true
+        },
+        {
+          "text": "en cheval",
+          "why": "Se dice à cheval."
+        },
+        {
+          "text": "par cheval",
+          "why": "Se dice à cheval."
+        },
+        {
+          "text": "au cheval",
+          "why": "Se dice à cheval."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e009",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En barco» se dice:",
+      "options": [
+        {
+          "text": "en bateau",
+          "correct": true
+        },
+        {
+          "text": "à bateau",
+          "why": "Se dice en bateau."
+        },
+        {
+          "text": "par bateau",
+          "why": "Se dice en bateau."
+        },
+        {
+          "text": "au bateau",
+          "why": "Se dice en bateau."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e010",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«En metro» se dice:",
+      "options": [
+        {
+          "text": "en métro",
+          "correct": true
+        },
+        {
+          "text": "à métro",
+          "why": "Se dice en métro."
+        },
+        {
+          "text": "par métro",
+          "why": "Se dice en métro."
+        },
+        {
+          "text": "au métro",
+          "why": "Au métro significa «al metro» (lugar)."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e011",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "¿Cuál es la regla general?",
+      "options": [
+        {
+          "text": "en para medios en los que se va dentro; à para los que se monta encima o a pie",
+          "correct": true
+        },
+        {
+          "text": "à para todos",
+          "why": "Coche y tren van con en."
+        },
+        {
+          "text": "en para todos",
+          "why": "Pie y bici van con à."
+        },
+        {
+          "text": "par para todos",
+          "why": "Par no es lo habitual."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e012",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«Coger el tren» se dice:",
+      "options": [
+        {
+          "text": "prendre le train",
+          "correct": true
+        },
+        {
+          "text": "monter le train",
+          "why": "Se dice prendre le train (o monter dans le train)."
+        },
+        {
+          "text": "coger le train",
+          "why": "Coger: prendre."
+        },
+        {
+          "text": "faire le train",
+          "why": "Se dice prendre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e013",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«Perder el autobús» se dice:",
+      "options": [
+        {
+          "text": "rater le bus",
+          "correct": true
+        },
+        {
+          "text": "perdre le bus",
+          "why": "Lo habitual es rater o manquer le bus."
+        },
+        {
+          "text": "oublier le bus",
+          "why": "Oublier es «olvidar»."
+        },
+        {
+          "text": "laisser le bus",
+          "why": "Se dice rater le bus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e014",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«La estación de tren» se dice:",
+      "options": [
+        {
+          "text": "la gare",
+          "correct": true
+        },
+        {
+          "text": "la station",
+          "why": "Station es de metro."
+        },
+        {
+          "text": "l'arrêt",
+          "why": "Arrêt es la parada de bus."
+        },
+        {
+          "text": "l'aéroport",
+          "why": "Es el aeropuerto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e015",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«La parada de autobús» se dice:",
+      "options": [
+        {
+          "text": "l'arrêt de bus",
+          "correct": true
+        },
+        {
+          "text": "la gare de bus",
+          "why": "La parada: l'arrêt."
+        },
+        {
+          "text": "la station de bus",
+          "why": "Se dice l'arrêt de bus."
+        },
+        {
+          "text": "le stop de bus",
+          "why": "Se dice l'arrêt de bus."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e016",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«El billete» (de tren) se dice:",
+      "options": [
+        {
+          "text": "le billet",
+          "correct": true
+        },
+        {
+          "text": "le ticket",
+          "why": "Ticket se usa para metro y bus."
+        },
+        {
+          "text": "la billette",
+          "why": "Se dice le billet."
+        },
+        {
+          "text": "la note",
+          "why": "Note es la factura o nota."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e017",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«Un billete de ida y vuelta» se dice:",
+      "options": [
+        {
+          "text": "un aller-retour",
+          "correct": true
+        },
+        {
+          "text": "un aller et venue",
+          "why": "Se dice un aller-retour."
+        },
+        {
+          "text": "un billet de va-et-vient",
+          "why": "Se dice un aller-retour."
+        },
+        {
+          "text": "un aller-simple",
+          "why": "Aller simple es solo ida."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e018",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«El andén» se dice:",
+      "options": [
+        {
+          "text": "le quai",
+          "correct": true
+        },
+        {
+          "text": "la voie",
+          "why": "Voie es la vía."
+        },
+        {
+          "text": "le passage",
+          "why": "Se dice le quai."
+        },
+        {
+          "text": "l'andain",
+          "why": "Se dice le quai."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e019",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«Voy al trabajo en coche» se dice:",
+      "options": [
+        {
+          "text": "Je vais au travail en voiture.",
+          "correct": true
+        },
+        {
+          "text": "Je vais au travail à voiture.",
+          "why": "Coche: en voiture."
+        },
+        {
+          "text": "Je vais à le travail en voiture.",
+          "why": "À + le = au."
+        },
+        {
+          "text": "Je vais au travail par voiture.",
+          "why": "Se dice en voiture."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e020",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "choice",
+      "prompt": "«¿Cómo vas a la universidad?» se dice:",
+      "options": [
+        {
+          "text": "Comment tu vas à la fac ?",
+          "correct": true
+        },
+        {
+          "text": "Combien tu vas à la fac ?",
+          "why": "Combien es «cuánto»."
+        },
+        {
+          "text": "Comment tu vas en la fac ?",
+          "why": "Se dice à la fac."
+        },
+        {
+          "text": "Quand tu vas à la fac ?",
+          "why": "Quand es «cuándo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e021",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Je vais au bureau ___ métro.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En métro."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e022",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Elle va à l'école ___ pied.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "À pied."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e023",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: On part ___ avion.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En avion."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e024",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Il vient ___ vélo.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "À vélo."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e025",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Nous voyageons ___ train.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En train."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e026",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Tu rentres ___ taxi ?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En taxi."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e027",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Ils traversent la Manche ___ bateau.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En bateau."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e028",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Il fait le tour de l'île ___ moto.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "À moto."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e029",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Je ___ le bus tous les matins. (coger)",
+      "answers": [
+        "prends"
+      ],
+      "explanation": "Prendre: je prends."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e030",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: J'ai ___ le train de 8 h ! (perdido)",
+      "answers": [
+        "raté",
+        "manqué"
+      ],
+      "explanation": "Raté o manqué."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e031",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Le train part de la ___ de Lyon. (estación)",
+      "answers": [
+        "gare"
+      ],
+      "explanation": "La gare."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e032",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Je t'attends à l'___ de bus. (parada)",
+      "answers": [
+        "arrêt"
+      ],
+      "explanation": "L'arrêt."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e033",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Un ___-retour pour Nantes, s'il vous plaît.",
+      "answers": [
+        "aller"
+      ],
+      "explanation": "Aller-retour."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e034",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Le train part du ___ numéro 3. (andén)",
+      "answers": [
+        "quai"
+      ],
+      "explanation": "Le quai."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e035",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Je dois composter mon ___. (billete)",
+      "answers": [
+        "billet"
+      ],
+      "explanation": "Le billet."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e036",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: L'avion part de l'___ à midi. (aeropuerto)",
+      "answers": [
+        "aéroport"
+      ],
+      "explanation": "L'aéroport."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e037",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Il ___ une voiture pour le week-end. (alquila)",
+      "answers": [
+        "loue"
+      ],
+      "explanation": "Louer: il loue."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e038",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Je vais à Paris ___ voiture.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En voiture."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e039",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: C'est à dix minutes ___ vélo.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "À vélo."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.e040",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "type": "gap",
+      "prompt": "Completa: Nous allons à la station de ___. (metro)",
+      "answers": [
+        "métro"
+      ],
+      "explanation": "La station de métro."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e001",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«Quisiera una habitación» se dice:",
+      "options": [
+        {
+          "text": "Je voudrais une chambre.",
+          "correct": true
+        },
+        {
+          "text": "Je veux une chambre.",
+          "why": "Es correcto pero menos educado; para la cortesía, je voudrais."
+        },
+        {
+          "text": "Je voulais une chambre.",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Je voudrai une chambre.",
+          "why": "Es futuro; el condicional lleva -ais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e002",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«¿Podría ayudarme?» (usted) se dice:",
+      "options": [
+        {
+          "text": "Vous pourriez m'aider ?",
+          "correct": true
+        },
+        {
+          "text": "Vous pouvez m'aider ?",
+          "why": "Correcto pero menos cortés que el condicional."
+        },
+        {
+          "text": "Vous pourrez m'aider ?",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Vous pourriez aider moi ?",
+          "why": "El pronombre va delante: m'aider."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e003",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«¿Tendrías un bolígrafo?» se dice:",
+      "options": [
+        {
+          "text": "Tu aurais un stylo ?",
+          "correct": true
+        },
+        {
+          "text": "Tu auras un stylo ?",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Tu avais un stylo ?",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Tu aurai un stylo ?",
+          "why": "Con tu: aurais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e004",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Condicional de vouloir con je:",
+      "options": [
+        {
+          "text": "je voudrais",
+          "correct": true
+        },
+        {
+          "text": "je voudrai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "je voulais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "je voulerais",
+          "why": "La raíz es voudr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e005",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Condicional de pouvoir con vous:",
+      "options": [
+        {
+          "text": "vous pourriez",
+          "correct": true
+        },
+        {
+          "text": "vous pourrez",
+          "why": "Es futuro."
+        },
+        {
+          "text": "vous pouviez",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "vous pouvriez",
+          "why": "La raíz es pourr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e006",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Condicional de avoir con tu:",
+      "options": [
+        {
+          "text": "tu aurais",
+          "correct": true
+        },
+        {
+          "text": "tu auras",
+          "why": "Es futuro."
+        },
+        {
+          "text": "tu avais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "tu avoirais",
+          "why": "La raíz es aur-."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e007",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Las terminaciones del condicional son las del:",
+      "options": [
+        {
+          "text": "imparfait (-ais, -ais, -ait…)",
+          "correct": true
+        },
+        {
+          "text": "presente",
+          "why": "Son las del imparfait."
+        },
+        {
+          "text": "futuro",
+          "why": "La raíz es la del futuro; las terminaciones, las del imparfait."
+        },
+        {
+          "text": "passé composé",
+          "why": "El passé composé no tiene esas terminaciones."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e008",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "¿Para qué se usan je voudrais, vous pourriez en A2?",
+      "options": [
+        {
+          "text": "Para pedir con educación",
+          "correct": true
+        },
+        {
+          "text": "Para hablar del pasado",
+          "why": "No son pasado."
+        },
+        {
+          "text": "Para dar órdenes",
+          "why": "Suavizan la petición."
+        },
+        {
+          "text": "Para hablar de planes seguros",
+          "why": "Para eso: futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e009",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Completa: Je ___ un café, s'il vous plaît.",
+      "options": [
+        {
+          "text": "voudrais",
+          "correct": true
+        },
+        {
+          "text": "voudrai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "voulais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "voudrait",
+          "why": "Con je: voudrais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e010",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Completa: ___-vous me dire l'heure ?",
+      "options": [
+        {
+          "text": "Pourriez",
+          "correct": true
+        },
+        {
+          "text": "Pourrez",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Pouvais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Pourrais",
+          "why": "Con vous: pourriez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e011",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ réserver une table.",
+      "options": [
+        {
+          "text": "voudrions",
+          "correct": true
+        },
+        {
+          "text": "voudrons",
+          "why": "Es futuro."
+        },
+        {
+          "text": "voulions",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "voudriez",
+          "why": "Con nous: voudrions."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e012",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ l'heure, s'il te plaît ?",
+      "options": [
+        {
+          "text": "aurais",
+          "correct": true
+        },
+        {
+          "text": "auras",
+          "why": "Es futuro."
+        },
+        {
+          "text": "aurait",
+          "why": "Con tu: aurais."
+        },
+        {
+          "text": "avais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e013",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "¿Qué frase es más educada?",
+      "options": [
+        {
+          "text": "Je voudrais parler au directeur.",
+          "correct": true
+        },
+        {
+          "text": "Je veux parler au directeur.",
+          "why": "Je veux es más directo."
+        },
+        {
+          "text": "Donnez-moi le directeur.",
+          "why": "Es una orden."
+        },
+        {
+          "text": "Le directeur, maintenant.",
+          "why": "Es brusco."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e014",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Pourriez-vous fermer la fenêtre ?",
+          "correct": true
+        },
+        {
+          "text": "Pourriez-vous fermez la fenêtre ?",
+          "why": "Tras pourriez: infinitivo."
+        },
+        {
+          "text": "Pourrez-vous fermer la fenêtre ?",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Pourriez-vous fermé la fenêtre ?",
+          "why": "Tras pourriez: infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e015",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'aimerais une chambre avec vue sur la mer.",
+          "correct": true
+        },
+        {
+          "text": "J'aimerai une chambre avec vue sur la mer.",
+          "why": "Es futuro."
+        },
+        {
+          "text": "J'aimais une chambre avec vue sur la mer.",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Je aimerais une chambre avec vue sur la mer.",
+          "why": "Ante vocal: j'."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e016",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«Me gustaría ir a Niza» se dice:",
+      "options": [
+        {
+          "text": "J'aimerais aller à Nice.",
+          "correct": true
+        },
+        {
+          "text": "J'aimerais aller en Nice.",
+          "why": "Ciudad: à."
+        },
+        {
+          "text": "J'aimerai aller à Nice.",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Je voudrais de aller à Nice.",
+          "why": "Sin de: je voudrais aller."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e017",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«¿Podrías repetir?» (tú) se dice:",
+      "options": [
+        {
+          "text": "Tu pourrais répéter ?",
+          "correct": true
+        },
+        {
+          "text": "Tu pourras répéter ?",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Tu pourrais répètes ?",
+          "why": "Tras pourrais: infinitivo."
+        },
+        {
+          "text": "Tu pouvais répéter ?",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e018",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«Quisiéramos dos billetes» se dice:",
+      "options": [
+        {
+          "text": "Nous voudrions deux billets.",
+          "correct": true
+        },
+        {
+          "text": "Nous voudrons deux billets.",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Nous voulons deux billets.",
+          "why": "Correcto pero menos educado."
+        },
+        {
+          "text": "Nous voudriez deux billets.",
+          "why": "Con nous: voudrions."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e019",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "«¿Sería posible…?» se dice:",
+      "options": [
+        {
+          "text": "Ce serait possible… ?",
+          "correct": true
+        },
+        {
+          "text": "Ce sera possible… ?",
+          "why": "Es futuro."
+        },
+        {
+          "text": "C'était possible… ?",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "Ce serais possible… ?",
+          "why": "Con ce: serait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e020",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "choice",
+      "prompt": "Te dicen «Vous désirez ?». ¿Qué respondes?",
+      "options": [
+        {
+          "text": "Je voudrais un croissant, s'il vous plaît.",
+          "correct": true
+        },
+        {
+          "text": "Je désire.",
+          "why": "Hay que decir qué se quiere."
+        },
+        {
+          "text": "Oui, je désire.",
+          "why": "Hay que decir qué se quiere."
+        },
+        {
+          "text": "Vous voudriez un croissant.",
+          "why": "Es una pregunta al otro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e021",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Je ___ un renseignement. (quisiera)",
+      "answers": [
+        "voudrais"
+      ],
+      "explanation": "Je voudrais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e022",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Vous ___ m'aider ? (podría)",
+      "answers": [
+        "pourriez"
+      ],
+      "explanation": "Vous pourriez."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e023",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ un parapluie ? (tendrías)",
+      "answers": [
+        "aurais"
+      ],
+      "explanation": "Tu aurais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e024",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ une chambre double. (quisiéramos)",
+      "answers": [
+        "voudrions"
+      ],
+      "explanation": "Nous voudrions."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e025",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: J'___ partir demain. (me gustaría)",
+      "answers": [
+        "aimerais"
+      ],
+      "explanation": "J'aimerais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e026",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ fermer la porte ? (podrías)",
+      "answers": [
+        "pourrais"
+      ],
+      "explanation": "Tu pourrais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e027",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: ___-vous répéter, s'il vous plaît ? (podría)",
+      "answers": [
+        "Pourriez"
+      ],
+      "explanation": "Pourriez-vous."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e028",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Il ___ parler au responsable. (quisiera)",
+      "answers": [
+        "voudrait"
+      ],
+      "explanation": "Il voudrait."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e029",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Vous ___ une table pour ce soir ? (tendría)",
+      "answers": [
+        "auriez"
+      ],
+      "explanation": "Vous auriez."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e030",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Ce ___ possible de changer de chambre ? (sería)",
+      "answers": [
+        "serait"
+      ],
+      "explanation": "Ce serait."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e031",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: On ___ voir le menu ? (podría)",
+      "answers": [
+        "pourrait"
+      ],
+      "explanation": "On pourrait."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e032",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Nous ___ visiter le château. (nos gustaría)",
+      "answers": [
+        "aimerions"
+      ],
+      "explanation": "Nous aimerions."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e033",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais ___ un billet. (reservar)",
+      "answers": [
+        "réserver"
+      ],
+      "explanation": "Infinitivo tras voudrais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e034",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Vous pourriez ___ plus lentement ? (hablar)",
+      "answers": [
+        "parler"
+      ],
+      "explanation": "Infinitivo tras pourriez."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e035",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Est-ce que je ___ payer par carte ? (podría)",
+      "answers": [
+        "pourrais"
+      ],
+      "explanation": "Je pourrais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e036",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Elles ___ un thé. (quisieran)",
+      "answers": [
+        "voudraient"
+      ],
+      "explanation": "Elles voudraient."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e037",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Tu ___ cinq minutes ? (tendrías)",
+      "answers": [
+        "aurais"
+      ],
+      "explanation": "Tu aurais."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e038",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais une chambre ___ deux nuits.",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Pour deux nuits."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e039",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: Vous ___ me donner l'adresse ? (podría)",
+      "answers": [
+        "pourriez"
+      ],
+      "explanation": "Vous pourriez."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.e040",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "type": "gap",
+      "prompt": "Completa: J'aimerais ___ vue sur la mer. (una habitación con)",
+      "answers": [
+        "une chambre avec"
+      ],
+      "explanation": "Une chambre avec vue sur la mer."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e001",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«El 30 de noviembre» se dice:",
+      "options": [
+        {
+          "text": "le 30 novembre",
+          "correct": true
+        },
+        {
+          "text": "le 30 de novembre",
+          "why": "Sin de."
+        },
+        {
+          "text": "el 30 novembre",
+          "why": "Artículo: le."
+        },
+        {
+          "text": "le trentième novembre",
+          "why": "Con fechas, número cardinal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e002",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«El 1 de mayo» se dice:",
+      "options": [
+        {
+          "text": "le 1er mai",
+          "correct": true
+        },
+        {
+          "text": "le un mai",
+          "why": "El día 1: le premier."
+        },
+        {
+          "text": "le premier de mai",
+          "why": "Sin de."
+        },
+        {
+          "text": "le une mai",
+          "why": "Se dice le premier mai."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e003",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«A las 8» (hora de salida) se dice:",
+      "options": [
+        {
+          "text": "à 8 heures",
+          "correct": true
+        },
+        {
+          "text": "en 8 heures",
+          "why": "En 8 heures es «en ocho horas»."
+        },
+        {
+          "text": "aux 8 heures",
+          "why": "Se dice à 8 heures."
+        },
+        {
+          "text": "à 8 heure",
+          "why": "Plural: heures."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e004",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«80 euros por noche» se dice:",
+      "options": [
+        {
+          "text": "80 euros la nuit",
+          "correct": true
+        },
+        {
+          "text": "80 euros de nuit",
+          "why": "Se dice la nuit o par nuit."
+        },
+        {
+          "text": "80 euros pour la nuit chaque",
+          "why": "Se dice la nuit o par nuit."
+        },
+        {
+          "text": "80 euros en nuit",
+          "why": "Se dice la nuit o par nuit."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e005",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«¿Qué día es hoy?» se dice:",
+      "options": [
+        {
+          "text": "On est le combien aujourd'hui ?",
+          "correct": true
+        },
+        {
+          "text": "Quel jour est aujourd'hui de ?",
+          "why": "Se dice on est le combien o quel jour sommes-nous."
+        },
+        {
+          "text": "Qu'est-ce que jour aujourd'hui ?",
+          "why": "No es correcto."
+        },
+        {
+          "text": "Combien jour aujourd'hui ?",
+          "why": "No es correcto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e006",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Del 3 al 10 de julio» se dice:",
+      "options": [
+        {
+          "text": "du 3 au 10 juillet",
+          "correct": true
+        },
+        {
+          "text": "de 3 à 10 juillet",
+          "why": "Con fechas: du… au…"
+        },
+        {
+          "text": "du 3 à 10 juillet",
+          "why": "Se dice au 10."
+        },
+        {
+          "text": "de le 3 au 10 juillet",
+          "why": "De + le = du."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e007",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«En agosto» se dice:",
+      "options": [
+        {
+          "text": "en août",
+          "correct": true
+        },
+        {
+          "text": "au août",
+          "why": "Meses: en."
+        },
+        {
+          "text": "à août",
+          "why": "Meses: en."
+        },
+        {
+          "text": "dans août",
+          "why": "Meses: en."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e008",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«En 2025» se dice:",
+      "options": [
+        {
+          "text": "en 2025",
+          "correct": true
+        },
+        {
+          "text": "à 2025",
+          "why": "Años: en."
+        },
+        {
+          "text": "au 2025",
+          "why": "Años: en."
+        },
+        {
+          "text": "dans 2025",
+          "why": "Años: en."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e009",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "¿Cómo se lee «le 14/07»?",
+      "options": [
+        {
+          "text": "le quatorze juillet",
+          "correct": true
+        },
+        {
+          "text": "le quatorze sept",
+          "why": "07 es juillet."
+        },
+        {
+          "text": "le quatorzième juillet",
+          "why": "Fechas: cardinal."
+        },
+        {
+          "text": "le quatre juillet",
+          "why": "Es el 14."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e010",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«El tren sale a las 14:35» se dice:",
+      "options": [
+        {
+          "text": "Le train part à quatorze heures trente-cinq.",
+          "correct": true
+        },
+        {
+          "text": "Le train part à deux heures trente-cinq.",
+          "why": "En horarios oficiales: 24 horas."
+        },
+        {
+          "text": "Le train part en quatorze heures trente-cinq.",
+          "why": "Hora: à."
+        },
+        {
+          "text": "Le train part à quatorze trente-cinq heures.",
+          "why": "Orden: heures + minutos."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e011",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Habitación doble: 95 euros» se lee:",
+      "options": [
+        {
+          "text": "quatre-vingt-quinze euros",
+          "correct": true
+        },
+        {
+          "text": "nonante-cinq euros",
+          "why": "En Francia: quatre-vingt-quinze."
+        },
+        {
+          "text": "quatre-vingts-quinze euros",
+          "why": "Si sigue otro número, vingt sin s."
+        },
+        {
+          "text": "neuf-cinq euros",
+          "why": "No es correcto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e012",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Desayuno incluido» se dice:",
+      "options": [
+        {
+          "text": "petit déjeuner compris",
+          "correct": true
+        },
+        {
+          "text": "petit déjeuner inclus dedans",
+          "why": "Se dice compris o inclus."
+        },
+        {
+          "text": "petit déjeuner comprendre",
+          "why": "Hace falta el participio."
+        },
+        {
+          "text": "déjeuner petit compris",
+          "why": "Se dice petit déjeuner."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e013",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«¿Cuánto cuesta el billete?» se dice:",
+      "options": [
+        {
+          "text": "Combien coûte le billet ?",
+          "correct": true
+        },
+        {
+          "text": "Combien coûtent le billet ?",
+          "why": "Singular: coûte."
+        },
+        {
+          "text": "Combien de coûte le billet ?",
+          "why": "Sin de."
+        },
+        {
+          "text": "Comment coûte le billet ?",
+          "why": "Se pregunta con combien."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e014",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Llego el lunes 5» se dice:",
+      "options": [
+        {
+          "text": "J'arrive le lundi 5.",
+          "correct": true
+        },
+        {
+          "text": "J'arrive lundi le 5.",
+          "why": "Se dice le lundi 5."
+        },
+        {
+          "text": "J'arrive en lundi 5.",
+          "why": "Sin en."
+        },
+        {
+          "text": "J'arrive au lundi 5.",
+          "why": "Sin au."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e015",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Una semana» (estancia) se dice:",
+      "options": [
+        {
+          "text": "une semaine",
+          "correct": true
+        },
+        {
+          "text": "un semaine",
+          "why": "Semaine es femenino."
+        },
+        {
+          "text": "une semane",
+          "why": "Se escribe semaine."
+        },
+        {
+          "text": "une semaines",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e016",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Dos noches» se dice:",
+      "options": [
+        {
+          "text": "deux nuits",
+          "correct": true
+        },
+        {
+          "text": "deux nuit",
+          "why": "Plural: nuits."
+        },
+        {
+          "text": "deux soirs",
+          "why": "Para el hotel se cuentan nuits."
+        },
+        {
+          "text": "deux noches",
+          "why": "Se dice nuits."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e017",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Hasta el 15 de marzo» se dice:",
+      "options": [
+        {
+          "text": "jusqu'au 15 mars",
+          "correct": true
+        },
+        {
+          "text": "jusqu'à 15 mars",
+          "why": "Con fechas: jusqu'au."
+        },
+        {
+          "text": "jusque 15 mars",
+          "why": "Se dice jusqu'au."
+        },
+        {
+          "text": "hasta 15 mars",
+          "why": "Se dice jusqu'au."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e018",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«A partir del 1 de junio» se dice:",
+      "options": [
+        {
+          "text": "à partir du 1er juin",
+          "correct": true
+        },
+        {
+          "text": "à partir de 1er juin",
+          "why": "De + le = du."
+        },
+        {
+          "text": "depuis le 1er juin",
+          "why": "Para el futuro: à partir du."
+        },
+        {
+          "text": "en partir du 1er juin",
+          "why": "Se dice à partir du."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e019",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Mil quinientos euros» se dice:",
+      "options": [
+        {
+          "text": "mille cinq cents euros",
+          "correct": true
+        },
+        {
+          "text": "milles cinq cents euros",
+          "why": "Mille es invariable."
+        },
+        {
+          "text": "un mille cinq cents euros",
+          "why": "Sin un."
+        },
+        {
+          "text": "mille cinq cent euros",
+          "why": "Cents con s si nada lo sigue."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e020",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "choice",
+      "prompt": "«Medio precio» se dice:",
+      "options": [
+        {
+          "text": "moitié prix",
+          "correct": true
+        },
+        {
+          "text": "demi prix",
+          "why": "Se dice moitié prix."
+        },
+        {
+          "text": "medio prix",
+          "why": "Se dice moitié prix."
+        },
+        {
+          "text": "mi-prix",
+          "why": "Se dice moitié prix."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e021",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Je pars ___ 12 août.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Fechas: le."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e022",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Le concert est le ___ mai. (1)",
+      "answers": [
+        "1er",
+        "premier"
+      ],
+      "explanation": "El día 1: premier."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e023",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Mon anniversaire est ___ juin.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Meses: en."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e024",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Il est né ___ 1990.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Años: en."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e025",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Le train part ___ 9 h 15.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Hora: à."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e026",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: L'hôtel est ouvert ___ avril au 30 septembre. (desde el 1)",
+      "answers": [
+        "du 1er",
+        "du premier"
+      ],
+      "explanation": "Du 1er… au…"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e027",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: La chambre coûte 70 euros la ___. (noche)",
+      "answers": [
+        "nuit"
+      ],
+      "explanation": "La nuit."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e028",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Le petit déjeuner est ___. (incluido)",
+      "answers": [
+        "compris",
+        "inclus"
+      ],
+      "explanation": "Compris o inclus."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e029",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Je reste ___ dimanche. (hasta el)",
+      "answers": [
+        "jusqu'à"
+      ],
+      "explanation": "Con días de la semana: jusqu'à dimanche."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e030",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Les soldes commencent ___ partir du 8 janvier.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "À partir du."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e031",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: On est le ___ aujourd'hui ? (cuántos)",
+      "answers": [
+        "combien"
+      ],
+      "explanation": "On est le combien."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e032",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Escribe en letras: 90 € → ___ euros",
+      "answers": [
+        "quatre-vingt-dix"
+      ],
+      "explanation": "Quatre-vingt-dix."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e033",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Escribe en letras: 60 € → ___ euros",
+      "answers": [
+        "soixante"
+      ],
+      "explanation": "Soixante."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e034",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Escribe en letras: 200 € → ___ euros",
+      "answers": [
+        "deux cents"
+      ],
+      "explanation": "Deux cents."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e035",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Escribe en letras: 1 000 € → ___ euros",
+      "answers": [
+        "mille"
+      ],
+      "explanation": "Mille."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e036",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais une chambre pour trois ___. (noches)",
+      "answers": [
+        "nuits"
+      ],
+      "explanation": "Nuits."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e037",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Le vol arrive ___ 22 h 40.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Hora: à."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e038",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Combien ___ l'aller-retour ? (cuesta)",
+      "answers": [
+        "coûte"
+      ],
+      "explanation": "Coûte."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e039",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: Nous serons en vacances du 2 ___ 16 juillet.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Du… au…"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.e040",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "type": "gap",
+      "prompt": "Completa: C'est ___ prix : seulement 20 euros ! (mitad de)",
+      "answers": [
+        "moitié"
+      ],
+      "explanation": "Moitié prix."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u08.l01",
+      "kind": "listening",
+      "title": "À la gare",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, je voudrais un billet pour Bordeaux, s'il vous plaît."
+        },
+        {
+          "speaker": "B",
+          "text": "Pour quand ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Pour vendredi 15, le matin."
+        },
+        {
+          "speaker": "B",
+          "text": "Il y a un train à 8 h 12. Aller simple ou aller-retour ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Aller-retour. Je reviens dimanche soir."
+        },
+        {
+          "speaker": "B",
+          "text": "Ça fait quatre-vingt-six euros. Le train part du quai numéro 5."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u08.l01.q1",
+          "conceptId": "fr-a2.u08.preposiciones-lugares",
+          "prompt": "Où va le voyageur ?",
+          "options": [
+            {
+              "text": "À Bordeaux",
+              "correct": true
+            },
+            {
+              "text": "À Toulouse",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À Bruxelles",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À Bayonne",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l01.q2",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Quand part-il ?",
+          "options": [
+            {
+              "text": "Vendredi 15 au matin",
+              "correct": true
+            },
+            {
+              "text": "Dimanche soir",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vendredi 5",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Samedi 15",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l01.q3",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Quel billet prend-il ?",
+          "options": [
+            {
+              "text": "Un aller-retour",
+              "correct": true
+            },
+            {
+              "text": "Un aller simple",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un billet de bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un billet d'avion",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l01.q4",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien paie-t-il ?",
+          "options": [
+            {
+              "text": "Quatre-vingt-six euros",
+              "correct": true
+            },
+            {
+              "text": "Soixante-seize euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quatre-vingt-seize euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Huit euros",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.l02",
+      "kind": "listening",
+      "title": "À l'hôtel",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonsoir. Je voudrais une chambre pour deux nuits, s'il vous plaît."
+        },
+        {
+          "speaker": "B",
+          "text": "Pour une ou deux personnes ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Pour deux personnes. Vous auriez une chambre avec vue sur la mer ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, au troisième étage. C'est cent dix euros la nuit, petit déjeuner compris."
+        },
+        {
+          "speaker": "A",
+          "text": "Parfait. Vous pourriez me réveiller à sept heures demain ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bien sûr. Voici votre clé, chambre 304."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u08.l02.q1",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Pour combien de nuits ?",
+          "options": [
+            {
+              "text": "Deux",
+              "correct": true
+            },
+            {
+              "text": "Une",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Sept",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l02.q2",
+          "conceptId": "fr-a2.u08.condicional-cortesia",
+          "prompt": "Quelle chambre veut la cliente ?",
+          "options": [
+            {
+              "text": "Avec vue sur la mer",
+              "correct": true
+            },
+            {
+              "text": "Avec balcon",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au rez-de-chaussée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Avec deux lits",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l02.q3",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien coûte la nuit ?",
+          "options": [
+            {
+              "text": "Cent dix euros",
+              "correct": true
+            },
+            {
+              "text": "Cent euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trois cent quatre euros",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quatre-vingt-dix euros",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l02.q4",
+          "conceptId": "fr-a2.u08.condicional-cortesia",
+          "prompt": "Que demande-t-elle pour demain ?",
+          "options": [
+            {
+              "text": "Qu'on la réveille à sept heures",
+              "correct": true
+            },
+            {
+              "text": "Un taxi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le petit déjeuner dans la chambre",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une autre chambre",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.l03",
+      "kind": "listening",
+      "title": "Les vacances de Karim",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu pars où cet été, Karim ?"
+        },
+        {
+          "speaker": "B",
+          "text": "D'abord, je vais au Portugal, à Lisbonne, chez des amis."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu y vas comment ?"
+        },
+        {
+          "speaker": "B",
+          "text": "En avion. Ensuite, je vais en Espagne, à Séville, en train."
+        },
+        {
+          "speaker": "A",
+          "text": "Et tu rentres quand ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Le 28 juillet. Je rentre en bus, c'est moins cher !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u08.l03.q1",
+          "conceptId": "fr-a2.u08.preposiciones-lugares",
+          "prompt": "Où va Karim d'abord ?",
+          "options": [
+            {
+              "text": "Au Portugal",
+              "correct": true
+            },
+            {
+              "text": "En Espagne",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au Maroc",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En Italie",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l03.q2",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Comment va-t-il à Lisbonne ?",
+          "options": [
+            {
+              "text": "En avion",
+              "correct": true
+            },
+            {
+              "text": "En train",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En voiture",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l03.q3",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Comment va-t-il à Séville ?",
+          "options": [
+            {
+              "text": "En train",
+              "correct": true
+            },
+            {
+              "text": "En avion",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En bateau",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l03.q4",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Quand rentre-t-il ?",
+          "options": [
+            {
+              "text": "Le 28 juillet",
+              "correct": true
+            },
+            {
+              "text": "Le 18 juillet",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le 28 juin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le 8 août",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.l04",
+      "kind": "listening",
+      "title": "À l'aéroport",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mesdames et messieurs, le vol AF 1048 à destination de Montréal partira avec une heure de retard."
+        },
+        {
+          "speaker": "B",
+          "text": "Excusez-moi, vous pourriez me dire à quelle heure part l'avion maintenant ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À seize heures trente, porte 22."
+        },
+        {
+          "speaker": "B",
+          "text": "Et on arrive à quelle heure au Canada ?"
+        },
+        {
+          "speaker": "A",
+          "text": "À dix-huit heures quinze, heure locale."
+        },
+        {
+          "speaker": "B",
+          "text": "Merci beaucoup."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u08.l04.q1",
+          "conceptId": "fr-a2.u08.preposiciones-lugares",
+          "prompt": "Où va le vol ?",
+          "options": [
+            {
+              "text": "À Montréal",
+              "correct": true
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À Québec",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À Toronto",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l04.q2",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien de retard a l'avion ?",
+          "options": [
+            {
+              "text": "Une heure",
+              "correct": true
+            },
+            {
+              "text": "Une demi-heure",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Vingt-deux minutes",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l04.q3",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "À quelle heure part l'avion maintenant ?",
+          "options": [
+            {
+              "text": "À seize heures trente",
+              "correct": true
+            },
+            {
+              "text": "À dix-huit heures quinze",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À quinze heures trente",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À vingt-deux heures",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.l04.q4",
+          "conceptId": "fr-a2.u08.condicional-cortesia",
+          "prompt": "Comment le voyageur pose-t-il sa question ?",
+          "options": [
+            {
+              "text": "Avec « vous pourriez »",
+              "correct": true
+            },
+            {
+              "text": "Avec « tu peux »",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Avec un impératif",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il ne pose pas de question",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.r01",
+      "kind": "reading",
+      "title": "Offre de voyage",
+      "text": "Week-end à Bruxelles ! Partez du vendredi 14 au dimanche 16 mars en train, au départ de Paris. Le voyage dure seulement une heure et vingt minutes. Hôtel trois étoiles au centre-ville, à cinq minutes à pied de la Grand-Place. Prix : deux cent quarante euros par personne, train et deux nuits avec petit déjeuner compris. Visite guidée de la ville le samedi matin. Réservations avant le 1er mars.",
+      "questions": [
+        {
+          "id": "fr-a2.u08.r01.q1",
+          "conceptId": "fr-a2.u08.preposiciones-lugares",
+          "prompt": "Dans quelle ville est le week-end ?",
+          "options": [
+            {
+              "text": "À Bruxelles",
+              "correct": true
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Bruges",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Genève",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r01.q2",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Comment voyage-t-on ?",
+          "options": [
+            {
+              "text": "En train",
+              "correct": true
+            },
+            {
+              "text": "En avion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En voiture",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r01.q3",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien coûte le voyage ?",
+          "options": [
+            {
+              "text": "Deux cent quarante euros",
+              "correct": true
+            },
+            {
+              "text": "Deux cent quatorze euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cent quarante euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre cent vingt euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r01.q4",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Avant quand faut-il réserver ?",
+          "options": [
+            {
+              "text": "Avant le 1er mars",
+              "correct": true
+            },
+            {
+              "text": "Avant le 14 mars",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avant le 16 mars",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avant le 1er avril",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.r02",
+      "kind": "reading",
+      "title": "Courriel à un hôtel",
+      "text": "Madame, Monsieur, je voudrais réserver une chambre double du 3 au 7 août, soit quatre nuits. Nous arriverons en voiture vers vingt heures. Pourriez-vous nous dire s'il y a un parking à l'hôtel ? Nous aimerions aussi une chambre calme, loin de la rue. Est-ce que le petit déjeuner est compris dans le prix ? Je vous remercie par avance. Cordialement, Lucía Gómez.",
+      "questions": [
+        {
+          "id": "fr-a2.u08.r02.q1",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien de nuits Lucía veut-elle réserver ?",
+          "options": [
+            {
+              "text": "Quatre",
+              "correct": true
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sept",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r02.q2",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Comment arrivera-t-elle ?",
+          "options": [
+            {
+              "text": "En voiture",
+              "correct": true
+            },
+            {
+              "text": "En train",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En avion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À pied",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r02.q3",
+          "conceptId": "fr-a2.u08.condicional-cortesia",
+          "prompt": "Que demande-t-elle sur le parking ?",
+          "options": [
+            {
+              "text": "S'il y en a un à l'hôtel",
+              "correct": true
+            },
+            {
+              "text": "Son prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son adresse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ses horaires",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r02.q4",
+          "conceptId": "fr-a2.u08.condicional-cortesia",
+          "prompt": "Quelle chambre aimerait-elle ?",
+          "options": [
+            {
+              "text": "Une chambre calme",
+              "correct": true
+            },
+            {
+              "text": "Une chambre avec vue sur la rue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une chambre au rez-de-chaussée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une chambre avec balcon",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.r03",
+      "kind": "reading",
+      "title": "Se déplacer à Paris",
+      "text": "À Paris, le métro est le moyen de transport le plus rapide. Il y a seize lignes et plus de trois cents stations. Un ticket coûte environ deux euros, mais on peut acheter une carte pour la semaine. Beaucoup de Parisiens vont aussi au travail à vélo, avec les vélos en libre-service. Le bus est plus lent, mais on voit la ville. Et pour aller à l'aéroport Charles-de-Gaulle, il faut prendre le RER B : c'est un train rapide.",
+      "questions": [
+        {
+          "id": "fr-a2.u08.r03.q1",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Quel est le moyen de transport le plus rapide ?",
+          "options": [
+            {
+              "text": "Le métro",
+              "correct": true
+            },
+            {
+              "text": "Le bus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le vélo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le taxi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r03.q2",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien coûte un ticket ?",
+          "options": [
+            {
+              "text": "Environ deux euros",
+              "correct": true
+            },
+            {
+              "text": "Environ dix euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un euro",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r03.q3",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Quel est l'avantage du bus ?",
+          "options": [
+            {
+              "text": "On voit la ville",
+              "correct": true
+            },
+            {
+              "text": "Il est rapide",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est gratuit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il va à l'aéroport",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r03.q4",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Comment aller à l'aéroport Charles-de-Gaulle ?",
+          "options": [
+            {
+              "text": "Avec le RER B",
+              "correct": true
+            },
+            {
+              "text": "En métro, ligne 1",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À vélo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En bus seulement",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u08.r04",
+      "kind": "reading",
+      "title": "Carnet de voyage",
+      "text": "Le 2 juillet, nous sommes partis de Madrid en avion pour le Canada. Nous sommes arrivés à Montréal à quinze heures. Nous avons loué une voiture et nous sommes allés au Québec. Ensuite, nous avons pris le bateau pour voir les baleines. Le 12 juillet, nous sommes passés aux États-Unis, à Boston, en bus. Le voyage a coûté cher : trois mille euros pour deux, mais c'était inoubliable !",
+      "questions": [
+        {
+          "id": "fr-a2.u08.r04.q1",
+          "conceptId": "fr-a2.u08.preposiciones-lugares",
+          "prompt": "D'où sont-ils partis ?",
+          "options": [
+            {
+              "text": "De Madrid",
+              "correct": true
+            },
+            {
+              "text": "De Montréal",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De Boston",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De Paris",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r04.q2",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Comment sont-ils allés au Québec ?",
+          "options": [
+            {
+              "text": "En voiture",
+              "correct": true
+            },
+            {
+              "text": "En train",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En bus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En avion",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r04.q3",
+          "conceptId": "fr-a2.u08.medios-transporte",
+          "prompt": "Pourquoi ont-ils pris le bateau ?",
+          "options": [
+            {
+              "text": "Pour voir les baleines",
+              "correct": true
+            },
+            {
+              "text": "Pour aller à Boston",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour pêcher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour rentrer en Espagne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u08.r04.q4",
+          "conceptId": "fr-a2.u08.fechas-precios",
+          "prompt": "Combien a coûté le voyage ?",
+          "options": [
+            {
+              "text": "Trois mille euros pour deux",
+              "correct": true
+            },
+            {
+              "text": "Trois mille euros par personne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Mille euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois cents euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "le train",
+        "la gare"
+      ],
+      [
+        "l'avion",
+        "l'aéroport"
+      ],
+      [
+        "le bus",
+        "l'arrêt"
+      ],
+      [
+        "le métro",
+        "la station"
+      ],
+      [
+        "le bateau",
+        "le port"
+      ],
+      [
+        "le taxi",
+        "le chauffeur"
+      ],
+      [
+        "la voiture",
+        "le parking"
+      ],
+      [
+        "le vélo",
+        "la piste cyclable"
+      ],
+      [
+        "le billet",
+        "le contrôleur"
+      ],
+      [
+        "la valise",
+        "les bagages"
+      ],
+      [
+        "le passeport",
+        "la frontière"
+      ],
+      [
+        "l'hôtel",
+        "la réception"
+      ],
+      [
+        "la chambre",
+        "la clé"
+      ],
+      [
+        "le camping",
+        "la tente"
+      ],
+      [
+        "la carte",
+        "l'itinéraire"
+      ],
+      [
+        "le guide",
+        "la visite"
+      ],
+      [
+        "le quai",
+        "le train"
+      ],
+      [
+        "la porte d'embarquement",
+        "l'avion"
+      ],
+      [
+        "le vol",
+        "le pilote"
+      ],
+      [
+        "le retard",
+        "l'attente"
+      ],
+      [
+        "l'essence",
+        "la station-service"
+      ],
+      [
+        "l'autoroute",
+        "le péage"
+      ],
+      [
+        "la plage",
+        "le maillot de bain"
+      ],
+      [
+        "la montagne",
+        "les randonnées"
+      ],
+      [
+        "le musée",
+        "les tableaux"
+      ],
+      [
+        "le château",
+        "le roi"
+      ],
+      [
+        "l'appareil photo",
+        "les photos"
+      ],
+      [
+        "la réservation",
+        "l'agence"
+      ],
+      [
+        "le touriste",
+        "les souvenirs"
+      ],
+      [
+        "la carte postale",
+        "le timbre"
+      ]
+    ],
+    "bilingual": [
+      [
+        "el tren",
+        "le train"
+      ],
+      [
+        "el avión",
+        "l'avion"
+      ],
+      [
+        "el autobús",
+        "le bus"
+      ],
+      [
+        "el autocar",
+        "le car"
+      ],
+      [
+        "el barco",
+        "le bateau"
+      ],
+      [
+        "la bici",
+        "le vélo"
+      ],
+      [
+        "el coche",
+        "la voiture"
+      ],
+      [
+        "la estación",
+        "la gare"
+      ],
+      [
+        "la parada",
+        "l'arrêt"
+      ],
+      [
+        "el andén",
+        "le quai"
+      ],
+      [
+        "el billete",
+        "le billet"
+      ],
+      [
+        "ida y vuelta",
+        "aller-retour"
+      ],
+      [
+        "solo ida",
+        "aller simple"
+      ],
+      [
+        "el vuelo",
+        "le vol"
+      ],
+      [
+        "el retraso",
+        "le retard"
+      ],
+      [
+        "la maleta",
+        "la valise"
+      ],
+      [
+        "el pasaporte",
+        "le passeport"
+      ],
+      [
+        "la frontera",
+        "la frontière"
+      ],
+      [
+        "la habitación doble",
+        "la chambre double"
+      ],
+      [
+        "la llave",
+        "la clé"
+      ],
+      [
+        "el desayuno",
+        "le petit déjeuner"
+      ],
+      [
+        "incluido",
+        "compris"
+      ],
+      [
+        "la noche",
+        "la nuit"
+      ],
+      [
+        "alquilar",
+        "louer"
+      ],
+      [
+        "reservar",
+        "réserver"
+      ],
+      [
+        "llegar",
+        "arriver"
+      ],
+      [
+        "salir",
+        "partir"
+      ],
+      [
+        "el viajero",
+        "le voyageur"
+      ],
+      [
+        "Alemania",
+        "l'Allemagne"
+      ],
+      [
+        "Inglaterra",
+        "l'Angleterre"
+      ],
+      [
+        "Bélgica",
+        "la Belgique"
+      ],
+      [
+        "Suiza",
+        "la Suisse"
+      ],
+      [
+        "Estados Unidos",
+        "les États-Unis"
+      ],
+      [
+        "Países Bajos",
+        "les Pays-Bas"
+      ],
+      [
+        "Grecia",
+        "la Grèce"
+      ],
+      [
+        "Japón",
+        "le Japon"
+      ],
+      [
+        "Marruecos",
+        "le Maroc"
+      ],
+      [
+        "la oficina de turismo",
+        "l'office de tourisme"
+      ],
+      [
+        "el sello",
+        "le timbre"
+      ],
+      [
+        "el horario",
+        "l'horaire"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u08.encadenamiento.p001",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Il arrive à huit heures."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p002",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Elle part avec une amie."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p003",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Il habite à Avignon."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p004",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Avec elle, il est heureux."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p005",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Pour aller à Orléans ?"
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p006",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Une belle histoire."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p007",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Elle arrive en avion."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p008",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Il reste avec un ami."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p009",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Quatre enfants et une amie."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p010",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Il a une valise."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p011",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Elle aime aller à Arles."
+    },
+    {
+      "id": "fr-a2.u08.encadenamiento.p012",
+      "conceptId": "fr-a2.u08.encadenamiento",
+      "sentence": "Sept euros, s'il vous plaît."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.p001",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "sentence": "Je vais en France, à Lyon."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.p002",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "sentence": "Il habite au Portugal ; elle, aux États-Unis."
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.p003",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "sentence": "Je reviens d'Italie."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.p001",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "sentence": "Je vais au travail à pied, pas en voiture."
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.p002",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "sentence": "On prend le train ou l'avion ?"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.p003",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "sentence": "Un aller-retour pour Nantes."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.p001",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "sentence": "Je voudrais une chambre pour deux nuits."
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.p002",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "sentence": "Pourriez-vous m'aider ?"
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.p003",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "sentence": "Tu aurais un stylo ?"
+    },
+    {
+      "id": "fr-a2.u08.condicional-cortesia.p004",
+      "conceptId": "fr-a2.u08.condicional-cortesia",
+      "sentence": "J'aimerais une chambre avec vue sur la mer."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.p001",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "sentence": "Le train part le 30 novembre à 8 heures."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.p002",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "sentence": "C'est quatre-vingts euros la nuit."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.p003",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "sentence": "Du 3 au 10 juillet."
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.p004",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "sentence": "Le vol arrive à seize heures trente."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u08.w01",
+      "prompt": "Escribe un correo a un hotel francés para reservar una habitación: fechas, número de personas, tipo de habitación y dos preguntas educadas.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u08.condicional-cortesia",
+        "fr-a2.u08.fechas-precios"
+      ]
+    },
+    {
+      "id": "fr-a2.u08.w02",
+      "prompt": "Cuenta a un amigo un viaje que hiciste: países y ciudades que visitaste y qué medios de transporte usaste.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u08.preposiciones-lugares",
+        "fr-a2.u08.medios-transporte"
+      ]
+    },
+    {
+      "id": "fr-a2.u08.w03",
+      "prompt": "Explica a un compañero francés cómo vas cada día al trabajo o a clase y cuánto tardas.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u08.medios-transporte",
+        "fr-a2.u08.fechas-precios"
+      ]
+    },
+    {
+      "id": "fr-a2.u08.w04",
+      "prompt": "Escribe un mensaje a la oficina de turismo de una ciudad francesa pidiendo información (horarios, precios, transporte) con fórmulas de cortesía.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u08.condicional-cortesia",
+        "fr-a2.u08.fechas-precios",
+        "fr-a2.u08.medios-transporte"
+      ]
+    },
+    {
+      "id": "fr-a2.u08.x01",
+      "prompt": "Examen. Organizas un viaje con unos amigos franceses. Escríbeles un correo con el itinerario: países y ciudades, fechas, transportes, alojamiento y precios.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u08.preposiciones-lugares",
+        "fr-a2.u08.medios-transporte",
+        "fr-a2.u08.fechas-precios",
+        "fr-a2.u08.condicional-cortesia"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u08.x02",
+      "prompt": "Examen. Tu tren llegó con mucho retraso y perdiste una noche de hotel. Escribe un correo educado a la compañía explicando lo que pasó (fechas, horas, precios) y pidiendo un reembolso.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u08.condicional-cortesia",
+        "fr-a2.u08.fechas-precios",
+        "fr-a2.u08.medios-transporte",
+        "fr-a2.u08.preposiciones-lugares"
+      ],
+      "exam": true
+    }
+  ]
+}
