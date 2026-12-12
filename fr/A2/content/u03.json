@@ -1,0 +1,6983 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u03",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e001",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Hier, j'___ mangé au restaurant.",
+      "options": [
+        {
+          "text": "ai",
+          "correct": true
+        },
+        {
+          "text": "suis",
+          "why": "Manger forma el passé composé con avoir."
+        },
+        {
+          "text": "as",
+          "why": "As es de tu."
+        },
+        {
+          "text": "a",
+          "why": "A es de il."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e002",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ regardé le match ?",
+      "options": [
+        {
+          "text": "as",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "Regarder va con avoir."
+        },
+        {
+          "text": "a",
+          "why": "A es de il."
+        },
+        {
+          "text": "ai",
+          "why": "Ai es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e003",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Elle ___ téléphoné à sa mère.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Téléphoner va con avoir."
+        },
+        {
+          "text": "as",
+          "why": "As es de tu."
+        },
+        {
+          "text": "ont",
+          "why": "Ont es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e004",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ fini le travail.",
+      "options": [
+        {
+          "text": "avons",
+          "correct": true
+        },
+        {
+          "text": "sommes",
+          "why": "Finir va con avoir."
+        },
+        {
+          "text": "avez",
+          "why": "Avez es de vous."
+        },
+        {
+          "text": "ont",
+          "why": "Ont es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e005",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ choisi un dessert ?",
+      "options": [
+        {
+          "text": "avez",
+          "correct": true
+        },
+        {
+          "text": "êtes",
+          "why": "Choisir va con avoir."
+        },
+        {
+          "text": "avons",
+          "why": "Avons es de nous."
+        },
+        {
+          "text": "ont",
+          "why": "Ont es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e006",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Ils ___ voyagé en Italie.",
+      "options": [
+        {
+          "text": "ont",
+          "correct": true
+        },
+        {
+          "text": "sont",
+          "why": "Voyager va con avoir, aunque sea de movimiento."
+        },
+        {
+          "text": "a",
+          "why": "A es singular."
+        },
+        {
+          "text": "avez",
+          "why": "Avez es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e007",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Participio de parler:",
+      "options": [
+        {
+          "text": "parlé",
+          "correct": true
+        },
+        {
+          "text": "parler",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "parlu",
+          "why": "Los verbos en -er hacen -é."
+        },
+        {
+          "text": "parli",
+          "why": "Los verbos en -er hacen -é."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e008",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Participio de finir:",
+      "options": [
+        {
+          "text": "fini",
+          "correct": true
+        },
+        {
+          "text": "finé",
+          "why": "Los verbos en -ir como finir hacen -i."
+        },
+        {
+          "text": "finu",
+          "why": "Finir hace fini."
+        },
+        {
+          "text": "finit",
+          "why": "Finit es presente de il."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e009",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Participio de attendre:",
+      "options": [
+        {
+          "text": "attendu",
+          "correct": true
+        },
+        {
+          "text": "attendé",
+          "why": "Los verbos en -re como attendre hacen -u."
+        },
+        {
+          "text": "attendi",
+          "why": "Attendre hace attendu."
+        },
+        {
+          "text": "attend",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e010",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il a marché pendant une heure.",
+          "correct": true
+        },
+        {
+          "text": "Il est marché pendant une heure.",
+          "why": "Marcher va con avoir."
+        },
+        {
+          "text": "Il a marcher pendant une heure.",
+          "why": "Tras el auxiliar va el participio: marché."
+        },
+        {
+          "text": "Il a marchait pendant une heure.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e011",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Nous avons dormi dix heures.",
+          "correct": true
+        },
+        {
+          "text": "Nous sommes dormi dix heures.",
+          "why": "Dormir va con avoir."
+        },
+        {
+          "text": "Nous avons dormu dix heures.",
+          "why": "Dormir hace dormi."
+        },
+        {
+          "text": "Nous avons dort dix heures.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e012",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'ai acheté du pain.",
+          "correct": true
+        },
+        {
+          "text": "Je ai acheté du pain.",
+          "why": "Ante vocal je se apostrofa: j'ai."
+        },
+        {
+          "text": "J'ai achète du pain.",
+          "why": "El participio es acheté, con é."
+        },
+        {
+          "text": "J'ai acheter du pain.",
+          "why": "Acheter es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e013",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "«Han trabajado mucho» se dice:",
+      "options": [
+        {
+          "text": "Ils ont beaucoup travaillé.",
+          "correct": true
+        },
+        {
+          "text": "Ils ont beaucoup travailler.",
+          "why": "Tras el auxiliar va el participio: travaillé."
+        },
+        {
+          "text": "Ils sont beaucoup travaillé.",
+          "why": "Travailler va con avoir."
+        },
+        {
+          "text": "Ils ont beaucoup travaillés.",
+          "why": "Con avoir el participio no concuerda con el sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e014",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "«Ya he comido» se dice:",
+      "options": [
+        {
+          "text": "J'ai déjà mangé.",
+          "correct": true
+        },
+        {
+          "text": "J'ai mangé déjà.",
+          "why": "Déjà va entre el auxiliar y el participio."
+        },
+        {
+          "text": "Je suis déjà mangé.",
+          "why": "Manger va con avoir."
+        },
+        {
+          "text": "J'ai déjà manger.",
+          "why": "Tras el auxiliar va el participio: mangé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e015",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Elles ont ___ la radio. (écouter)",
+      "options": [
+        {
+          "text": "écouté",
+          "correct": true
+        },
+        {
+          "text": "écoutées",
+          "why": "Con avoir el participio no concuerda con el sujeto."
+        },
+        {
+          "text": "écouter",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "écoutent",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e016",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Tu as ___ ta chambre ? (ranger)",
+      "options": [
+        {
+          "text": "rangé",
+          "correct": true
+        },
+        {
+          "text": "ranger",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "rangeai",
+          "why": "No es el participio."
+        },
+        {
+          "text": "rangé ta",
+          "why": "Solo el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e017",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: J'ai ___ mon train ! (perdre)",
+      "options": [
+        {
+          "text": "perdu",
+          "correct": true
+        },
+        {
+          "text": "perdé",
+          "why": "Perdre hace perdu."
+        },
+        {
+          "text": "perdi",
+          "why": "Perdre hace perdu."
+        },
+        {
+          "text": "perds",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e018",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Il a ___ la porte. (ouvrir)",
+      "options": [
+        {
+          "text": "ouvert",
+          "correct": true
+        },
+        {
+          "text": "ouvri",
+          "why": "Ouvrir es irregular: ouvert."
+        },
+        {
+          "text": "ouvru",
+          "why": "Ouvrir hace ouvert."
+        },
+        {
+          "text": "ouvré",
+          "why": "Ouvrir hace ouvert."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e019",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "¿Qué tiempo es «j'ai parlé»?",
+      "options": [
+        {
+          "text": "Passé composé",
+          "correct": true
+        },
+        {
+          "text": "Presente",
+          "why": "El presente es je parle."
+        },
+        {
+          "text": "Futuro",
+          "why": "El futuro es je parlerai."
+        },
+        {
+          "text": "Imparfait",
+          "why": "El imparfait es je parlais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e020",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "choice",
+      "prompt": "Completa: Vous avez ___ la réponse ? (entendre)",
+      "options": [
+        {
+          "text": "entendu",
+          "correct": true
+        },
+        {
+          "text": "entendé",
+          "why": "Entendre hace entendu."
+        },
+        {
+          "text": "entendi",
+          "why": "Entendre hace entendu."
+        },
+        {
+          "text": "entendez",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e021",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: J'___ visité le musée.",
+      "answers": [
+        "ai"
+      ],
+      "explanation": "Avoir con je: j'ai."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e022",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Tu ___ aimé le film ?",
+      "answers": [
+        "as"
+      ],
+      "explanation": "Avoir con tu: as."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e023",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Il ___ joué au tennis.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Avoir con il: a."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e024",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Nous ___ dansé toute la nuit.",
+      "answers": [
+        "avons"
+      ],
+      "explanation": "Avoir con nous: avons."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e025",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Vous ___ réservé une table ?",
+      "answers": [
+        "avez"
+      ],
+      "explanation": "Avoir con vous: avez."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e026",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con avoir: Ils ___ acheté une maison.",
+      "answers": [
+        "ont"
+      ],
+      "explanation": "Avoir con ils: ont."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e027",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ une lettre. (envoyer)",
+      "answers": [
+        "envoyé"
+      ],
+      "explanation": "Verbos en -er: -é."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e028",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il a ___ ses devoirs. (finir)",
+      "answers": [
+        "fini"
+      ],
+      "explanation": "Finir: fini."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e029",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Nous avons ___ le bus. (attendre)",
+      "answers": [
+        "attendu"
+      ],
+      "explanation": "Attendre: attendu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e030",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle a ___ sa maison. (vendre)",
+      "answers": [
+        "vendu"
+      ],
+      "explanation": "Vendre: vendu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e031",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Tu as ___ ton manteau ? (choisir)",
+      "answers": [
+        "choisi"
+      ],
+      "explanation": "Choisir: choisi."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e032",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ils ont ___ la vaisselle. (laver)",
+      "answers": [
+        "lavé"
+      ],
+      "explanation": "Laver: lavé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e033",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ deux heures. (dormir)",
+      "answers": [
+        "dormi"
+      ],
+      "explanation": "Dormir: dormi."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e034",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Vous avez ___ à la question ? (répondre)",
+      "answers": [
+        "répondu"
+      ],
+      "explanation": "Répondre: répondu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e035",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: On a ___ un taxi. (appeler)",
+      "answers": [
+        "appelé"
+      ],
+      "explanation": "Appeler: appelé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e036",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle a ___ la fenêtre. (ouvrir)",
+      "answers": [
+        "ouvert"
+      ],
+      "explanation": "Ouvrir: ouvert."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e037",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Nous avons ___ le petit déjeuner à huit heures. (prendre)",
+      "answers": [
+        "pris"
+      ],
+      "explanation": "Prendre: pris."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e038",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ ma mère hier. (aider)",
+      "answers": [
+        "aidé"
+      ],
+      "explanation": "Aider: aidé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e039",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ils ont ___ dix kilomètres. (courir)",
+      "answers": [
+        "couru"
+      ],
+      "explanation": "Courir: couru."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.e040",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "type": "gap",
+      "prompt": "Completa: Hier, elle ___ travaillé jusqu'à vingt heures.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Avoir con elle: a."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e001",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de faire:",
+      "options": [
+        {
+          "text": "fait",
+          "correct": true
+        },
+        {
+          "text": "faisé",
+          "why": "Faire es irregular: fait."
+        },
+        {
+          "text": "fairé",
+          "why": "Faire hace fait."
+        },
+        {
+          "text": "faisu",
+          "why": "Faire hace fait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e002",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de prendre:",
+      "options": [
+        {
+          "text": "pris",
+          "correct": true
+        },
+        {
+          "text": "prendu",
+          "why": "Prendre es irregular: pris."
+        },
+        {
+          "text": "prendé",
+          "why": "Prendre hace pris."
+        },
+        {
+          "text": "prit",
+          "why": "Se escribe pris, con s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e003",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de voir:",
+      "options": [
+        {
+          "text": "vu",
+          "correct": true
+        },
+        {
+          "text": "voi",
+          "why": "Voir hace vu."
+        },
+        {
+          "text": "voyé",
+          "why": "Voir hace vu."
+        },
+        {
+          "text": "vi",
+          "why": "Voir hace vu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e004",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de boire:",
+      "options": [
+        {
+          "text": "bu",
+          "correct": true
+        },
+        {
+          "text": "boi",
+          "why": "Boire hace bu."
+        },
+        {
+          "text": "buvé",
+          "why": "Boire hace bu."
+        },
+        {
+          "text": "boiru",
+          "why": "Boire hace bu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e005",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de lire:",
+      "options": [
+        {
+          "text": "lu",
+          "correct": true
+        },
+        {
+          "text": "li",
+          "why": "Lire hace lu."
+        },
+        {
+          "text": "liré",
+          "why": "Lire hace lu."
+        },
+        {
+          "text": "lit",
+          "why": "Lit es presente o la cama."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e006",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de avoir:",
+      "options": [
+        {
+          "text": "eu",
+          "correct": true
+        },
+        {
+          "text": "avu",
+          "why": "Avoir hace eu."
+        },
+        {
+          "text": "avé",
+          "why": "Avoir hace eu."
+        },
+        {
+          "text": "a",
+          "why": "A es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e007",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de être:",
+      "options": [
+        {
+          "text": "été",
+          "correct": true
+        },
+        {
+          "text": "êtu",
+          "why": "Être hace été."
+        },
+        {
+          "text": "étu",
+          "why": "Être hace été."
+        },
+        {
+          "text": "est",
+          "why": "Est es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e008",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de dire:",
+      "options": [
+        {
+          "text": "dit",
+          "correct": true
+        },
+        {
+          "text": "disu",
+          "why": "Dire hace dit."
+        },
+        {
+          "text": "dié",
+          "why": "Dire hace dit."
+        },
+        {
+          "text": "di",
+          "why": "Se escribe dit, con t."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e009",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de mettre:",
+      "options": [
+        {
+          "text": "mis",
+          "correct": true
+        },
+        {
+          "text": "mettu",
+          "why": "Mettre hace mis."
+        },
+        {
+          "text": "metté",
+          "why": "Mettre hace mis."
+        },
+        {
+          "text": "mit",
+          "why": "Se escribe mis, con s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e010",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de écrire:",
+      "options": [
+        {
+          "text": "écrit",
+          "correct": true
+        },
+        {
+          "text": "écriu",
+          "why": "Écrire hace écrit."
+        },
+        {
+          "text": "écrivé",
+          "why": "Écrire hace écrit."
+        },
+        {
+          "text": "écri",
+          "why": "Se escribe écrit, con t."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e011",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de pleuvoir:",
+      "options": [
+        {
+          "text": "plu",
+          "correct": true
+        },
+        {
+          "text": "pleuvu",
+          "why": "Pleuvoir hace plu."
+        },
+        {
+          "text": "pleuvé",
+          "why": "Pleuvoir hace plu."
+        },
+        {
+          "text": "pleut",
+          "why": "Pleut es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e012",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de pouvoir:",
+      "options": [
+        {
+          "text": "pu",
+          "correct": true
+        },
+        {
+          "text": "pouvu",
+          "why": "Pouvoir hace pu."
+        },
+        {
+          "text": "pouvé",
+          "why": "Pouvoir hace pu."
+        },
+        {
+          "text": "peut",
+          "why": "Peut es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e013",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de vouloir:",
+      "options": [
+        {
+          "text": "voulu",
+          "correct": true
+        },
+        {
+          "text": "voulé",
+          "why": "Vouloir hace voulu."
+        },
+        {
+          "text": "veut",
+          "why": "Veut es presente."
+        },
+        {
+          "text": "vouli",
+          "why": "Vouloir hace voulu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e014",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de devoir:",
+      "options": [
+        {
+          "text": "dû",
+          "correct": true
+        },
+        {
+          "text": "devu",
+          "why": "Devoir hace dû."
+        },
+        {
+          "text": "du",
+          "why": "El participio masculino lleva acento: dû."
+        },
+        {
+          "text": "devé",
+          "why": "Devoir hace dû."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e015",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de recevoir:",
+      "options": [
+        {
+          "text": "reçu",
+          "correct": true
+        },
+        {
+          "text": "recevu",
+          "why": "Recevoir hace reçu."
+        },
+        {
+          "text": "recu",
+          "why": "Lleva cedilla: reçu."
+        },
+        {
+          "text": "recevé",
+          "why": "Recevoir hace reçu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e016",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "Participio de comprendre:",
+      "options": [
+        {
+          "text": "compris",
+          "correct": true
+        },
+        {
+          "text": "comprendu",
+          "why": "Comprendre hace compris, como prendre."
+        },
+        {
+          "text": "comprendé",
+          "why": "Comprendre hace compris."
+        },
+        {
+          "text": "comprit",
+          "why": "Se escribe compris."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e017",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il a plu toute la journée.",
+          "correct": true
+        },
+        {
+          "text": "Il a pleuvu toute la journée.",
+          "why": "Pleuvoir hace plu."
+        },
+        {
+          "text": "Il est plu toute la journée.",
+          "why": "Pleuvoir va con avoir."
+        },
+        {
+          "text": "Il a pleut toute la journée.",
+          "why": "Hace falta el participio: plu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e018",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "J'ai vu un bon film.",
+          "correct": true
+        },
+        {
+          "text": "J'ai voi un bon film.",
+          "why": "Voir hace vu."
+        },
+        {
+          "text": "J'ai voyé un bon film.",
+          "why": "Voir hace vu."
+        },
+        {
+          "text": "Je suis vu un bon film.",
+          "why": "Voir va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e019",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Nous avons eu de la chance.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons avu de la chance.",
+          "why": "Avoir hace eu."
+        },
+        {
+          "text": "Nous sommes eu de la chance.",
+          "why": "Avoir va con avoir."
+        },
+        {
+          "text": "Nous avons eus de la chance.",
+          "why": "Con avoir el participio no concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e020",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Tu as mis ton manteau ?",
+          "correct": true
+        },
+        {
+          "text": "Tu as mettu ton manteau ?",
+          "why": "Mettre hace mis."
+        },
+        {
+          "text": "Tu as mit ton manteau ?",
+          "why": "Se escribe mis."
+        },
+        {
+          "text": "Tu es mis ton manteau ?",
+          "why": "Mettre va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e021",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ un gâteau. (faire)",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Faire: fait."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e022",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle a ___ le métro. (prendre)",
+      "answers": [
+        "pris"
+      ],
+      "explanation": "Prendre: pris."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e023",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Tu as ___ Marie ? (voir)",
+      "answers": [
+        "vu"
+      ],
+      "explanation": "Voir: vu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e024",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Nous avons ___ du vin. (boire)",
+      "answers": [
+        "bu"
+      ],
+      "explanation": "Boire: bu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e025",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il a ___ ce livre. (lire)",
+      "answers": [
+        "lu"
+      ],
+      "explanation": "Lire: lu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e026",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ peur. (avoir)",
+      "answers": [
+        "eu"
+      ],
+      "explanation": "Avoir: eu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e027",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il a ___ malade. (être)",
+      "answers": [
+        "été"
+      ],
+      "explanation": "Être: été."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e028",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Qu'est-ce que tu as ___ ? (dire)",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Dire: dit."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e029",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ la clé dans mon sac. (mettre)",
+      "answers": [
+        "mis"
+      ],
+      "explanation": "Mettre: mis."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e030",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle a ___ une carte postale. (écrire)",
+      "answers": [
+        "écrit"
+      ],
+      "explanation": "Écrire: écrit."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e031",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Hier, il a ___. (pleuvoir)",
+      "answers": [
+        "plu"
+      ],
+      "explanation": "Pleuvoir: plu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e032",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Je n'ai pas ___ venir. (pouvoir)",
+      "answers": [
+        "pu"
+      ],
+      "explanation": "Pouvoir: pu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e033",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ils ont ___ partir tôt. (vouloir)",
+      "answers": [
+        "voulu"
+      ],
+      "explanation": "Vouloir: voulu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e034",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Nous avons ___ attendre. (devoir)",
+      "answers": [
+        "dû"
+      ],
+      "explanation": "Devoir: dû, con acento."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e035",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: J'ai ___ ton message. (recevoir)",
+      "answers": [
+        "reçu"
+      ],
+      "explanation": "Recevoir: reçu, con cedilla."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e036",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Vous avez ___ la leçon ? (comprendre)",
+      "answers": [
+        "compris"
+      ],
+      "explanation": "Comprendre: compris."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e037",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle a ___ le français à l'école. (apprendre)",
+      "answers": [
+        "appris"
+      ],
+      "explanation": "Apprendre: appris."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e038",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Tu as ___ ce professeur ? (connaître)",
+      "answers": [
+        "connu"
+      ],
+      "explanation": "Connaître: connu."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e039",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il a ___ un cadeau à sa femme. (offrir)",
+      "answers": [
+        "offert"
+      ],
+      "explanation": "Offrir: offert."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.e040",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ils ont ___ trois ans à Paris. (vivre)",
+      "answers": [
+        "vécu"
+      ],
+      "explanation": "Vivre: vécu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e001",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Je ___ allé à la plage.",
+      "options": [
+        {
+          "text": "suis",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "Aller forma el passé composé con être."
+        },
+        {
+          "text": "es",
+          "why": "Es es de tu."
+        },
+        {
+          "text": "est",
+          "why": "Est es de il."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e002",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ venu en train ?",
+      "options": [
+        {
+          "text": "es",
+          "correct": true
+        },
+        {
+          "text": "as",
+          "why": "Venir va con être."
+        },
+        {
+          "text": "est",
+          "why": "Est es de il."
+        },
+        {
+          "text": "suis",
+          "why": "Suis es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e003",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Il ___ parti à six heures.",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Partir va con être."
+        },
+        {
+          "text": "es",
+          "why": "Es es de tu."
+        },
+        {
+          "text": "sont",
+          "why": "Sont es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e004",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ arrivés en retard.",
+      "options": [
+        {
+          "text": "sommes",
+          "correct": true
+        },
+        {
+          "text": "avons",
+          "why": "Arriver va con être."
+        },
+        {
+          "text": "êtes",
+          "why": "Êtes es de vous."
+        },
+        {
+          "text": "sont",
+          "why": "Sont es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e005",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ sortis hier soir ?",
+      "options": [
+        {
+          "text": "êtes",
+          "correct": true
+        },
+        {
+          "text": "avez",
+          "why": "Sortir (sin complemento) va con être."
+        },
+        {
+          "text": "sommes",
+          "why": "Sommes es de nous."
+        },
+        {
+          "text": "sont",
+          "why": "Sont es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e006",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Ils ___ restés à la maison.",
+      "options": [
+        {
+          "text": "sont",
+          "correct": true
+        },
+        {
+          "text": "ont",
+          "why": "Rester va con être."
+        },
+        {
+          "text": "est",
+          "why": "Est es singular."
+        },
+        {
+          "text": "êtes",
+          "why": "Êtes es de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e007",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "¿Qué verbo forma el passé composé con être?",
+      "options": [
+        {
+          "text": "tomber",
+          "correct": true
+        },
+        {
+          "text": "marcher",
+          "why": "Marcher va con avoir."
+        },
+        {
+          "text": "voyager",
+          "why": "Voyager va con avoir."
+        },
+        {
+          "text": "courir",
+          "why": "Courir va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e008",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "¿Qué verbo forma el passé composé con être?",
+      "options": [
+        {
+          "text": "naître",
+          "correct": true
+        },
+        {
+          "text": "vivre",
+          "why": "Vivre va con avoir."
+        },
+        {
+          "text": "habiter",
+          "why": "Habiter va con avoir."
+        },
+        {
+          "text": "grandir",
+          "why": "Grandir va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e009",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "¿Qué verbo forma el passé composé con avoir?",
+      "options": [
+        {
+          "text": "nager",
+          "correct": true
+        },
+        {
+          "text": "monter",
+          "why": "Monter (sin complemento) va con être."
+        },
+        {
+          "text": "descendre",
+          "why": "Descendre (sin complemento) va con être."
+        },
+        {
+          "text": "entrer",
+          "why": "Entrer va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e010",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il est né en 1990.",
+          "correct": true
+        },
+        {
+          "text": "Il a né en 1990.",
+          "why": "Naître va con être."
+        },
+        {
+          "text": "Il est naît en 1990.",
+          "why": "El participio es né."
+        },
+        {
+          "text": "Il a naissé en 1990.",
+          "why": "Naître hace né y va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e011",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je suis rentré tard.",
+          "correct": true
+        },
+        {
+          "text": "J'ai rentré tard.",
+          "why": "Rentrer (sin complemento) va con être."
+        },
+        {
+          "text": "Je suis rentrer tard.",
+          "why": "Tras el auxiliar va el participio."
+        },
+        {
+          "text": "Je suis rentrais tard.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e012",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle est devenue médecin.",
+          "correct": true
+        },
+        {
+          "text": "Elle a devenu médecin.",
+          "why": "Devenir va con être."
+        },
+        {
+          "text": "Elle est devenu médecin.",
+          "why": "Con être, concordancia: devenue."
+        },
+        {
+          "text": "Elle est devient médecin.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e013",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Participio de venir:",
+      "options": [
+        {
+          "text": "venu",
+          "correct": true
+        },
+        {
+          "text": "veni",
+          "why": "Venir hace venu."
+        },
+        {
+          "text": "viendu",
+          "why": "Venir hace venu."
+        },
+        {
+          "text": "vient",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e014",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Participio de mourir:",
+      "options": [
+        {
+          "text": "mort",
+          "correct": true
+        },
+        {
+          "text": "mouru",
+          "why": "Mourir hace mort."
+        },
+        {
+          "text": "mourri",
+          "why": "Mourir hace mort."
+        },
+        {
+          "text": "meurt",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e015",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "«Hemos ido a París» se dice:",
+      "options": [
+        {
+          "text": "Nous sommes allés à Paris.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons allé à Paris.",
+          "why": "Aller va con être."
+        },
+        {
+          "text": "Nous sommes allé à Paris.",
+          "why": "Con nous el participio va en plural."
+        },
+        {
+          "text": "Nous sommes aller à Paris.",
+          "why": "Aller es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e016",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "«Se ha caído» (él) se dice:",
+      "options": [
+        {
+          "text": "Il est tombé.",
+          "correct": true
+        },
+        {
+          "text": "Il a tombé.",
+          "why": "Tomber va con être."
+        },
+        {
+          "text": "Il s'est tombé.",
+          "why": "Tomber no es pronominal."
+        },
+        {
+          "text": "Il est tombe.",
+          "why": "El participio lleva é."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e017",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "«Han subido al tercer piso» (ellos) se dice:",
+      "options": [
+        {
+          "text": "Ils sont montés au troisième étage.",
+          "correct": true
+        },
+        {
+          "text": "Ils ont montés au troisième étage.",
+          "why": "Monter sin complemento directo va con être."
+        },
+        {
+          "text": "Ils sont monté au troisième étage.",
+          "why": "Concordancia en plural: montés."
+        },
+        {
+          "text": "Ils ont monté au troisième étage.",
+          "why": "Sin complemento directo, monter va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e018",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "«¿A qué hora has llegado?» (tú, chico) se dice:",
+      "options": [
+        {
+          "text": "Tu es arrivé à quelle heure ?",
+          "correct": true
+        },
+        {
+          "text": "Tu as arrivé à quelle heure ?",
+          "why": "Arriver va con être."
+        },
+        {
+          "text": "Tu es arriver à quelle heure ?",
+          "why": "Hace falta el participio."
+        },
+        {
+          "text": "Tu est arrivé à quelle heure ?",
+          "why": "Con tu: es."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e019",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Il est ___ dans le magasin. (entrer)",
+      "options": [
+        {
+          "text": "entré",
+          "correct": true
+        },
+        {
+          "text": "entrer",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "entre",
+          "why": "El participio lleva é."
+        },
+        {
+          "text": "entrait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e020",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "choice",
+      "prompt": "Completa: Je suis ___ en Espagne l'été dernier. (retourner)",
+      "options": [
+        {
+          "text": "retourné",
+          "correct": true
+        },
+        {
+          "text": "retournai",
+          "why": "No es el participio."
+        },
+        {
+          "text": "retourner",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "retourne",
+          "why": "El participio lleva é."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e021",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con être: Je ___ né à Séville.",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "Naître va con être: je suis né."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e022",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con être: Tu ___ allé au cinéma ?",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Être con tu: es."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e023",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con être: Il ___ arrivé hier.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Être con il: est."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e024",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con être: Nous ___ partis à midi.",
+      "answers": [
+        "sommes"
+      ],
+      "explanation": "Être con nous: sommes."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e025",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con être: Vous ___ venus en avion ?",
+      "answers": [
+        "êtes"
+      ],
+      "explanation": "Être con vous: êtes."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e026",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con être: Ils ___ tombés du vélo.",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "Être con ils: sont."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e027",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ au supermarché. (aller)",
+      "answers": [
+        "allé"
+      ],
+      "explanation": "Aller: allé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e028",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Je suis ___ chez moi. (rester)",
+      "answers": [
+        "resté"
+      ],
+      "explanation": "Rester: resté."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e029",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ en avance. (arriver)",
+      "answers": [
+        "arrivé"
+      ],
+      "explanation": "Arriver: arrivé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e030",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ avec ses amis. (sortir)",
+      "answers": [
+        "sorti"
+      ],
+      "explanation": "Sortir: sorti."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e031",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ en 1950. (mourir)",
+      "answers": [
+        "mort"
+      ],
+      "explanation": "Mourir: mort."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e032",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ du train. (descendre)",
+      "answers": [
+        "descendu"
+      ],
+      "explanation": "Descendre: descendu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e033",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ me voir. (venir)",
+      "answers": [
+        "venu"
+      ],
+      "explanation": "Venir: venu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e034",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ à la maison à minuit. (rentrer)",
+      "answers": [
+        "rentré"
+      ],
+      "explanation": "Rentrer: rentré."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e035",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ célèbre. (devenir)",
+      "answers": [
+        "devenu"
+      ],
+      "explanation": "Devenir: devenu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e036",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Il est ___ ce matin. (revenir)",
+      "answers": [
+        "revenu"
+      ],
+      "explanation": "Revenir: revenu."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e037",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Il ___ voyagé en Asie.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Voyager va con avoir."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e038",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Elle ___ partie en vacances.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Partir va con être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e039",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: J'___ marché jusqu'à la gare.",
+      "answers": [
+        "ai"
+      ],
+      "explanation": "Marcher va con avoir."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.e040",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Je ___ monté dans le bus.",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "Monter sin complemento directo va con être."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e001",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Marie est ___ à huit heures. (partir)",
+      "options": [
+        {
+          "text": "partie",
+          "correct": true
+        },
+        {
+          "text": "parti",
+          "why": "Con être, sujeto femenino: partie."
+        },
+        {
+          "text": "partis",
+          "why": "Marie es singular."
+        },
+        {
+          "text": "parties",
+          "why": "Marie es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e002",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Mes parents sont ___ hier. (arriver)",
+      "options": [
+        {
+          "text": "arrivés",
+          "correct": true
+        },
+        {
+          "text": "arrivé",
+          "why": "Sujeto plural: arrivés."
+        },
+        {
+          "text": "arrivée",
+          "why": "Sujeto masculino plural: arrivés."
+        },
+        {
+          "text": "arrivées",
+          "why": "Mes parents es masculino plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e003",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Mes sœurs sont ___ au cinéma. (aller)",
+      "options": [
+        {
+          "text": "allées",
+          "correct": true
+        },
+        {
+          "text": "allés",
+          "why": "Sujeto femenino plural: allées."
+        },
+        {
+          "text": "allée",
+          "why": "Plural: allées."
+        },
+        {
+          "text": "allé",
+          "why": "Hay que concordar: allées."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e004",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Nous (Paul y yo) sommes ___ tard. (rentrer)",
+      "options": [
+        {
+          "text": "rentrés",
+          "correct": true
+        },
+        {
+          "text": "rentré",
+          "why": "Nous es plural: rentrés."
+        },
+        {
+          "text": "rentrées",
+          "why": "Paul y yo: masculino plural."
+        },
+        {
+          "text": "rentrée",
+          "why": "Nous es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e005",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Elle est ___ en 1995. (naître)",
+      "options": [
+        {
+          "text": "née",
+          "correct": true
+        },
+        {
+          "text": "né",
+          "why": "Sujeto femenino: née."
+        },
+        {
+          "text": "nées",
+          "why": "Elle es singular."
+        },
+        {
+          "text": "naît",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e006",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Ils sont ___ à la maison. (rester)",
+      "options": [
+        {
+          "text": "restés",
+          "correct": true
+        },
+        {
+          "text": "resté",
+          "why": "Plural: restés."
+        },
+        {
+          "text": "restées",
+          "why": "Ils es masculino."
+        },
+        {
+          "text": "restée",
+          "why": "Ils es plural masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e007",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Tu es ___, Julie ? (venir)",
+      "options": [
+        {
+          "text": "venue",
+          "correct": true
+        },
+        {
+          "text": "venu",
+          "why": "Julie es femenino: venue."
+        },
+        {
+          "text": "venus",
+          "why": "Tu es singular."
+        },
+        {
+          "text": "venues",
+          "why": "Tu es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e008",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Ma grand-mère est ___ l'année dernière. (mourir)",
+      "options": [
+        {
+          "text": "morte",
+          "correct": true
+        },
+        {
+          "text": "mort",
+          "why": "Sujeto femenino: morte."
+        },
+        {
+          "text": "mortes",
+          "why": "Singular."
+        },
+        {
+          "text": "mouru",
+          "why": "Mourir hace mort."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e009",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elles sont sorties ensemble.",
+          "correct": true
+        },
+        {
+          "text": "Elles sont sortis ensemble.",
+          "why": "Femenino plural: sorties."
+        },
+        {
+          "text": "Elles ont sorties ensemble.",
+          "why": "Sortir va con être."
+        },
+        {
+          "text": "Elles sont sortie ensemble.",
+          "why": "Plural: sorties."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e010",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Les enfants sont tombés.",
+          "correct": true
+        },
+        {
+          "text": "Les enfants sont tombé.",
+          "why": "Plural: tombés."
+        },
+        {
+          "text": "Les enfants ont tombés.",
+          "why": "Tomber va con être."
+        },
+        {
+          "text": "Les enfants sont tombées.",
+          "why": "Les enfants: masculino plural por defecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e011",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elle a mangé une pomme.",
+          "correct": true
+        },
+        {
+          "text": "Elle a mangée une pomme.",
+          "why": "Con avoir no se concuerda con el sujeto."
+        },
+        {
+          "text": "Elle est mangée une pomme.",
+          "why": "Manger va con avoir."
+        },
+        {
+          "text": "Elle est mangé une pomme.",
+          "why": "Manger va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e012",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Mes amies ont visité Rome.",
+          "correct": true
+        },
+        {
+          "text": "Mes amies ont visitées Rome.",
+          "why": "Con avoir no se concuerda con el sujeto."
+        },
+        {
+          "text": "Mes amies sont visitées Rome.",
+          "why": "Visiter va con avoir."
+        },
+        {
+          "text": "Mes amies sont visité Rome.",
+          "why": "Visiter va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e013",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Una mujer dice «Yo he llegado»:",
+      "options": [
+        {
+          "text": "Je suis arrivée.",
+          "correct": true
+        },
+        {
+          "text": "Je suis arrivé.",
+          "why": "Si quien habla es mujer: arrivée."
+        },
+        {
+          "text": "J'ai arrivée.",
+          "why": "Arriver va con être."
+        },
+        {
+          "text": "Je suis arrivées.",
+          "why": "Je es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e014",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Un grupo de hombres y mujeres: «Ils sont ___.» (partir)",
+      "options": [
+        {
+          "text": "partis",
+          "correct": true
+        },
+        {
+          "text": "parties",
+          "why": "Con grupo mixto se usa el masculino plural."
+        },
+        {
+          "text": "parti",
+          "why": "Plural: partis."
+        },
+        {
+          "text": "partie",
+          "why": "Plural masculino: partis."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e015",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Vous êtes ___, madame ? (descendre)",
+      "options": [
+        {
+          "text": "descendue",
+          "correct": true
+        },
+        {
+          "text": "descendu",
+          "why": "Madame es femenino singular: descendue."
+        },
+        {
+          "text": "descendus",
+          "why": "Vous de cortesía a una persona: singular."
+        },
+        {
+          "text": "descendues",
+          "why": "Una sola persona: singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e016",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Vous êtes ___, les filles ? (rentrer)",
+      "options": [
+        {
+          "text": "rentrées",
+          "correct": true
+        },
+        {
+          "text": "rentrés",
+          "why": "Les filles: femenino plural."
+        },
+        {
+          "text": "rentrée",
+          "why": "Plural: rentrées."
+        },
+        {
+          "text": "rentré",
+          "why": "Hay que concordar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e017",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "¿Qué se añade al participio con être y sujeto femenino plural?",
+      "options": [
+        {
+          "text": "-es",
+          "correct": true
+        },
+        {
+          "text": "-s",
+          "why": "-s es masculino plural."
+        },
+        {
+          "text": "-e",
+          "why": "-e es femenino singular."
+        },
+        {
+          "text": "nada",
+          "why": "Con être siempre se concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e018",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: La lettre est ___ ce matin. (arriver)",
+      "options": [
+        {
+          "text": "arrivée",
+          "correct": true
+        },
+        {
+          "text": "arrivé",
+          "why": "La lettre es femenino: arrivée."
+        },
+        {
+          "text": "arrivés",
+          "why": "Singular femenino."
+        },
+        {
+          "text": "arrivées",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e019",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Mes cousins sont ___ en Belgique. (naître)",
+      "options": [
+        {
+          "text": "nés",
+          "correct": true
+        },
+        {
+          "text": "né",
+          "why": "Plural: nés."
+        },
+        {
+          "text": "nées",
+          "why": "Mes cousins: masculino."
+        },
+        {
+          "text": "naîts",
+          "why": "Naître hace né."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e020",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "choice",
+      "prompt": "Completa: Sophie et Anne sont ___ médecins. (devenir)",
+      "options": [
+        {
+          "text": "devenues",
+          "correct": true
+        },
+        {
+          "text": "devenus",
+          "why": "Dos mujeres: devenues."
+        },
+        {
+          "text": "devenue",
+          "why": "Plural: devenues."
+        },
+        {
+          "text": "devenu",
+          "why": "Hay que concordar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e021",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle est ___ à Paris. (aller)",
+      "answers": [
+        "allée"
+      ],
+      "explanation": "Femenino singular: allée."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e022",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ils sont ___ en retard. (arriver)",
+      "answers": [
+        "arrivés"
+      ],
+      "explanation": "Masculino plural: arrivés."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e023",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elles sont ___ au marché. (aller)",
+      "answers": [
+        "allées"
+      ],
+      "explanation": "Femenino plural: allées."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e024",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ma mère est ___ à la maison. (rester)",
+      "answers": [
+        "restée"
+      ],
+      "explanation": "Femenino singular: restée."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e025",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Nous (Lucie y yo) sommes ___ à minuit. (rentrer)",
+      "answers": [
+        "rentrées"
+      ],
+      "explanation": "Dos mujeres: rentrées."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e026",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Mes filles sont ___ en mars. (naître)",
+      "answers": [
+        "nées"
+      ],
+      "explanation": "Femenino plural: nées."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e027",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Les touristes (ellos) sont ___ du bus. (descendre)",
+      "answers": [
+        "descendus"
+      ],
+      "explanation": "Masculino plural: descendus."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e028",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Anne est ___ de vacances hier. (revenir)",
+      "answers": [
+        "revenue"
+      ],
+      "explanation": "Femenino singular: revenue."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e029",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: La voiture est ___ en panne. (tomber)",
+      "answers": [
+        "tombée"
+      ],
+      "explanation": "Femenino singular: tombée."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e030",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Mes amis sont ___ me voir. (venir)",
+      "answers": [
+        "venus"
+      ],
+      "explanation": "Masculino plural: venus."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e031",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle est ___ avec son mari. (sortir)",
+      "answers": [
+        "sortie"
+      ],
+      "explanation": "Femenino singular: sortie."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e032",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Les filles sont ___ dans la salle. (entrer)",
+      "answers": [
+        "entrées"
+      ],
+      "explanation": "Femenino plural: entrées."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e033",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Mon père est ___ en 2010. (mourir)",
+      "answers": [
+        "mort"
+      ],
+      "explanation": "Masculino singular: mort."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e034",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ma sœur est ___ professeure. (devenir)",
+      "answers": [
+        "devenue"
+      ],
+      "explanation": "Femenino singular: devenue."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e035",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Vous êtes ___, messieurs ? (partir)",
+      "answers": [
+        "partis"
+      ],
+      "explanation": "Masculino plural: partis."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e036",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elles ont ___ un gâteau. (manger)",
+      "answers": [
+        "mangé"
+      ],
+      "explanation": "Con avoir no se concuerda con el sujeto."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e037",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ma tante est ___ au deuxième étage. (monter)",
+      "answers": [
+        "montée"
+      ],
+      "explanation": "Femenino singular: montée."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e038",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Hier, Claire est ___ à la gare à pied. (aller)",
+      "answers": [
+        "allée"
+      ],
+      "explanation": "Femenino singular: allée."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e039",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Mes voisines ont ___ un chat. (adopter)",
+      "answers": [
+        "adopté"
+      ],
+      "explanation": "Con avoir no se concuerda con el sujeto."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.e040",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "type": "gap",
+      "prompt": "Completa con el participio: Mes grands-parents sont ___ en Galice. (naître)",
+      "answers": [
+        "nés"
+      ],
+      "explanation": "Masculino plural: nés."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e001",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Passé composé de «je me lève» (habla un hombre):",
+      "options": [
+        {
+          "text": "je me suis levé",
+          "correct": true
+        },
+        {
+          "text": "je me ai levé",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "je suis me levé",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "je m'ai levé",
+          "why": "Los pronominales van con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e002",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Passé composé de «elle se couche»:",
+      "options": [
+        {
+          "text": "elle s'est couchée",
+          "correct": true
+        },
+        {
+          "text": "elle s'est couché",
+          "why": "Con être concuerda: couchée."
+        },
+        {
+          "text": "elle s'a couchée",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "elle est se couchée",
+          "why": "El pronombre va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e003",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Passé composé de «nous nous promenons» (grupo mixto):",
+      "options": [
+        {
+          "text": "nous nous sommes promenés",
+          "correct": true
+        },
+        {
+          "text": "nous nous avons promenés",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "nous sommes nous promenés",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "nous nous sommes promené",
+          "why": "Plural: promenés."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e004",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Passé composé de «ils s'habillent»:",
+      "options": [
+        {
+          "text": "ils se sont habillés",
+          "correct": true
+        },
+        {
+          "text": "ils s'ont habillés",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "ils se sont habillé",
+          "why": "Plural: habillés."
+        },
+        {
+          "text": "ils sont s'habillés",
+          "why": "El pronombre va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e005",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Passé composé de «tu te réveilles» (a una chica):",
+      "options": [
+        {
+          "text": "tu t'es réveillée",
+          "correct": true
+        },
+        {
+          "text": "tu t'as réveillée",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "tu t'es réveillé",
+          "why": "Chica: réveillée."
+        },
+        {
+          "text": "tu es te réveillée",
+          "why": "El pronombre va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e006",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Passé composé de «vous vous reposez» (a varios hombres):",
+      "options": [
+        {
+          "text": "vous vous êtes reposés",
+          "correct": true
+        },
+        {
+          "text": "vous vous avez reposés",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "vous êtes vous reposés",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "vous vous êtes reposé",
+          "why": "Varios: reposés."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e007",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Je me suis douché ce matin.",
+          "correct": true
+        },
+        {
+          "text": "J'ai me douché ce matin.",
+          "why": "Los pronominales van con être y el pronombre delante."
+        },
+        {
+          "text": "Je me suis doucher ce matin.",
+          "why": "Hace falta el participio."
+        },
+        {
+          "text": "Je suis douché ce matin.",
+          "why": "Falta el pronombre me."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e008",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Elles se sont amusées à la fête.",
+          "correct": true
+        },
+        {
+          "text": "Elles se sont amusés à la fête.",
+          "why": "Femenino plural: amusées."
+        },
+        {
+          "text": "Elles s'ont amusées à la fête.",
+          "why": "Con être: se sont."
+        },
+        {
+          "text": "Elles sont amusées à la fête.",
+          "why": "Falta el pronombre se."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e009",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On s'est retrouvés devant la gare.",
+          "correct": true
+        },
+        {
+          "text": "On s'a retrouvés devant la gare.",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "On est se retrouvés devant la gare.",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "On s'est retrouver devant la gare.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e010",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "«Me he dado prisa» (habla una mujer):",
+      "options": [
+        {
+          "text": "Je me suis dépêchée.",
+          "correct": true
+        },
+        {
+          "text": "Je me suis dépêché.",
+          "why": "Habla una mujer: dépêchée."
+        },
+        {
+          "text": "Je m'ai dépêchée.",
+          "why": "Con être: me suis."
+        },
+        {
+          "text": "Je suis me dépêchée.",
+          "why": "El orden es je me suis."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e011",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "«Se han aburrido» (ellos):",
+      "options": [
+        {
+          "text": "Ils se sont ennuyés.",
+          "correct": true
+        },
+        {
+          "text": "Ils s'ont ennuyés.",
+          "why": "Con être: se sont."
+        },
+        {
+          "text": "Ils se sont ennuyé.",
+          "why": "Plural: ennuyés."
+        },
+        {
+          "text": "Ils se sont ennuient.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e012",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "«Nos hemos casado» (pareja):",
+      "options": [
+        {
+          "text": "Nous nous sommes mariés.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons nous mariés.",
+          "why": "Con être y el pronombre delante."
+        },
+        {
+          "text": "Nous nous avons mariés.",
+          "why": "Con être: sommes."
+        },
+        {
+          "text": "Nous sommes mariés nous.",
+          "why": "El orden es nous nous sommes mariés."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e013",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Il s'___ rasé.",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "es",
+          "why": "Es es de tu."
+        },
+        {
+          "text": "sont",
+          "why": "Sont es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e014",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Nous nous ___ couchés tard.",
+      "options": [
+        {
+          "text": "sommes",
+          "correct": true
+        },
+        {
+          "text": "avons",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "êtes",
+          "why": "Êtes es de vous."
+        },
+        {
+          "text": "sont",
+          "why": "Sont es de ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e015",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ es lavé les mains ?",
+      "options": [
+        {
+          "text": "t'",
+          "correct": true
+        },
+        {
+          "text": "te",
+          "why": "Ante vocal: t'es."
+        },
+        {
+          "text": "s'",
+          "why": "Con tu el pronombre es te."
+        },
+        {
+          "text": "tu",
+          "why": "Falta el pronombre reflexivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e016",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Ils ___ sont disputés.",
+      "options": [
+        {
+          "text": "se",
+          "correct": true
+        },
+        {
+          "text": "s'",
+          "why": "Sont empieza por consonante: se."
+        },
+        {
+          "text": "les",
+          "why": "El reflexivo de ils es se."
+        },
+        {
+          "text": "ont",
+          "why": "Ont no es pronombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e017",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Elle s'est ___ à 7 h. (se réveiller)",
+      "options": [
+        {
+          "text": "réveillée",
+          "correct": true
+        },
+        {
+          "text": "réveillé",
+          "why": "Elle: réveillée."
+        },
+        {
+          "text": "réveiller",
+          "why": "Es el infinitivo."
+        },
+        {
+          "text": "réveille",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e018",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Je me suis ___ à l'université. (s'inscrire, un hombre)",
+      "options": [
+        {
+          "text": "inscrit",
+          "correct": true
+        },
+        {
+          "text": "inscrivé",
+          "why": "S'inscrire hace inscrit."
+        },
+        {
+          "text": "inscri",
+          "why": "Se escribe inscrit."
+        },
+        {
+          "text": "inscrire",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e019",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Vous vous êtes ___, madame ? (se perdre)",
+      "options": [
+        {
+          "text": "perdue",
+          "correct": true
+        },
+        {
+          "text": "perdu",
+          "why": "Madame: perdue."
+        },
+        {
+          "text": "perdée",
+          "why": "Perdre hace perdu."
+        },
+        {
+          "text": "perdues",
+          "why": "Una persona: singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e020",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "choice",
+      "prompt": "Completa: Nous nous sommes ___ la main. (se serrer, pareja)",
+      "options": [
+        {
+          "text": "serré",
+          "correct": true
+        },
+        {
+          "text": "serrés",
+          "why": "Cuando hay un complemento directo detrás (la main), no se concuerda."
+        },
+        {
+          "text": "serrées",
+          "why": "Hay complemento directo detrás: serré."
+        },
+        {
+          "text": "serrer",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e021",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Je me ___ levé à six heures.",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e022",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Tu t'___ habillé vite.",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e023",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Il s'___ promené au parc.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e024",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Nous nous ___ reposés.",
+      "answers": [
+        "sommes"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e025",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Vous vous ___ amusés ?",
+      "answers": [
+        "êtes"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e026",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el auxiliar: Elles se ___ maquillées.",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e027",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Je ___ suis couchée tard.",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Je me suis."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e028",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Il ___'est trompé de train.",
+      "answers": [
+        "s"
+      ],
+      "explanation": "Il s'est."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e029",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Nous ___ sommes rencontrés à Lyon.",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Nous nous sommes."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e030",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el pronombre: Vous ___ êtes dépêchés ?",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Vous vous êtes."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e031",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elle s'est ___ dans le jardin. (se reposer)",
+      "answers": [
+        "reposée"
+      ],
+      "explanation": "Femenino: reposée."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e032",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Ils se sont ___ au restaurant. (se retrouver)",
+      "answers": [
+        "retrouvés"
+      ],
+      "explanation": "Masculino plural: retrouvés."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e033",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Je me suis ___ avec ma sœur. (se disputer, un hombre)",
+      "answers": [
+        "disputé"
+      ],
+      "explanation": "Masculino singular: disputé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e034",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Elles se sont ___ en 2015. (se marier)",
+      "answers": [
+        "mariées"
+      ],
+      "explanation": "Femenino plural: mariées."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e035",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Tu t'es ___ ce matin ? (se raser)",
+      "answers": [
+        "rasé"
+      ],
+      "explanation": "Masculino singular: rasé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e036",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Nous nous sommes ___ au bord du lac. (se promener, grupo mixto)",
+      "answers": [
+        "promenés"
+      ],
+      "explanation": "Masculino plural: promenés."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e037",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Marie s'est ___ le bras. (se casser)",
+      "answers": [
+        "cassé"
+      ],
+      "explanation": "Hay complemento directo detrás (le bras): no se concuerda."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e038",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Mon frère s'est ___ très tôt. (se réveiller)",
+      "answers": [
+        "réveillé"
+      ],
+      "explanation": "Masculino singular: réveillé."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e039",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Les enfants se sont ___ à la piscine. (s'amuser)",
+      "answers": [
+        "amusés"
+      ],
+      "explanation": "Masculino plural: amusés."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.e040",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "type": "gap",
+      "prompt": "Completa con el participio: Anne s'est ___ pour la fête. (s'habiller)",
+      "answers": [
+        "habillée"
+      ],
+      "explanation": "Femenino singular: habillée."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e001",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Negativo de «J'ai vu ce film»:",
+      "options": [
+        {
+          "text": "Je n'ai pas vu ce film.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai vu pas ce film.",
+          "why": "Ne… pas rodea solo al auxiliar."
+        },
+        {
+          "text": "Je ne pas ai vu ce film.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "J'ai ne pas vu ce film.",
+          "why": "Ne va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e002",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Negativo de «Il est venu»:",
+      "options": [
+        {
+          "text": "Il n'est pas venu.",
+          "correct": true
+        },
+        {
+          "text": "Il n'est venu pas.",
+          "why": "Pas va entre el auxiliar y el participio."
+        },
+        {
+          "text": "Il ne est pas venu.",
+          "why": "Ante vocal: n'est."
+        },
+        {
+          "text": "Il est ne pas venu.",
+          "why": "Ne va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e003",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Negativo de «Nous avons mangé»:",
+      "options": [
+        {
+          "text": "Nous n'avons pas mangé.",
+          "correct": true
+        },
+        {
+          "text": "Nous avons pas mangé.",
+          "why": "En francés escrito falta n'."
+        },
+        {
+          "text": "Nous n'avons mangé pas.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "Nous ne avons pas mangé.",
+          "why": "Ante vocal: n'avons."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e004",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Negativo de «Elle s'est levée tôt»:",
+      "options": [
+        {
+          "text": "Elle ne s'est pas levée tôt.",
+          "correct": true
+        },
+        {
+          "text": "Elle s'est pas levée tôt.",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Elle ne s'est levée pas tôt.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "Elle s'ne est pas levée tôt.",
+          "why": "Ne va delante del pronombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e005",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Negativo de «Ils sont partis»:",
+      "options": [
+        {
+          "text": "Ils ne sont pas partis.",
+          "correct": true
+        },
+        {
+          "text": "Ils ne sont partis pas.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "Ils sont ne pas partis.",
+          "why": "Ne va delante del auxiliar."
+        },
+        {
+          "text": "Ils n'ont pas partis.",
+          "why": "Partir va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e006",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«Nunca he estado en Londres» se dice:",
+      "options": [
+        {
+          "text": "Je ne suis jamais allé à Londres.",
+          "correct": true
+        },
+        {
+          "text": "Je ne suis allé jamais à Londres.",
+          "why": "Jamais va entre el auxiliar y el participio."
+        },
+        {
+          "text": "Je n'ai jamais allé à Londres.",
+          "why": "Aller va con être."
+        },
+        {
+          "text": "Je jamais suis allé à Londres.",
+          "why": "Falta ne y el orden es ne + auxiliar + jamais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e007",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«No he comprendido nada» se dice:",
+      "options": [
+        {
+          "text": "Je n'ai rien compris.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai compris rien.",
+          "why": "Rien va entre el auxiliar y el participio."
+        },
+        {
+          "text": "Je n'ai pas rien compris.",
+          "why": "Rien sustituye a pas."
+        },
+        {
+          "text": "Je rien ai compris.",
+          "why": "El orden es ne + auxiliar + rien + participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e008",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«No he visto a nadie» se dice:",
+      "options": [
+        {
+          "text": "Je n'ai vu personne.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai personne vu.",
+          "why": "Personne va detrás del participio."
+        },
+        {
+          "text": "Je n'ai pas vu personne.",
+          "why": "Personne sustituye a pas."
+        },
+        {
+          "text": "Je personne n'ai vu.",
+          "why": "El orden es je n'ai vu personne."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e009",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«Todavía no ha llegado» (ella) se dice:",
+      "options": [
+        {
+          "text": "Elle n'est pas encore arrivée.",
+          "correct": true
+        },
+        {
+          "text": "Elle n'est encore pas arrivée.",
+          "why": "El orden es pas encore."
+        },
+        {
+          "text": "Elle n'a pas encore arrivée.",
+          "why": "Arriver va con être."
+        },
+        {
+          "text": "Elle n'est pas encore arrivé.",
+          "why": "Elle: concordancia arrivée."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e010",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«Ya no ha vuelto» (él) se dice:",
+      "options": [
+        {
+          "text": "Il n'est plus revenu.",
+          "correct": true
+        },
+        {
+          "text": "Il n'est revenu plus.",
+          "why": "Plus va entre auxiliar y participio."
+        },
+        {
+          "text": "Il n'a plus revenu.",
+          "why": "Revenir va con être."
+        },
+        {
+          "text": "Il est ne plus revenu.",
+          "why": "Ne va delante del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e011",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Responde en negativo: Tu as pris ton parapluie ?",
+      "options": [
+        {
+          "text": "Non, je ne l'ai pas pris.",
+          "correct": true
+        },
+        {
+          "text": "Non, je n'ai pas le pris.",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "Non, je l'ai pas pris.",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Non, je ne l'ai pris pas.",
+          "why": "Pas va detrás del auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e012",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "Responde en negativo: Vous avez acheté du pain ?",
+      "options": [
+        {
+          "text": "Non, je n'ai pas acheté de pain.",
+          "correct": true
+        },
+        {
+          "text": "Non, je n'ai pas acheté du pain.",
+          "why": "Du pasa a de tras la negación."
+        },
+        {
+          "text": "Non, je n'ai acheté pas de pain.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "Non, je ne suis pas acheté de pain.",
+          "why": "Acheter va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e013",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "On n'a pas eu le temps.",
+          "correct": true
+        },
+        {
+          "text": "On a pas eu le temps.",
+          "why": "En francés escrito falta n'."
+        },
+        {
+          "text": "On n'a eu pas le temps.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "On n'est pas eu le temps.",
+          "why": "Avoir va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e014",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ils ne se sont jamais disputés.",
+          "correct": true
+        },
+        {
+          "text": "Ils ne sont jamais se disputés.",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "Ils se ne sont jamais disputés.",
+          "why": "Ne va delante del pronombre."
+        },
+        {
+          "text": "Ils ne se sont disputés jamais.",
+          "why": "Jamais va entre auxiliar y participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e015",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Tu n'as pas fermé la porte !",
+          "correct": true
+        },
+        {
+          "text": "Tu n'as fermé pas la porte !",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "Tu as ne pas fermé la porte !",
+          "why": "Ne va delante del auxiliar."
+        },
+        {
+          "text": "Tu ne as pas fermé la porte !",
+          "why": "Ante vocal: n'as."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e016",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "En la negación del passé composé, pas va:",
+      "options": [
+        {
+          "text": "entre el auxiliar y el participio",
+          "correct": true
+        },
+        {
+          "text": "detrás del participio",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "delante del auxiliar",
+          "why": "Delante del auxiliar va ne."
+        },
+        {
+          "text": "al final de la frase",
+          "why": "Pas va pegado al auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e017",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "¿Dónde va personne en «no he llamado a nadie»?",
+      "options": [
+        {
+          "text": "Je n'ai appelé personne.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai personne appelé.",
+          "why": "Personne va detrás del participio."
+        },
+        {
+          "text": "Personne je n'ai appelé.",
+          "why": "Personne va al final."
+        },
+        {
+          "text": "Je n'ai pas appelé personne.",
+          "why": "Personne sustituye a pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e018",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«No ha llovido» se dice:",
+      "options": [
+        {
+          "text": "Il n'a pas plu.",
+          "correct": true
+        },
+        {
+          "text": "Il n'est pas plu.",
+          "why": "Pleuvoir va con avoir."
+        },
+        {
+          "text": "Il n'a plu pas.",
+          "why": "Pas va detrás del auxiliar."
+        },
+        {
+          "text": "Il n'a pas pleuvu.",
+          "why": "Pleuvoir hace plu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e019",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«No nos hemos visto» se dice:",
+      "options": [
+        {
+          "text": "Nous ne nous sommes pas vus.",
+          "correct": true
+        },
+        {
+          "text": "Nous ne sommes pas nous vus.",
+          "why": "El pronombre va delante del auxiliar."
+        },
+        {
+          "text": "Nous nous ne sommes pas vus.",
+          "why": "Ne va delante del pronombre."
+        },
+        {
+          "text": "Nous ne nous avons pas vus.",
+          "why": "Pronominal: être."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e020",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "choice",
+      "prompt": "«No he dicho nada» se dice:",
+      "options": [
+        {
+          "text": "Je n'ai rien dit.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai dit rien.",
+          "why": "Rien va entre auxiliar y participio."
+        },
+        {
+          "text": "Je n'ai pas dit rien.",
+          "why": "Rien sustituye a pas."
+        },
+        {
+          "text": "Je ne suis rien dit.",
+          "why": "Dire va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e021",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Je ___'ai pas dormi.",
+      "answers": [
+        "n"
+      ],
+      "explanation": "Ne se apostrofa ante vocal."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e022",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Il n'a ___ travaillé hier. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Pas va entre auxiliar y participio."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e023",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Nous ne sommes ___ sortis. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne + auxiliar + pas + participio."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e024",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Elle n'est ___ allée en Grèce. (nunca)",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Jamais entre auxiliar y participio."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e025",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Tu n'as ___ mangé ? (nada)",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Rien entre auxiliar y participio."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e026",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Je n'ai rencontré ___. (nadie)",
+      "answers": [
+        "personne"
+      ],
+      "explanation": "Personne va tras el participio."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e027",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Il n'est pas ___ rentré. (todavía)",
+      "answers": [
+        "encore"
+      ],
+      "explanation": "Pas encore = todavía no."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e028",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Ils ___ sont pas venus.",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Ne delante del auxiliar."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e029",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Je ne ___ suis pas reposé.",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Ne + pronombre + auxiliar + pas."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e030",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Elle ne ___'est pas maquillée.",
+      "answers": [
+        "s"
+      ],
+      "explanation": "Ne s'est pas."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e031",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Vous n'avez pas ___ ma lettre ? (lire)",
+      "answers": [
+        "lu"
+      ],
+      "explanation": "Lire: lu."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e032",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Nous n'avons pas ___ de photos. (prendre)",
+      "answers": [
+        "pris"
+      ],
+      "explanation": "Prendre: pris."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e033",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: On n'a ___ vu ce musée. (nunca)",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Ne… jamais."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e034",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Je n'ai pas acheté ___ fruits.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Des pasa a de tras la negación."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e035",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Il ne s'est ___ levé ce matin. (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne s'est pas levé."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e036",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Tu n'es ___ venu à la fête ? (no)",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Ne + auxiliar + pas."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e037",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: ___ n'est venu à la réunion. (nadie)",
+      "answers": [
+        "Personne"
+      ],
+      "explanation": "Personne sujeto + ne."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e038",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: ___ n'a changé ici. (nada)",
+      "answers": [
+        "Rien"
+      ],
+      "explanation": "Rien sujeto + ne."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e039",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Je n'ai plus ___ de nouvelles de lui. (avoir)",
+      "answers": [
+        "eu"
+      ],
+      "explanation": "Avoir: eu."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.e040",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "type": "gap",
+      "prompt": "Completa: Elles ne sont pas ___ en vacances. (partir)",
+      "answers": [
+        "parties"
+      ],
+      "explanation": "Femenino plural: parties."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e001",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Qué conector abre una narración (primero)?",
+      "options": [
+        {
+          "text": "d'abord",
+          "correct": true
+        },
+        {
+          "text": "enfin",
+          "why": "Enfin cierra: por fin."
+        },
+        {
+          "text": "ensuite",
+          "why": "Ensuite es «después»."
+        },
+        {
+          "text": "alors",
+          "why": "Alors es «entonces»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e002",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Qué conector cierra una narración (por último)?",
+      "options": [
+        {
+          "text": "enfin",
+          "correct": true
+        },
+        {
+          "text": "d'abord",
+          "why": "D'abord abre."
+        },
+        {
+          "text": "puis",
+          "why": "Puis es «luego»."
+        },
+        {
+          "text": "ensuite",
+          "why": "Ensuite es «después»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e003",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "«Luego» se dice:",
+      "options": [
+        {
+          "text": "puis",
+          "correct": true
+        },
+        {
+          "text": "pourtant",
+          "why": "Pourtant es «sin embargo»."
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant es «durante»."
+        },
+        {
+          "text": "parce que",
+          "why": "Parce que es «porque»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e004",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "«Después» (adverbio) se dice:",
+      "options": [
+        {
+          "text": "ensuite",
+          "correct": true
+        },
+        {
+          "text": "ensemble",
+          "why": "Ensemble es «juntos»."
+        },
+        {
+          "text": "encore",
+          "why": "Encore es «todavía» u «otra vez»."
+        },
+        {
+          "text": "en suite",
+          "why": "Se escribe junto: ensuite."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e005",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "Ordena: ___, j'ai pris un café ; ensuite, je suis sorti.",
+      "options": [
+        {
+          "text": "D'abord",
+          "correct": true
+        },
+        {
+          "text": "Enfin",
+          "why": "Enfin va al final."
+        },
+        {
+          "text": "Puis",
+          "why": "Puis no abre la secuencia."
+        },
+        {
+          "text": "Après",
+          "why": "Para empezar se usa d'abord."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e006",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "Completa: D'abord, on a visité le musée ; ___, on a déjeuné.",
+      "options": [
+        {
+          "text": "ensuite",
+          "correct": true
+        },
+        {
+          "text": "d'abord",
+          "why": "Ya se ha usado para empezar."
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant necesita una duración."
+        },
+        {
+          "text": "il y a",
+          "why": "Il y a indica tiempo transcurrido."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e007",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "Completa: ___, après trois heures de route, nous sommes arrivés.",
+      "options": [
+        {
+          "text": "Enfin",
+          "correct": true
+        },
+        {
+          "text": "D'abord",
+          "why": "Es el final del viaje: enfin."
+        },
+        {
+          "text": "Puis",
+          "why": "Se cierra con enfin."
+        },
+        {
+          "text": "Ensuite",
+          "why": "Se cierra con enfin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e008",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "«Después de cenar» se dice:",
+      "options": [
+        {
+          "text": "après le dîner",
+          "correct": true
+        },
+        {
+          "text": "ensuite le dîner",
+          "why": "Ante un nombre se usa après."
+        },
+        {
+          "text": "puis le dîner",
+          "why": "Ante un nombre se usa après."
+        },
+        {
+          "text": "après de dîner",
+          "why": "Après le dîner, sin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e009",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Qué conector expresa consecuencia en un relato?",
+      "options": [
+        {
+          "text": "alors",
+          "correct": true
+        },
+        {
+          "text": "d'abord",
+          "why": "D'abord ordena, no expresa consecuencia."
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant indica duración."
+        },
+        {
+          "text": "hier",
+          "why": "Hier es «ayer»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e010",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "Completa: Il pleuvait, ___ nous sommes restés à la maison.",
+      "options": [
+        {
+          "text": "alors",
+          "correct": true
+        },
+        {
+          "text": "d'abord",
+          "why": "Hace falta una consecuencia: alors."
+        },
+        {
+          "text": "enfin",
+          "why": "Enfin cierra una serie."
+        },
+        {
+          "text": "ensuite",
+          "why": "Ensuite indica orden, no consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e011",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Cuál es el orden lógico?",
+      "options": [
+        {
+          "text": "D'abord… ensuite… enfin",
+          "correct": true
+        },
+        {
+          "text": "Enfin… ensuite… d'abord",
+          "why": "Enfin va al final."
+        },
+        {
+          "text": "Ensuite… d'abord… enfin",
+          "why": "D'abord va primero."
+        },
+        {
+          "text": "D'abord… enfin… ensuite",
+          "why": "Enfin va al final."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e012",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "«Por fin has llegado» se dice:",
+      "options": [
+        {
+          "text": "Enfin, tu es arrivé !",
+          "correct": true
+        },
+        {
+          "text": "D'abord, tu es arrivé !",
+          "why": "D'abord es «primero»."
+        },
+        {
+          "text": "Ensuite, tu es arrivé !",
+          "why": "Ensuite es «después»."
+        },
+        {
+          "text": "Puis, tu es arrivé !",
+          "why": "Puis es «luego»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e013",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Après le travail, je suis allé au gym.",
+          "correct": true
+        },
+        {
+          "text": "Après de le travail, je suis allé au gym.",
+          "why": "Après le travail, sin de."
+        },
+        {
+          "text": "Ensuite le travail, je suis allé au gym.",
+          "why": "Ante un nombre: après."
+        },
+        {
+          "text": "Puis le travail, je suis allé au gym.",
+          "why": "Ante un nombre: après."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e014",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "Completa: J'ai lu un peu, ___ je me suis endormi.",
+      "options": [
+        {
+          "text": "puis",
+          "correct": true
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant necesita una duración."
+        },
+        {
+          "text": "d'abord",
+          "why": "Ya no es lo primero."
+        },
+        {
+          "text": "avant",
+          "why": "Avant es «antes»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e015",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "«Antes» (adverbio) se dice:",
+      "options": [
+        {
+          "text": "avant",
+          "correct": true
+        },
+        {
+          "text": "après",
+          "why": "Après es «después»."
+        },
+        {
+          "text": "devant",
+          "why": "Devant es «delante»."
+        },
+        {
+          "text": "d'avant",
+          "why": "Se dice avant."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e016",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "«Antes de salir» se dice:",
+      "options": [
+        {
+          "text": "avant de sortir",
+          "correct": true
+        },
+        {
+          "text": "avant sortir",
+          "why": "Ante infinitivo: avant de."
+        },
+        {
+          "text": "avant que sortir",
+          "why": "Ante infinitivo: avant de."
+        },
+        {
+          "text": "devant de sortir",
+          "why": "Devant es de lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e017",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Qué conector NO ordena hechos en el tiempo?",
+      "options": [
+        {
+          "text": "parce que",
+          "correct": true
+        },
+        {
+          "text": "ensuite",
+          "why": "Ensuite sí ordena."
+        },
+        {
+          "text": "puis",
+          "why": "Puis sí ordena."
+        },
+        {
+          "text": "d'abord",
+          "why": "D'abord sí ordena."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e018",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "Completa: Le matin, on a marché ; l'après-midi, on s'est baignés ; ___, le soir, on a dîné sur la plage.",
+      "options": [
+        {
+          "text": "enfin",
+          "correct": true
+        },
+        {
+          "text": "d'abord",
+          "why": "Es lo último: enfin."
+        },
+        {
+          "text": "avant",
+          "why": "Avant es «antes»."
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant necesita duración."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e019",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Qué significa «au début»?",
+      "options": [
+        {
+          "text": "al principio",
+          "correct": true
+        },
+        {
+          "text": "al final",
+          "why": "Al final es à la fin."
+        },
+        {
+          "text": "después",
+          "why": "Después es ensuite o après."
+        },
+        {
+          "text": "de repente",
+          "why": "De repente es tout à coup."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e020",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "choice",
+      "prompt": "¿Qué significa «tout à coup»?",
+      "options": [
+        {
+          "text": "de repente",
+          "correct": true
+        },
+        {
+          "text": "en total",
+          "why": "En total es au total."
+        },
+        {
+          "text": "a todas horas",
+          "why": "Eso es tout le temps."
+        },
+        {
+          "text": "poco a poco",
+          "why": "Poco a poco es peu à peu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e021",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___'abord, j'ai fait les courses. (primero)",
+      "answers": [
+        "D"
+      ],
+      "explanation": "D'abord."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e022",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: D'abord, je me suis levé ; ___, je me suis douché. (después)",
+      "answers": [
+        "ensuite",
+        "puis"
+      ],
+      "explanation": "Ensuite o puis."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e023",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___, je suis parti au travail. (por último)",
+      "answers": [
+        "Enfin"
+      ],
+      "explanation": "Enfin cierra la serie."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e024",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___ le repas, on a pris un café. (después de)",
+      "answers": [
+        "Après"
+      ],
+      "explanation": "Après + nombre."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e025",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Avant ___ partir, j'ai fermé les fenêtres.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Avant de + infinitivo."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e026",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Il faisait froid, ___ j'ai mis un manteau. (así que)",
+      "answers": [
+        "alors",
+        "donc"
+      ],
+      "explanation": "Consecuencia: alors o donc."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e027",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Au ___, je n'ai rien compris. (al principio)",
+      "answers": [
+        "début"
+      ],
+      "explanation": "Au début."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e028",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: À la ___, tout s'est bien passé. (al final)",
+      "answers": [
+        "fin"
+      ],
+      "explanation": "À la fin."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e029",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Tout à ___, il a commencé à pleuvoir. (de repente)",
+      "answers": [
+        "coup"
+      ],
+      "explanation": "Tout à coup."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e030",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: J'ai pris le métro, ___ le bus. (luego)",
+      "answers": [
+        "puis"
+      ],
+      "explanation": "Puis = luego."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e031",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___, après une longue attente, le train est arrivé. (por fin)",
+      "answers": [
+        "Enfin"
+      ],
+      "explanation": "Enfin = por fin."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e032",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Nous avons dîné, et ___ nous sommes allés danser. (después)",
+      "answers": [
+        "ensuite",
+        "puis",
+        "après"
+      ],
+      "explanation": "Ensuite, puis o après."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e033",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___ le film, nous avons discuté. (después de)",
+      "answers": [
+        "Après"
+      ],
+      "explanation": "Après + nombre."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e034",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___ le concert, j'ai acheté un tee-shirt. (antes de)",
+      "answers": [
+        "Avant"
+      ],
+      "explanation": "Avant + nombre."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e035",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: D'abord, ensuite, ___. (por último)",
+      "answers": [
+        "enfin"
+      ],
+      "explanation": "Cierre: enfin."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e036",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Il était fatigué, ___ il s'est couché tôt. (así que)",
+      "answers": [
+        "alors",
+        "donc"
+      ],
+      "explanation": "Consecuencia."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e037",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Je suis arrivé à la gare, ___ j'ai acheté mon billet. (luego)",
+      "answers": [
+        "puis",
+        "ensuite"
+      ],
+      "explanation": "Orden: puis o ensuite."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e038",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: ___ la réunion, j'ai envoyé le rapport. (después de)",
+      "answers": [
+        "Après"
+      ],
+      "explanation": "Après + nombre."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e039",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Nous nous sommes promenés, ___ nous avons pris l'apéritif. (después)",
+      "answers": [
+        "ensuite",
+        "puis",
+        "après"
+      ],
+      "explanation": "Orden."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.e040",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "type": "gap",
+      "prompt": "Completa: Avant de ___ coucher, je lis un peu.",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Avant de me coucher: el pronombre concuerda con el sujeto."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e001",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«Ayer» se dice:",
+      "options": [
+        {
+          "text": "hier",
+          "correct": true
+        },
+        {
+          "text": "demain",
+          "why": "Demain es «mañana»."
+        },
+        {
+          "text": "avant-hier",
+          "why": "Avant-hier es «anteayer»."
+        },
+        {
+          "text": "aujourd'hui",
+          "why": "Aujourd'hui es «hoy»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e002",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«Anteayer» se dice:",
+      "options": [
+        {
+          "text": "avant-hier",
+          "correct": true
+        },
+        {
+          "text": "après-demain",
+          "why": "Après-demain es «pasado mañana»."
+        },
+        {
+          "text": "hier",
+          "why": "Hier es «ayer»."
+        },
+        {
+          "text": "avant hier",
+          "why": "Se escribe con guion: avant-hier."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e003",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«La semana pasada» se dice:",
+      "options": [
+        {
+          "text": "la semaine dernière",
+          "correct": true
+        },
+        {
+          "text": "la semaine prochaine",
+          "why": "Prochaine es «próxima»."
+        },
+        {
+          "text": "la dernière semaine",
+          "why": "Antepuesto significa «la última semana»."
+        },
+        {
+          "text": "le semaine dernier",
+          "why": "Semaine es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e004",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«El sábado pasado» se dice:",
+      "options": [
+        {
+          "text": "samedi dernier",
+          "correct": true
+        },
+        {
+          "text": "samedi passé dernier",
+          "why": "Basta con samedi dernier."
+        },
+        {
+          "text": "le dernier samedi",
+          "why": "Significa «el último sábado»."
+        },
+        {
+          "text": "samedi prochain",
+          "why": "Prochain es «próximo»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e005",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«El año pasado» se dice:",
+      "options": [
+        {
+          "text": "l'année dernière",
+          "correct": true
+        },
+        {
+          "text": "l'année prochaine",
+          "why": "Prochaine es futuro."
+        },
+        {
+          "text": "le an dernier",
+          "why": "Ante vocal: l'an dernier."
+        },
+        {
+          "text": "l'année derniere",
+          "why": "Lleva acento: dernière."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e006",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«Hace dos días» se dice:",
+      "options": [
+        {
+          "text": "il y a deux jours",
+          "correct": true
+        },
+        {
+          "text": "ça fait deux jours",
+          "why": "Ça fait se usa con que o para duraciones que continúan."
+        },
+        {
+          "text": "depuis deux jours",
+          "why": "Depuis indica algo que continúa."
+        },
+        {
+          "text": "pendant deux jours",
+          "why": "Pendant es «durante»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e007",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«Durante una hora» se dice:",
+      "options": [
+        {
+          "text": "pendant une heure",
+          "correct": true
+        },
+        {
+          "text": "il y a une heure",
+          "why": "Il y a es «hace»."
+        },
+        {
+          "text": "depuis une heure",
+          "why": "Depuis es «desde hace»."
+        },
+        {
+          "text": "pour une heure",
+          "why": "Para la duración de algo pasado: pendant."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e008",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "Completa: Je suis arrivé à Paris ___ trois ans.",
+      "options": [
+        {
+          "text": "il y a",
+          "correct": true
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant es «durante»."
+        },
+        {
+          "text": "depuis",
+          "why": "Con un hecho puntual pasado: il y a."
+        },
+        {
+          "text": "dans",
+          "why": "Dans es «dentro de», futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e009",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "Completa: J'ai habité à Rome ___ deux ans.",
+      "options": [
+        {
+          "text": "pendant",
+          "correct": true
+        },
+        {
+          "text": "il y a",
+          "why": "Il y a es «hace»; aquí se indica la duración."
+        },
+        {
+          "text": "dans",
+          "why": "Dans es futuro."
+        },
+        {
+          "text": "de",
+          "why": "La duración se indica con pendant."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e010",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Hier soir, nous sommes allés au théâtre.",
+          "correct": true
+        },
+        {
+          "text": "Hier le soir, nous sommes allés au théâtre.",
+          "why": "Se dice hier soir."
+        },
+        {
+          "text": "Demain soir, nous sommes allés au théâtre.",
+          "why": "Demain no va con passé composé."
+        },
+        {
+          "text": "Hier soirée, nous sommes allés au théâtre.",
+          "why": "Se dice hier soir."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e011",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«Ayer por la mañana» se dice:",
+      "options": [
+        {
+          "text": "hier matin",
+          "correct": true
+        },
+        {
+          "text": "hier au matin",
+          "why": "Se dice hier matin."
+        },
+        {
+          "text": "hier le matin",
+          "why": "Se dice hier matin."
+        },
+        {
+          "text": "matin d'hier",
+          "why": "Se dice hier matin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e012",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«El mes pasado» se dice:",
+      "options": [
+        {
+          "text": "le mois dernier",
+          "correct": true
+        },
+        {
+          "text": "la mois dernière",
+          "why": "Mois es masculino."
+        },
+        {
+          "text": "le dernier mois",
+          "why": "Antepuesto: «el último mes»."
+        },
+        {
+          "text": "le mois passé dernier",
+          "why": "Basta con le mois dernier."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e013",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "¿Qué expresión NO se refiere al pasado?",
+      "options": [
+        {
+          "text": "la semaine prochaine",
+          "correct": true
+        },
+        {
+          "text": "la semaine dernière",
+          "why": "Es pasado."
+        },
+        {
+          "text": "il y a une semaine",
+          "why": "Es pasado."
+        },
+        {
+          "text": "hier",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e014",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«En 2019» se dice:",
+      "options": [
+        {
+          "text": "en 2019",
+          "correct": true
+        },
+        {
+          "text": "à 2019",
+          "why": "Con los años se usa en."
+        },
+        {
+          "text": "dans 2019",
+          "why": "Con los años se usa en."
+        },
+        {
+          "text": "au 2019",
+          "why": "Con los años se usa en."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e015",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«En verano» se dice:",
+      "options": [
+        {
+          "text": "en été",
+          "correct": true
+        },
+        {
+          "text": "au été",
+          "why": "Con été se usa en."
+        },
+        {
+          "text": "dans l'été",
+          "why": "Se dice en été."
+        },
+        {
+          "text": "à l'été",
+          "why": "Se dice en été."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e016",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«En primavera» se dice:",
+      "options": [
+        {
+          "text": "au printemps",
+          "correct": true
+        },
+        {
+          "text": "en printemps",
+          "why": "Excepción: au printemps."
+        },
+        {
+          "text": "à printemps",
+          "why": "Se dice au printemps."
+        },
+        {
+          "text": "dans printemps",
+          "why": "Se dice au printemps."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e017",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«El 14 de julio» se dice:",
+      "options": [
+        {
+          "text": "le 14 juillet",
+          "correct": true
+        },
+        {
+          "text": "en 14 juillet",
+          "why": "Con fechas se usa le."
+        },
+        {
+          "text": "au 14 juillet",
+          "why": "Con fechas se usa le."
+        },
+        {
+          "text": "le 14 de juillet",
+          "why": "Sin de: le 14 juillet."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e018",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "«¿Cuándo llegaste?» (tú) se dice:",
+      "options": [
+        {
+          "text": "Quand est-ce que tu es arrivé ?",
+          "correct": true
+        },
+        {
+          "text": "Combien est-ce que tu es arrivé ?",
+          "why": "Combien pregunta cantidad."
+        },
+        {
+          "text": "Quand est-ce que tu as arrivé ?",
+          "why": "Arriver va con être."
+        },
+        {
+          "text": "Où est-ce que tu es arrivé ?",
+          "why": "Où pregunta lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e019",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "Completa: Il a plu ___ toute la nuit.",
+      "options": [
+        {
+          "text": "pendant",
+          "correct": true
+        },
+        {
+          "text": "il y a",
+          "why": "Il y a es «hace»."
+        },
+        {
+          "text": "depuis",
+          "why": "Hecho terminado: pendant."
+        },
+        {
+          "text": "dans",
+          "why": "Dans es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e020",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "choice",
+      "prompt": "Completa: Elle est partie il y a ___.",
+      "options": [
+        {
+          "text": "une heure",
+          "correct": true
+        },
+        {
+          "text": "demain",
+          "why": "Il y a necesita una duración."
+        },
+        {
+          "text": "hier",
+          "why": "Il y a necesita una duración."
+        },
+        {
+          "text": "la semaine dernière",
+          "why": "Il y a necesita una duración."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e021",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: ___, j'ai vu un bon film. (ayer)",
+      "answers": [
+        "Hier"
+      ],
+      "explanation": "Ayer: hier."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e022",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Il est venu ___-hier. (anteayer)",
+      "answers": [
+        "avant"
+      ],
+      "explanation": "Avant-hier."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e023",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: La semaine ___, j'ai été malade. (pasada)",
+      "answers": [
+        "dernière"
+      ],
+      "explanation": "La semaine dernière."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e024",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Samedi ___, on a fait une fête. (pasado)",
+      "answers": [
+        "dernier"
+      ],
+      "explanation": "Samedi dernier."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e025",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Je l'ai rencontré il ___ a dix ans.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Il y a = hace."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e026",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Nous avons attendu ___ une heure. (durante)",
+      "answers": [
+        "pendant"
+      ],
+      "explanation": "Pendant = durante."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e027",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Elle est née ___ 1998.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Con años: en."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e028",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Nous sommes partis ___ été. (en)",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En été."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e029",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Il a beaucoup neigé ___ hiver. (en)",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En hiver."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e030",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: On s'est mariés ___ printemps.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Au printemps."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e031",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Hier ___, j'ai dîné chez des amis. (por la noche)",
+      "answers": [
+        "soir"
+      ],
+      "explanation": "Hier soir."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e032",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: L'année ___, je suis allé au Maroc. (pasada)",
+      "answers": [
+        "dernière"
+      ],
+      "explanation": "L'année dernière."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e033",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Le mois ___, il a fait très chaud. (pasado)",
+      "answers": [
+        "dernier"
+      ],
+      "explanation": "Le mois dernier."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e034",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Ils sont arrivés ___ 5 mai.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Con fechas: le."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e035",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: J'ai travaillé dans ce bureau ___ six mois. (durante)",
+      "answers": [
+        "pendant"
+      ],
+      "explanation": "Pendant = durante."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e036",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Le train est parti il y a cinq ___. (minutos)",
+      "answers": [
+        "minutes"
+      ],
+      "explanation": "Il y a cinq minutes."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e037",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: ___ est-ce que tu es rentré ? (cuándo)",
+      "answers": [
+        "Quand"
+      ],
+      "explanation": "Quand = cuándo."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e038",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Hier ___, j'ai fait du jogging. (por la mañana)",
+      "answers": [
+        "matin"
+      ],
+      "explanation": "Hier matin."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e039",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: J'ai dormi ___ dix heures ! (durante)",
+      "answers": [
+        "pendant"
+      ],
+      "explanation": "Pendant = durante."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.e040",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "type": "gap",
+      "prompt": "Completa: Il a commencé à travailler il y a deux ___. (semanas)",
+      "answers": [
+        "semaines"
+      ],
+      "explanation": "Il y a deux semaines."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u03.l01",
+      "kind": "listening",
+      "title": "Le week-end de Claire",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Alors, Claire, ton week-end ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Super ! Samedi matin, je suis allée au marché avec ma sœur."
+        },
+        {
+          "speaker": "A",
+          "text": "Et l'après-midi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On a pris le train pour Annecy. On s'est promenées au bord du lac."
+        },
+        {
+          "speaker": "A",
+          "text": "Vous êtes rentrées le soir ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, on a dormi à l'hôtel. On est rentrées dimanche à dix-huit heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Et il a fait beau ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Samedi oui, mais dimanche il a plu toute la journée !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u03.l01.q1",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "Avec qui Claire est-elle allée au marché ?",
+          "options": [
+            {
+              "text": "Avec sa sœur",
+              "correct": true
+            },
+            {
+              "text": "Avec sa mère",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Avec une amie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Seule",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l01.q2",
+          "conceptId": "fr-a2.u03.passe-compose-pronominales",
+          "prompt": "Qu'ont-elles fait à Annecy ?",
+          "options": [
+            {
+              "text": "Elles se sont promenées au bord du lac",
+              "correct": true
+            },
+            {
+              "text": "Elles ont nagé dans le lac",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elles ont visité un musée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Elles ont fait du vélo",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l01.q3",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Quand sont-elles rentrées ?",
+          "options": [
+            {
+              "text": "Dimanche à dix-huit heures",
+              "correct": true
+            },
+            {
+              "text": "Samedi soir",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dimanche matin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Lundi",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l01.q4",
+          "conceptId": "fr-a2.u03.participios-irregulares",
+          "prompt": "Quel temps a-t-il fait dimanche ?",
+          "options": [
+            {
+              "text": "Il a plu",
+              "correct": true
+            },
+            {
+              "text": "Il a fait beau",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a neigé",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a fait chaud",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.l02",
+      "kind": "listening",
+      "title": "Un retard",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu es enfin là ! Qu'est-ce qui s'est passé ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je suis désolé. D'abord, je ne me suis pas réveillé à l'heure."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah bon ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, mon réveil n'a pas sonné. Ensuite, j'ai raté le bus de huit heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Et tu as pris un taxi ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, j'ai attendu le bus suivant pendant vingt minutes. Enfin, il y avait des embouteillages."
+        },
+        {
+          "speaker": "A",
+          "text": "Bon, la réunion a commencé il y a une demi-heure. Viens vite !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u03.l02.q1",
+          "conceptId": "fr-a2.u03.negacion-passe-compose",
+          "prompt": "Pourquoi l'homme ne s'est pas réveillé ?",
+          "options": [
+            {
+              "text": "Son réveil n'a pas sonné",
+              "correct": true
+            },
+            {
+              "text": "Il s'est couché tard",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il était malade",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a oublié la réunion",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l02.q2",
+          "conceptId": "fr-a2.u03.conectores-tiempo",
+          "prompt": "Qu'est-ce qui s'est passé ensuite ?",
+          "options": [
+            {
+              "text": "Il a raté le bus",
+              "correct": true
+            },
+            {
+              "text": "Il a pris un taxi",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a pris son petit déjeuner",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il a téléphoné",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l02.q3",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Combien de temps a-t-il attendu ?",
+          "options": [
+            {
+              "text": "Vingt minutes",
+              "correct": true
+            },
+            {
+              "text": "Huit minutes",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une demi-heure",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une heure",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l02.q4",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Quand a commencé la réunion ?",
+          "options": [
+            {
+              "text": "Il y a une demi-heure",
+              "correct": true
+            },
+            {
+              "text": "Il y a vingt minutes",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À huit heures",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Il y a une heure",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.l03",
+      "kind": "listening",
+      "title": "Souvenirs de vacances",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Vous êtes partis où cet été ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Nous sommes allés en Bretagne, pendant deux semaines."
+        },
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce que vous avez fait ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On a fait beaucoup de randonnées et les enfants ont appris à faire de la voile."
+        },
+        {
+          "speaker": "A",
+          "text": "Et vous avez mangé des crêpes ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bien sûr ! Tous les soirs ! Mais on n'a pas vu le Mont-Saint-Michel : il y avait trop de monde."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u03.l03.q1",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "Où sont-ils allés ?",
+          "options": [
+            {
+              "text": "En Bretagne",
+              "correct": true
+            },
+            {
+              "text": "En Normandie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En Provence",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En Alsace",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l03.q2",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Combien de temps sont-ils restés ?",
+          "options": [
+            {
+              "text": "Deux semaines",
+              "correct": true
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux jours",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l03.q3",
+          "conceptId": "fr-a2.u03.participios-irregulares",
+          "prompt": "Qu'est-ce que les enfants ont appris ?",
+          "options": [
+            {
+              "text": "À faire de la voile",
+              "correct": true
+            },
+            {
+              "text": "À nager",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À faire des crêpes",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À faire du cheval",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l03.q4",
+          "conceptId": "fr-a2.u03.negacion-passe-compose",
+          "prompt": "Pourquoi n'ont-ils pas vu le Mont-Saint-Michel ?",
+          "options": [
+            {
+              "text": "Il y avait trop de monde",
+              "correct": true
+            },
+            {
+              "text": "Il a plu",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "C'était fermé",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "C'était trop loin",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.l04",
+      "kind": "listening",
+      "title": "Au commissariat",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, monsieur. Qu'est-ce qui vous est arrivé ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On m'a volé mon sac hier soir, dans le métro."
+        },
+        {
+          "speaker": "A",
+          "text": "À quelle heure ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Vers vingt-deux heures. Je suis monté à la station Bastille et je suis descendu à Nation."
+        },
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce qu'il y avait dans le sac ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mon ordinateur et mes clés. Heureusement, j'ai gardé mon portefeuille dans ma poche."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u03.l04.q1",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Quand a-t-on volé le sac ?",
+          "options": [
+            {
+              "text": "Hier soir",
+              "correct": true
+            },
+            {
+              "text": "Ce matin",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Avant-hier",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Hier matin",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l04.q2",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "Où est-il monté dans le métro ?",
+          "options": [
+            {
+              "text": "À Bastille",
+              "correct": true
+            },
+            {
+              "text": "À Nation",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la gare",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À Châtelet",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l04.q3",
+          "conceptId": "fr-a2.u03.participios-irregulares",
+          "prompt": "Qu'est-ce qu'il y avait dans le sac ?",
+          "options": [
+            {
+              "text": "Un ordinateur et des clés",
+              "correct": true
+            },
+            {
+              "text": "Son portefeuille",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Des papiers",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Son téléphone",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.l04.q4",
+          "conceptId": "fr-a2.u03.passe-compose-avoir",
+          "prompt": "Où a-t-il gardé son portefeuille ?",
+          "options": [
+            {
+              "text": "Dans sa poche",
+              "correct": true
+            },
+            {
+              "text": "Dans le sac",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À la maison",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au bureau",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.r01",
+      "kind": "reading",
+      "title": "Une journée particulière",
+      "text": "Le 12 mai dernier, Julien a vécu une journée inoubliable. D'abord, il s'est réveillé très tôt, à cinq heures, parce qu'il était nerveux. Ensuite, il a mis son plus beau costume et il est parti à la mairie avec ses parents. À onze heures, il s'est marié avec Inès devant toute la famille. Puis, les invités ont déjeuné dans un grand restaurant au bord de la mer. Le soir, tout le monde a dansé jusqu'à trois heures du matin. Enfin, les jeunes mariés sont partis en voyage de noces en Grèce.",
+      "questions": [
+        {
+          "id": "fr-a2.u03.r01.q1",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Quand a eu lieu cette journée ?",
+          "options": [
+            {
+              "text": "Le 12 mai",
+              "correct": true
+            },
+            {
+              "text": "Le 5 mai",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le 12 mars",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le 3 mai",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r01.q2",
+          "conceptId": "fr-a2.u03.passe-compose-pronominales",
+          "prompt": "Pourquoi Julien s'est-il réveillé tôt ?",
+          "options": [
+            {
+              "text": "Il était nerveux",
+              "correct": true
+            },
+            {
+              "text": "Il travaillait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il avait un train",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ses parents l'ont réveillé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r01.q3",
+          "conceptId": "fr-a2.u03.conectores-tiempo",
+          "prompt": "Qu'est-ce qui s'est passé à onze heures ?",
+          "options": [
+            {
+              "text": "Julien s'est marié",
+              "correct": true
+            },
+            {
+              "text": "Ils ont déjeuné",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont partis en Grèce",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ont dansé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r01.q4",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "Où sont partis les mariés ?",
+          "options": [
+            {
+              "text": "En Grèce",
+              "correct": true
+            },
+            {
+              "text": "Au bord de la mer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chez leurs parents",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En Italie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.r02",
+      "kind": "reading",
+      "title": "La biographie d'une chanteuse",
+      "text": "Édith Piaf est née à Paris en 1915. Elle a passé son enfance chez sa grand-mère, en Normandie. À quinze ans, elle a commencé à chanter dans les rues de Paris. En 1935, un directeur de cabaret l'a découverte et elle est devenue célèbre très vite. Elle a chanté dans le monde entier, surtout aux États-Unis. Elle a écrit plusieurs chansons, comme « La Vie en rose ». Elle est morte en 1963, à quarante-sept ans.",
+      "questions": [
+        {
+          "id": "fr-a2.u03.r02.q1",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "Où est née Édith Piaf ?",
+          "options": [
+            {
+              "text": "À Paris",
+              "correct": true
+            },
+            {
+              "text": "En Normandie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux États-Unis",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Marseille",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r02.q2",
+          "conceptId": "fr-a2.u03.passe-compose-avoir",
+          "prompt": "Où a-t-elle passé son enfance ?",
+          "options": [
+            {
+              "text": "Chez sa grand-mère, en Normandie",
+              "correct": true
+            },
+            {
+              "text": "À Paris, avec ses parents",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un cabaret",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux États-Unis",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r02.q3",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Quand a-t-elle commencé à chanter dans la rue ?",
+          "options": [
+            {
+              "text": "À quinze ans",
+              "correct": true
+            },
+            {
+              "text": "En 1935",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À vingt ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À cinq ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r02.q4",
+          "conceptId": "fr-a2.u03.concordancia-etre",
+          "prompt": "À quel âge est-elle morte ?",
+          "options": [
+            {
+              "text": "À quarante-sept ans",
+              "correct": true
+            },
+            {
+              "text": "À soixante-trois ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À trente-cinq ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À quinze ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.r03",
+      "kind": "reading",
+      "title": "Un message de Lucas",
+      "text": "Salut Emma ! Désolé, je n'ai pas répondu à ton message hier. J'ai eu une journée horrible. Le matin, je suis tombé dans l'escalier et je me suis fait mal au pied. Je suis allé aux urgences et j'ai attendu pendant trois heures ! Le médecin a fait une radio : je n'ai rien de cassé. L'après-midi, je suis resté au lit et j'ai regardé des séries. Ce matin, je me suis levé et ça va mieux. On se voit samedi ? Bises, Lucas.",
+      "questions": [
+        {
+          "id": "fr-a2.u03.r03.q1",
+          "conceptId": "fr-a2.u03.negacion-passe-compose",
+          "prompt": "Pourquoi Lucas écrit-il ?",
+          "options": [
+            {
+              "text": "Il n'a pas répondu à Emma hier",
+              "correct": true
+            },
+            {
+              "text": "Il veut inviter Emma",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il part en voyage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a un nouveau travail",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r03.q2",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "Qu'est-ce qui lui est arrivé le matin ?",
+          "options": [
+            {
+              "text": "Il est tombé dans l'escalier",
+              "correct": true
+            },
+            {
+              "text": "Il a raté son bus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il s'est cassé le bras",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a perdu ses clés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r03.q3",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Combien de temps a-t-il attendu aux urgences ?",
+          "options": [
+            {
+              "text": "Trois heures",
+              "correct": true
+            },
+            {
+              "text": "Une heure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trente minutes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toute la journée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r03.q4",
+          "conceptId": "fr-a2.u03.passe-compose-pronominales",
+          "prompt": "Comment va-t-il ce matin ?",
+          "options": [
+            {
+              "text": "Mieux",
+              "correct": true
+            },
+            {
+              "text": "Plus mal",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est toujours au lit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est à l'hôpital",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u03.r04",
+      "kind": "reading",
+      "title": "Un fait divers",
+      "text": "Hier après-midi, un petit chat est monté dans un arbre de cinquante mètres, dans le parc de la ville. Pendant plusieurs heures, il n'a pas pu descendre. Les enfants du quartier ont appelé les pompiers. Ils sont arrivés vers dix-sept heures avec une grande échelle. Un pompier est monté dans l'arbre et il a pris le chat dans ses bras. Tout le monde a applaudi. Le propriétaire du chat, un vieux monsieur, a remercié les pompiers et les enfants.",
+      "questions": [
+        {
+          "id": "fr-a2.u03.r04.q1",
+          "conceptId": "fr-a2.u03.marcadores-pasado",
+          "prompt": "Quand l'histoire s'est-elle passée ?",
+          "options": [
+            {
+              "text": "Hier après-midi",
+              "correct": true
+            },
+            {
+              "text": "Hier matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ce matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avant-hier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r04.q2",
+          "conceptId": "fr-a2.u03.negacion-passe-compose",
+          "prompt": "Quel était le problème du chat ?",
+          "options": [
+            {
+              "text": "Il n'a pas pu descendre de l'arbre",
+              "correct": true
+            },
+            {
+              "text": "Il s'est perdu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est tombé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il avait faim",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r04.q3",
+          "conceptId": "fr-a2.u03.passe-compose-avoir",
+          "prompt": "Qui a appelé les pompiers ?",
+          "options": [
+            {
+              "text": "Les enfants du quartier",
+              "correct": true
+            },
+            {
+              "text": "Le propriétaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un voisin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La police",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u03.r04.q4",
+          "conceptId": "fr-a2.u03.passe-compose-etre",
+          "prompt": "À quelle heure sont arrivés les pompiers ?",
+          "options": [
+            {
+              "text": "Vers dix-sept heures",
+              "correct": true
+            },
+            {
+              "text": "Vers quinze heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À midi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vers vingt heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "naître",
+        "la naissance"
+      ],
+      [
+        "mourir",
+        "la mort"
+      ],
+      [
+        "arriver",
+        "l'arrivée"
+      ],
+      [
+        "partir",
+        "le départ"
+      ],
+      [
+        "sortir",
+        "la sortie"
+      ],
+      [
+        "entrer",
+        "l'entrée"
+      ],
+      [
+        "monter",
+        "l'escalier"
+      ],
+      [
+        "tomber",
+        "la chute"
+      ],
+      [
+        "rester",
+        "à la maison"
+      ],
+      [
+        "voyager",
+        "le voyage"
+      ],
+      [
+        "visiter",
+        "la visite"
+      ],
+      [
+        "se marier",
+        "le mariage"
+      ],
+      [
+        "se promener",
+        "la promenade"
+      ],
+      [
+        "se reposer",
+        "le repos"
+      ],
+      [
+        "perdre",
+        "les clés"
+      ],
+      [
+        "rater",
+        "le train"
+      ],
+      [
+        "prendre",
+        "des photos"
+      ],
+      [
+        "écrire",
+        "une carte postale"
+      ],
+      [
+        "recevoir",
+        "une lettre"
+      ],
+      [
+        "oublier",
+        "le parapluie"
+      ],
+      [
+        "gagner",
+        "le match"
+      ],
+      [
+        "louer",
+        "une voiture"
+      ],
+      [
+        "réserver",
+        "un hôtel"
+      ],
+      [
+        "faire",
+        "une randonnée"
+      ],
+      [
+        "boire",
+        "un verre"
+      ],
+      [
+        "voir",
+        "un film"
+      ],
+      [
+        "lire",
+        "un roman"
+      ],
+      [
+        "mettre",
+        "un manteau"
+      ],
+      [
+        "courir",
+        "un marathon"
+      ],
+      [
+        "descendre",
+        "du bus"
+      ]
+    ],
+    "bilingual": [
+      [
+        "ayer",
+        "hier"
+      ],
+      [
+        "anteayer",
+        "avant-hier"
+      ],
+      [
+        "la semana pasada",
+        "la semaine dernière"
+      ],
+      [
+        "el año pasado",
+        "l'année dernière"
+      ],
+      [
+        "hace",
+        "il y a"
+      ],
+      [
+        "durante",
+        "pendant"
+      ],
+      [
+        "primero",
+        "d'abord"
+      ],
+      [
+        "después",
+        "ensuite"
+      ],
+      [
+        "luego",
+        "puis"
+      ],
+      [
+        "por fin",
+        "enfin"
+      ],
+      [
+        "de repente",
+        "tout à coup"
+      ],
+      [
+        "al principio",
+        "au début"
+      ],
+      [
+        "al final",
+        "à la fin"
+      ],
+      [
+        "entonces",
+        "alors"
+      ],
+      [
+        "antes",
+        "avant"
+      ],
+      [
+        "el viaje",
+        "le voyage"
+      ],
+      [
+        "las vacaciones",
+        "les vacances"
+      ],
+      [
+        "el recuerdo",
+        "le souvenir"
+      ],
+      [
+        "la boda",
+        "le mariage"
+      ],
+      [
+        "el cumpleaños",
+        "l'anniversaire"
+      ],
+      [
+        "la fiesta",
+        "la fête"
+      ],
+      [
+        "el billete",
+        "le billet"
+      ],
+      [
+        "la maleta",
+        "la valise"
+      ],
+      [
+        "el equipaje",
+        "les bagages"
+      ],
+      [
+        "perder",
+        "perdre"
+      ],
+      [
+        "olvidar",
+        "oublier"
+      ],
+      [
+        "encontrar",
+        "trouver"
+      ],
+      [
+        "volver",
+        "rentrer"
+      ],
+      [
+        "quedarse",
+        "rester"
+      ],
+      [
+        "caerse",
+        "tomber"
+      ],
+      [
+        "nacer",
+        "naître"
+      ],
+      [
+        "morir",
+        "mourir"
+      ],
+      [
+        "subir",
+        "monter"
+      ],
+      [
+        "bajar",
+        "descendre"
+      ],
+      [
+        "salir",
+        "sortir"
+      ],
+      [
+        "entrar",
+        "entrer"
+      ],
+      [
+        "llegar",
+        "arriver"
+      ],
+      [
+        "irse",
+        "partir"
+      ],
+      [
+        "casarse",
+        "se marier"
+      ],
+      [
+        "ocurrir",
+        "se passer"
+      ]
+    ],
+    "participles": [
+      [
+        "parler",
+        "parlé"
+      ],
+      [
+        "finir",
+        "fini"
+      ],
+      [
+        "attendre",
+        "attendu"
+      ],
+      [
+        "choisir",
+        "choisi"
+      ],
+      [
+        "vendre",
+        "vendu"
+      ],
+      [
+        "perdre",
+        "perdu"
+      ],
+      [
+        "répondre",
+        "répondu"
+      ],
+      [
+        "dormir",
+        "dormi"
+      ],
+      [
+        "partir",
+        "parti"
+      ],
+      [
+        "sortir",
+        "sorti"
+      ],
+      [
+        "aller",
+        "allé"
+      ],
+      [
+        "arriver",
+        "arrivé"
+      ],
+      [
+        "rester",
+        "resté"
+      ],
+      [
+        "tomber",
+        "tombé"
+      ],
+      [
+        "entrer",
+        "entré"
+      ],
+      [
+        "monter",
+        "monté"
+      ],
+      [
+        "descendre",
+        "descendu"
+      ],
+      [
+        "revenir",
+        "revenu"
+      ],
+      [
+        "pleuvoir",
+        "plu"
+      ],
+      [
+        "entendre",
+        "entendu"
+      ],
+      [
+        "servir",
+        "servi"
+      ],
+      [
+        "sentir",
+        "senti"
+      ],
+      [
+        "grandir",
+        "grandi"
+      ],
+      [
+        "rendre",
+        "rendu"
+      ],
+      [
+        "découvrir",
+        "découvert"
+      ],
+      [
+        "permettre",
+        "permis"
+      ],
+      [
+        "promettre",
+        "promis"
+      ],
+      [
+        "surprendre",
+        "surpris"
+      ],
+      [
+        "suivre",
+        "suivi"
+      ],
+      [
+        "rire",
+        "ri"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p001",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils ont mangé, puis ils sont partis."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p002",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils ont couru et ils sont rentrés."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p003",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Elles ont vu le film."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p004",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Elles sont allées au cinéma."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p005",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils ont eu de la chance."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p006",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils sont arrivés à midi."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p007",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils ont fini ? Non, ils sont sortis."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p008",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Elles ont acheté des fleurs."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p009",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils sont nés en France."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p010",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils ont aimé le voyage."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p011",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Elles sont restées à Lyon."
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.p012",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "sentence": "Ils ont appris le français."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.p001",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "sentence": "Hier, j'ai mangé avec mes collègues."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.p002",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "sentence": "Nous avons visité le musée."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.p001",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "sentence": "J'ai pris le train et j'ai lu un livre."
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.p002",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "sentence": "Il a plu toute la journée."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.p001",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "sentence": "Elle est partie à huit heures."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.p002",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "sentence": "Je suis né à Malaga."
+    },
+    {
+      "id": "fr-a2.u03.concordancia-etre.p001",
+      "conceptId": "fr-a2.u03.concordancia-etre",
+      "sentence": "Nous sommes rentrés tard."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.p001",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "sentence": "Je me suis levé tôt."
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.p002",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "sentence": "Elle s'est couchée à minuit."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.p001",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "sentence": "Je n'ai pas vu ce film."
+    },
+    {
+      "id": "fr-a2.u03.negacion-passe-compose.p002",
+      "conceptId": "fr-a2.u03.negacion-passe-compose",
+      "sentence": "Il n'est pas venu."
+    },
+    {
+      "id": "fr-a2.u03.conectores-tiempo.p001",
+      "conceptId": "fr-a2.u03.conectores-tiempo",
+      "sentence": "D'abord, j'ai pris un café ; ensuite, je suis sorti."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.p001",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "sentence": "Il y a deux jours, nous sommes allés à la plage."
+    },
+    {
+      "id": "fr-a2.u03.marcadores-pasado.p002",
+      "conceptId": "fr-a2.u03.marcadores-pasado",
+      "sentence": "La semaine dernière, j'ai été malade."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u03.w01",
+      "prompt": "Cuenta a un amigo francés lo que hiciste el fin de semana pasado, en orden (primero, después, luego, por último).",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u03.passe-compose-avoir",
+        "fr-a2.u03.passe-compose-etre",
+        "fr-a2.u03.conectores-tiempo"
+      ]
+    },
+    {
+      "id": "fr-a2.u03.w02",
+      "prompt": "Escribe un mensaje para disculparte por llegar tarde ayer a una cita: explica todo lo que te pasó.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u03.passe-compose-pronominales",
+        "fr-a2.u03.negacion-passe-compose",
+        "fr-a2.u03.marcadores-pasado"
+      ]
+    },
+    {
+      "id": "fr-a2.u03.w03",
+      "prompt": "Cuenta tus últimas vacaciones: adónde fuiste, con quién, cuánto tiempo, qué hiciste y qué no pudiste hacer.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u03.passe-compose-etre",
+        "fr-a2.u03.participios-irregulares",
+        "fr-a2.u03.marcadores-pasado"
+      ]
+    },
+    {
+      "id": "fr-a2.u03.w04",
+      "prompt": "Escribe una breve biografía de una persona de tu familia (dónde y cuándo nació, dónde vivió, qué hizo).",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u03.passe-compose-etre",
+        "fr-a2.u03.concordancia-etre",
+        "fr-a2.u03.marcadores-pasado"
+      ]
+    },
+    {
+      "id": "fr-a2.u03.x01",
+      "prompt": "Examen. Escribes en tu blog sobre «el mejor día del año pasado». Cuenta qué pasó, cuándo, con quién, en qué orden y por qué fue especial.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u03.passe-compose-avoir",
+        "fr-a2.u03.passe-compose-etre",
+        "fr-a2.u03.concordancia-etre",
+        "fr-a2.u03.conectores-tiempo",
+        "fr-a2.u03.marcadores-pasado"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u03.x02",
+      "prompt": "Examen. Escribe un correo a un amigo francés para contarle un día en que todo salió mal: qué ocurrió, qué hiciste y qué no pudiste hacer.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u03.passe-compose-avoir",
+        "fr-a2.u03.passe-compose-pronominales",
+        "fr-a2.u03.negacion-passe-compose",
+        "fr-a2.u03.conectores-tiempo",
+        "fr-a2.u03.marcadores-pasado"
+      ],
+      "exam": true
+    }
+  ]
+}

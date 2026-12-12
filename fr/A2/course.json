@@ -4,11 +4,12 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 5,
+  "version": 6,
   "title": "Francés A2 (MCER)",
   "content": [
     {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 1},
-    {"unitId": "fr-a2.u02", "path": "fr/A2/content/u02.json", "version": 1}
+    {"unitId": "fr-a2.u02", "path": "fr/A2/content/u02.json", "version": 1},
+    {"unitId": "fr-a2.u03", "path": "fr/A2/content/u03.json", "version": 1}
   ],
   "teaching": {
     "languageName": "francés",
