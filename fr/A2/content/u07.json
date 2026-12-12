@@ -1,0 +1,4122 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-a2.u07",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-a2.u07.imperativo.e001",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de «tu tournes»:",
+      "options": [
+        {
+          "text": "Tourne !",
+          "correct": true
+        },
+        {
+          "text": "Tournes !",
+          "why": "En los verbos en -er, el imperativo de tu pierde la s."
+        },
+        {
+          "text": "Tu tourne !",
+          "why": "El imperativo va sin sujeto."
+        },
+        {
+          "text": "Tourner !",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e002",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de «vous continuez»:",
+      "options": [
+        {
+          "text": "Continuez !",
+          "correct": true
+        },
+        {
+          "text": "Vous continuez !",
+          "why": "Sin sujeto."
+        },
+        {
+          "text": "Continue !",
+          "why": "Es la forma de tu."
+        },
+        {
+          "text": "Continuer !",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e003",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de «nous partons»:",
+      "options": [
+        {
+          "text": "Partons !",
+          "correct": true
+        },
+        {
+          "text": "Nous partons !",
+          "why": "Sin sujeto."
+        },
+        {
+          "text": "Partez !",
+          "why": "Es la forma de vous."
+        },
+        {
+          "text": "Pars !",
+          "why": "Es la forma de tu."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e004",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de «tu prends»:",
+      "options": [
+        {
+          "text": "Prends !",
+          "correct": true
+        },
+        {
+          "text": "Prend !",
+          "why": "Los verbos que no son en -er conservan la s: prends."
+        },
+        {
+          "text": "Prenez !",
+          "why": "Es la forma de vous."
+        },
+        {
+          "text": "Tu prends !",
+          "why": "Sin sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e005",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de «tu vas»:",
+      "options": [
+        {
+          "text": "Va !",
+          "correct": true
+        },
+        {
+          "text": "Vas !",
+          "why": "Aller pierde la s: va."
+        },
+        {
+          "text": "Allez !",
+          "why": "Es la forma de vous."
+        },
+        {
+          "text": "Aller !",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e006",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de être con tu:",
+      "options": [
+        {
+          "text": "Sois !",
+          "correct": true
+        },
+        {
+          "text": "Es !",
+          "why": "Être tiene imperativo irregular: sois."
+        },
+        {
+          "text": "Soit !",
+          "why": "Se escribe sois."
+        },
+        {
+          "text": "Être !",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e007",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Imperativo de avoir con vous:",
+      "options": [
+        {
+          "text": "Ayez !",
+          "correct": true
+        },
+        {
+          "text": "Avez !",
+          "why": "Avoir es irregular: ayez."
+        },
+        {
+          "text": "Ayiez !",
+          "why": "Se escribe ayez."
+        },
+        {
+          "text": "Aies !",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e008",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Negativo de «Pars !»:",
+      "options": [
+        {
+          "text": "Ne pars pas !",
+          "correct": true
+        },
+        {
+          "text": "Pars pas !",
+          "why": "En francés escrito falta ne."
+        },
+        {
+          "text": "Ne pas pars !",
+          "why": "Pas va detrás del verbo."
+        },
+        {
+          "text": "Ne partez pas !",
+          "why": "Es la forma de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e009",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "Negativo de «Fumez !»:",
+      "options": [
+        {
+          "text": "Ne fumez pas !",
+          "correct": true
+        },
+        {
+          "text": "Fumez ne pas !",
+          "why": "Ne va delante."
+        },
+        {
+          "text": "Ne fumez !",
+          "why": "Falta pas."
+        },
+        {
+          "text": "Pas fumez !",
+          "why": "Falta ne."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e010",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«Gire a la izquierda» (usted) se dice:",
+      "options": [
+        {
+          "text": "Tournez à gauche.",
+          "correct": true
+        },
+        {
+          "text": "Tournez à droite.",
+          "why": "Droite es derecha."
+        },
+        {
+          "text": "Tourne à gauche.",
+          "why": "Con usted: tournez."
+        },
+        {
+          "text": "Tournez la gauche.",
+          "why": "Se dice à gauche."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e011",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«Siga recto» (usted) se dice:",
+      "options": [
+        {
+          "text": "Continuez tout droit.",
+          "correct": true
+        },
+        {
+          "text": "Continuez à droite.",
+          "why": "À droite es a la derecha."
+        },
+        {
+          "text": "Continuez tout droite.",
+          "why": "Tout droit es invariable."
+        },
+        {
+          "text": "Continue tout droit.",
+          "why": "Con usted: continuez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e012",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«Cruza la calle» (tú) se dice:",
+      "options": [
+        {
+          "text": "Traverse la rue.",
+          "correct": true
+        },
+        {
+          "text": "Traverses la rue.",
+          "why": "Verbo en -er: sin s."
+        },
+        {
+          "text": "Traversez la rue.",
+          "why": "Es la forma de vous."
+        },
+        {
+          "text": "Tu traverses la rue.",
+          "why": "Sin sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e013",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«No llores» (tú) se dice:",
+      "options": [
+        {
+          "text": "Ne pleure pas.",
+          "correct": true
+        },
+        {
+          "text": "Ne pleures pas.",
+          "why": "Verbo en -er: sin s."
+        },
+        {
+          "text": "Pleure pas ne.",
+          "why": "Ne va delante."
+        },
+        {
+          "text": "Ne pleurez pas.",
+          "why": "Es la forma de vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e014",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«Levántate» (tú) se dice:",
+      "options": [
+        {
+          "text": "Lève-toi !",
+          "correct": true
+        },
+        {
+          "text": "Lève-te !",
+          "why": "En el imperativo afirmativo: toi."
+        },
+        {
+          "text": "Te lève !",
+          "why": "En el afirmativo el pronombre va detrás."
+        },
+        {
+          "text": "Lèves-toi !",
+          "why": "Verbo en -er: sin s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e015",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«No te preocupes» (tú) se dice:",
+      "options": [
+        {
+          "text": "Ne t'inquiète pas.",
+          "correct": true
+        },
+        {
+          "text": "Ne inquiète-toi pas.",
+          "why": "En negativo el pronombre va delante: ne t'inquiète pas."
+        },
+        {
+          "text": "Inquiète-toi pas.",
+          "why": "Falta ne y el orden es otro."
+        },
+        {
+          "text": "Ne t'inquiètes pas.",
+          "why": "Verbo en -er: sin s."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e016",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«Sentaos» (vosotros) se dice:",
+      "options": [
+        {
+          "text": "Asseyez-vous !",
+          "correct": true
+        },
+        {
+          "text": "Vous asseyez !",
+          "why": "Sin sujeto."
+        },
+        {
+          "text": "Asseyez-vos !",
+          "why": "Se dice vous."
+        },
+        {
+          "text": "Assoyez !",
+          "why": "Falta el pronombre: asseyez-vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e017",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Écoute bien !",
+          "correct": true
+        },
+        {
+          "text": "Écoutes bien !",
+          "why": "Verbo en -er: sin s."
+        },
+        {
+          "text": "Tu écoute bien !",
+          "why": "Sin sujeto."
+        },
+        {
+          "text": "Écouter bien !",
+          "why": "Es el infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e018",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Fais attention !",
+          "correct": true
+        },
+        {
+          "text": "Fait attention !",
+          "why": "Con tu: fais."
+        },
+        {
+          "text": "Faites attention toi !",
+          "why": "No se añade el pronombre."
+        },
+        {
+          "text": "Fai attention !",
+          "why": "Se escribe fais."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e019",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Ne prenez pas cette rue.",
+          "correct": true
+        },
+        {
+          "text": "Prenez pas cette rue.",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Ne prenez cette rue pas.",
+          "why": "Pas va detrás del verbo."
+        },
+        {
+          "text": "Ne pas prenez cette rue.",
+          "why": "Pas va detrás del verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e020",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "choice",
+      "prompt": "«Vamos» (nosotros) se dice:",
+      "options": [
+        {
+          "text": "Allons-y !",
+          "correct": true
+        },
+        {
+          "text": "Allez-y !",
+          "why": "Es la forma de vous."
+        },
+        {
+          "text": "Va-y !",
+          "why": "Delante de y: vas-y, y es de tu."
+        },
+        {
+          "text": "Nous allons-y !",
+          "why": "Sin sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e021",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (tu): ___ la porte ! (fermer)",
+      "answers": [
+        "Ferme"
+      ],
+      "explanation": "Verbo en -er: ferme."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e022",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (vous): ___ à droite ! (tourner)",
+      "answers": [
+        "Tournez"
+      ],
+      "explanation": "Vous: tournez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e023",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (nous): ___ ensemble ! (chanter)",
+      "answers": [
+        "Chantons"
+      ],
+      "explanation": "Nous: chantons."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e024",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (tu): ___ le bus ! (prendre)",
+      "answers": [
+        "Prends"
+      ],
+      "explanation": "Prendre: prends."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e025",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (vous): ___ la rue ! (traverser)",
+      "answers": [
+        "Traversez"
+      ],
+      "explanation": "Vous: traversez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e026",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (tu): ___ ici ! (venir)",
+      "answers": [
+        "Viens"
+      ],
+      "explanation": "Venir: viens."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e027",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (vous): ___ tout droit ! (aller)",
+      "answers": [
+        "Allez"
+      ],
+      "explanation": "Vous: allez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e028",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (tu): ___ sage ! (être)",
+      "answers": [
+        "Sois"
+      ],
+      "explanation": "Être: sois."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e029",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (vous): ___ patients ! (être)",
+      "answers": [
+        "Soyez"
+      ],
+      "explanation": "Être: soyez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e030",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (tu): N'___ pas peur ! (avoir)",
+      "answers": [
+        "aie"
+      ],
+      "explanation": "Avoir: aie."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e031",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (tu): ___ tes devoirs ! (faire)",
+      "answers": [
+        "Fais"
+      ],
+      "explanation": "Faire: fais."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e032",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa con el imperativo (vous): ___ la page 10. (lire)",
+      "answers": [
+        "Lisez"
+      ],
+      "explanation": "Lire: lisez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e033",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: Ne ___ pas ! (tu, courir)",
+      "answers": [
+        "cours"
+      ],
+      "explanation": "Courir: cours."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e034",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: Ne ___ pas ici ! (vous, fumer)",
+      "answers": [
+        "fumez"
+      ],
+      "explanation": "Vous: fumez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e035",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: ___-toi, il est tard ! (tu, se dépêcher)",
+      "answers": [
+        "Dépêche"
+      ],
+      "explanation": "Dépêche-toi."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e036",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: Couche-___ tôt ! (tu)",
+      "answers": [
+        "toi"
+      ],
+      "explanation": "Afirmativo: toi."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e037",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: Asseyez-___, s'il vous plaît.",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Asseyez-vous."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e038",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: ___ la deuxième rue à gauche. (vous, prendre)",
+      "answers": [
+        "Prenez"
+      ],
+      "explanation": "Vous: prenez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e039",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: ___ jusqu'au feu rouge. (vous, continuer)",
+      "answers": [
+        "Continuez"
+      ],
+      "explanation": "Vous: continuez."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.e040",
+      "conceptId": "fr-a2.u07.imperativo",
+      "type": "gap",
+      "prompt": "Completa: ___-y, c'est tout près ! (tu, aller)",
+      "answers": [
+        "Vas"
+      ],
+      "explanation": "Ante y: vas-y."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e001",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Perdone, ¿dónde está la estación?» se dice:",
+      "options": [
+        {
+          "text": "Pardon, où est la gare ?",
+          "correct": true
+        },
+        {
+          "text": "Pardon, où est le gare ?",
+          "why": "Gare es femenino."
+        },
+        {
+          "text": "Pardon, où et la gare ?",
+          "why": "Et es «y»; «está» es est."
+        },
+        {
+          "text": "Pardon, ou est la gare ?",
+          "why": "Ou sin acento es «o»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e002",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«¿Para ir al museo?» se dice:",
+      "options": [
+        {
+          "text": "Pour aller au musée ?",
+          "correct": true
+        },
+        {
+          "text": "Pour aller à le musée ?",
+          "why": "À + le = au."
+        },
+        {
+          "text": "Par aller au musée ?",
+          "why": "Para + infinitivo: pour."
+        },
+        {
+          "text": "Pour aller en musée ?",
+          "why": "Se dice au musée."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e003",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«¿Hay una farmacia por aquí?» se dice:",
+      "options": [
+        {
+          "text": "Il y a une pharmacie près d'ici ?",
+          "correct": true
+        },
+        {
+          "text": "Il est une pharmacie près d'ici ?",
+          "why": "«Hay» es il y a."
+        },
+        {
+          "text": "Il y a un pharmacie près d'ici ?",
+          "why": "Pharmacie es femenino."
+        },
+        {
+          "text": "Il y a une pharmacie près de ici ?",
+          "why": "Ante vocal: d'ici."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e004",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Está a cinco minutos andando» se dice:",
+      "options": [
+        {
+          "text": "C'est à cinq minutes à pied.",
+          "correct": true
+        },
+        {
+          "text": "C'est dans cinq minutes à pied.",
+          "why": "La distancia: à cinq minutes."
+        },
+        {
+          "text": "C'est à cinq minutes en pied.",
+          "why": "Se dice à pied."
+        },
+        {
+          "text": "C'est cinq minutes à pied de.",
+          "why": "Se dice c'est à cinq minutes à pied."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e005",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Está lejos» se dice:",
+      "options": [
+        {
+          "text": "C'est loin.",
+          "correct": true
+        },
+        {
+          "text": "C'est près.",
+          "why": "Près es «cerca»."
+        },
+        {
+          "text": "C'est long.",
+          "why": "Long es «largo»."
+        },
+        {
+          "text": "C'est lointe.",
+          "why": "Se dice loin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e006",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Está cerca» se dice:",
+      "options": [
+        {
+          "text": "C'est tout près.",
+          "correct": true
+        },
+        {
+          "text": "C'est loin.",
+          "why": "Loin es «lejos»."
+        },
+        {
+          "text": "C'est proche de.",
+          "why": "Falta el complemento; se dice c'est tout près."
+        },
+        {
+          "text": "C'est à côté de.",
+          "why": "Falta el complemento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e007",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«A la derecha» se dice:",
+      "options": [
+        {
+          "text": "à droite",
+          "correct": true
+        },
+        {
+          "text": "à gauche",
+          "why": "Gauche es izquierda."
+        },
+        {
+          "text": "tout droit",
+          "why": "Tout droit es recto."
+        },
+        {
+          "text": "à la droit",
+          "why": "Se dice à droite."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e008",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Todo recto» se dice:",
+      "options": [
+        {
+          "text": "tout droit",
+          "correct": true
+        },
+        {
+          "text": "à droite",
+          "why": "À droite es a la derecha."
+        },
+        {
+          "text": "tout droite",
+          "why": "Tout droit es invariable."
+        },
+        {
+          "text": "toute droit",
+          "why": "Se dice tout droit."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e009",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«En el semáforo, gire a la izquierda» se dice:",
+      "options": [
+        {
+          "text": "Au feu, tournez à gauche.",
+          "correct": true
+        },
+        {
+          "text": "Au feu, tournez à droite.",
+          "why": "Droite es derecha."
+        },
+        {
+          "text": "À la feu, tournez à gauche.",
+          "why": "Feu es masculino: au feu."
+        },
+        {
+          "text": "Au feu, tourne à gauche.",
+          "why": "Con usted: tournez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e010",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Tome la primera calle a la derecha» se dice:",
+      "options": [
+        {
+          "text": "Prenez la première rue à droite.",
+          "correct": true
+        },
+        {
+          "text": "Prenez le premier rue à droite.",
+          "why": "Rue es femenino: la première."
+        },
+        {
+          "text": "Prenez la première rue à gauche.",
+          "why": "Gauche es izquierda."
+        },
+        {
+          "text": "Prenez la une rue à droite.",
+          "why": "Ordinal: première."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e011",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«En la esquina» se dice:",
+      "options": [
+        {
+          "text": "au coin de la rue",
+          "correct": true
+        },
+        {
+          "text": "à l'angle de rue",
+          "why": "Se dice au coin de la rue."
+        },
+        {
+          "text": "en la coin",
+          "why": "Coin es masculino: au coin."
+        },
+        {
+          "text": "au coin à la rue",
+          "why": "Se dice au coin de la rue."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e012",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Hasta la plaza» se dice:",
+      "options": [
+        {
+          "text": "jusqu'à la place",
+          "correct": true
+        },
+        {
+          "text": "jusque la place",
+          "why": "Se dice jusqu'à."
+        },
+        {
+          "text": "hasta la place",
+          "why": "Hasta: jusqu'à."
+        },
+        {
+          "text": "jusqu'au la place",
+          "why": "Femenino: jusqu'à la."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e013",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Cruce el puente» (usted) se dice:",
+      "options": [
+        {
+          "text": "Traversez le pont.",
+          "correct": true
+        },
+        {
+          "text": "Traversez la pont.",
+          "why": "Pont es masculino."
+        },
+        {
+          "text": "Croisez le pont.",
+          "why": "Para cruzar se usa traverser."
+        },
+        {
+          "text": "Traverse le pont.",
+          "why": "Con usted: traversez."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e014",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Me he perdido» (hombre) se dice:",
+      "options": [
+        {
+          "text": "Je suis perdu.",
+          "correct": true
+        },
+        {
+          "text": "J'ai perdu.",
+          "why": "Sin complemento significa «he perdido» (un juego)."
+        },
+        {
+          "text": "Je me suis perdue.",
+          "why": "Habla un hombre: perdu."
+        },
+        {
+          "text": "Je suis perdre.",
+          "why": "Hace falta el participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e015",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "Te dicen «C'est la deuxième à gauche». Significa:",
+      "options": [
+        {
+          "text": "Es la segunda a la izquierda.",
+          "correct": true
+        },
+        {
+          "text": "Es la segunda a la derecha.",
+          "why": "Gauche es izquierda."
+        },
+        {
+          "text": "Son dos calles más.",
+          "why": "Deuxième es «segunda»."
+        },
+        {
+          "text": "Está a dos minutos.",
+          "why": "No habla de tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e016",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "Te dicen «Vous ne pouvez pas le manquer». Significa:",
+      "options": [
+        {
+          "text": "No tiene pérdida.",
+          "correct": true
+        },
+        {
+          "text": "No puede ir.",
+          "why": "Manquer aquí es «no ver, perderse»."
+        },
+        {
+          "text": "No puede faltar a clase.",
+          "why": "Aquí habla de un lugar."
+        },
+        {
+          "text": "Le falta poco.",
+          "why": "No es la expresión."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e017",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«¿Está lejos de aquí?» se dice:",
+      "options": [
+        {
+          "text": "C'est loin d'ici ?",
+          "correct": true
+        },
+        {
+          "text": "C'est loin de ici ?",
+          "why": "Ante vocal: d'ici."
+        },
+        {
+          "text": "Il est loin ici ?",
+          "why": "Se dice c'est loin d'ici."
+        },
+        {
+          "text": "C'est lointain d'ici ?",
+          "why": "Se dice loin."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e018",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Al final de la calle» se dice:",
+      "options": [
+        {
+          "text": "au bout de la rue",
+          "correct": true
+        },
+        {
+          "text": "à la fin de la rue",
+          "why": "Para el espacio: au bout de."
+        },
+        {
+          "text": "au final de la rue",
+          "why": "Se dice au bout de."
+        },
+        {
+          "text": "au bout la rue",
+          "why": "Falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e019",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«¿Cómo se va a la playa?» se dice:",
+      "options": [
+        {
+          "text": "Comment on va à la plage ?",
+          "correct": true
+        },
+        {
+          "text": "Comment on va à le plage ?",
+          "why": "Plage es femenino: à la."
+        },
+        {
+          "text": "Comment on va en la plage ?",
+          "why": "Se dice à la plage."
+        },
+        {
+          "text": "Combien on va à la plage ?",
+          "why": "Combien es «cuánto»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e020",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "choice",
+      "prompt": "«Gracias por su ayuda» se dice:",
+      "options": [
+        {
+          "text": "Merci pour votre aide.",
+          "correct": true
+        },
+        {
+          "text": "Merci pour votre aidé.",
+          "why": "Aide es el nombre."
+        },
+        {
+          "text": "Merci de votre aider.",
+          "why": "Se dice merci pour votre aide."
+        },
+        {
+          "text": "Merci par votre aide.",
+          "why": "Se dice merci pour."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e021",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Pardon, ___ est la poste ? (dónde)",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Où, con acento."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e022",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Pour ___ à la gare ? (ir)",
+      "answers": [
+        "aller"
+      ],
+      "explanation": "Pour aller."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e023",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Tournez à ___. (izquierda)",
+      "answers": [
+        "gauche"
+      ],
+      "explanation": "À gauche."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e024",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Tournez à ___. (derecha)",
+      "answers": [
+        "droite"
+      ],
+      "explanation": "À droite."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e025",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Continuez tout ___. (recto)",
+      "answers": [
+        "droit"
+      ],
+      "explanation": "Tout droit."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e026",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: C'est à dix minutes à ___. (andando)",
+      "answers": [
+        "pied"
+      ],
+      "explanation": "À pied."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e027",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: C'est ___ ? Non, c'est tout près. (lejos)",
+      "answers": [
+        "loin"
+      ],
+      "explanation": "Loin."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e028",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Prenez la ___ rue à droite. (primera)",
+      "answers": [
+        "première"
+      ],
+      "explanation": "Première."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e029",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Au ___, tournez à gauche. (semáforo)",
+      "answers": [
+        "feu"
+      ],
+      "explanation": "Au feu."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e030",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Allez ___'à l'église. (hasta)",
+      "answers": [
+        "jusqu"
+      ],
+      "explanation": "Jusqu'à."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e031",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: C'est au ___ de la rue. (final)",
+      "answers": [
+        "bout"
+      ],
+      "explanation": "Au bout de."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e032",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Il y a une banque au ___ de la rue. (esquina)",
+      "answers": [
+        "coin"
+      ],
+      "explanation": "Au coin de."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e033",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: ___ le pont et c'est là. (cruce)",
+      "answers": [
+        "Traversez"
+      ],
+      "explanation": "Traversez."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e034",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Il y a un supermarché près d'___ ? (aquí)",
+      "answers": [
+        "ici"
+      ],
+      "explanation": "Près d'ici."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e035",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Excusez-___, je cherche le musée.",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Excusez-moi."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e036",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Je suis ___, vous pouvez m'aider ? (perdido)",
+      "answers": [
+        "perdu"
+      ],
+      "explanation": "Je suis perdu."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e037",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: C'est la ___ à gauche. (segunda)",
+      "answers": [
+        "deuxième"
+      ],
+      "explanation": "Deuxième."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e038",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Merci pour votre ___. (ayuda)",
+      "answers": [
+        "aide"
+      ],
+      "explanation": "Votre aide."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e039",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: ___ on va au centre-ville ? (cómo)",
+      "answers": [
+        "Comment"
+      ],
+      "explanation": "Comment."
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.e040",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "type": "gap",
+      "prompt": "Completa: Vous ne pouvez pas le ___. (no tiene pérdida)",
+      "answers": [
+        "manquer",
+        "rater"
+      ],
+      "explanation": "Le manquer o le rater."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e001",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Hay un parque» se dice:",
+      "options": [
+        {
+          "text": "Il y a un parc.",
+          "correct": true
+        },
+        {
+          "text": "Il est un parc.",
+          "why": "«Hay» es il y a."
+        },
+        {
+          "text": "Il a un parc.",
+          "why": "Il a es «él tiene»."
+        },
+        {
+          "text": "Y a un parc il.",
+          "why": "Se dice il y a."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e002",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Al lado de la panadería» se dice:",
+      "options": [
+        {
+          "text": "à côté de la boulangerie",
+          "correct": true
+        },
+        {
+          "text": "à côté la boulangerie",
+          "why": "Falta de."
+        },
+        {
+          "text": "au côté de la boulangerie",
+          "why": "Se dice à côté de."
+        },
+        {
+          "text": "à côté du boulangerie",
+          "why": "Boulangerie es femenino: de la."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e003",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Enfrente de la estación» se dice:",
+      "options": [
+        {
+          "text": "en face de la gare",
+          "correct": true
+        },
+        {
+          "text": "en face la gare",
+          "why": "Falta de."
+        },
+        {
+          "text": "enfrente de la gare",
+          "why": "Enfrente: en face de."
+        },
+        {
+          "text": "en face du gare",
+          "why": "Gare es femenino: de la."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e004",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Delante del cine» se dice:",
+      "options": [
+        {
+          "text": "devant le cinéma",
+          "correct": true
+        },
+        {
+          "text": "devant du cinéma",
+          "why": "Devant va sin de."
+        },
+        {
+          "text": "derrière le cinéma",
+          "why": "Derrière es «detrás»."
+        },
+        {
+          "text": "avant le cinéma",
+          "why": "Avant es de tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e005",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Detrás de la casa» se dice:",
+      "options": [
+        {
+          "text": "derrière la maison",
+          "correct": true
+        },
+        {
+          "text": "derrière de la maison",
+          "why": "Derrière va sin de."
+        },
+        {
+          "text": "devant la maison",
+          "why": "Devant es «delante»."
+        },
+        {
+          "text": "après la maison",
+          "why": "Après es de tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e006",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«En el cajón» se dice:",
+      "options": [
+        {
+          "text": "dans le tiroir",
+          "correct": true
+        },
+        {
+          "text": "en le tiroir",
+          "why": "Con artículo: dans."
+        },
+        {
+          "text": "dedans le tiroir",
+          "why": "Dedans es adverbio."
+        },
+        {
+          "text": "à le tiroir",
+          "why": "Se dice dans."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e007",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Encima de la mesa» se dice:",
+      "options": [
+        {
+          "text": "sur la table",
+          "correct": true
+        },
+        {
+          "text": "sous la table",
+          "why": "Sous es «debajo»."
+        },
+        {
+          "text": "dessus la table",
+          "why": "Dessus es adverbio; preposición: sur."
+        },
+        {
+          "text": "en la table",
+          "why": "Se dice sur la table."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e008",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Debajo de la cama» se dice:",
+      "options": [
+        {
+          "text": "sous le lit",
+          "correct": true
+        },
+        {
+          "text": "sur le lit",
+          "why": "Sur es «encima»."
+        },
+        {
+          "text": "dessous le lit",
+          "why": "Preposición: sous."
+        },
+        {
+          "text": "sous du lit",
+          "why": "Sous va sin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e009",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Entre el banco y correos» se dice:",
+      "options": [
+        {
+          "text": "entre la banque et la poste",
+          "correct": true
+        },
+        {
+          "text": "entre la banque à la poste",
+          "why": "Entre… et…"
+        },
+        {
+          "text": "parmi la banque et la poste",
+          "why": "Parmi es «entre muchos»."
+        },
+        {
+          "text": "entre de la banque et la poste",
+          "why": "Entre va sin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e010",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Cerca del colegio» se dice:",
+      "options": [
+        {
+          "text": "près de l'école",
+          "correct": true
+        },
+        {
+          "text": "près l'école",
+          "why": "Falta de."
+        },
+        {
+          "text": "près de la école",
+          "why": "Ante vocal: l'."
+        },
+        {
+          "text": "proche l'école",
+          "why": "Se dice près de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e011",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Lejos del centro» se dice:",
+      "options": [
+        {
+          "text": "loin du centre",
+          "correct": true
+        },
+        {
+          "text": "loin de le centre",
+          "why": "De + le = du."
+        },
+        {
+          "text": "loin le centre",
+          "why": "Falta du."
+        },
+        {
+          "text": "lointain du centre",
+          "why": "Se dice loin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e012",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "Completa: La pharmacie est à côté ___ marché.",
+      "options": [
+        {
+          "text": "du",
+          "correct": true
+        },
+        {
+          "text": "de le",
+          "why": "De + le = du."
+        },
+        {
+          "text": "de la",
+          "why": "Marché es masculino."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e013",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "Completa: Le café est en face ___ hôtel.",
+      "options": [
+        {
+          "text": "de l'",
+          "correct": true
+        },
+        {
+          "text": "du",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "de le",
+          "why": "Ante vocal: de l'."
+        },
+        {
+          "text": "de la",
+          "why": "Hôtel es masculino y empieza por h muda."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e014",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "Completa: Le parking est près ___ magasins.",
+      "options": [
+        {
+          "text": "des",
+          "correct": true
+        },
+        {
+          "text": "de les",
+          "why": "De + les = des."
+        },
+        {
+          "text": "du",
+          "why": "Plural: des."
+        },
+        {
+          "text": "de",
+          "why": "Con artículo: des."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e015",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il y a deux restaurants dans ma rue.",
+          "correct": true
+        },
+        {
+          "text": "Il y a deux restaurants en ma rue.",
+          "why": "Se dice dans ma rue."
+        },
+        {
+          "text": "Il sont deux restaurants dans ma rue.",
+          "why": "«Hay» es il y a."
+        },
+        {
+          "text": "Il y ont deux restaurants dans ma rue.",
+          "why": "Il y a es invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e016",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Le chat est sous la chaise.",
+          "correct": true
+        },
+        {
+          "text": "Le chat est sous de la chaise.",
+          "why": "Sous va sin de."
+        },
+        {
+          "text": "Le chat est dessous la chaise.",
+          "why": "Preposición: sous."
+        },
+        {
+          "text": "Le chat est sous le chaise.",
+          "why": "Chaise es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e017",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Il n'y a pas de cinéma dans mon village.",
+          "correct": true
+        },
+        {
+          "text": "Il n'y a pas un cinéma dans mon village.",
+          "why": "Tras la negación: de."
+        },
+        {
+          "text": "Il y a pas de cinéma dans mon village.",
+          "why": "En francés escrito falta n'."
+        },
+        {
+          "text": "Il n'y a pas du cinéma dans mon village.",
+          "why": "Tras la negación: de."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e018",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«¿Dónde están mis llaves?» se dice:",
+      "options": [
+        {
+          "text": "Où sont mes clés ?",
+          "correct": true
+        },
+        {
+          "text": "Où est mes clés ?",
+          "why": "Plural: sont."
+        },
+        {
+          "text": "Où sont mes clefs-là ?",
+          "why": "Se dice où sont mes clés."
+        },
+        {
+          "text": "Ou sont mes clés ?",
+          "why": "Où lleva acento."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e019",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«Están en la mesa» (las llaves) se dice:",
+      "options": [
+        {
+          "text": "Elles sont sur la table.",
+          "correct": true
+        },
+        {
+          "text": "Ils sont sur la table.",
+          "why": "Clés es femenino: elles."
+        },
+        {
+          "text": "Elles sont en la table.",
+          "why": "Se dice sur la table."
+        },
+        {
+          "text": "Elles est sur la table.",
+          "why": "Plural: sont."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e020",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "choice",
+      "prompt": "«En el centro de la ciudad» se dice:",
+      "options": [
+        {
+          "text": "au centre-ville",
+          "correct": true
+        },
+        {
+          "text": "à le centre-ville",
+          "why": "À + le = au."
+        },
+        {
+          "text": "en centre de ville",
+          "why": "Se dice au centre-ville."
+        },
+        {
+          "text": "dans le ville centre",
+          "why": "Se dice au centre-ville."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.lugar.e021",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Il ___ a une boulangerie près d'ici.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Il y a."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e022",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: La banque est à ___ de la poste. (al lado)",
+      "answers": [
+        "côté"
+      ],
+      "explanation": "À côté de."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e023",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: L'arrêt de bus est en ___ de l'école. (enfrente)",
+      "answers": [
+        "face"
+      ],
+      "explanation": "En face de."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e024",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Le jardin est ___ la maison. (detrás)",
+      "answers": [
+        "derrière"
+      ],
+      "explanation": "Derrière."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e025",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Je t'attends ___ le cinéma. (delante)",
+      "answers": [
+        "devant"
+      ],
+      "explanation": "Devant."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e026",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Mes livres sont ___ mon sac. (dentro)",
+      "answers": [
+        "dans"
+      ],
+      "explanation": "Dans."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e027",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Le téléphone est ___ le bureau. (encima)",
+      "answers": [
+        "sur"
+      ],
+      "explanation": "Sur."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e028",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Le chien dort ___ la table. (debajo)",
+      "answers": [
+        "sous"
+      ],
+      "explanation": "Sous."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e029",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: La gare est ___ du centre. (lejos)",
+      "answers": [
+        "loin"
+      ],
+      "explanation": "Loin de."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e030",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: J'habite ___ de la plage. (cerca)",
+      "answers": [
+        "près"
+      ],
+      "explanation": "Près de."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e031",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Le musée est à côté ___ parc.",
+      "answers": [
+        "du"
+      ],
+      "explanation": "De + le = du."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e032",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Le restaurant est en face ___ église.",
+      "answers": [
+        "de l'"
+      ],
+      "explanation": "Ante vocal: de l'."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e033",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Il habite près ___ grands magasins.",
+      "answers": [
+        "des"
+      ],
+      "explanation": "De + les = des."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e034",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: La poste est ___ la banque et le café. (entre)",
+      "answers": [
+        "entre"
+      ],
+      "explanation": "Entre… et…"
+    },
+    {
+      "id": "fr-a2.u07.lugar.e035",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Il n'y a pas ___ métro dans ma ville.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Tras la negación: de."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e036",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: ___ sont mes lunettes ? (dónde)",
+      "answers": [
+        "Où"
+      ],
+      "explanation": "Où."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e037",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Mon bureau est ___ centre-ville.",
+      "answers": [
+        "au"
+      ],
+      "explanation": "Au centre-ville."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e038",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: La boulangerie est au ___ de la rue. (esquina)",
+      "answers": [
+        "coin"
+      ],
+      "explanation": "Au coin de."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e039",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Il y ___ beaucoup de monde sur la place.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Il y a."
+    },
+    {
+      "id": "fr-a2.u07.lugar.e040",
+      "conceptId": "fr-a2.u07.lugar",
+      "type": "gap",
+      "prompt": "Completa: Le parking est ___ de l'immeuble. (detrás)",
+      "answers": [
+        "derrière"
+      ],
+      "explanation": "Derrière."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e001",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El dormitorio» se dice:",
+      "options": [
+        {
+          "text": "la chambre",
+          "correct": true
+        },
+        {
+          "text": "la salle",
+          "why": "Salle es una sala en general."
+        },
+        {
+          "text": "le dortoir",
+          "why": "Dortoir es un dormitorio colectivo."
+        },
+        {
+          "text": "le séjour",
+          "why": "Séjour es el salón."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e002",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«La cocina» (habitación) se dice:",
+      "options": [
+        {
+          "text": "la cuisine",
+          "correct": true
+        },
+        {
+          "text": "la cuisinière",
+          "why": "Cuisinière es el aparato o la cocinera."
+        },
+        {
+          "text": "le cuisin",
+          "why": "Se dice la cuisine."
+        },
+        {
+          "text": "la salle à manger",
+          "why": "Es el comedor."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e003",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El cuarto de baño» se dice:",
+      "options": [
+        {
+          "text": "la salle de bains",
+          "correct": true
+        },
+        {
+          "text": "la baignoire",
+          "why": "Baignoire es la bañera."
+        },
+        {
+          "text": "les toilettes",
+          "why": "Toilettes es el váter."
+        },
+        {
+          "text": "la chambre de bain",
+          "why": "Se dice salle de bains."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e004",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El salón» se dice:",
+      "options": [
+        {
+          "text": "le salon",
+          "correct": true
+        },
+        {
+          "text": "la salle",
+          "why": "Se dice le salon o le séjour."
+        },
+        {
+          "text": "le saloon",
+          "why": "Se dice le salon."
+        },
+        {
+          "text": "la chambre",
+          "why": "Chambre es dormitorio."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e005",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El comedor» se dice:",
+      "options": [
+        {
+          "text": "la salle à manger",
+          "correct": true
+        },
+        {
+          "text": "la salle de manger",
+          "why": "Se dice salle à manger."
+        },
+        {
+          "text": "le comedor",
+          "why": "Se dice salle à manger."
+        },
+        {
+          "text": "la cantine",
+          "why": "Cantine es un comedor escolar o de empresa."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e006",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El piso» (vivienda) se dice:",
+      "options": [
+        {
+          "text": "l'appartement",
+          "correct": true
+        },
+        {
+          "text": "le plancher",
+          "why": "Plancher es el suelo de madera."
+        },
+        {
+          "text": "l'étage",
+          "why": "Étage es la planta."
+        },
+        {
+          "text": "le pied",
+          "why": "Pied es «pie»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e007",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«La planta / el piso» (nivel) se dice:",
+      "options": [
+        {
+          "text": "l'étage",
+          "correct": true
+        },
+        {
+          "text": "l'appartement",
+          "why": "Appartement es la vivienda."
+        },
+        {
+          "text": "le plan",
+          "why": "Plan es «plano»."
+        },
+        {
+          "text": "la plante",
+          "why": "Plante es «planta» vegetal."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e008",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«La planta baja» se dice:",
+      "options": [
+        {
+          "text": "le rez-de-chaussée",
+          "correct": true
+        },
+        {
+          "text": "le premier étage",
+          "why": "Es el primer piso."
+        },
+        {
+          "text": "le sous-sol",
+          "why": "Es el sótano."
+        },
+        {
+          "text": "la basse planta",
+          "why": "Se dice rez-de-chaussée."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e009",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El ascensor» se dice:",
+      "options": [
+        {
+          "text": "l'ascenseur",
+          "correct": true
+        },
+        {
+          "text": "l'escalier",
+          "why": "Escalier es la escalera."
+        },
+        {
+          "text": "l'élévateur",
+          "why": "Se dice ascenseur."
+        },
+        {
+          "text": "l'ascension",
+          "why": "Ascension es «subida»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e010",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«La escalera» se dice:",
+      "options": [
+        {
+          "text": "l'escalier",
+          "correct": true
+        },
+        {
+          "text": "l'échelle",
+          "why": "Échelle es la escalera de mano."
+        },
+        {
+          "text": "l'ascenseur",
+          "why": "Es el ascensor."
+        },
+        {
+          "text": "l'escale",
+          "why": "Escale es una escala de viaje."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e011",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El alquiler» (dinero) se dice:",
+      "options": [
+        {
+          "text": "le loyer",
+          "correct": true
+        },
+        {
+          "text": "la location",
+          "why": "Location es el hecho de alquilar."
+        },
+        {
+          "text": "le louer",
+          "why": "Louer es el verbo."
+        },
+        {
+          "text": "l'alquiler",
+          "why": "Se dice le loyer."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e012",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«Alquilar un piso» se dice:",
+      "options": [
+        {
+          "text": "louer un appartement",
+          "correct": true
+        },
+        {
+          "text": "alquiler un appartement",
+          "why": "Se dice louer."
+        },
+        {
+          "text": "loyer un appartement",
+          "why": "Loyer es el nombre."
+        },
+        {
+          "text": "prêter un appartement",
+          "why": "Prêter es «prestar»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e013",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El sofá» se dice:",
+      "options": [
+        {
+          "text": "le canapé",
+          "correct": true
+        },
+        {
+          "text": "le canapé-lit",
+          "why": "Canapé-lit es el sofá cama."
+        },
+        {
+          "text": "la canape",
+          "why": "Se dice le canapé."
+        },
+        {
+          "text": "le fauteuil",
+          "why": "Fauteuil es el sillón."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e014",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El armario» se dice:",
+      "options": [
+        {
+          "text": "l'armoire",
+          "correct": true
+        },
+        {
+          "text": "l'armure",
+          "why": "Armure es «armadura»."
+        },
+        {
+          "text": "le tiroir",
+          "why": "Tiroir es el cajón."
+        },
+        {
+          "text": "l'étagère",
+          "why": "Étagère es la estantería."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e015",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«La nevera» se dice:",
+      "options": [
+        {
+          "text": "le réfrigérateur",
+          "correct": true
+        },
+        {
+          "text": "le congélateur",
+          "why": "Congélateur es el congelador."
+        },
+        {
+          "text": "le four",
+          "why": "Four es el horno."
+        },
+        {
+          "text": "le lave-linge",
+          "why": "Lave-linge es la lavadora."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e016",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«El barrio» se dice:",
+      "options": [
+        {
+          "text": "le quartier",
+          "correct": true
+        },
+        {
+          "text": "le barreau",
+          "why": "Barreau es un barrote."
+        },
+        {
+          "text": "la banlieue",
+          "why": "Banlieue son las afueras."
+        },
+        {
+          "text": "le quart",
+          "why": "Quart es «cuarto»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e017",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«Un piso de tres habitaciones» (Francia) se dice:",
+      "options": [
+        {
+          "text": "un trois-pièces",
+          "correct": true
+        },
+        {
+          "text": "un trois-chambres",
+          "why": "En los anuncios se cuentan las piezas: un trois-pièces."
+        },
+        {
+          "text": "un trois-étages",
+          "why": "Étages son plantas."
+        },
+        {
+          "text": "un trois-salles",
+          "why": "Se dice trois-pièces."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e018",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«Luminoso» (piso) se dice:",
+      "options": [
+        {
+          "text": "lumineux",
+          "correct": true
+        },
+        {
+          "text": "lumière",
+          "why": "Lumière es el nombre."
+        },
+        {
+          "text": "allumé",
+          "why": "Allumé es «encendido»."
+        },
+        {
+          "text": "lunaire",
+          "why": "Lunaire es «lunar»."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e019",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«Amueblado» se dice:",
+      "options": [
+        {
+          "text": "meublé",
+          "correct": true
+        },
+        {
+          "text": "mobilier",
+          "why": "Mobilier es el nombre."
+        },
+        {
+          "text": "meuble",
+          "why": "Meuble es «mueble»."
+        },
+        {
+          "text": "amoublé",
+          "why": "Se dice meublé."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e020",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "choice",
+      "prompt": "«Vivo en el tercer piso» se dice:",
+      "options": [
+        {
+          "text": "J'habite au troisième étage.",
+          "correct": true
+        },
+        {
+          "text": "J'habite en troisième étage.",
+          "why": "Se dice au troisième étage."
+        },
+        {
+          "text": "J'habite le troisième appartement.",
+          "why": "Piso como nivel: étage."
+        },
+        {
+          "text": "J'habite au tercer étage.",
+          "why": "Tercero: troisième."
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e021",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Je dors dans ma ___. (dormitorio)",
+      "answers": [
+        "chambre"
+      ],
+      "explanation": "La chambre."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e022",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: On prépare le repas dans la ___. (cocina)",
+      "answers": [
+        "cuisine"
+      ],
+      "explanation": "La cuisine."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e023",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Je me douche dans la salle de ___. (baño)",
+      "answers": [
+        "bains"
+      ],
+      "explanation": "Salle de bains."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e024",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: On regarde la télé dans le ___. (salón)",
+      "answers": [
+        "salon",
+        "séjour"
+      ],
+      "explanation": "Salon o séjour."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e025",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: On dîne dans la salle à ___. (comedor)",
+      "answers": [
+        "manger"
+      ],
+      "explanation": "Salle à manger."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e026",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: J'habite dans un ___ au centre-ville. (piso)",
+      "answers": [
+        "appartement"
+      ],
+      "explanation": "Un appartement."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e027",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Il habite au deuxième ___. (planta)",
+      "answers": [
+        "étage"
+      ],
+      "explanation": "Étage."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e028",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Le ___ est en panne, prends l'escalier. (ascensor)",
+      "answers": [
+        "ascenseur"
+      ],
+      "explanation": "Ascenseur."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e029",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Le ___ est de 700 euros par mois. (alquiler)",
+      "answers": [
+        "loyer"
+      ],
+      "explanation": "Le loyer."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e030",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Je voudrais ___ un studio. (alquilar)",
+      "answers": [
+        "louer"
+      ],
+      "explanation": "Louer."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e031",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Il y a un grand ___ dans le salon. (sofá)",
+      "answers": [
+        "canapé"
+      ],
+      "explanation": "Le canapé."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e032",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Mets tes vêtements dans l'___. (armario)",
+      "answers": [
+        "armoire"
+      ],
+      "explanation": "L'armoire."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e033",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Le lait est dans le ___. (frigo)",
+      "answers": [
+        "frigo",
+        "réfrigérateur"
+      ],
+      "explanation": "Frigo o réfrigérateur."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e034",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Mon ___ est calme et agréable. (barrio)",
+      "answers": [
+        "quartier"
+      ],
+      "explanation": "Le quartier."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e035",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: L'appartement est très ___ : il y a beaucoup de soleil. (luminoso)",
+      "answers": [
+        "lumineux"
+      ],
+      "explanation": "Lumineux."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e036",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: C'est un studio ___ : il y a déjà les meubles. (amueblado)",
+      "answers": [
+        "meublé"
+      ],
+      "explanation": "Meublé."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e037",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Le ___ est dans l'entrée. (escalera)",
+      "answers": [
+        "escalier"
+      ],
+      "explanation": "L'escalier."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e038",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: On a un petit ___ avec des fleurs. (jardín)",
+      "answers": [
+        "jardin"
+      ],
+      "explanation": "Le jardin."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e039",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: Le gâteau cuit dans le ___. (horno)",
+      "answers": [
+        "four"
+      ],
+      "explanation": "Le four."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.e040",
+      "conceptId": "fr-a2.u07.vivienda",
+      "type": "gap",
+      "prompt": "Completa: J'habite au ___ : pas besoin d'ascenseur ! (planta baja)",
+      "answers": [
+        "rez-de-chaussée"
+      ],
+      "explanation": "Le rez-de-chaussée."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-a2.u07.l01",
+      "kind": "listening",
+      "title": "Dans la rue",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Pardon, madame, où est la poste, s'il vous plaît ?"
+        },
+        {
+          "speaker": "B",
+          "text": "La poste ? Alors, continuez tout droit jusqu'au feu."
+        },
+        {
+          "speaker": "A",
+          "text": "Jusqu'au feu, d'accord."
+        },
+        {
+          "speaker": "B",
+          "text": "Au feu, tournez à gauche. Prenez la deuxième rue à droite."
+        },
+        {
+          "speaker": "A",
+          "text": "Et c'est loin ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, c'est à cinq minutes à pied. La poste est en face de la pharmacie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u07.l01.q1",
+          "conceptId": "fr-a2.u07.pedir-direccion",
+          "prompt": "Que cherche l'homme ?",
+          "options": [
+            {
+              "text": "La poste",
+              "correct": true
+            },
+            {
+              "text": "La pharmacie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La gare",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "La banque",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l01.q2",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Que doit-il faire au feu ?",
+          "options": [
+            {
+              "text": "Tourner à gauche",
+              "correct": true
+            },
+            {
+              "text": "Tourner à droite",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Continuer tout droit",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Traverser",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l01.q3",
+          "conceptId": "fr-a2.u07.pedir-direccion",
+          "prompt": "Combien de temps faut-il ?",
+          "options": [
+            {
+              "text": "Cinq minutes à pied",
+              "correct": true
+            },
+            {
+              "text": "Dix minutes en bus",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux minutes",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un quart d'heure",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l01.q4",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est la poste ?",
+          "options": [
+            {
+              "text": "En face de la pharmacie",
+              "correct": true
+            },
+            {
+              "text": "À côté de la pharmacie",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Derrière la gare",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au bout de la rue",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.l02",
+      "kind": "listening",
+      "title": "Visite d'un appartement",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Voilà l'appartement. Ici, c'est le salon, avec un balcon."
+        },
+        {
+          "speaker": "B",
+          "text": "Il est très lumineux ! Et la cuisine ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Elle est à droite, à côté de la salle de bains. Il y a deux chambres au fond du couloir."
+        },
+        {
+          "speaker": "B",
+          "text": "Et le loyer, c'est combien ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Huit cent cinquante euros par mois, charges comprises."
+        },
+        {
+          "speaker": "B",
+          "text": "Il y a un ascenseur ? Nous sommes au cinquième étage…"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, bien sûr."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u07.l02.q1",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Qu'est-ce qu'il y a dans le salon ?",
+          "options": [
+            {
+              "text": "Un balcon",
+              "correct": true
+            },
+            {
+              "text": "Une cheminée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un grand canapé",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Deux fenêtres",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l02.q2",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est la cuisine ?",
+          "options": [
+            {
+              "text": "À côté de la salle de bains",
+              "correct": true
+            },
+            {
+              "text": "Au fond du couloir",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "En face du salon",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Derrière les chambres",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l02.q3",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Combien de chambres y a-t-il ?",
+          "options": [
+            {
+              "text": "Deux",
+              "correct": true
+            },
+            {
+              "text": "Une",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Quatre",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l02.q4",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "À quel étage est l'appartement ?",
+          "options": [
+            {
+              "text": "Au cinquième",
+              "correct": true
+            },
+            {
+              "text": "Au rez-de-chaussée",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au deuxième",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Au quatrième",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.l03",
+      "kind": "listening",
+      "title": "Les consignes de maman",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je pars au travail. Les enfants, écoutez-moi bien."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, maman."
+        },
+        {
+          "speaker": "A",
+          "text": "Prenez votre petit déjeuner et rangez vos chambres. Ne regardez pas la télé toute la matinée !"
+        },
+        {
+          "speaker": "B",
+          "text": "Et à midi ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Le repas est dans le frigo. Mettez-le dans le four dix minutes. Et n'ouvrez la porte à personne !"
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. À ce soir !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u07.l03.q1",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Que doivent ranger les enfants ?",
+          "options": [
+            {
+              "text": "Leurs chambres",
+              "correct": true
+            },
+            {
+              "text": "La cuisine",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le salon",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le garage",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l03.q2",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Qu'est-ce qu'ils ne doivent pas faire ?",
+          "options": [
+            {
+              "text": "Regarder la télé toute la matinée",
+              "correct": true
+            },
+            {
+              "text": "Jouer dehors",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Manger",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Lire",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l03.q3",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est le repas ?",
+          "options": [
+            {
+              "text": "Dans le frigo",
+              "correct": true
+            },
+            {
+              "text": "Sur la table",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans le four",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Dans le placard",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l03.q4",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Combien de temps faut-il le mettre au four ?",
+          "options": [
+            {
+              "text": "Dix minutes",
+              "correct": true
+            },
+            {
+              "text": "Vingt minutes",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une heure",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Cinq minutes",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.l04",
+      "kind": "listening",
+      "title": "Mon quartier",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu aimes ton nouveau quartier ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, beaucoup ! Il y a tout : une boulangerie, un supermarché et un marché le samedi."
+        },
+        {
+          "speaker": "A",
+          "text": "Et pour les transports ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Il y a une station de métro juste devant mon immeuble."
+        },
+        {
+          "speaker": "A",
+          "text": "Super ! Et c'est calme ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pas vraiment, il y a un bar derrière chez moi. Mais il y a un grand parc à côté."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-a2.u07.l04.q1",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Quand y a-t-il un marché ?",
+          "options": [
+            {
+              "text": "Le samedi",
+              "correct": true
+            },
+            {
+              "text": "Le dimanche",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Le mercredi",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l04.q2",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est la station de métro ?",
+          "options": [
+            {
+              "text": "Devant son immeuble",
+              "correct": true
+            },
+            {
+              "text": "Derrière son immeuble",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Loin de chez lui",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "À côté du parc",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l04.q3",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Qu'est-ce qu'il y a derrière chez lui ?",
+          "options": [
+            {
+              "text": "Un bar",
+              "correct": true
+            },
+            {
+              "text": "Un parc",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Une école",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Un marché",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.l04.q4",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Le quartier est-il calme ?",
+          "options": [
+            {
+              "text": "Pas vraiment",
+              "correct": true
+            },
+            {
+              "text": "Oui, très",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "Oui, le soir",
+              "why": "No es lo que dice el diálogo."
+            },
+            {
+              "text": "On ne sait pas",
+              "why": "No es lo que dice el diálogo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.r01",
+      "kind": "reading",
+      "title": "Petite annonce",
+      "text": "À louer : appartement de trois pièces, 65 m², au troisième étage avec ascenseur, dans le quartier de la Croix-Rousse, à Lyon. Il y a un séjour lumineux, deux chambres, une cuisine équipée et une salle de bains avec baignoire. Petit balcon avec vue sur la ville. Proche des commerces et du métro. Loyer : 920 euros par mois, charges comprises. Libre à partir du 1er mars. Pas d'animaux.",
+      "questions": [
+        {
+          "id": "fr-a2.u07.r01.q1",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Combien de chambres a l'appartement ?",
+          "options": [
+            {
+              "text": "Deux",
+              "correct": true
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r01.q2",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "À quel étage est-il ?",
+          "options": [
+            {
+              "text": "Au troisième",
+              "correct": true
+            },
+            {
+              "text": "Au rez-de-chaussée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au premier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au cinquième",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r01.q3",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Qu'est-ce qu'il y a près de l'appartement ?",
+          "options": [
+            {
+              "text": "Des commerces et le métro",
+              "correct": true
+            },
+            {
+              "text": "Un parc",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La gare",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une école",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r01.q4",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Qu'est-ce qui est interdit ?",
+          "options": [
+            {
+              "text": "Les animaux",
+              "correct": true
+            },
+            {
+              "text": "Les enfants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Fumer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les fêtes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.r02",
+      "kind": "reading",
+      "title": "Comment venir chez moi",
+      "text": "Pour venir à la fête, c'est simple. Prends le métro, ligne 4, et descends à la station Château-Rouge. Sors du métro et prends la rue à gauche, la rue Poulet. Continue tout droit pendant deux cents mètres. Au coin de la rue, il y a une boulangerie : tourne à droite. Mon immeuble est le numéro 12, en face d'une petite école. Le code de la porte est 4521B. J'habite au quatrième, la porte à gauche. Ne sonne pas trop fort, le bébé des voisins dort !",
+      "questions": [
+        {
+          "id": "fr-a2.u07.r02.q1",
+          "conceptId": "fr-a2.u07.pedir-direccion",
+          "prompt": "À quelle station faut-il descendre ?",
+          "options": [
+            {
+              "text": "Château-Rouge",
+              "correct": true
+            },
+            {
+              "text": "Barbès",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Poulet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ligne 4",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r02.q2",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Que faut-il faire au coin de la rue ?",
+          "options": [
+            {
+              "text": "Tourner à droite",
+              "correct": true
+            },
+            {
+              "text": "Tourner à gauche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Traverser",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Continuer tout droit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r02.q3",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est l'immeuble ?",
+          "options": [
+            {
+              "text": "En face d'une école",
+              "correct": true
+            },
+            {
+              "text": "À côté de la boulangerie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Derrière le métro",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au bout de la rue",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r02.q4",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Pourquoi ne faut-il pas sonner trop fort ?",
+          "options": [
+            {
+              "text": "Le bébé des voisins dort",
+              "correct": true
+            },
+            {
+              "text": "Les voisins travaillent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La sonnette est cassée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est tard",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.r03",
+      "kind": "reading",
+      "title": "Le règlement de l'immeuble",
+      "text": "Règlement de la résidence Les Tilleuls. Fermez toujours la porte d'entrée à clé après vingt-deux heures. Ne laissez pas vos vélos dans l'entrée : utilisez le local au sous-sol. Sortez les poubelles le mardi et le vendredi soir. Ne faites pas de bruit après vingt-deux heures. Il est interdit de fumer dans l'ascenseur et dans l'escalier. En cas de problème, contactez le gardien : il habite au rez-de-chaussée.",
+      "questions": [
+        {
+          "id": "fr-a2.u07.r03.q1",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Que faut-il faire après vingt-deux heures ?",
+          "options": [
+            {
+              "text": "Fermer la porte d'entrée à clé",
+              "correct": true
+            },
+            {
+              "text": "Sortir les poubelles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Laisser les vélos dehors",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Appeler le gardien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r03.q2",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où faut-il mettre les vélos ?",
+          "options": [
+            {
+              "text": "Au sous-sol",
+              "correct": true
+            },
+            {
+              "text": "Dans l'entrée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans l'ascenseur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans la rue",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r03.q3",
+          "conceptId": "fr-a2.u07.imperativo",
+          "prompt": "Quand faut-il sortir les poubelles ?",
+          "options": [
+            {
+              "text": "Le mardi et le vendredi soir",
+              "correct": true
+            },
+            {
+              "text": "Tous les jours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le lundi matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le week-end",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r03.q4",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Où habite le gardien ?",
+          "options": [
+            {
+              "text": "Au rez-de-chaussée",
+              "correct": true
+            },
+            {
+              "text": "Au sous-sol",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au dernier étage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans l'immeuble d'en face",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-a2.u07.r04",
+      "kind": "reading",
+      "title": "Ma maison idéale",
+      "text": "Ma maison idéale est à la campagne, mais pas trop loin d'une petite ville. Elle est en pierre, avec un grand jardin derrière et des arbres fruitiers. Au rez-de-chaussée, il y a une grande cuisine ouverte sur le séjour, avec une cheminée. À l'étage, il y a trois chambres et deux salles de bains. Sous le toit, j'ai un bureau avec une grande fenêtre pour lire et écrire. Et devant la maison, il y a une terrasse pour manger dehors l'été.",
+      "questions": [
+        {
+          "id": "fr-a2.u07.r04.q1",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est la maison idéale ?",
+          "options": [
+            {
+              "text": "À la campagne, près d'une petite ville",
+              "correct": true
+            },
+            {
+              "text": "En plein centre-ville",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au bord de la mer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la montagne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r04.q2",
+          "conceptId": "fr-a2.u07.lugar",
+          "prompt": "Où est le jardin ?",
+          "options": [
+            {
+              "text": "Derrière la maison",
+              "correct": true
+            },
+            {
+              "text": "Devant la maison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À côté de la terrasse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sur le toit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r04.q3",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Qu'est-ce qu'il y a dans le séjour ?",
+          "options": [
+            {
+              "text": "Une cheminée",
+              "correct": true
+            },
+            {
+              "text": "Une baignoire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un bureau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois chambres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-a2.u07.r04.q4",
+          "conceptId": "fr-a2.u07.vivienda",
+          "prompt": "Où est le bureau ?",
+          "options": [
+            {
+              "text": "Sous le toit",
+              "correct": true
+            },
+            {
+              "text": "Au rez-de-chaussée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans le jardin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au sous-sol",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "related": [
+      [
+        "la chambre",
+        "le lit"
+      ],
+      [
+        "la cuisine",
+        "la cuisinière"
+      ],
+      [
+        "la salle de bains",
+        "la baignoire"
+      ],
+      [
+        "le salon",
+        "le canapé"
+      ],
+      [
+        "la salle à manger",
+        "la table"
+      ],
+      [
+        "l'entrée",
+        "le portemanteau"
+      ],
+      [
+        "le bureau",
+        "l'ordinateur"
+      ],
+      [
+        "le balcon",
+        "les plantes"
+      ],
+      [
+        "le jardin",
+        "la pelouse"
+      ],
+      [
+        "le garage",
+        "la voiture"
+      ],
+      [
+        "la cave",
+        "le vin"
+      ],
+      [
+        "le grenier",
+        "les vieux objets"
+      ],
+      [
+        "l'immeuble",
+        "les voisins"
+      ],
+      [
+        "l'ascenseur",
+        "les étages"
+      ],
+      [
+        "la porte",
+        "la clé"
+      ],
+      [
+        "la fenêtre",
+        "les rideaux"
+      ],
+      [
+        "le mur",
+        "le tableau"
+      ],
+      [
+        "le plafond",
+        "la lampe"
+      ],
+      [
+        "le sol",
+        "le tapis"
+      ],
+      [
+        "le frigo",
+        "le froid"
+      ],
+      [
+        "le four",
+        "le gâteau"
+      ],
+      [
+        "le lave-linge",
+        "les vêtements sales"
+      ],
+      [
+        "l'armoire",
+        "les vêtements"
+      ],
+      [
+        "l'étagère",
+        "les livres"
+      ],
+      [
+        "la gare",
+        "les trains"
+      ],
+      [
+        "la poste",
+        "les lettres"
+      ],
+      [
+        "la mairie",
+        "le maire"
+      ],
+      [
+        "l'église",
+        "le clocher"
+      ],
+      [
+        "le feu",
+        "le carrefour"
+      ],
+      [
+        "le trottoir",
+        "les piétons"
+      ]
+    ],
+    "bilingual": [
+      [
+        "el dormitorio",
+        "la chambre"
+      ],
+      [
+        "la cocina",
+        "la cuisine"
+      ],
+      [
+        "el baño",
+        "la salle de bains"
+      ],
+      [
+        "el salón",
+        "le salon"
+      ],
+      [
+        "el comedor",
+        "la salle à manger"
+      ],
+      [
+        "el piso",
+        "l'appartement"
+      ],
+      [
+        "la planta",
+        "l'étage"
+      ],
+      [
+        "la planta baja",
+        "le rez-de-chaussée"
+      ],
+      [
+        "el sótano",
+        "le sous-sol"
+      ],
+      [
+        "el ascensor",
+        "l'ascenseur"
+      ],
+      [
+        "la escalera",
+        "l'escalier"
+      ],
+      [
+        "el alquiler",
+        "le loyer"
+      ],
+      [
+        "el vecino",
+        "le voisin"
+      ],
+      [
+        "el barrio",
+        "le quartier"
+      ],
+      [
+        "el edificio",
+        "l'immeuble"
+      ],
+      [
+        "el sofá",
+        "le canapé"
+      ],
+      [
+        "el sillón",
+        "le fauteuil"
+      ],
+      [
+        "el armario",
+        "l'armoire"
+      ],
+      [
+        "el cajón",
+        "le tiroir"
+      ],
+      [
+        "la nevera",
+        "le frigo"
+      ],
+      [
+        "el horno",
+        "le four"
+      ],
+      [
+        "la lavadora",
+        "le lave-linge"
+      ],
+      [
+        "la calle",
+        "la rue"
+      ],
+      [
+        "la plaza",
+        "la place"
+      ],
+      [
+        "la esquina",
+        "le coin"
+      ],
+      [
+        "el semáforo",
+        "le feu"
+      ],
+      [
+        "el puente",
+        "le pont"
+      ],
+      [
+        "la acera",
+        "le trottoir"
+      ],
+      [
+        "a la derecha",
+        "à droite"
+      ],
+      [
+        "a la izquierda",
+        "à gauche"
+      ],
+      [
+        "todo recto",
+        "tout droit"
+      ],
+      [
+        "cerca",
+        "près"
+      ],
+      [
+        "lejos",
+        "loin"
+      ],
+      [
+        "al lado de",
+        "à côté de"
+      ],
+      [
+        "enfrente de",
+        "en face de"
+      ],
+      [
+        "delante",
+        "devant"
+      ],
+      [
+        "detrás",
+        "derrière"
+      ],
+      [
+        "encima",
+        "sur"
+      ],
+      [
+        "debajo",
+        "sous"
+      ],
+      [
+        "al final de",
+        "au bout de"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p001",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Le poisson n'est pas du poison."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p002",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "La maison a un grand garage."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p003",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Nous choisissons une chemise rose."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p004",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Je cherche le chat de Jean."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p005",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Ma cousine a seize ans."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p006",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Il y a deux oiseaux dans le jardin."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p007",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Le dessert est délicieux."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p008",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Jacques joue aux échecs le jeudi."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p009",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Les enfants sont sages."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p010",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Georges mange des cerises."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p011",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Douze chaises dans la cuisine."
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.p012",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "sentence": "Je suis chez mes voisins."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.p001",
+      "conceptId": "fr-a2.u07.imperativo",
+      "sentence": "Tournez à gauche, puis continuez tout droit."
+    },
+    {
+      "id": "fr-a2.u07.imperativo.p002",
+      "conceptId": "fr-a2.u07.imperativo",
+      "sentence": "Ne partez pas !"
+    },
+    {
+      "id": "fr-a2.u07.imperativo.p003",
+      "conceptId": "fr-a2.u07.imperativo",
+      "sentence": "Viens ici, s'il te plaît !"
+    },
+    {
+      "id": "fr-a2.u07.imperativo.p004",
+      "conceptId": "fr-a2.u07.imperativo",
+      "sentence": "Dépêche-toi, on est en retard !"
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.p001",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "sentence": "Pardon, où est la poste, s'il vous plaît ?"
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.p002",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "sentence": "Pour aller à la gare ?"
+    },
+    {
+      "id": "fr-a2.u07.pedir-direccion.p003",
+      "conceptId": "fr-a2.u07.pedir-direccion",
+      "sentence": "C'est à cinq minutes à pied."
+    },
+    {
+      "id": "fr-a2.u07.lugar.p001",
+      "conceptId": "fr-a2.u07.lugar",
+      "sentence": "Dans mon quartier, il y a un parc en face de la gare."
+    },
+    {
+      "id": "fr-a2.u07.lugar.p002",
+      "conceptId": "fr-a2.u07.lugar",
+      "sentence": "Le chat est sous la table."
+    },
+    {
+      "id": "fr-a2.u07.lugar.p003",
+      "conceptId": "fr-a2.u07.lugar",
+      "sentence": "La banque est à côté du cinéma."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.p001",
+      "conceptId": "fr-a2.u07.vivienda",
+      "sentence": "Mon appartement a trois chambres et une cuisine."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.p002",
+      "conceptId": "fr-a2.u07.vivienda",
+      "sentence": "J'habite au deuxième étage."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.p003",
+      "conceptId": "fr-a2.u07.vivienda",
+      "sentence": "Le loyer est de sept cents euros."
+    },
+    {
+      "id": "fr-a2.u07.vivienda.p004",
+      "conceptId": "fr-a2.u07.vivienda",
+      "sentence": "Le salon est très lumineux."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-a2.u07.w01",
+      "prompt": "Describe tu casa o tu piso a un amigo francés: cuántas habitaciones tiene, cómo son y qué hay en cada una.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u07.vivienda",
+        "fr-a2.u07.lugar"
+      ]
+    },
+    {
+      "id": "fr-a2.u07.w02",
+      "prompt": "Un compañero francés viene a tu casa por primera vez. Explícale cómo llegar desde la estación más cercana.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u07.imperativo",
+        "fr-a2.u07.pedir-direccion",
+        "fr-a2.u07.lugar"
+      ]
+    },
+    {
+      "id": "fr-a2.u07.w03",
+      "prompt": "Describe tu barrio: qué hay, dónde está cada cosa y qué te gusta o no te gusta de él.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u07.lugar",
+        "fr-a2.u07.vivienda"
+      ]
+    },
+    {
+      "id": "fr-a2.u07.w04",
+      "prompt": "Dejas tu piso a unos amigos franceses durante las vacaciones. Escríbeles una nota con instrucciones: lo que deben hacer y lo que no.",
+      "minWords": 40,
+      "maxWords": 60,
+      "conceptIds": [
+        "fr-a2.u07.imperativo",
+        "fr-a2.u07.vivienda"
+      ]
+    },
+    {
+      "id": "fr-a2.u07.x01",
+      "prompt": "Examen. Buscas un compañero de piso. Escribe un anuncio para una web francesa: describe el piso, el barrio, el alquiler y las normas de la casa.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u07.vivienda",
+        "fr-a2.u07.lugar",
+        "fr-a2.u07.imperativo"
+      ],
+      "exam": true
+    },
+    {
+      "id": "fr-a2.u07.x02",
+      "prompt": "Examen. Un amigo francés va a alojarse en tu casa mientras tú estás de viaje. Escríbele un correo explicando cómo llegar, cómo es la casa, qué hay cerca y qué debe hacer antes de irse.",
+      "minWords": 60,
+      "maxWords": 80,
+      "conceptIds": [
+        "fr-a2.u07.imperativo",
+        "fr-a2.u07.pedir-direccion",
+        "fr-a2.u07.lugar",
+        "fr-a2.u07.vivienda"
+      ],
+      "exam": true
+    }
+  ]
+}
