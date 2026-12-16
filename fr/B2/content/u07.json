@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u07",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b2.u07.estilo-indirecto-pasado.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b2.u07.estilo-indirecto-pasado.e011",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Je travaille ici.» → Il a dit qu'il ___ là.",
+      "options": [
+        {
+          "text": "travaillait",
+          "correct": true
+        },
+        {
+          "text": "travaille",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        },
+        {
+          "text": "avait travaillé",
+          "why": "Presente → imparfait."
+        },
+        {
+          "text": "travaillerait",
+          "why": "Presente → imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e012",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«J'ai perdu mes clés.» → Elle a dit qu'elle ___ ses clés.",
+      "options": [
+        {
+          "text": "avait perdu",
+          "correct": true
+        },
+        {
+          "text": "a perdu",
+          "why": "Passé composé → plus-que-parfait."
+        },
+        {
+          "text": "perdait",
+          "why": "Es anterior: plus-que-parfait."
+        },
+        {
+          "text": "perdrait",
+          "why": "Es anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e013",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«J'aurai fini lundi.» → Il a dit qu'il ___ fini le lundi suivant.",
+      "options": [
+        {
+          "text": "aurait",
+          "correct": true
+        },
+        {
+          "text": "aura",
+          "why": "Futur antérieur → conditionnel passé."
+        },
+        {
+          "text": "avait",
+          "why": "Futur antérieur → conditionnel passé."
+        },
+        {
+          "text": "eut",
+          "why": "Es passé antérieur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e014",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Est-ce que tu as compris ?» → Il m'a demandé ___ j'avais compris.",
+      "options": [
+        {
+          "text": "si",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Pregunta de sí o no: si."
+        },
+        {
+          "text": "ce que",
+          "why": "Es pregunta abierta."
+        },
+        {
+          "text": "est-ce que",
+          "why": "Desaparece."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e015",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Cette semaine, je suis occupé.» → Il a dit que ___ il était occupé.",
+      "options": [
+        {
+          "text": "cette semaine-là",
+          "correct": true
+        },
+        {
+          "text": "cette semaine",
+          "why": "En pasado: cette semaine-là."
+        },
+        {
+          "text": "la semaine prochaine",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "la veille",
+          "why": "Es el día anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e016",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«La semaine prochaine» en estilo indirecto pasado:",
+      "options": [
+        {
+          "text": "la semaine suivante",
+          "correct": true
+        },
+        {
+          "text": "la semaine prochaine",
+          "why": "Cambia a suivante."
+        },
+        {
+          "text": "la semaine précédente",
+          "why": "Es la anterior."
+        },
+        {
+          "text": "cette semaine",
+          "why": "Es suivante."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e017",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Il y a deux jours» en estilo indirecto pasado:",
+      "options": [
+        {
+          "text": "deux jours plus tôt",
+          "correct": true
+        },
+        {
+          "text": "il y a deux jours",
+          "why": "Cambia: plus tôt."
+        },
+        {
+          "text": "deux jours plus tard",
+          "why": "Es después."
+        },
+        {
+          "text": "dans deux jours",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e018",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Si j'avais le temps, je viendrais.» → Il a dit que s'il avait le temps, il ___.",
+      "options": [
+        {
+          "text": "viendrait",
+          "correct": true
+        },
+        {
+          "text": "viendra",
+          "why": "El condicional no cambia."
+        },
+        {
+          "text": "venait",
+          "why": "No cambia."
+        },
+        {
+          "text": "serait venu",
+          "why": "No cambia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e019",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Ne touche pas !» → Elle m'a dit ___ toucher.",
+      "options": [
+        {
+          "text": "de ne pas",
+          "correct": true
+        },
+        {
+          "text": "ne pas de",
+          "why": "Orden: de ne pas."
+        },
+        {
+          "text": "que ne pas",
+          "why": "Imperativo: de + infinitivo."
+        },
+        {
+          "text": "de pas",
+          "why": "Falta ne."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e020",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Quel temps fait-il ?» → Il a demandé quel temps il ___.",
+      "options": [
+        {
+          "text": "faisait",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        },
+        {
+          "text": "fera",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        },
+        {
+          "text": "avait fait",
+          "why": "Presente → imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e011",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un navigateur» (informática) es…",
+      "options": [
+        {
+          "text": "un navegador",
+          "correct": true
+        },
+        {
+          "text": "un marinero solo",
+          "why": "Aquí es navegador."
+        },
+        {
+          "text": "un buscador",
+          "why": "Es un moteur de recherche."
+        },
+        {
+          "text": "una red",
+          "why": "Es un réseau."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e012",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un moteur de recherche» es…",
+      "options": [
+        {
+          "text": "un buscador",
+          "correct": true
+        },
+        {
+          "text": "un motor de coche",
+          "why": "Aquí es buscador."
+        },
+        {
+          "text": "un investigador",
+          "why": "Es un chercheur."
+        },
+        {
+          "text": "un navegador",
+          "why": "Es un navigateur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e013",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Une pièce jointe» es…",
+      "options": [
+        {
+          "text": "un archivo adjunto",
+          "correct": true
+        },
+        {
+          "text": "una pieza unida",
+          "why": "Es adjunto."
+        },
+        {
+          "text": "una juntura",
+          "why": "Es adjunto."
+        },
+        {
+          "text": "un enlace",
+          "why": "Es un lien."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e014",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un lien» es…",
+      "options": [
+        {
+          "text": "un enlace",
+          "correct": true
+        },
+        {
+          "text": "un lino",
+          "why": "Es le lin."
+        },
+        {
+          "text": "una línea",
+          "why": "Es une ligne."
+        },
+        {
+          "text": "un león",
+          "why": "Es un lion."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e015",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Se connecter» significa…",
+      "options": [
+        {
+          "text": "iniciar sesión, conectarse",
+          "correct": true
+        },
+        {
+          "text": "conectar cables solo",
+          "why": "Es iniciar sesión."
+        },
+        {
+          "text": "desconectarse",
+          "why": "Es se déconnecter."
+        },
+        {
+          "text": "comentar",
+          "why": "Es commenter."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e016",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Une application» es…",
+      "options": [
+        {
+          "text": "una aplicación",
+          "correct": true
+        },
+        {
+          "text": "una aplicación de pomada solo",
+          "why": "Es app."
+        },
+        {
+          "text": "una aplicación de leyes",
+          "why": "Es app."
+        },
+        {
+          "text": "una solicitud",
+          "why": "Es une demande."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e017",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Le nuage» (informática) es…",
+      "options": [
+        {
+          "text": "la nube",
+          "correct": true
+        },
+        {
+          "text": "la niebla",
+          "why": "Es le brouillard."
+        },
+        {
+          "text": "la lluvia",
+          "why": "Es la pluie."
+        },
+        {
+          "text": "la red",
+          "why": "Es le réseau."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e018",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un ordinateur portable» es…",
+      "options": [
+        {
+          "text": "un portátil",
+          "correct": true
+        },
+        {
+          "text": "un teléfono",
+          "why": "Es un portable (móvil) solo."
+        },
+        {
+          "text": "un ordenador de sobremesa",
+          "why": "Es fixe."
+        },
+        {
+          "text": "una tableta",
+          "why": "Es une tablette."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e019",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Une cyberattaque» es…",
+      "options": [
+        {
+          "text": "un ciberataque",
+          "correct": true
+        },
+        {
+          "text": "un cibercafé",
+          "why": "Es un cybercafé."
+        },
+        {
+          "text": "un virus de gripe",
+          "why": "Es ciberataque."
+        },
+        {
+          "text": "un apagón",
+          "why": "Es une panne."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e020",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un algorithme» es…",
+      "options": [
+        {
+          "text": "un algoritmo",
+          "correct": true
+        },
+        {
+          "text": "un logaritmo",
+          "why": "Es un logarithme."
+        },
+        {
+          "text": "un ritmo",
+          "why": "Es un rythme."
+        },
+        {
+          "text": "un álbum",
+          "why": "Es un album."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e011",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Je veux dire par là que…» sirve para…",
+      "options": [
+        {
+          "text": "aclarar lo dicho",
+          "correct": true
+        },
+        {
+          "text": "cambiar de tema",
+          "why": "Aclara."
+        },
+        {
+          "text": "concluir",
+          "why": "Aclara."
+        },
+        {
+          "text": "preguntar",
+          "why": "Aclara."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e012",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Ce qui revient à dire que…» significa…",
+      "options": [
+        {
+          "text": "lo que equivale a decir que…",
+          "correct": true
+        },
+        {
+          "text": "lo que vuelve a decir",
+          "why": "Es equivale."
+        },
+        {
+          "text": "dicho de nuevo",
+          "why": "Es equivale."
+        },
+        {
+          "text": "lo que contradice",
+          "why": "Es equivale."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e013",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«À savoir» significa…",
+      "options": [
+        {
+          "text": "a saber, es decir",
+          "correct": true
+        },
+        {
+          "text": "para saber",
+          "why": "Es a saber."
+        },
+        {
+          "text": "sabiendo",
+          "why": "Es a saber."
+        },
+        {
+          "text": "sin saber",
+          "why": "Es a saber."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e014",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«En clair» significa…",
+      "options": [
+        {
+          "text": "dicho claramente",
+          "correct": true
+        },
+        {
+          "text": "en la claridad",
+          "why": "Es dicho claramente."
+        },
+        {
+          "text": "en el claro",
+          "why": "Es dicho claramente."
+        },
+        {
+          "text": "en blanco",
+          "why": "Es dicho claramente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e015",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Pour le dire simplement» sirve para…",
+      "options": [
+        {
+          "text": "simplificar",
+          "correct": true
+        },
+        {
+          "text": "complicar",
+          "why": "Simplifica."
+        },
+        {
+          "text": "citar",
+          "why": "Simplifica."
+        },
+        {
+          "text": "negar",
+          "why": "Simplifica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e016",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Pouvez-vous préciser ?» sirve para…",
+      "options": [
+        {
+          "text": "pedir más detalle",
+          "correct": true
+        },
+        {
+          "text": "dar las gracias",
+          "why": "Pide detalle."
+        },
+        {
+          "text": "cerrar",
+          "why": "Pide detalle."
+        },
+        {
+          "text": "discrepar",
+          "why": "Pide detalle."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e017",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Ou plutôt» sirve para…",
+      "options": [
+        {
+          "text": "corregirse",
+          "correct": true
+        },
+        {
+          "text": "añadir",
+          "why": "Corrige."
+        },
+        {
+          "text": "oponer",
+          "why": "Corrige."
+        },
+        {
+          "text": "concluir",
+          "why": "Corrige."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e018",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Je reformule» significa…",
+      "options": [
+        {
+          "text": "lo digo de otra manera",
+          "correct": true
+        },
+        {
+          "text": "lo repito igual",
+          "why": "Es de otra manera."
+        },
+        {
+          "text": "me callo",
+          "why": "Es reformular."
+        },
+        {
+          "text": "lo niego",
+          "why": "Es reformular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e019",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Notamment» significa…",
+      "options": [
+        {
+          "text": "en particular",
+          "correct": true
+        },
+        {
+          "text": "notablemente mejor",
+          "why": "Es en particular."
+        },
+        {
+          "text": "nada",
+          "why": "Es en particular."
+        },
+        {
+          "text": "normalmente",
+          "why": "Es normalement."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e020",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Par exemple» y «notamment» sirven para…",
+      "options": [
+        {
+          "text": "ilustrar",
+          "correct": true
+        },
+        {
+          "text": "oponer",
+          "why": "Ilustran."
+        },
+        {
+          "text": "concluir",
+          "why": "Ilustran."
+        },
+        {
+          "text": "dudar",
+          "why": "Ilustran."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e021",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Je pars.» → Il a dit qu'il ___.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "Présent → imparfait."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e012",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e022",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«J'ai fini.» → Elle a dit qu'elle ___ fini.",
@@ -744,7 +1464,7 @@
       "explanation": "Passé composé → plus-que-parfait."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e013",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e023",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Je viendrai.» → Tu as dit que tu ___.",
@@ -754,7 +1474,7 @@
       "explanation": "Futur → conditionnel."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e014",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e024",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Tu as faim ?» → Il m'a demandé ___ j'avais faim.",
@@ -764,7 +1484,7 @@
       "explanation": "Pregunta cerrada: si."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e015",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e025",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "Demain → le ___.",
@@ -774,7 +1494,7 @@
       "explanation": "Le lendemain."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e016",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e026",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "Hier → la ___.",
@@ -784,7 +1504,7 @@
       "explanation": "La veille."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e017",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e027",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Qu'est-ce qui se passe ?» → Il a demandé ___ se passait.",
@@ -794,7 +1514,7 @@
       "explanation": "→ ce qui."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e018",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e028",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Où vas-tu ?» → Elle m'a demandé où j'___.",
@@ -804,7 +1524,7 @@
       "explanation": "Présent → imparfait."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e019",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e029",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Je vous appellerai.» → Il a promis qu'il nous ___.",
@@ -814,7 +1534,7 @@
       "explanation": "Futur → conditionnel."
     },
     {
-      "id": "fr-b2.u07.estilo-indirecto-pasado.e020",
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e030",
       "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
       "type": "gap",
       "prompt": "«Partez !» → Il nous a ordonné ___ partir.",
@@ -824,7 +1544,7 @@
       "explanation": "Orden: de + infinitivo."
     },
     {
-      "id": "fr-b2.u07.tic.e011",
+      "id": "fr-b2.u07.tic.e021",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Programa informático: un ___.",
@@ -834,7 +1554,7 @@
       "explanation": "Un logiciel."
     },
     {
-      "id": "fr-b2.u07.tic.e012",
+      "id": "fr-b2.u07.tic.e022",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Descargar: ___.",
@@ -844,7 +1564,7 @@
       "explanation": "Télécharger."
     },
     {
-      "id": "fr-b2.u07.tic.e013",
+      "id": "fr-b2.u07.tic.e023",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Actualización: une mise à ___.",
@@ -854,7 +1574,7 @@
       "explanation": "Une mise à jour."
     },
     {
-      "id": "fr-b2.u07.tic.e014",
+      "id": "fr-b2.u07.tic.e024",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Guardar (copia): ___.",
@@ -864,7 +1584,7 @@
       "explanation": "Sauvegarder."
     },
     {
-      "id": "fr-b2.u07.tic.e015",
+      "id": "fr-b2.u07.tic.e025",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Contraseña: un mot de ___.",
@@ -874,7 +1594,7 @@
       "explanation": "Un mot de passe."
     },
     {
-      "id": "fr-b2.u07.tic.e016",
+      "id": "fr-b2.u07.tic.e026",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Archivo: un ___.",
@@ -884,7 +1604,7 @@
       "explanation": "Un fichier."
     },
     {
-      "id": "fr-b2.u07.tic.e017",
+      "id": "fr-b2.u07.tic.e027",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Pantalla: un ___.",
@@ -894,7 +1614,7 @@
       "explanation": "Un écran."
     },
     {
-      "id": "fr-b2.u07.tic.e018",
+      "id": "fr-b2.u07.tic.e028",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Teclado: un ___.",
@@ -904,7 +1624,7 @@
       "explanation": "Un clavier."
     },
     {
-      "id": "fr-b2.u07.tic.e019",
+      "id": "fr-b2.u07.tic.e029",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Datos personales: les ___ personnelles.",
@@ -914,7 +1634,7 @@
       "explanation": "Les données."
     },
     {
-      "id": "fr-b2.u07.tic.e020",
+      "id": "fr-b2.u07.tic.e030",
       "conceptId": "fr-b2.u07.tic",
       "type": "gap",
       "prompt": "Ratón: une ___.",
@@ -924,7 +1644,7 @@
       "explanation": "Une souris."
     },
     {
-      "id": "fr-b2.u07.reformular.e011",
+      "id": "fr-b2.u07.reformular.e021",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "En d'autres ___ …",
@@ -934,7 +1654,7 @@
       "explanation": "En d'autres termes."
     },
     {
-      "id": "fr-b2.u07.reformular.e012",
+      "id": "fr-b2.u07.reformular.e022",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Autrement ___ …",
@@ -944,7 +1664,7 @@
       "explanation": "Autrement dit."
     },
     {
-      "id": "fr-b2.u07.reformular.e013",
+      "id": "fr-b2.u07.reformular.e023",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "C'est-à-___ …",
@@ -954,7 +1674,7 @@
       "explanation": "C'est-à-dire."
     },
     {
-      "id": "fr-b2.u07.reformular.e014",
+      "id": "fr-b2.u07.reformular.e024",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Ce que je veux ___, c'est que…",
@@ -964,7 +1684,7 @@
       "explanation": "Ce que je veux dire."
     },
     {
-      "id": "fr-b2.u07.reformular.e015",
+      "id": "fr-b2.u07.reformular.e025",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Qu'entendez-vous ___ là ?",
@@ -974,7 +1694,7 @@
       "explanation": "Qu'entendez-vous par là."
     },
     {
-      "id": "fr-b2.u07.reformular.e016",
+      "id": "fr-b2.u07.reformular.e026",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Pour ainsi ___ …",
@@ -984,7 +1704,7 @@
       "explanation": "Pour ainsi dire."
     },
     {
-      "id": "fr-b2.u07.reformular.e017",
+      "id": "fr-b2.u07.reformular.e027",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Plus ___ (exactamente), …",
@@ -994,7 +1714,7 @@
       "explanation": "Plus précisément."
     },
     {
-      "id": "fr-b2.u07.reformular.e018",
+      "id": "fr-b2.u07.reformular.e028",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Je m'___ (me explico).",
@@ -1004,7 +1724,7 @@
       "explanation": "Je m'explique."
     },
     {
-      "id": "fr-b2.u07.reformular.e019",
+      "id": "fr-b2.u07.reformular.e029",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Trois ans, ___ (es decir) 36 mois.",
@@ -1014,7 +1734,7 @@
       "explanation": "Soit."
     },
     {
-      "id": "fr-b2.u07.reformular.e020",
+      "id": "fr-b2.u07.reformular.e030",
       "conceptId": "fr-b2.u07.reformular",
       "type": "gap",
       "prompt": "Si je ___ bien… (entiendo)",
@@ -1022,6 +1742,308 @@
         "comprends"
       ],
       "explanation": "Si je comprends bien."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e031",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Je travaille ici.» → Il a dit qu'il ___ là. (escríbelo)",
+      "answers": [
+        "travaillait"
+      ],
+      "explanation": "Travaillait."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e032",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«J'ai perdu mes clés.» → Elle a dit qu'elle ___ perdu ses clés.",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Avait perdu."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e033",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«J'aurai fini.» → Il a dit qu'il ___ fini.",
+      "answers": [
+        "aurait"
+      ],
+      "explanation": "Aurait fini."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e034",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Est-ce que tu as compris ?» → Il m'a demandé ___ j'avais compris. (escríbelo)",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Si."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e035",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "La semaine prochaine → la semaine ___.",
+      "answers": [
+        "suivante"
+      ],
+      "explanation": "Suivante."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e036",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "Il y a deux jours → deux jours plus ___.",
+      "answers": [
+        "tôt"
+      ],
+      "explanation": "Plus tôt."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e037",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Ne touche pas !» → Elle m'a dit de ne pas ___.",
+      "answers": [
+        "toucher"
+      ],
+      "explanation": "Toucher."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e038",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Quel temps fait-il ?» → Il a demandé quel temps il ___. (escríbelo)",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Faisait."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e039",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "Aujourd'hui → ce ___-là.",
+      "answers": [
+        "jour"
+      ],
+      "explanation": "Ce jour-là."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e040",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«J'irai à Rome.» → Il a dit qu'il ___ à Rome.",
+      "answers": [
+        "irait"
+      ],
+      "explanation": "Irait."
+    },
+    {
+      "id": "fr-b2.u07.tic.e031",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Un ___ (navegador).",
+      "answers": [
+        "navigateur"
+      ],
+      "explanation": "Un navigateur."
+    },
+    {
+      "id": "fr-b2.u07.tic.e032",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Un moteur de ___ (buscador).",
+      "answers": [
+        "recherche"
+      ],
+      "explanation": "Moteur de recherche."
+    },
+    {
+      "id": "fr-b2.u07.tic.e033",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Une pièce ___ (adjunto).",
+      "answers": [
+        "jointe"
+      ],
+      "explanation": "Pièce jointe."
+    },
+    {
+      "id": "fr-b2.u07.tic.e034",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Un ___ (enlace).",
+      "answers": [
+        "lien"
+      ],
+      "explanation": "Un lien."
+    },
+    {
+      "id": "fr-b2.u07.tic.e035",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Se ___ (conectarse).",
+      "answers": [
+        "connecter"
+      ],
+      "explanation": "Se connecter."
+    },
+    {
+      "id": "fr-b2.u07.tic.e036",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Le ___ (la nube).",
+      "answers": [
+        "nuage",
+        "cloud"
+      ],
+      "explanation": "Le nuage."
+    },
+    {
+      "id": "fr-b2.u07.tic.e037",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Un ordinateur ___ (portátil).",
+      "answers": [
+        "portable"
+      ],
+      "explanation": "Ordinateur portable."
+    },
+    {
+      "id": "fr-b2.u07.tic.e038",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Une ___ (ciberataque).",
+      "answers": [
+        "cyberattaque"
+      ],
+      "explanation": "Une cyberattaque."
+    },
+    {
+      "id": "fr-b2.u07.tic.e039",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Un ___ (algoritmo).",
+      "answers": [
+        "algorithme"
+      ],
+      "explanation": "Un algorithme."
+    },
+    {
+      "id": "fr-b2.u07.tic.e040",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Une ___ (aplicación).",
+      "answers": [
+        "application",
+        "appli"
+      ],
+      "explanation": "Une application."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e031",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Je veux dire par ___ que…",
+      "answers": [
+        "là"
+      ],
+      "explanation": "Par là."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e032",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Ce qui revient à ___ que…",
+      "answers": [
+        "dire"
+      ],
+      "explanation": "Revient à dire."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e033",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "À ___ (a saber)…",
+      "answers": [
+        "savoir"
+      ],
+      "explanation": "À savoir."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e034",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "En ___ (claramente)…",
+      "answers": [
+        "clair"
+      ],
+      "explanation": "En clair."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e035",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Pour le dire ___ (simplemente)…",
+      "answers": [
+        "simplement"
+      ],
+      "explanation": "Simplement."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e036",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Pouvez-vous ___ (precisar) ?",
+      "answers": [
+        "préciser"
+      ],
+      "explanation": "Préciser."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e037",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Ou ___ (mejor dicho)…",
+      "answers": [
+        "plutôt"
+      ],
+      "explanation": "Ou plutôt."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e038",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Je ___ (reformulo).",
+      "answers": [
+        "reformule"
+      ],
+      "explanation": "Je reformule."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e039",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "___ (en particular) les jeunes.",
+      "answers": [
+        "Notamment"
+      ],
+      "explanation": "Notamment."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e040",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Par ___ (por ejemplo)…",
+      "answers": [
+        "exemple"
+      ],
+      "explanation": "Par exemple."
     }
   ],
   "comprehension": [
