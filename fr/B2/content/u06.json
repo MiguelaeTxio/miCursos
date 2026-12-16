@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u06",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b2.u06.consecuencia-b2.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b2.u06.consecuencia-b2.e011",
       "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«D'où» va seguido de…",
+      "options": [
+        {
+          "text": "un sustantivo",
+          "correct": true
+        },
+        {
+          "text": "un verbo conjugado",
+          "why": "D'où + sustantivo."
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Sustantivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Sustantivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e012",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il a ___ mangé qu'il a eu mal au ventre.",
+      "options": [
+        {
+          "text": "tant",
+          "correct": true
+        },
+        {
+          "text": "si",
+          "why": "Con verbo: tant o tellement."
+        },
+        {
+          "text": "tel",
+          "why": "Tel va con sustantivo."
+        },
+        {
+          "text": "trop",
+          "why": "Trop… pour."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e013",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "C'était une ___ catastrophe que le pays a déclaré l'urgence.",
+      "options": [
+        {
+          "text": "telle",
+          "correct": true
+        },
+        {
+          "text": "tel",
+          "why": "Concuerda: telle."
+        },
+        {
+          "text": "si",
+          "why": "Con sustantivo: tel."
+        },
+        {
+          "text": "tant",
+          "why": "Tant de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e014",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«C'est pourquoi» equivale a…",
+      "options": [
+        {
+          "text": "por eso",
+          "correct": true
+        },
+        {
+          "text": "por qué",
+          "why": "Es pourquoi solo."
+        },
+        {
+          "text": "porque",
+          "why": "Es parce que."
+        },
+        {
+          "text": "aunque",
+          "why": "Es bien que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e015",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«Ainsi» al inicio puede expresar…",
+      "options": [
+        {
+          "text": "consecuencia",
+          "correct": true
+        },
+        {
+          "text": "oposición",
+          "why": "Consecuencia."
+        },
+        {
+          "text": "concesión",
+          "why": "Consecuencia."
+        },
+        {
+          "text": "duda",
+          "why": "Consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e016",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«Si bien que» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Consecuencia real: indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "condicional",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e017",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il fait trop chaud ___ travailler.",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Trop… pour."
+        },
+        {
+          "text": "de",
+          "why": "Trop… pour."
+        },
+        {
+          "text": "à",
+          "why": "Trop… pour."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e018",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«Du coup» (oral) equivale a…",
+      "options": [
+        {
+          "text": "par conséquent",
+          "correct": true
+        },
+        {
+          "text": "tout à coup",
+          "why": "Es de repente."
+        },
+        {
+          "text": "pourtant",
+          "why": "Opone."
+        },
+        {
+          "text": "parce que",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e019",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il y a eu une panne, ___ le retard du train.",
+      "options": [
+        {
+          "text": "d'où",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "D'où + sustantivo."
+        },
+        {
+          "text": "donc",
+          "why": "Donc va con oración."
+        },
+        {
+          "text": "car",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e020",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«En conséquence» significa…",
+      "options": [
+        {
+          "text": "en consecuencia",
+          "correct": true
+        },
+        {
+          "text": "en conciencia",
+          "why": "Es en consecuencia."
+        },
+        {
+          "text": "en consonancia",
+          "why": "Es en consecuencia."
+        },
+        {
+          "text": "en conclusión",
+          "why": "Es en conclusion."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e011",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Il s'est fait ___ les cheveux.",
+      "options": [
+        {
+          "text": "couper",
+          "correct": true
+        },
+        {
+          "text": "coupé",
+          "why": "Se faire + infinitivo."
+        },
+        {
+          "text": "coupés",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "coupant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e012",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "«Il s'est fait renverser par une voiture» significa…",
+      "options": [
+        {
+          "text": "lo atropelló un coche",
+          "correct": true
+        },
+        {
+          "text": "atropelló a un coche",
+          "why": "Él sufre."
+        },
+        {
+          "text": "se volcó con el coche",
+          "why": "Él sufre."
+        },
+        {
+          "text": "hizo volcar un coche",
+          "why": "Él sufre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e013",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Pasiva de «On construira un barrage»:",
+      "options": [
+        {
+          "text": "Un barrage sera construit.",
+          "correct": true
+        },
+        {
+          "text": "Un barrage est construit.",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Un barrage a construit.",
+          "why": "Falta être."
+        },
+        {
+          "text": "Un barrage se construira par…",
+          "why": "No va con agente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e014",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "La pasiva pronominal («ça se mange») suele expresar…",
+      "options": [
+        {
+          "text": "un uso o norma general",
+          "correct": true
+        },
+        {
+          "text": "una acción puntual con agente",
+          "why": "Es general, sin agente."
+        },
+        {
+          "text": "un deseo",
+          "why": "Es norma."
+        },
+        {
+          "text": "el futuro",
+          "why": "Es norma."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e015",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "La décision ___ par le maire.",
+      "options": [
+        {
+          "text": "a été prise",
+          "correct": true
+        },
+        {
+          "text": "s'est prise",
+          "why": "Con agente: être + participio."
+        },
+        {
+          "text": "a pris",
+          "why": "Es activa."
+        },
+        {
+          "text": "est prenant",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e016",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Elle s'est fait ___ (operar).",
+      "options": [
+        {
+          "text": "opérer",
+          "correct": true
+        },
+        {
+          "text": "opérée",
+          "why": "Se faire + infinitivo."
+        },
+        {
+          "text": "opéré",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "opérant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e017",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "«Se laisser faire» significa…",
+      "options": [
+        {
+          "text": "dejarse hacer",
+          "correct": true
+        },
+        {
+          "text": "hacerse a sí mismo",
+          "why": "Es dejarse."
+        },
+        {
+          "text": "hacerse rico",
+          "why": "Es dejarse."
+        },
+        {
+          "text": "negarse",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e018",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Les plastiques ___ difficilement.",
+      "options": [
+        {
+          "text": "se dégradent",
+          "correct": true
+        },
+        {
+          "text": "dégradent",
+          "why": "Pasiva pronominal."
+        },
+        {
+          "text": "sont dégrader",
+          "why": "Participio."
+        },
+        {
+          "text": "se dégrader",
+          "why": "Conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e019",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "La plage ___ chaque matin.",
+      "options": [
+        {
+          "text": "est nettoyée",
+          "correct": true
+        },
+        {
+          "text": "est nettoyé",
+          "why": "Plage es femenino."
+        },
+        {
+          "text": "nettoie",
+          "why": "Falta pasiva."
+        },
+        {
+          "text": "s'est nettoyer",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e020",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Ils se sont vu ___ une amende.",
+      "options": [
+        {
+          "text": "infliger",
+          "correct": true
+        },
+        {
+          "text": "infligé",
+          "why": "Se voir + infinitivo."
+        },
+        {
+          "text": "infligés",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "infligeant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e011",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«La déforestation» es…",
+      "options": [
+        {
+          "text": "la deforestación",
+          "correct": true
+        },
+        {
+          "text": "la reforestación",
+          "why": "Es le reboisement."
+        },
+        {
+          "text": "la forma",
+          "why": "Es la forme."
+        },
+        {
+          "text": "la deformación",
+          "why": "Es la déformation."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e012",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Le compost» es…",
+      "options": [
+        {
+          "text": "el compost, abono orgánico",
+          "correct": true
+        },
+        {
+          "text": "la compostura",
+          "why": "Es la tenue."
+        },
+        {
+          "text": "el compuesto químico",
+          "why": "Es le composé."
+        },
+        {
+          "text": "la composición",
+          "why": "Es la composition."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e013",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Les inondations» son…",
+      "options": [
+        {
+          "text": "las inundaciones",
+          "correct": true
+        },
+        {
+          "text": "las ondas",
+          "why": "Son les ondes."
+        },
+        {
+          "text": "las innovaciones",
+          "why": "Son les innovations."
+        },
+        {
+          "text": "las sequías",
+          "why": "Son les sécheresses."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e014",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Une espèce menacée» es…",
+      "options": [
+        {
+          "text": "una especie amenazada",
+          "correct": true
+        },
+        {
+          "text": "una especia",
+          "why": "Es une épice."
+        },
+        {
+          "text": "un espacio protegido",
+          "why": "Es un espace protégé."
+        },
+        {
+          "text": "una especie extinguida",
+          "why": "Es disparue."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e015",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Le développement durable» es…",
+      "options": [
+        {
+          "text": "el desarrollo sostenible",
+          "correct": true
+        },
+        {
+          "text": "el desarrollo duro",
+          "why": "Es sostenible."
+        },
+        {
+          "text": "el desarrollo duradero de un edificio",
+          "why": "Es sostenible."
+        },
+        {
+          "text": "el crecimiento rápido",
+          "why": "Es sostenible."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e016",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Les pesticides» son…",
+      "options": [
+        {
+          "text": "los pesticidas",
+          "correct": true
+        },
+        {
+          "text": "las pestañas",
+          "why": "Son les cils."
+        },
+        {
+          "text": "las pesas",
+          "why": "Son les poids."
+        },
+        {
+          "text": "las pestes",
+          "why": "Son les pestes."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e017",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«La couche d'ozone» es…",
+      "options": [
+        {
+          "text": "la capa de ozono",
+          "correct": true
+        },
+        {
+          "text": "la cama de ozono",
+          "why": "Es capa."
+        },
+        {
+          "text": "la costa",
+          "why": "Es la côte."
+        },
+        {
+          "text": "el coche eléctrico",
+          "why": "Es la voiture électrique."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e018",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Économiser l'énergie» significa…",
+      "options": [
+        {
+          "text": "ahorrar energía",
+          "correct": true
+        },
+        {
+          "text": "economizar en sentido de gastar",
+          "why": "Es ahorrar."
+        },
+        {
+          "text": "producir energía",
+          "why": "Es produire."
+        },
+        {
+          "text": "vender energía",
+          "why": "Es vendre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e019",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Les transports en commun» son…",
+      "options": [
+        {
+          "text": "el transporte público",
+          "correct": true
+        },
+        {
+          "text": "el transporte comunitario privado",
+          "why": "Es público."
+        },
+        {
+          "text": "el coche compartido",
+          "why": "Es le covoiturage."
+        },
+        {
+          "text": "los camiones",
+          "why": "Son les camions."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e020",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Le covoiturage» es…",
+      "options": [
+        {
+          "text": "compartir coche",
+          "correct": true
+        },
+        {
+          "text": "la covacha",
+          "why": "Es compartir coche."
+        },
+        {
+          "text": "el alquiler de coches",
+          "why": "Es la location."
+        },
+        {
+          "text": "el taxi",
+          "why": "Es le taxi."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e021",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Il a ___ (tanto) travaillé qu'il est épuisé.",
       "answers": [
@@ -735,7 +1455,7 @@
       "explanation": "Tellement / tant… que."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e012",
+      "id": "fr-b2.u06.consecuencia-b2.e022",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Il y avait ___ de bruit que je n'entendais rien.",
@@ -746,7 +1466,7 @@
       "explanation": "Tant de / tellement de."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e013",
+      "id": "fr-b2.u06.consecuencia-b2.e023",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Les pluies ont été fortes, d'___ les inondations.",
@@ -756,7 +1476,7 @@
       "explanation": "D'où + sustantivo."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e014",
+      "id": "fr-b2.u06.consecuencia-b2.e024",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Il pleuvait, si ___ que le match a été annulé.",
@@ -766,7 +1486,7 @@
       "explanation": "Si bien que."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e015",
+      "id": "fr-b2.u06.consecuencia-b2.e025",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Elle est ___ (tan) gentille que tout le monde l'aime.",
@@ -777,7 +1497,7 @@
       "explanation": "Si / tellement + adjetivo."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e016",
+      "id": "fr-b2.u06.consecuencia-b2.e026",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Au ___ que…",
@@ -787,7 +1507,7 @@
       "explanation": "Au point que."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e017",
+      "id": "fr-b2.u06.consecuencia-b2.e027",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Par ___ (por consiguiente), il faut agir.",
@@ -797,7 +1517,7 @@
       "explanation": "Par conséquent."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e018",
+      "id": "fr-b2.u06.consecuencia-b2.e028",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "La chaleur était ___ que les arbres sont morts.",
@@ -807,7 +1527,7 @@
       "explanation": "Tel / telle… que."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e019",
+      "id": "fr-b2.u06.consecuencia-b2.e029",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "De ___ que tout le monde l'a su.",
@@ -817,7 +1537,7 @@
       "explanation": "De sorte que."
     },
     {
-      "id": "fr-b2.u06.consecuencia-b2.e020",
+      "id": "fr-b2.u06.consecuencia-b2.e030",
       "conceptId": "fr-b2.u06.consecuencia-b2",
       "type": "gap",
       "prompt": "Il a ___ (tanto) d'amis qu'il sort tous les soirs.",
@@ -828,7 +1548,7 @@
       "explanation": "Tant de."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e011",
+      "id": "fr-b2.u06.pasiva-se-faire.e021",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Il s'est fait ___ (voler) son sac.",
@@ -838,7 +1558,7 @@
       "explanation": "Se faire + infinitivo."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e012",
+      "id": "fr-b2.u06.pasiva-se-faire.e022",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Le papier se ___ (recycler) bien.",
@@ -848,7 +1568,7 @@
       "explanation": "Pasiva pronominal."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e013",
+      "id": "fr-b2.u06.pasiva-se-faire.e023",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Elle s'est ___ opérer hier.",
@@ -858,7 +1578,7 @@
       "explanation": "Se faire: fait invariable."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e014",
+      "id": "fr-b2.u06.pasiva-se-faire.e024",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Les arbres ont été ___ (couper).",
@@ -868,7 +1588,7 @@
       "explanation": "Pasiva: concuerda."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e015",
+      "id": "fr-b2.u06.pasiva-se-faire.e025",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Ça ne se ___ pas (hacer).",
@@ -878,7 +1598,7 @@
       "explanation": "Ça ne se fait pas."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e016",
+      "id": "fr-b2.u06.pasiva-se-faire.e026",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Les déchets doivent ___ triés.",
@@ -888,7 +1608,7 @@
       "explanation": "Pasiva con être."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e017",
+      "id": "fr-b2.u06.pasiva-se-faire.e027",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Ce vin se ___ (boire) frais.",
@@ -898,7 +1618,7 @@
       "explanation": "Pasiva pronominal."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e018",
+      "id": "fr-b2.u06.pasiva-se-faire.e028",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Ils se sont fait ___ (arrêter) par la police.",
@@ -908,7 +1628,7 @@
       "explanation": "Se faire + infinitivo."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e019",
+      "id": "fr-b2.u06.pasiva-se-faire.e029",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "La forêt a été ___ (détruire) par le feu.",
@@ -918,7 +1638,7 @@
       "explanation": "Pasiva: concuerda."
     },
     {
-      "id": "fr-b2.u06.pasiva-se-faire.e020",
+      "id": "fr-b2.u06.pasiva-se-faire.e030",
       "conceptId": "fr-b2.u06.pasiva-se-faire",
       "type": "gap",
       "prompt": "Ce livre se ___ (vendre) partout.",
@@ -928,7 +1648,7 @@
       "explanation": "Pasiva pronominal."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e011",
+      "id": "fr-b2.u06.medio-ambiente.e021",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Calentamiento global: le ___ climatique.",
@@ -938,7 +1658,7 @@
       "explanation": "Le réchauffement climatique."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e012",
+      "id": "fr-b2.u06.medio-ambiente.e022",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Energías renovables: les énergies ___.",
@@ -948,7 +1668,7 @@
       "explanation": "Renouvelables."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e013",
+      "id": "fr-b2.u06.medio-ambiente.e023",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Despilfarro: le ___.",
@@ -958,7 +1678,7 @@
       "explanation": "Le gaspillage."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e014",
+      "id": "fr-b2.u06.medio-ambiente.e024",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Separar la basura: ___ les déchets.",
@@ -968,7 +1688,7 @@
       "explanation": "Trier."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e015",
+      "id": "fr-b2.u06.medio-ambiente.e025",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Sequía: la ___.",
@@ -978,7 +1698,7 @@
       "explanation": "La sécheresse."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e016",
+      "id": "fr-b2.u06.medio-ambiente.e026",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Residuos: les ___.",
@@ -988,7 +1708,7 @@
       "explanation": "Les déchets."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e017",
+      "id": "fr-b2.u06.medio-ambiente.e027",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Ola de calor: une ___.",
@@ -998,7 +1718,7 @@
       "explanation": "Une canicule."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e018",
+      "id": "fr-b2.u06.medio-ambiente.e028",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Huella de carbono: l'___ carbone.",
@@ -1008,7 +1728,7 @@
       "explanation": "L'empreinte carbone."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e019",
+      "id": "fr-b2.u06.medio-ambiente.e029",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Reciclar: ___.",
@@ -1018,7 +1738,7 @@
       "explanation": "Recycler."
     },
     {
-      "id": "fr-b2.u06.medio-ambiente.e020",
+      "id": "fr-b2.u06.medio-ambiente.e030",
       "conceptId": "fr-b2.u06.medio-ambiente",
       "type": "gap",
       "prompt": "Inundación: une ___.",
@@ -1026,6 +1746,308 @@
         "inondation"
       ],
       "explanation": "Une inondation."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e031",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il a ___ mangé qu'il a eu mal.",
+      "answers": [
+        "tant",
+        "tellement"
+      ],
+      "explanation": "Tant."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e032",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Une ___ catastrophe que… (tal)",
+      "answers": [
+        "telle"
+      ],
+      "explanation": "Telle."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e033",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "C'est ___ (por eso) il faut agir.",
+      "answers": [
+        "pourquoi"
+      ],
+      "explanation": "C'est pourquoi."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e034",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il fait trop chaud ___ travailler. (escríbelo)",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Trop… pour."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e035",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Une panne, d'___ le retard.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "D'où."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e036",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "En ___ (en consecuencia)…",
+      "answers": [
+        "conséquence"
+      ],
+      "explanation": "En conséquence."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e037",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Du ___ (así que, oral), on est partis.",
+      "answers": [
+        "coup"
+      ],
+      "explanation": "Du coup."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e038",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il pleut ; ___ (así), le match est annulé.",
+      "answers": [
+        "ainsi",
+        "donc"
+      ],
+      "explanation": "Ainsi."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e039",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il a crié si fort ___ tout le monde l'a entendu.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Si… que."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e040",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il est assez grand ___ comprendre.",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Assez… pour."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e031",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Il s'est fait ___ (couper) les cheveux.",
+      "answers": [
+        "couper"
+      ],
+      "explanation": "Couper."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e032",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Il s'est fait ___ (renverser) par une voiture.",
+      "answers": [
+        "renverser"
+      ],
+      "explanation": "Renverser."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e033",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Un barrage ___ (être, futuro) construit.",
+      "answers": [
+        "sera"
+      ],
+      "explanation": "Sera."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e034",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "La décision a été ___ (prendre) par le maire.",
+      "answers": [
+        "prise"
+      ],
+      "explanation": "Prise."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e035",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Elle s'est fait ___ (opérer).",
+      "answers": [
+        "opérer"
+      ],
+      "explanation": "Opérer."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e036",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Les plastiques se ___ (dégrader) lentement.",
+      "answers": [
+        "dégradent"
+      ],
+      "explanation": "Dégradent."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e037",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "La plage est ___ (nettoyer) chaque matin.",
+      "answers": [
+        "nettoyée"
+      ],
+      "explanation": "Nettoyée."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e038",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Ils se sont vu ___ (infliger) une amende.",
+      "answers": [
+        "infliger"
+      ],
+      "explanation": "Infliger."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e039",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Il se ___ (deja) faire.",
+      "answers": [
+        "laisse"
+      ],
+      "explanation": "Se laisser."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e040",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Le bruit s'___ (entendre) de loin.",
+      "answers": [
+        "entend"
+      ],
+      "explanation": "S'entend."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e031",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "La ___ (deforestación).",
+      "answers": [
+        "déforestation"
+      ],
+      "explanation": "La déforestation."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e032",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Le ___ (compost).",
+      "answers": [
+        "compost"
+      ],
+      "explanation": "Le compost."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e033",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Les ___ (inundaciones).",
+      "answers": [
+        "inondations"
+      ],
+      "explanation": "Les inondations."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e034",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Une espèce ___ (amenazada).",
+      "answers": [
+        "menacée"
+      ],
+      "explanation": "Menacée."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e035",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Le développement ___ (sostenible).",
+      "answers": [
+        "durable"
+      ],
+      "explanation": "Durable."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e036",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "La couche d'___.",
+      "answers": [
+        "ozone"
+      ],
+      "explanation": "La couche d'ozone."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e037",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "___ (ahorrar) l'énergie.",
+      "answers": [
+        "Économiser"
+      ],
+      "explanation": "Économiser."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e038",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Les transports en ___.",
+      "answers": [
+        "commun"
+      ],
+      "explanation": "Transports en commun."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e039",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Le ___ (compartir coche).",
+      "answers": [
+        "covoiturage"
+      ],
+      "explanation": "Le covoiturage."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e040",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Les ___ (pesticidas).",
+      "answers": [
+        "pesticides"
+      ],
+      "explanation": "Les pesticides."
     }
   ],
   "comprehension": [
