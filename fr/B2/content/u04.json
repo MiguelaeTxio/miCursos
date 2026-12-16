@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u04",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b2.u04.conectores-aditivos.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b2.u04.conectores-aditivos.e011",
       "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Qui plus est» significa…",
+      "options": [
+        {
+          "text": "lo que es más",
+          "correct": true
+        },
+        {
+          "text": "quién más",
+          "why": "Es además."
+        },
+        {
+          "text": "cuanto más",
+          "why": "Es plus… plus."
+        },
+        {
+          "text": "más o menos",
+          "why": "Es plus ou moins."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e012",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "Le logement est cher, ___ les transports.",
+      "options": [
+        {
+          "text": "ainsi que",
+          "correct": true
+        },
+        {
+          "text": "alors que",
+          "why": "Opone."
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "puisque",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e013",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Ainsi que» significa…",
+      "options": [
+        {
+          "text": "así como",
+          "correct": true
+        },
+        {
+          "text": "así que",
+          "why": "Ese es alors."
+        },
+        {
+          "text": "aunque",
+          "why": "Es bien que."
+        },
+        {
+          "text": "como si",
+          "why": "Es comme si."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e014",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Sans oublier» sirve para…",
+      "options": [
+        {
+          "text": "añadir un último elemento",
+          "correct": true
+        },
+        {
+          "text": "olvidar",
+          "why": "Añade."
+        },
+        {
+          "text": "oponer",
+          "why": "Añade."
+        },
+        {
+          "text": "concluir",
+          "why": "Añade."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e015",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«À cela s'ajoute…» significa…",
+      "options": [
+        {
+          "text": "a ello se suma…",
+          "correct": true
+        },
+        {
+          "text": "a eso se resta",
+          "why": "Se suma."
+        },
+        {
+          "text": "eso se ajusta",
+          "why": "Se suma."
+        },
+        {
+          "text": "eso se opone",
+          "why": "Se suma."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e016",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Voire» significa…",
+      "options": [
+        {
+          "text": "e incluso",
+          "correct": true
+        },
+        {
+          "text": "ver",
+          "why": "Es voir."
+        },
+        {
+          "text": "verdad",
+          "why": "Es vrai."
+        },
+        {
+          "text": "o sea",
+          "why": "Es c'est-à-dire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e017",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "C'est difficile, ___ impossible.",
+      "options": [
+        {
+          "text": "voire",
+          "correct": true
+        },
+        {
+          "text": "pourtant",
+          "why": "Opone."
+        },
+        {
+          "text": "donc",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "car",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e018",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Aussi» al principio de frase con inversión («Aussi est-il parti») significa…",
+      "options": [
+        {
+          "text": "por eso",
+          "correct": true
+        },
+        {
+          "text": "también",
+          "why": "Al principio con inversión: por eso."
+        },
+        {
+          "text": "yo tampoco",
+          "why": "Es non plus."
+        },
+        {
+          "text": "aunque",
+          "why": "Es bien que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e019",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Moi non plus» significa…",
+      "options": [
+        {
+          "text": "yo tampoco",
+          "correct": true
+        },
+        {
+          "text": "yo también",
+          "why": "Es moi aussi."
+        },
+        {
+          "text": "nunca más",
+          "why": "Es plus jamais."
+        },
+        {
+          "text": "ni siquiera",
+          "why": "Es même pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e020",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Et même» significa…",
+      "options": [
+        {
+          "text": "e incluso",
+          "correct": true
+        },
+        {
+          "text": "y mismo",
+          "why": "Es e incluso."
+        },
+        {
+          "text": "aun así",
+          "why": "Es quand même."
+        },
+        {
+          "text": "igualmente",
+          "why": "Es également."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e011",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Certes… mais…» sirve para…",
+      "options": [
+        {
+          "text": "conceder y luego oponer",
+          "correct": true
+        },
+        {
+          "text": "añadir dos ideas",
+          "why": "Concede y opone."
+        },
+        {
+          "text": "concluir",
+          "why": "Concede y opone."
+        },
+        {
+          "text": "ordenar",
+          "why": "Concede y opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e012",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Il a beau ___ des efforts, il échoue.",
+      "options": [
+        {
+          "text": "faire",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "Avoir beau + infinitivo."
+        },
+        {
+          "text": "faisant",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "de faire",
+          "why": "Sin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e013",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Néanmoins» equivale a…",
+      "options": [
+        {
+          "text": "sin embargo",
+          "correct": true
+        },
+        {
+          "text": "por lo tanto",
+          "why": "Es donc."
+        },
+        {
+          "text": "además",
+          "why": "Es de plus."
+        },
+        {
+          "text": "a menos que",
+          "why": "Es à moins que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e014",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Quand bien même» va con…",
+      "options": [
+        {
+          "text": "condicional",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Quand bien même + condicional."
+        },
+        {
+          "text": "indicativo presente",
+          "why": "Condicional."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e015",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Quoique + …",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "Quoique + subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "condicional",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e016",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Quoique» frente a «quoi que»:",
+      "options": [
+        {
+          "text": "aunque / lo que sea que",
+          "correct": true
+        },
+        {
+          "text": "lo que sea que / aunque",
+          "why": "Al revés."
+        },
+        {
+          "text": "son iguales",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "los dos causa",
+          "why": "Son concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e017",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Quoi que tu ___, je t'aiderai.",
+      "options": [
+        {
+          "text": "décides",
+          "correct": true
+        },
+        {
+          "text": "décides-tu",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "décideras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "décidais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e018",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Il n'en reste pas moins que…» significa…",
+      "options": [
+        {
+          "text": "no es menos cierto que…",
+          "correct": true
+        },
+        {
+          "text": "queda menos…",
+          "why": "Es no es menos cierto."
+        },
+        {
+          "text": "no queda nada…",
+          "why": "Es no es menos cierto."
+        },
+        {
+          "text": "se queda menos…",
+          "why": "Es no es menos cierto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e019",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Malgré tout» significa…",
+      "options": [
+        {
+          "text": "a pesar de todo",
+          "correct": true
+        },
+        {
+          "text": "por todo",
+          "why": "Es a pesar de todo."
+        },
+        {
+          "text": "mal de todo",
+          "why": "Es a pesar de todo."
+        },
+        {
+          "text": "ante todo",
+          "why": "Es avant tout."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e020",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Il pleut ; il sort ___.",
+      "options": [
+        {
+          "text": "quand même",
+          "correct": true
+        },
+        {
+          "text": "pourtant même",
+          "why": "No existe."
+        },
+        {
+          "text": "bien que",
+          "why": "Va con oración."
+        },
+        {
+          "text": "malgré",
+          "why": "Va con sustantivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e011",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Premièrement… deuxièmement…» sirve para…",
+      "options": [
+        {
+          "text": "enumerar argumentos",
+          "correct": true
+        },
+        {
+          "text": "concluir",
+          "why": "Enumera."
+        },
+        {
+          "text": "oponer",
+          "why": "Enumera."
+        },
+        {
+          "text": "citar",
+          "why": "Enumera."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e012",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Venons-en à…» sirve para…",
+      "options": [
+        {
+          "text": "pasar a otro punto",
+          "correct": true
+        },
+        {
+          "text": "volver atrás",
+          "why": "Avanza."
+        },
+        {
+          "text": "terminar",
+          "why": "Avanza."
+        },
+        {
+          "text": "dar un ejemplo",
+          "why": "Avanza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e013",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Ainsi» al dar un ejemplo significa…",
+      "options": [
+        {
+          "text": "así, por ejemplo",
+          "correct": true
+        },
+        {
+          "text": "así que (consecuencia) solo",
+          "why": "Aquí ejemplifica."
+        },
+        {
+          "text": "aunque",
+          "why": "Ejemplifica."
+        },
+        {
+          "text": "sin embargo",
+          "why": "Ejemplifica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e014",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "La tesis de un ensayo es…",
+      "options": [
+        {
+          "text": "la idea que se defiende",
+          "correct": true
+        },
+        {
+          "text": "la conclusión",
+          "why": "Es la idea defendida."
+        },
+        {
+          "text": "la bibliografía",
+          "why": "Es la idea."
+        },
+        {
+          "text": "el título",
+          "why": "Es la idea."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e015",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "La antítesis presenta…",
+      "options": [
+        {
+          "text": "los argumentos contrarios",
+          "correct": true
+        },
+        {
+          "text": "la conclusión",
+          "why": "Presenta lo contrario."
+        },
+        {
+          "text": "el tema",
+          "why": "Lo contrario."
+        },
+        {
+          "text": "un ejemplo",
+          "why": "Lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e016",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Il convient d'abord de…» sirve para…",
+      "options": [
+        {
+          "text": "empezar por un paso necesario",
+          "correct": true
+        },
+        {
+          "text": "terminar",
+          "why": "Empieza."
+        },
+        {
+          "text": "contradecir",
+          "why": "Empieza."
+        },
+        {
+          "text": "resumir",
+          "why": "Empieza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e017",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«C'est pourquoi» introduce…",
+      "options": [
+        {
+          "text": "una consecuencia",
+          "correct": true
+        },
+        {
+          "text": "una causa",
+          "why": "Consecuencia."
+        },
+        {
+          "text": "una oposición",
+          "why": "Consecuencia."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e018",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Au terme de cette analyse…» sirve para…",
+      "options": [
+        {
+          "text": "concluir",
+          "correct": true
+        },
+        {
+          "text": "empezar",
+          "why": "Concluye."
+        },
+        {
+          "text": "dar un ejemplo",
+          "why": "Concluye."
+        },
+        {
+          "text": "pedir la palabra",
+          "why": "Concluye."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e019",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Reste à savoir si…» significa…",
+      "options": [
+        {
+          "text": "queda por saber si…",
+          "correct": true
+        },
+        {
+          "text": "quédate a saber",
+          "why": "Es queda por saber."
+        },
+        {
+          "text": "se sabe que",
+          "why": "Es duda."
+        },
+        {
+          "text": "hay que olvidar",
+          "why": "Es queda por saber."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e020",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Una buena conclusión termina con…",
+      "options": [
+        {
+          "text": "una apertura",
+          "correct": true
+        },
+        {
+          "text": "un argumento nuevo sin relación",
+          "why": "Abre la reflexión."
+        },
+        {
+          "text": "la introducción repetida",
+          "why": "Abre."
+        },
+        {
+          "text": "una cita sin comentar",
+          "why": "Abre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e021",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "De ___ (además), c'est gratuit.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "De plus."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e012",
+      "id": "fr-b2.u04.conectores-aditivos.e022",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "Non seulement… mais ___.",
@@ -745,7 +1465,7 @@
       "explanation": "Non seulement… mais encore / aussi."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e013",
+      "id": "fr-b2.u04.conectores-aditivos.e023",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "En ___ (además), il parle trois langues.",
@@ -755,7 +1475,7 @@
       "explanation": "En outre."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e014",
+      "id": "fr-b2.u04.conectores-aditivos.e024",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "D'___ (por lo demás), je l'avais prévu.",
@@ -765,7 +1485,7 @@
       "explanation": "D'ailleurs."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e015",
+      "id": "fr-b2.u04.conectores-aditivos.e025",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "Par ___ (por otra parte), le budget est limité.",
@@ -775,7 +1495,7 @@
       "explanation": "Par ailleurs."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e016",
+      "id": "fr-b2.u04.conectores-aditivos.e026",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "Sans ___ que c'est loin (sin contar).",
@@ -785,7 +1505,7 @@
       "explanation": "Sans compter que."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e017",
+      "id": "fr-b2.u04.conectores-aditivos.e027",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "De ___ (encima), il pleuvait.",
@@ -795,7 +1515,7 @@
       "explanation": "De surcroît."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e018",
+      "id": "fr-b2.u04.conectores-aditivos.e028",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "Il parle anglais et ___ (también) allemand.",
@@ -806,7 +1526,7 @@
       "explanation": "Également / aussi."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e019",
+      "id": "fr-b2.u04.conectores-aditivos.e029",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "Ajoutons ___ le prix est raisonnable.",
@@ -816,7 +1536,7 @@
       "explanation": "Ajoutons que."
     },
     {
-      "id": "fr-b2.u04.conectores-aditivos.e020",
+      "id": "fr-b2.u04.conectores-aditivos.e030",
       "conceptId": "fr-b2.u04.conectores-aditivos",
       "type": "gap",
       "prompt": "Il est ___ (no solo) utile, mais agréable.",
@@ -826,7 +1546,7 @@
       "explanation": "Non seulement."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e011",
+      "id": "fr-b2.u04.concesion-b2.e021",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "J'ai ___ essayer, ça ne marche pas.",
@@ -836,7 +1556,7 @@
       "explanation": "Avoir beau."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e012",
+      "id": "fr-b2.u04.concesion-b2.e022",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "___ (cierto), c'est risqué, mais…",
@@ -846,7 +1566,7 @@
       "explanation": "Certes."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e013",
+      "id": "fr-b2.u04.concesion-b2.e023",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Quoiqu'il ___ (pleuvoir), on sort.",
@@ -856,7 +1576,7 @@
       "explanation": "Quoique + subjuntivo."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e014",
+      "id": "fr-b2.u04.concesion-b2.e024",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Quand bien même tu ___ (avoir) raison, je refuse.",
@@ -866,7 +1586,7 @@
       "explanation": "Quand bien même + conditionnel."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e015",
+      "id": "fr-b2.u04.concesion-b2.e025",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Tout en ___ (comprendre), je ne suis pas d'accord.",
@@ -876,7 +1596,7 @@
       "explanation": "Tout en + participio."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e016",
+      "id": "fr-b2.u04.concesion-b2.e026",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "___ (no obstante), il a réussi.",
@@ -888,7 +1608,7 @@
       "explanation": "Néanmoins / toutefois / cependant."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e017",
+      "id": "fr-b2.u04.concesion-b2.e027",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Elle a beau ___ (crier), personne n'écoute.",
@@ -898,7 +1618,7 @@
       "explanation": "Avoir beau + infinitivo."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e018",
+      "id": "fr-b2.u04.concesion-b2.e028",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Bien qu'elle ___ (être) jeune, elle dirige l'équipe.",
@@ -908,7 +1628,7 @@
       "explanation": "Bien que + subjuntivo."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e019",
+      "id": "fr-b2.u04.concesion-b2.e029",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Même ___ c'est difficile, essaie.",
@@ -918,7 +1638,7 @@
       "explanation": "Même si."
     },
     {
-      "id": "fr-b2.u04.concesion-b2.e020",
+      "id": "fr-b2.u04.concesion-b2.e030",
       "conceptId": "fr-b2.u04.concesion-b2",
       "type": "gap",
       "prompt": "Malgré ___ (sus) efforts, il a échoué.",
@@ -928,7 +1648,7 @@
       "explanation": "Malgré ses efforts."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e011",
+      "id": "fr-b2.u04.organizar-discurso.e021",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Tout d'___, définissons le sujet.",
@@ -938,7 +1658,7 @@
       "explanation": "Tout d'abord."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e012",
+      "id": "fr-b2.u04.organizar-discurso.e022",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Il est ___ que…, cependant…",
@@ -948,7 +1668,7 @@
       "explanation": "Il est vrai que."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e013",
+      "id": "fr-b2.u04.organizar-discurso.e023",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "En ___ (en definitiva), les deux se valent.",
@@ -958,7 +1678,7 @@
       "explanation": "En définitive."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e014",
+      "id": "fr-b2.u04.organizar-discurso.e024",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Prenons l'___ de la France.",
@@ -968,7 +1688,7 @@
       "explanation": "Prenons l'exemple."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e015",
+      "id": "fr-b2.u04.organizar-discurso.e025",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Pour ___ (concluir), …",
@@ -978,7 +1698,7 @@
       "explanation": "Pour conclure."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e016",
+      "id": "fr-b2.u04.organizar-discurso.e026",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Nous ___ (veremos) d'abord les causes.",
@@ -988,7 +1708,7 @@
       "explanation": "Nous verrons."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e017",
+      "id": "fr-b2.u04.organizar-discurso.e027",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Passons ___ au deuxième point.",
@@ -998,7 +1718,7 @@
       "explanation": "Passons maintenant."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e018",
+      "id": "fr-b2.u04.organizar-discurso.e028",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "Il ___ de définir le problème (conviene).",
@@ -1008,7 +1728,7 @@
       "explanation": "Il convient de."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e019",
+      "id": "fr-b2.u04.organizar-discurso.e029",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "D'une part…, d'___ part…",
@@ -1018,7 +1738,7 @@
       "explanation": "D'autre part."
     },
     {
-      "id": "fr-b2.u04.organizar-discurso.e020",
+      "id": "fr-b2.u04.organizar-discurso.e030",
       "conceptId": "fr-b2.u04.organizar-discurso",
       "type": "gap",
       "prompt": "En ___ lieu (en primer lugar), …",
@@ -1026,6 +1746,308 @@
         "premier"
       ],
       "explanation": "En premier lieu."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e031",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Qui ___ est (lo que es más)…",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Qui plus est."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e032",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Le logement, ___ que (así como) les transports.",
+      "answers": [
+        "ainsi"
+      ],
+      "explanation": "Ainsi que."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e033",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Sans ___ (olvidar) le prix…",
+      "answers": [
+        "oublier"
+      ],
+      "explanation": "Sans oublier."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e034",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "À cela s'___ le bruit.",
+      "answers": [
+        "ajoute"
+      ],
+      "explanation": "S'ajoute."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e035",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "C'est difficile, ___ (e incluso) impossible.",
+      "answers": [
+        "voire"
+      ],
+      "explanation": "Voire."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e036",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Moi ___ plus (tampoco).",
+      "answers": [
+        "non"
+      ],
+      "explanation": "Moi non plus."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e037",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Et ___ (incluso) plus.",
+      "answers": [
+        "même"
+      ],
+      "explanation": "Et même."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e038",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "En ___ (además)…",
+      "answers": [
+        "outre",
+        "plus"
+      ],
+      "explanation": "En outre."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e039",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "___ (asimismo), il faut noter…",
+      "answers": [
+        "De même",
+        "Également"
+      ],
+      "explanation": "De même."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e040",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Aussi ___-il parti (por eso).",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Aussi est-il parti."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e031",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Certes…, ___ (pero)…",
+      "answers": [
+        "mais"
+      ],
+      "explanation": "Certes… mais."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e032",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Il a beau ___ (faire) des efforts…",
+      "answers": [
+        "faire"
+      ],
+      "explanation": "Faire."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e033",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "___ (no obstante), il a réussi. (escríbelo)",
+      "answers": [
+        "Néanmoins"
+      ],
+      "explanation": "Néanmoins."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e034",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Quoi que tu ___ (décider)…",
+      "answers": [
+        "décides"
+      ],
+      "explanation": "Décides."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e035",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Il n'en reste pas ___ que…",
+      "answers": [
+        "moins"
+      ],
+      "explanation": "Il n'en reste pas moins."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e036",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Malgré ___ (todo), il continue.",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Malgré tout."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e037",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Il sort quand ___.",
+      "answers": [
+        "même"
+      ],
+      "explanation": "Quand même."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e038",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Quoiqu'elle ___ (avoir) peur…",
+      "answers": [
+        "ait"
+      ],
+      "explanation": "Ait."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e039",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Si ___ (difícil) que ce soit…",
+      "answers": [
+        "difficile"
+      ],
+      "explanation": "Si difficile que ce soit."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e040",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Pour autant, il ne ___ (renunciar) pas.",
+      "answers": [
+        "renonce"
+      ],
+      "explanation": "Renonce."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e031",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "___ (primeramente)…",
+      "answers": [
+        "Premièrement"
+      ],
+      "explanation": "Premièrement."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e032",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Venons-en ___ (a) la question.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Venons-en à."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e033",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "La ___ (tesis) de l'auteur.",
+      "answers": [
+        "thèse"
+      ],
+      "explanation": "La thèse."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e034",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "L'___ (antítesis).",
+      "answers": [
+        "antithèse"
+      ],
+      "explanation": "L'antithèse."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e035",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Il convient d'___ (primero) de définir…",
+      "answers": [
+        "abord"
+      ],
+      "explanation": "D'abord."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e036",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "C'est ___ (por eso) je refuse.",
+      "answers": [
+        "pourquoi"
+      ],
+      "explanation": "C'est pourquoi."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e037",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Au ___ de cette analyse…",
+      "answers": [
+        "terme"
+      ],
+      "explanation": "Au terme de."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e038",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Reste à ___ si…",
+      "answers": [
+        "savoir"
+      ],
+      "explanation": "Reste à savoir."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e039",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "En dernier ___ (lugar)…",
+      "answers": [
+        "lieu"
+      ],
+      "explanation": "En dernier lieu."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e040",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "En second ___ (lugar)…",
+      "answers": [
+        "lieu"
+      ],
+      "explanation": "En second lieu."
     }
   ],
   "comprehension": [
