@@ -1,7 +1,1680 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u07",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e001",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Je viendrai.» → Il a dit qu'il ___.",
+      "options": [
+        {
+          "text": "viendrait",
+          "correct": true
+        },
+        {
+          "text": "viendra",
+          "why": "Futur → conditionnel."
+        },
+        {
+          "text": "vienne",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        },
+        {
+          "text": "venait",
+          "why": "Futur → conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e002",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Je suis fatiguée.» → Elle a dit qu'elle ___ fatiguée.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Présent → imparfait."
+        },
+        {
+          "text": "a été",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        },
+        {
+          "text": "serait",
+          "why": "Présent → imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e003",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«J'ai raté le bus.» → Il a dit qu'il ___ le bus.",
+      "options": [
+        {
+          "text": "avait raté",
+          "correct": true
+        },
+        {
+          "text": "a raté",
+          "why": "Passé composé → plus-que-parfait."
+        },
+        {
+          "text": "raterait",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        },
+        {
+          "text": "ratait",
+          "why": "Con el verbo introductor en pasado cambian los tiempos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e004",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Nous partons demain.» → Ils ont dit qu'ils partaient ___.",
+      "options": [
+        {
+          "text": "le lendemain",
+          "correct": true
+        },
+        {
+          "text": "demain",
+          "why": "Demain → le lendemain."
+        },
+        {
+          "text": "la veille",
+          "why": "La veille es el día antes."
+        },
+        {
+          "text": "hier",
+          "why": "Hier → la veille."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e005",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Tu viens ?» → Elle m'a demandé ___ je venais.",
+      "options": [
+        {
+          "text": "si",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Pregunta cerrada: si."
+        },
+        {
+          "text": "ce que",
+          "why": "Sin palabra interrogativa."
+        },
+        {
+          "text": "est-ce que",
+          "why": "En indirecto: si."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e006",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Qu'est-ce que tu fais ?» → Il m'a demandé ___ je faisais.",
+      "options": [
+        {
+          "text": "ce que",
+          "correct": true
+        },
+        {
+          "text": "qu'est-ce que",
+          "why": "→ ce que."
+        },
+        {
+          "text": "si",
+          "why": "Hay interrogativa."
+        },
+        {
+          "text": "que",
+          "why": "→ ce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e007",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Je l'ai vu hier.» → Elle a dit qu'elle l'avait vu ___.",
+      "options": [
+        {
+          "text": "la veille",
+          "correct": true
+        },
+        {
+          "text": "hier",
+          "why": "Hier → la veille."
+        },
+        {
+          "text": "le lendemain",
+          "why": "Es el día después."
+        },
+        {
+          "text": "demain",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e008",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Fermez la porte.» → Il nous a dit ___ fermer la porte.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Orden: de + infinitivo."
+        },
+        {
+          "text": "à",
+          "why": "Dire de."
+        },
+        {
+          "text": "si",
+          "why": "No es pregunta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e009",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«J'habite ici.» → Il a dit qu'il habitait ___.",
+      "options": [
+        {
+          "text": "là",
+          "correct": true
+        },
+        {
+          "text": "ici",
+          "why": "Ici → là."
+        },
+        {
+          "text": "là-bas solamente",
+          "why": "Ici → là."
+        },
+        {
+          "text": "ailleurs",
+          "why": "Ici → là."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e010",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "choice",
+      "prompt": "«Ce matin, j'ai travaillé.» → Il a dit que ___ il avait travaillé.",
+      "options": [
+        {
+          "text": "ce matin-là",
+          "correct": true
+        },
+        {
+          "text": "ce matin",
+          "why": "Ce matin → ce matin-là."
+        },
+        {
+          "text": "demain matin",
+          "why": "Es futuro."
+        },
+        {
+          "text": "le matin suivant",
+          "why": "Es el día siguiente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e001",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un logiciel» es…",
+      "options": [
+        {
+          "text": "un programa informático",
+          "correct": true
+        },
+        {
+          "text": "un lógico",
+          "why": "Es programa."
+        },
+        {
+          "text": "un ordenador",
+          "why": "Es un ordinateur."
+        },
+        {
+          "text": "un archivo",
+          "why": "Es un fichier."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e002",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Télécharger» significa…",
+      "options": [
+        {
+          "text": "descargar",
+          "correct": true
+        },
+        {
+          "text": "telecargar un camión",
+          "why": "Es descargar."
+        },
+        {
+          "text": "subir",
+          "why": "Subir es mettre en ligne."
+        },
+        {
+          "text": "teclear",
+          "why": "Es taper."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e003",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Une mise à jour» es…",
+      "options": [
+        {
+          "text": "una actualización",
+          "correct": true
+        },
+        {
+          "text": "una puesta al día de la agenda",
+          "why": "Es actualización."
+        },
+        {
+          "text": "una cita",
+          "why": "Es un rendez-vous."
+        },
+        {
+          "text": "un día libre",
+          "why": "Es actualización."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e004",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Sauvegarder» significa…",
+      "options": [
+        {
+          "text": "guardar (hacer copia)",
+          "correct": true
+        },
+        {
+          "text": "salvar a alguien",
+          "why": "Es guardar datos."
+        },
+        {
+          "text": "borrar",
+          "why": "Es effacer."
+        },
+        {
+          "text": "salir",
+          "why": "Es quitter."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e005",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Pirater» significa…",
+      "options": [
+        {
+          "text": "piratear",
+          "correct": true
+        },
+        {
+          "text": "navegar",
+          "why": "Es naviguer."
+        },
+        {
+          "text": "pintar",
+          "why": "Es peindre."
+        },
+        {
+          "text": "programar",
+          "why": "Es programmer."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e006",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Les données personnelles» son…",
+      "options": [
+        {
+          "text": "los datos personales",
+          "correct": true
+        },
+        {
+          "text": "los regalos personales",
+          "why": "Données: datos."
+        },
+        {
+          "text": "las dotes personales",
+          "why": "Son datos."
+        },
+        {
+          "text": "las donaciones",
+          "why": "Son datos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e007",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un mot de passe» es…",
+      "options": [
+        {
+          "text": "una contraseña",
+          "correct": true
+        },
+        {
+          "text": "una palabra de paso",
+          "why": "Es contraseña."
+        },
+        {
+          "text": "un pasaporte",
+          "why": "Es un passeport."
+        },
+        {
+          "text": "un mensaje",
+          "why": "Es un message."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e008",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un fichier» es…",
+      "options": [
+        {
+          "text": "un archivo",
+          "correct": true
+        },
+        {
+          "text": "una ficha de juego",
+          "why": "En informática: archivo."
+        },
+        {
+          "text": "un fichaje",
+          "why": "Es archivo."
+        },
+        {
+          "text": "un fijador",
+          "why": "Es archivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e009",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«L'intelligence artificielle» es…",
+      "options": [
+        {
+          "text": "la inteligencia artificial",
+          "correct": true
+        },
+        {
+          "text": "la inteligencia artística",
+          "why": "Es artificial."
+        },
+        {
+          "text": "el artificio",
+          "why": "Es inteligencia artificial."
+        },
+        {
+          "text": "la informática",
+          "why": "Es l'informatique."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.tic.e010",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "choice",
+      "prompt": "«Un écran» es…",
+      "options": [
+        {
+          "text": "una pantalla",
+          "correct": true
+        },
+        {
+          "text": "un escaño",
+          "why": "Es pantalla."
+        },
+        {
+          "text": "una lámpara",
+          "why": "Es une lampe."
+        },
+        {
+          "text": "un teclado",
+          "why": "Es un clavier."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e001",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«En d'autres termes» significa…",
+      "options": [
+        {
+          "text": "en otras palabras",
+          "correct": true
+        },
+        {
+          "text": "en otros plazos",
+          "why": "Es en otras palabras."
+        },
+        {
+          "text": "en otros terrenos",
+          "why": "Es en otras palabras."
+        },
+        {
+          "text": "por otra parte",
+          "why": "Es d'autre part."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e002",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Autrement dit» significa…",
+      "options": [
+        {
+          "text": "dicho de otro modo",
+          "correct": true
+        },
+        {
+          "text": "dicho esto",
+          "why": "Es cela dit."
+        },
+        {
+          "text": "dicho por otro",
+          "why": "Es dicho de otro modo."
+        },
+        {
+          "text": "dicho al final",
+          "why": "Es dicho de otro modo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e003",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Soit» en «trois ans, soit 36 mois» significa…",
+      "options": [
+        {
+          "text": "es decir",
+          "correct": true
+        },
+        {
+          "text": "sea como sea",
+          "why": "Es es decir."
+        },
+        {
+          "text": "o bien",
+          "why": "Es es decir."
+        },
+        {
+          "text": "aunque",
+          "why": "Es es decir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e004",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "Para aclarar:",
+      "options": [
+        {
+          "text": "Ce que je veux dire, c'est que…",
+          "correct": true
+        },
+        {
+          "text": "Je ne dis rien.",
+          "why": "No aclara."
+        },
+        {
+          "text": "Dis-moi.",
+          "why": "No aclara."
+        },
+        {
+          "text": "Peu importe.",
+          "why": "No aclara."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e005",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«C'est-à-dire» significa…",
+      "options": [
+        {
+          "text": "es decir",
+          "correct": true
+        },
+        {
+          "text": "dice que",
+          "why": "Es es decir."
+        },
+        {
+          "text": "para decir",
+          "why": "Es es decir."
+        },
+        {
+          "text": "hay que decir",
+          "why": "Es es decir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e006",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "Para pedir aclaración:",
+      "options": [
+        {
+          "text": "Qu'entendez-vous par là ?",
+          "correct": true
+        },
+        {
+          "text": "Entendez-vous ?",
+          "why": "No pide aclaración."
+        },
+        {
+          "text": "Vous entendez quoi ?",
+          "why": "Es familiar y ambiguo."
+        },
+        {
+          "text": "J'entends bien.",
+          "why": "Es asentir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e007",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Pour ainsi dire» significa…",
+      "options": [
+        {
+          "text": "por así decirlo",
+          "correct": true
+        },
+        {
+          "text": "para decir así",
+          "why": "Es por así decirlo."
+        },
+        {
+          "text": "así que",
+          "why": "Es donc."
+        },
+        {
+          "text": "dicho sea de paso",
+          "why": "Es soit dit en passant."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e008",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Bref» sirve para…",
+      "options": [
+        {
+          "text": "resumir",
+          "correct": true
+        },
+        {
+          "text": "empezar",
+          "why": "Resume."
+        },
+        {
+          "text": "contradecir",
+          "why": "Resume."
+        },
+        {
+          "text": "añadir",
+          "why": "Resume."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e009",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Je m'explique» significa…",
+      "options": [
+        {
+          "text": "me explico",
+          "correct": true
+        },
+        {
+          "text": "me lo explico a mí mismo",
+          "why": "Anuncia una aclaración."
+        },
+        {
+          "text": "no lo entiendo",
+          "why": "Anuncia una aclaración."
+        },
+        {
+          "text": "explícamelo",
+          "why": "Anuncia una aclaración."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.reformular.e010",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "choice",
+      "prompt": "«Plus précisément» significa…",
+      "options": [
+        {
+          "text": "más exactamente",
+          "correct": true
+        },
+        {
+          "text": "más rápido",
+          "why": "Es más exactamente."
+        },
+        {
+          "text": "más caro",
+          "why": "Es más exactamente."
+        },
+        {
+          "text": "más o menos",
+          "why": "Es plus ou moins."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e011",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Je pars.» → Il a dit qu'il ___.",
+      "answers": [
+        "partait"
+      ],
+      "explanation": "Présent → imparfait."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e012",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«J'ai fini.» → Elle a dit qu'elle ___ fini.",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Passé composé → plus-que-parfait."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e013",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Je viendrai.» → Tu as dit que tu ___.",
+      "answers": [
+        "viendrais"
+      ],
+      "explanation": "Futur → conditionnel."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e014",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Tu as faim ?» → Il m'a demandé ___ j'avais faim.",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Pregunta cerrada: si."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e015",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "Demain → le ___.",
+      "answers": [
+        "lendemain"
+      ],
+      "explanation": "Le lendemain."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e016",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "Hier → la ___.",
+      "answers": [
+        "veille"
+      ],
+      "explanation": "La veille."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e017",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Qu'est-ce qui se passe ?» → Il a demandé ___ se passait.",
+      "answers": [
+        "ce qui"
+      ],
+      "explanation": "→ ce qui."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e018",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Où vas-tu ?» → Elle m'a demandé où j'___.",
+      "answers": [
+        "allais"
+      ],
+      "explanation": "Présent → imparfait."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e019",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Je vous appellerai.» → Il a promis qu'il nous ___.",
+      "answers": [
+        "appellerait"
+      ],
+      "explanation": "Futur → conditionnel."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.e020",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "type": "gap",
+      "prompt": "«Partez !» → Il nous a ordonné ___ partir.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Orden: de + infinitivo."
+    },
+    {
+      "id": "fr-b2.u07.tic.e011",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Programa informático: un ___.",
+      "answers": [
+        "logiciel"
+      ],
+      "explanation": "Un logiciel."
+    },
+    {
+      "id": "fr-b2.u07.tic.e012",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Descargar: ___.",
+      "answers": [
+        "télécharger"
+      ],
+      "explanation": "Télécharger."
+    },
+    {
+      "id": "fr-b2.u07.tic.e013",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Actualización: une mise à ___.",
+      "answers": [
+        "jour"
+      ],
+      "explanation": "Une mise à jour."
+    },
+    {
+      "id": "fr-b2.u07.tic.e014",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Guardar (copia): ___.",
+      "answers": [
+        "sauvegarder"
+      ],
+      "explanation": "Sauvegarder."
+    },
+    {
+      "id": "fr-b2.u07.tic.e015",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Contraseña: un mot de ___.",
+      "answers": [
+        "passe"
+      ],
+      "explanation": "Un mot de passe."
+    },
+    {
+      "id": "fr-b2.u07.tic.e016",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Archivo: un ___.",
+      "answers": [
+        "fichier"
+      ],
+      "explanation": "Un fichier."
+    },
+    {
+      "id": "fr-b2.u07.tic.e017",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Pantalla: un ___.",
+      "answers": [
+        "écran"
+      ],
+      "explanation": "Un écran."
+    },
+    {
+      "id": "fr-b2.u07.tic.e018",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Teclado: un ___.",
+      "answers": [
+        "clavier"
+      ],
+      "explanation": "Un clavier."
+    },
+    {
+      "id": "fr-b2.u07.tic.e019",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Datos personales: les ___ personnelles.",
+      "answers": [
+        "données"
+      ],
+      "explanation": "Les données."
+    },
+    {
+      "id": "fr-b2.u07.tic.e020",
+      "conceptId": "fr-b2.u07.tic",
+      "type": "gap",
+      "prompt": "Ratón: une ___.",
+      "answers": [
+        "souris"
+      ],
+      "explanation": "Une souris."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e011",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "En d'autres ___ …",
+      "answers": [
+        "termes"
+      ],
+      "explanation": "En d'autres termes."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e012",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Autrement ___ …",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Autrement dit."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e013",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "C'est-à-___ …",
+      "answers": [
+        "dire"
+      ],
+      "explanation": "C'est-à-dire."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e014",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Ce que je veux ___, c'est que…",
+      "answers": [
+        "dire"
+      ],
+      "explanation": "Ce que je veux dire."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e015",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Qu'entendez-vous ___ là ?",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Qu'entendez-vous par là."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e016",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Pour ainsi ___ …",
+      "answers": [
+        "dire"
+      ],
+      "explanation": "Pour ainsi dire."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e017",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Plus ___ (exactamente), …",
+      "answers": [
+        "précisément"
+      ],
+      "explanation": "Plus précisément."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e018",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Je m'___ (me explico).",
+      "answers": [
+        "explique"
+      ],
+      "explanation": "Je m'explique."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e019",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Trois ans, ___ (es decir) 36 mois.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Soit."
+    },
+    {
+      "id": "fr-b2.u07.reformular.e020",
+      "conceptId": "fr-b2.u07.reformular",
+      "type": "gap",
+      "prompt": "Si je ___ bien… (entiendo)",
+      "answers": [
+        "comprends"
+      ],
+      "explanation": "Si je comprends bien."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u07.l01",
+      "kind": "listening",
+      "title": "Une conférence sur l'IA",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'a dit le chercheur pendant la conférence ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Il a expliqué que l'intelligence artificielle transformerait la plupart des métiers."
+        },
+        {
+          "speaker": "A",
+          "text": "Et il a parlé des risques ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, il a dit qu'il fallait protéger les données personnelles. Autrement dit, il faut des lois."
+        },
+        {
+          "speaker": "A",
+          "text": "Il a dit quand elles seraient votées ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Il a dit qu'un texte avait été présenté la veille."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u07.l01.q1",
+          "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+          "prompt": "Selon le chercheur, l'IA…",
+          "options": [
+            {
+              "text": "transformerait la plupart des métiers",
+              "correct": true
+            },
+            {
+              "text": "supprimerait tous les métiers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "ne changerait rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "serait interdite",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.l01.q2",
+          "conceptId": "fr-b2.u07.tic",
+          "prompt": "Qu'est-ce qu'il faut protéger ?",
+          "options": [
+            {
+              "text": "Les données personnelles",
+              "correct": true
+            },
+            {
+              "text": "Les ordinateurs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les chercheurs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les entreprises",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.l01.q3",
+          "conceptId": "fr-b2.u07.reformular",
+          "prompt": "Que veut dire B par «autrement dit» ?",
+          "options": [
+            {
+              "text": "Qu'il faut des lois",
+              "correct": true
+            },
+            {
+              "text": "Qu'il faut des écoles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il faut arrêter l'IA",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il faut plus d'argent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.l01.q4",
+          "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+          "prompt": "Quand un texte a-t-il été présenté ?",
+          "options": [
+            {
+              "text": "La veille",
+              "correct": true
+            },
+            {
+              "text": "Le lendemain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un mois avant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le jour même",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.l02",
+      "kind": "listening",
+      "title": "Le service technique",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, mon ordinateur ne démarre plus depuis la mise à jour."
+        },
+        {
+          "speaker": "B",
+          "text": "Vous avez sauvegardé vos fichiers ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non… Le technicien m'avait dit que ce n'était pas nécessaire."
+        },
+        {
+          "speaker": "B",
+          "text": "Je m'explique : on va réinstaller le logiciel, c'est-à-dire que vous pourriez perdre des données."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u07.l02.q1",
+          "conceptId": "fr-b2.u07.tic",
+          "prompt": "Depuis quand l'ordinateur ne démarre-t-il plus ?",
+          "options": [
+            {
+              "text": "Depuis la mise à jour",
+              "correct": true
+            },
+            {
+              "text": "Depuis une chute",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis hier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis un virus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.l02.q2",
+          "conceptId": "fr-b2.u07.tic",
+          "prompt": "Qu'est-ce que A n'a pas fait ?",
+          "options": [
+            {
+              "text": "Sauvegarder ses fichiers",
+              "correct": true
+            },
+            {
+              "text": "Éteindre l'ordinateur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Appeler le technicien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Payer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.l02.q3",
+          "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+          "prompt": "Que lui avait dit le technicien ?",
+          "options": [
+            {
+              "text": "Que ce n'était pas nécessaire",
+              "correct": true
+            },
+            {
+              "text": "Qu'il fallait le faire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il viendrait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il était malade",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.l02.q4",
+          "conceptId": "fr-b2.u07.reformular",
+          "prompt": "Quel est le risque ?",
+          "options": [
+            {
+              "text": "Perdre des données",
+              "correct": true
+            },
+            {
+              "text": "Payer cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Attendre un mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Changer d'ordinateur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.r01",
+      "kind": "reading",
+      "title": "Le télétravail, cinq ans après",
+      "text": "Dans une enquête publiée hier, les salariés ont déclaré qu'ils ne voulaient plus revenir au bureau tous les jours. Ils ont expliqué que le télétravail leur avait fait gagner du temps. En revanche, les managers ont affirmé que la communication était devenue plus difficile. Autrement dit, chacun voit midi à sa porte. Les auteurs ont conclu qu'un équilibre serait trouvé dans les prochaines années.",
+      "questions": [
+        {
+          "id": "fr-b2.u07.r01.q1",
+          "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+          "prompt": "Qu'ont déclaré les salariés ?",
+          "options": [
+            {
+              "text": "Ils ne voulaient plus revenir tous les jours",
+              "correct": true
+            },
+            {
+              "text": "Ils voulaient revenir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils voulaient démissionner",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils travaillaient moins",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.r01.q2",
+          "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+          "prompt": "Qu'est-ce que le télétravail leur avait fait gagner ?",
+          "options": [
+            {
+              "text": "Du temps",
+              "correct": true
+            },
+            {
+              "text": "De l'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des amis",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une promotion",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.r01.q3",
+          "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+          "prompt": "Qu'ont affirmé les managers ?",
+          "options": [
+            {
+              "text": "La communication était plus difficile",
+              "correct": true
+            },
+            {
+              "text": "Les salariés travaillaient mieux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils préféraient le télétravail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien n'avait changé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.r01.q4",
+          "conceptId": "fr-b2.u07.reformular",
+          "prompt": "Que signifie «chacun voit midi à sa porte» ?",
+          "options": [
+            {
+              "text": "Chacun juge selon son intérêt",
+              "correct": true
+            },
+            {
+              "text": "Tout le monde est d'accord",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faut déjeuner à midi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le travail commence à midi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07.r02",
+      "kind": "reading",
+      "title": "Protéger ses données",
+      "text": "Les experts répètent qu'il faut changer régulièrement de mot de passe. Plus précisément, ils conseillent d'utiliser une phrase longue plutôt qu'un mot simple. Ils rappellent aussi de faire les mises à jour, car elles corrigent des failles de sécurité. Enfin, il faut sauvegarder ses fichiers sur un disque externe : en d'autres termes, ne jamais tout garder au même endroit.",
+      "questions": [
+        {
+          "id": "fr-b2.u07.r02.q1",
+          "conceptId": "fr-b2.u07.tic",
+          "prompt": "Que faut-il changer régulièrement ?",
+          "options": [
+            {
+              "text": "Le mot de passe",
+              "correct": true
+            },
+            {
+              "text": "L'ordinateur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'écran",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le logiciel",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.r02.q2",
+          "conceptId": "fr-b2.u07.reformular",
+          "prompt": "Qu'est-ce qui est conseillé plus précisément ?",
+          "options": [
+            {
+              "text": "Une phrase longue",
+              "correct": true
+            },
+            {
+              "text": "Un mot court",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son prénom",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une date de naissance",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.r02.q3",
+          "conceptId": "fr-b2.u07.tic",
+          "prompt": "Pourquoi faire les mises à jour ?",
+          "options": [
+            {
+              "text": "Elles corrigent des failles",
+              "correct": true
+            },
+            {
+              "text": "Elles sont jolies",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont obligatoires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles accélèrent internet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u07.r02.q4",
+          "conceptId": "fr-b2.u07.reformular",
+          "prompt": "Que signifie la dernière phrase ?",
+          "options": [
+            {
+              "text": "Ne pas tout garder au même endroit",
+              "correct": true
+            },
+            {
+              "text": "Tout supprimer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Acheter un ordinateur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne rien sauvegarder",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el programa informático",
+        "le logiciel"
+      ],
+      [
+        "descargar",
+        "télécharger"
+      ],
+      [
+        "la actualización",
+        "la mise à jour"
+      ],
+      [
+        "guardar",
+        "sauvegarder"
+      ],
+      [
+        "la contraseña",
+        "le mot de passe"
+      ],
+      [
+        "el archivo",
+        "le fichier"
+      ],
+      [
+        "la pantalla",
+        "l'écran"
+      ],
+      [
+        "el teclado",
+        "le clavier"
+      ],
+      [
+        "el ratón",
+        "la souris"
+      ],
+      [
+        "los datos",
+        "les données"
+      ],
+      [
+        "piratear",
+        "pirater"
+      ],
+      [
+        "la red",
+        "le réseau"
+      ],
+      [
+        "en otras palabras",
+        "en d'autres termes"
+      ],
+      [
+        "dicho de otro modo",
+        "autrement dit"
+      ],
+      [
+        "es decir",
+        "c'est-à-dire"
+      ],
+      [
+        "el día siguiente",
+        "le lendemain"
+      ],
+      [
+        "el día anterior",
+        "la veille"
+      ],
+      [
+        "el investigador",
+        "le chercheur"
+      ],
+      [
+        "el descubrimiento",
+        "la découverte"
+      ],
+      [
+        "el fallo de seguridad",
+        "la faille"
+      ]
+    ],
+    "related": [
+      [
+        "télécharger",
+        "le téléchargement"
+      ],
+      [
+        "sauvegarder",
+        "la sauvegarde"
+      ],
+      [
+        "chercher",
+        "la recherche"
+      ],
+      [
+        "découvrir",
+        "la découverte"
+      ],
+      [
+        "inventer",
+        "l'invention"
+      ],
+      [
+        "programmer",
+        "la programmation"
+      ],
+      [
+        "connecter",
+        "la connexion"
+      ],
+      [
+        "innover",
+        "l'innovation"
+      ],
+      [
+        "expliquer",
+        "l'explication"
+      ],
+      [
+        "reformuler",
+        "la reformulation"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u07.e-caduca-rapida.p001",
+      "conceptId": "fr-b2.u07.e-caduca-rapida",
+      "sentence": "J'sais pas."
+    },
+    {
+      "id": "fr-b2.u07.e-caduca-rapida.p002",
+      "conceptId": "fr-b2.u07.e-caduca-rapida",
+      "sentence": "Qu'est-c'que tu fais ?"
+    },
+    {
+      "id": "fr-b2.u07.e-caduca-rapida.p003",
+      "conceptId": "fr-b2.u07.e-caduca-rapida",
+      "sentence": "T'as vu l'heure ?"
+    },
+    {
+      "id": "fr-b2.u07.e-caduca-rapida.p004",
+      "conceptId": "fr-b2.u07.e-caduca-rapida",
+      "sentence": "J'te l'dis, c'est pas possible."
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.p001",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "sentence": "Il a dit qu'il viendrait le lendemain."
+    },
+    {
+      "id": "fr-b2.u07.tic.p001",
+      "conceptId": "fr-b2.u07.tic",
+      "sentence": "Pense à sauvegarder tes données."
+    },
+    {
+      "id": "fr-b2.u07.reformular.p001",
+      "conceptId": "fr-b2.u07.reformular",
+      "sentence": "En d'autres termes, le projet est abandonné."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u07.w01",
+      "prompt": "Cuenta lo que te dijeron en una conversación importante, en estilo indirecto.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u07.estilo-indirecto-pasado",
+        "fr-b2.u07.reformular"
+      ]
+    },
+    {
+      "id": "fr-b2.u07.w02",
+      "prompt": "Explica las ventajas y los riesgos de la inteligencia artificial en la vida diaria.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u07.tic",
+        "fr-b2.u07.reformular"
+      ]
+    },
+    {
+      "id": "fr-b2.u07.w03",
+      "prompt": "Escribe a un servicio técnico explicando un problema informático y lo que te dijeron antes.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u07.tic",
+        "fr-b2.u07.estilo-indirecto-pasado"
+      ]
+    },
+    {
+      "id": "fr-b2.u07.w04",
+      "prompt": "Examen: escribe un artículo que resuma un debate o una entrevista sobre la tecnología: quién dijo qué y tu opinión.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u07.estilo-indirecto-pasado",
+        "fr-b2.u07.tic",
+        "fr-b2.u07.reformular"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-001",
