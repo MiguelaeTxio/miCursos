@@ -1,7 +1,1677 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u04",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e001",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "C'est cher ; ___, c'est inutile.",
+      "options": [
+        {
+          "text": "de plus",
+          "correct": true
+        },
+        {
+          "text": "pourtant",
+          "why": "Pourtant opone; aquí se añade."
+        },
+        {
+          "text": "donc",
+          "why": "Donc es consecuencia."
+        },
+        {
+          "text": "sinon",
+          "why": "Sinon es si no."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e002",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "___ c'est cher, mais encore c'est inutile.",
+      "options": [
+        {
+          "text": "Non seulement",
+          "correct": true
+        },
+        {
+          "text": "Bien que",
+          "why": "Non seulement… mais encore."
+        },
+        {
+          "text": "Puisque",
+          "why": "Non seulement… mais encore."
+        },
+        {
+          "text": "Certes",
+          "why": "Certes… mais es concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e003",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "Il est compétent ; ___, tout le monde le dit.",
+      "options": [
+        {
+          "text": "d'ailleurs",
+          "correct": true
+        },
+        {
+          "text": "pourtant",
+          "why": "D'ailleurs refuerza."
+        },
+        {
+          "text": "en revanche",
+          "why": "Opone."
+        },
+        {
+          "text": "au contraire",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e004",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«En outre» significa…",
+      "options": [
+        {
+          "text": "además",
+          "correct": true
+        },
+        {
+          "text": "al contrario",
+          "why": "Es au contraire."
+        },
+        {
+          "text": "en otro lugar",
+          "why": "Es ailleurs."
+        },
+        {
+          "text": "sin embargo",
+          "why": "Es cependant."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e005",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Par ailleurs» significa…",
+      "options": [
+        {
+          "text": "por otra parte",
+          "correct": true
+        },
+        {
+          "text": "por todas partes",
+          "why": "Es partout."
+        },
+        {
+          "text": "por eso",
+          "why": "Es c'est pourquoi."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e006",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "Il a raté le train, sans compter ___ il pleuvait.",
+      "options": [
+        {
+          "text": "qu'",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Sans compter que."
+        },
+        {
+          "text": "si",
+          "why": "Sans compter que."
+        },
+        {
+          "text": "dont",
+          "why": "Sans compter que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e007",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "Ce projet est utile ; ___, il ne coûte presque rien.",
+      "options": [
+        {
+          "text": "en outre",
+          "correct": true
+        },
+        {
+          "text": "cependant",
+          "why": "Opone."
+        },
+        {
+          "text": "par contre",
+          "why": "Opone."
+        },
+        {
+          "text": "toutefois",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e008",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«De surcroît» equivale a…",
+      "options": [
+        {
+          "text": "de plus",
+          "correct": true
+        },
+        {
+          "text": "de nuevo",
+          "why": "Es encore."
+        },
+        {
+          "text": "por encima de todo",
+          "why": "Es de plus."
+        },
+        {
+          "text": "en cambio",
+          "why": "Es en revanche."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e009",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "Il est intelligent et, ___, très travailleur.",
+      "options": [
+        {
+          "text": "de plus",
+          "correct": true
+        },
+        {
+          "text": "pourtant",
+          "why": "No se opone."
+        },
+        {
+          "text": "donc",
+          "why": "No es consecuencia."
+        },
+        {
+          "text": "car",
+          "why": "No es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e010",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "choice",
+      "prompt": "«Également» significa…",
+      "options": [
+        {
+          "text": "también / igualmente",
+          "correct": true
+        },
+        {
+          "text": "igualdad",
+          "why": "Es un adverbio."
+        },
+        {
+          "text": "por igual de precio",
+          "why": "Es también."
+        },
+        {
+          "text": "solamente",
+          "why": "Es seulement."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e001",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "J'ai beau ___, je ne trouve pas.",
+      "options": [
+        {
+          "text": "chercher",
+          "correct": true
+        },
+        {
+          "text": "cherche",
+          "why": "Avoir beau + infinitivo."
+        },
+        {
+          "text": "cherché",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "chercherais",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e002",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "___, c'est difficile, mais c'est possible.",
+      "options": [
+        {
+          "text": "Certes",
+          "correct": true
+        },
+        {
+          "text": "Donc",
+          "why": "Certes… mais."
+        },
+        {
+          "text": "D'ailleurs",
+          "why": "Certes… mais."
+        },
+        {
+          "text": "Ainsi",
+          "why": "Certes… mais."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e003",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Quoiqu'il ___ riche, il vit simplement.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Quoique + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e004",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Quand bien même il ___, je n'y croirais pas.",
+      "options": [
+        {
+          "text": "insisterait",
+          "correct": true
+        },
+        {
+          "text": "insiste",
+          "why": "Quand bien même + conditionnel."
+        },
+        {
+          "text": "insistera",
+          "why": "Conditionnel."
+        },
+        {
+          "text": "insistât",
+          "why": "Conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e005",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Tout en ___ son erreur, il refuse de s'excuser.",
+      "options": [
+        {
+          "text": "reconnaissant",
+          "correct": true
+        },
+        {
+          "text": "reconnaître",
+          "why": "Tout en + participio presente."
+        },
+        {
+          "text": "reconnu",
+          "why": "Participio presente."
+        },
+        {
+          "text": "reconnaisse",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e006",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Il a beau être riche, il ___ heureux.",
+      "options": [
+        {
+          "text": "n'est pas",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Avoir beau: el resultado es contrario."
+        },
+        {
+          "text": "sera",
+          "why": "Contrario y presente."
+        },
+        {
+          "text": "serait",
+          "why": "Contrario y presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e007",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Avoir beau» significa…",
+      "options": [
+        {
+          "text": "por mucho que",
+          "correct": true
+        },
+        {
+          "text": "tener belleza",
+          "why": "Es una locución."
+        },
+        {
+          "text": "tener razón",
+          "why": "Es avoir raison."
+        },
+        {
+          "text": "tener suerte",
+          "why": "Es avoir de la chance."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e008",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Elle est fatiguée ; ___, elle continue.",
+      "options": [
+        {
+          "text": "néanmoins",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Néanmoins: no obstante."
+        },
+        {
+          "text": "ainsi",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "car",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e009",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "«Toutefois» equivale a…",
+      "options": [
+        {
+          "text": "cependant",
+          "correct": true
+        },
+        {
+          "text": "toujours",
+          "why": "Es siempre."
+        },
+        {
+          "text": "tout de suite",
+          "why": "Es enseguida."
+        },
+        {
+          "text": "tout à fait",
+          "why": "Es totalmente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e010",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "choice",
+      "prompt": "Quoique fatigués, ils ___.",
+      "options": [
+        {
+          "text": "ont continué",
+          "correct": true
+        },
+        {
+          "text": "continuent-ils",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "continuer",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "continués",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e001",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Para introducir el tema:",
+      "options": [
+        {
+          "text": "Tout d'abord, il convient de définir le problème.",
+          "correct": true
+        },
+        {
+          "text": "Pour conclure, …",
+          "why": "Es para concluir."
+        },
+        {
+          "text": "En définitive, …",
+          "why": "Es para concluir."
+        },
+        {
+          "text": "Bref, …",
+          "why": "Es para resumir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e002",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Para la antítesis:",
+      "options": [
+        {
+          "text": "Il est vrai que…, cependant…",
+          "correct": true
+        },
+        {
+          "text": "Premièrement…",
+          "why": "Es para enumerar."
+        },
+        {
+          "text": "En conclusion…",
+          "why": "Es para concluir."
+        },
+        {
+          "text": "Par exemple…",
+          "why": "Es para ejemplificar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e003",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«En définitive» significa…",
+      "options": [
+        {
+          "text": "en definitiva",
+          "correct": true
+        },
+        {
+          "text": "por definición",
+          "why": "Es en definitiva."
+        },
+        {
+          "text": "al principio",
+          "why": "Es en definitiva."
+        },
+        {
+          "text": "por ejemplo",
+          "why": "Es par exemple."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e004",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Para dar un ejemplo:",
+      "options": [
+        {
+          "text": "Prenons l'exemple de…",
+          "correct": true
+        },
+        {
+          "text": "Concluons par…",
+          "why": "Es concluir."
+        },
+        {
+          "text": "Opposons…",
+          "why": "Es oponer."
+        },
+        {
+          "text": "Résumons…",
+          "why": "Es resumir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e005",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Para anunciar el plan:",
+      "options": [
+        {
+          "text": "Nous verrons d'abord…, puis…",
+          "correct": true
+        },
+        {
+          "text": "Nous avons vu…",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Bref…",
+          "why": "Es resumir."
+        },
+        {
+          "text": "Enfin…",
+          "why": "Es el final."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e006",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "La conclusión debe…",
+      "options": [
+        {
+          "text": "resumir y abrir una perspectiva",
+          "correct": true
+        },
+        {
+          "text": "introducir argumentos nuevos",
+          "why": "No."
+        },
+        {
+          "text": "repetir la introducción",
+          "why": "No."
+        },
+        {
+          "text": "contar una anécdota",
+          "why": "No."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e007",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«Il est vrai que» sirve para…",
+      "options": [
+        {
+          "text": "conceder una idea antes de matizarla",
+          "correct": true
+        },
+        {
+          "text": "concluir",
+          "why": "Concede."
+        },
+        {
+          "text": "negar",
+          "why": "Concede."
+        },
+        {
+          "text": "enumerar",
+          "why": "Concede."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e008",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Para cerrar:",
+      "options": [
+        {
+          "text": "Pour conclure, …",
+          "correct": true
+        },
+        {
+          "text": "Tout d'abord, …",
+          "why": "Abre."
+        },
+        {
+          "text": "Ensuite, …",
+          "why": "Es intermedio."
+        },
+        {
+          "text": "Par ailleurs, …",
+          "why": "Añade."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e009",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "«D'une part… d'autre part» sirve para…",
+      "options": [
+        {
+          "text": "presentar dos aspectos",
+          "correct": true
+        },
+        {
+          "text": "concluir",
+          "why": "Presenta dos aspectos."
+        },
+        {
+          "text": "dar un ejemplo",
+          "why": "Presenta dos aspectos."
+        },
+        {
+          "text": "negar",
+          "why": "Presenta dos aspectos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e010",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "choice",
+      "prompt": "Para pasar a un nuevo argumento:",
+      "options": [
+        {
+          "text": "Passons maintenant à…",
+          "correct": true
+        },
+        {
+          "text": "Revenons à…",
+          "why": "Vuelve atrás."
+        },
+        {
+          "text": "Pour finir…",
+          "why": "Cierra."
+        },
+        {
+          "text": "Bref…",
+          "why": "Resume."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e011",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "De ___ (además), c'est gratuit.",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "De plus."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e012",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Non seulement… mais ___.",
+      "answers": [
+        "encore",
+        "aussi"
+      ],
+      "explanation": "Non seulement… mais encore / aussi."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e013",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "En ___ (además), il parle trois langues.",
+      "answers": [
+        "outre"
+      ],
+      "explanation": "En outre."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e014",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "D'___ (por lo demás), je l'avais prévu.",
+      "answers": [
+        "ailleurs"
+      ],
+      "explanation": "D'ailleurs."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e015",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Par ___ (por otra parte), le budget est limité.",
+      "answers": [
+        "ailleurs"
+      ],
+      "explanation": "Par ailleurs."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e016",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Sans ___ que c'est loin (sin contar).",
+      "answers": [
+        "compter"
+      ],
+      "explanation": "Sans compter que."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e017",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "De ___ (encima), il pleuvait.",
+      "answers": [
+        "surcroît"
+      ],
+      "explanation": "De surcroît."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e018",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Il parle anglais et ___ (también) allemand.",
+      "answers": [
+        "également",
+        "aussi"
+      ],
+      "explanation": "Également / aussi."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e019",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Ajoutons ___ le prix est raisonnable.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Ajoutons que."
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.e020",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "type": "gap",
+      "prompt": "Il est ___ (no solo) utile, mais agréable.",
+      "answers": [
+        "non seulement"
+      ],
+      "explanation": "Non seulement."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e011",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "J'ai ___ essayer, ça ne marche pas.",
+      "answers": [
+        "beau"
+      ],
+      "explanation": "Avoir beau."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e012",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "___ (cierto), c'est risqué, mais…",
+      "answers": [
+        "Certes"
+      ],
+      "explanation": "Certes."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e013",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Quoiqu'il ___ (pleuvoir), on sort.",
+      "answers": [
+        "pleuve"
+      ],
+      "explanation": "Quoique + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e014",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Quand bien même tu ___ (avoir) raison, je refuse.",
+      "answers": [
+        "aurais"
+      ],
+      "explanation": "Quand bien même + conditionnel."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e015",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Tout en ___ (comprendre), je ne suis pas d'accord.",
+      "answers": [
+        "comprenant"
+      ],
+      "explanation": "Tout en + participio."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e016",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "___ (no obstante), il a réussi.",
+      "answers": [
+        "Néanmoins",
+        "Toutefois",
+        "Cependant"
+      ],
+      "explanation": "Néanmoins / toutefois / cependant."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e017",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Elle a beau ___ (crier), personne n'écoute.",
+      "answers": [
+        "crier"
+      ],
+      "explanation": "Avoir beau + infinitivo."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e018",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Bien qu'elle ___ (être) jeune, elle dirige l'équipe.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Bien que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e019",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Même ___ c'est difficile, essaie.",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Même si."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.e020",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "type": "gap",
+      "prompt": "Malgré ___ (sus) efforts, il a échoué.",
+      "answers": [
+        "ses"
+      ],
+      "explanation": "Malgré ses efforts."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e011",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Tout d'___, définissons le sujet.",
+      "answers": [
+        "abord"
+      ],
+      "explanation": "Tout d'abord."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e012",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Il est ___ que…, cependant…",
+      "answers": [
+        "vrai"
+      ],
+      "explanation": "Il est vrai que."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e013",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "En ___ (en definitiva), les deux se valent.",
+      "answers": [
+        "définitive"
+      ],
+      "explanation": "En définitive."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e014",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Prenons l'___ de la France.",
+      "answers": [
+        "exemple"
+      ],
+      "explanation": "Prenons l'exemple."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e015",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Pour ___ (concluir), …",
+      "answers": [
+        "conclure"
+      ],
+      "explanation": "Pour conclure."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e016",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Nous ___ (veremos) d'abord les causes.",
+      "answers": [
+        "verrons"
+      ],
+      "explanation": "Nous verrons."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e017",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Passons ___ au deuxième point.",
+      "answers": [
+        "maintenant"
+      ],
+      "explanation": "Passons maintenant."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e018",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ de définir le problème (conviene).",
+      "answers": [
+        "convient"
+      ],
+      "explanation": "Il convient de."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e019",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "D'une part…, d'___ part…",
+      "answers": [
+        "autre"
+      ],
+      "explanation": "D'autre part."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.e020",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "type": "gap",
+      "prompt": "En ___ lieu (en primer lugar), …",
+      "answers": [
+        "premier"
+      ],
+      "explanation": "En premier lieu."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u04.l01",
+      "kind": "listening",
+      "title": "Débat : la semaine de quatre jours",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je suis pour la semaine de quatre jours. Non seulement les salariés sont moins stressés, mais encore ils sont plus productifs."
+        },
+        {
+          "speaker": "B",
+          "text": "Certes, mais toutes les entreprises ne peuvent pas fermer un jour de plus."
+        },
+        {
+          "speaker": "A",
+          "text": "Il ne s'agit pas de fermer. De plus, on pourrait organiser des roulements."
+        },
+        {
+          "speaker": "B",
+          "text": "J'ai beau y réfléchir, je trouve ça compliqué pour les petites structures."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u04.l01.q1",
+          "conceptId": "fr-b2.u04.conectores-aditivos",
+          "prompt": "Quel avantage cite A en premier ?",
+          "options": [
+            {
+              "text": "Moins de stress",
+              "correct": true
+            },
+            {
+              "text": "Plus de salaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins de travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus de clients",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.l01.q2",
+          "conceptId": "fr-b2.u04.concesion-b2",
+          "prompt": "Quelle objection fait B ?",
+          "options": [
+            {
+              "text": "Toutes les entreprises ne peuvent pas fermer",
+              "correct": true
+            },
+            {
+              "text": "C'est trop cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salariés ne veulent pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est illégal",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.l01.q3",
+          "conceptId": "fr-b2.u04.conectores-aditivos",
+          "prompt": "Que propose A ?",
+          "options": [
+            {
+              "text": "Des roulements",
+              "correct": true
+            },
+            {
+              "text": "Des primes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins d'heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus de vacances",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.l01.q4",
+          "conceptId": "fr-b2.u04.concesion-b2",
+          "prompt": "Pour qui B trouve-t-il ça compliqué ?",
+          "options": [
+            {
+              "text": "Les petites structures",
+              "correct": true
+            },
+            {
+              "text": "Les grandes entreprises",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'État",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les écoles",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.l02",
+      "kind": "listening",
+      "title": "Préparer un exposé",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Comment je structure mon exposé sur le recyclage ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Tout d'abord, présente le problème. Ensuite, la thèse : le recyclage est utile."
+        },
+        {
+          "speaker": "A",
+          "text": "Et l'antithèse ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Il est vrai que ça coûte cher ; cependant, ça crée des emplois. Pour conclure, ouvre sur l'avenir."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u04.l02.q1",
+          "conceptId": "fr-b2.u04.organizar-discurso",
+          "prompt": "Sur quoi porte l'exposé ?",
+          "options": [
+            {
+              "text": "Le recyclage",
+              "correct": true
+            },
+            {
+              "text": "L'énergie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les transports",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'eau",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.l02.q2",
+          "conceptId": "fr-b2.u04.organizar-discurso",
+          "prompt": "Que faut-il faire d'abord ?",
+          "options": [
+            {
+              "text": "Présenter le problème",
+              "correct": true
+            },
+            {
+              "text": "Conclure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Donner l'antithèse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Citer des chiffres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.l02.q3",
+          "conceptId": "fr-b2.u04.concesion-b2",
+          "prompt": "Quel inconvénient est concédé ?",
+          "options": [
+            {
+              "text": "Ça coûte cher",
+              "correct": true
+            },
+            {
+              "text": "Ça pollue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est lent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne ne trie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.l02.q4",
+          "conceptId": "fr-b2.u04.organizar-discurso",
+          "prompt": "Comment conclure ?",
+          "options": [
+            {
+              "text": "En ouvrant sur l'avenir",
+              "correct": true
+            },
+            {
+              "text": "En répétant la thèse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par une question",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par un exemple",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.r01",
+      "kind": "reading",
+      "title": "Faut-il supprimer les devoirs ?",
+      "text": "Tout d'abord, rappelons que les devoirs écrits à la maison sont officiellement interdits à l'école primaire en France depuis longtemps, mais que beaucoup d'enseignants en donnent encore. Certes, ils permettent de réviser. Cependant, ils creusent les inégalités : non seulement certains enfants n'ont personne pour les aider, mais encore ils manquent parfois d'un endroit calme. En définitive, mieux vaudrait organiser des études surveillées à l'école.",
+      "questions": [
+        {
+          "id": "fr-b2.u04.r01.q1",
+          "conceptId": "fr-b2.u04.organizar-discurso",
+          "prompt": "Que rappelle d'abord l'auteur ?",
+          "options": [
+            {
+              "text": "Les devoirs sont interdits au primaire",
+              "correct": true
+            },
+            {
+              "text": "Les devoirs sont obligatoires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les devoirs sont nouveaux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les enfants aiment les devoirs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.r01.q2",
+          "conceptId": "fr-b2.u04.concesion-b2",
+          "prompt": "Quel avantage concède-t-il ?",
+          "options": [
+            {
+              "text": "Ils permettent de réviser",
+              "correct": true
+            },
+            {
+              "text": "Ils occupent les enfants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils aident les parents",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont courts",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.r01.q3",
+          "conceptId": "fr-b2.u04.conectores-aditivos",
+          "prompt": "Quel problème est cité ?",
+          "options": [
+            {
+              "text": "Ils creusent les inégalités",
+              "correct": true
+            },
+            {
+              "text": "Ils sont trop longs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils coûtent cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils fatiguent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.r01.q4",
+          "conceptId": "fr-b2.u04.organizar-discurso",
+          "prompt": "Que propose-t-il en définitive ?",
+          "options": [
+            {
+              "text": "Des études surveillées à l'école",
+              "correct": true
+            },
+            {
+              "text": "Plus de devoirs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des cours en ligne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des professeurs privés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04.r02",
+      "kind": "reading",
+      "title": "Pour ou contre la voiture électrique",
+      "text": "La voiture électrique ne rejette pas de CO2 en roulant ; de plus, elle est silencieuse. Pourtant, ses détracteurs soulignent que la fabrication des batteries pollue. Par ailleurs, son prix reste élevé. J'ai beau lire les études, les chiffres varient beaucoup. Quoi qu'il en soit, elle ne réglera pas tout : il faudra aussi moins utiliser la voiture.",
+      "questions": [
+        {
+          "id": "fr-b2.u04.r02.q1",
+          "conceptId": "fr-b2.u04.conectores-aditivos",
+          "prompt": "Quels avantages sont cités ?",
+          "options": [
+            {
+              "text": "Pas de CO2 en roulant et le silence",
+              "correct": true
+            },
+            {
+              "text": "Le prix et la vitesse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'autonomie et le prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La taille et le confort",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.r02.q2",
+          "conceptId": "fr-b2.u04.concesion-b2",
+          "prompt": "Que soulignent ses détracteurs ?",
+          "options": [
+            {
+              "text": "Les batteries polluent",
+              "correct": true
+            },
+            {
+              "text": "Elle est lente",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est bruyante",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est dangereuse",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.r02.q3",
+          "conceptId": "fr-b2.u04.conectores-aditivos",
+          "prompt": "Quel autre inconvénient est cité ?",
+          "options": [
+            {
+              "text": "Son prix",
+              "correct": true
+            },
+            {
+              "text": "Sa couleur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa vitesse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son poids",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u04.r02.q4",
+          "conceptId": "fr-b2.u04.concesion-b2",
+          "prompt": "Que pense l'auteur des études ?",
+          "options": [
+            {
+              "text": "Les chiffres varient beaucoup",
+              "correct": true
+            },
+            {
+              "text": "Elles sont fiables",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont fausses",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne les a pas lues",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "además",
+        "de plus"
+      ],
+      [
+        "por otra parte",
+        "par ailleurs"
+      ],
+      [
+        "por lo demás",
+        "d'ailleurs"
+      ],
+      [
+        "no solo… sino también",
+        "non seulement… mais encore"
+      ],
+      [
+        "cierto que",
+        "certes"
+      ],
+      [
+        "por mucho que",
+        "avoir beau"
+      ],
+      [
+        "no obstante",
+        "néanmoins"
+      ],
+      [
+        "sin embargo",
+        "toutefois"
+      ],
+      [
+        "aunque",
+        "quoique"
+      ],
+      [
+        "en definitiva",
+        "en définitive"
+      ],
+      [
+        "la tesis",
+        "la thèse"
+      ],
+      [
+        "la antítesis",
+        "l'antithèse"
+      ],
+      [
+        "el argumento",
+        "l'argument"
+      ],
+      [
+        "el ejemplo",
+        "l'exemple"
+      ],
+      [
+        "la conclusión",
+        "la conclusion"
+      ],
+      [
+        "el debate",
+        "le débat"
+      ],
+      [
+        "defender",
+        "défendre"
+      ],
+      [
+        "rebatir",
+        "réfuter"
+      ],
+      [
+        "matizar",
+        "nuancer"
+      ],
+      [
+        "convencer",
+        "convaincre"
+      ]
+    ],
+    "related": [
+      [
+        "argumenter",
+        "l'argumentation"
+      ],
+      [
+        "débattre",
+        "le débat"
+      ],
+      [
+        "défendre",
+        "la défense"
+      ],
+      [
+        "réfuter",
+        "la réfutation"
+      ],
+      [
+        "nuancer",
+        "la nuance"
+      ],
+      [
+        "convaincre",
+        "la conviction"
+      ],
+      [
+        "conclure",
+        "la conclusion"
+      ],
+      [
+        "opposer",
+        "l'opposition"
+      ],
+      [
+        "ajouter",
+        "l'ajout"
+      ],
+      [
+        "exemplifier",
+        "l'exemple"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u04.acento-insistencia.p001",
+      "conceptId": "fr-b2.u04.acento-insistencia",
+      "sentence": "C'est ABsolument inacceptable !"
+    },
+    {
+      "id": "fr-b2.u04.acento-insistencia.p002",
+      "conceptId": "fr-b2.u04.acento-insistencia",
+      "sentence": "C'est FORmidable !"
+    },
+    {
+      "id": "fr-b2.u04.acento-insistencia.p003",
+      "conceptId": "fr-b2.u04.acento-insistencia",
+      "sentence": "C'est INcroyable, cette histoire !"
+    },
+    {
+      "id": "fr-b2.u04.acento-insistencia.p004",
+      "conceptId": "fr-b2.u04.acento-insistencia",
+      "sentence": "Je n'ai JAmais dit ça !"
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.p001",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "sentence": "Non seulement c'est cher, mais encore c'est inutile."
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.p001",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "sentence": "J'ai beau chercher, je ne trouve pas."
+    },
+    {
+      "id": "fr-b2.u04.organizar-discurso.p001",
+      "conceptId": "fr-b2.u04.organizar-discurso",
+      "sentence": "Il est vrai que le télétravail a des avantages ; cependant…"
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u04.w01",
+      "prompt": "Escribe un texto argumentativo sobre la semana laboral de cuatro días con introducción, tesis, antítesis y conclusión.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u04.organizar-discurso",
+        "fr-b2.u04.conectores-aditivos",
+        "fr-b2.u04.concesion-b2"
+      ]
+    },
+    {
+      "id": "fr-b2.u04.w02",
+      "prompt": "Responde en un foro a alguien que opina lo contrario que tú, concediendo algo antes de rebatirlo.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u04.concesion-b2",
+        "fr-b2.u04.conectores-aditivos"
+      ]
+    },
+    {
+      "id": "fr-b2.u04.w03",
+      "prompt": "Presenta las ventajas y los inconvenientes de vivir en el centro de una ciudad.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u04.conectores-aditivos",
+        "fr-b2.u04.organizar-discurso"
+      ]
+    },
+    {
+      "id": "fr-b2.u04.w04",
+      "prompt": "Examen: escribe un artículo de opinión sobre si deberían eliminarse los deberes escolares, con argumentos, contraargumentos y ejemplos.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u04.organizar-discurso",
+        "fr-b2.u04.conectores-aditivos",
+        "fr-b2.u04.concesion-b2"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u04.conectores-aditivos.g-conectores-001",
