@@ -1,7 +1,1520 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u05",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u05.derechos.e001",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un décret» es…",
+      "options": [
+        {
+          "text": "un decreto",
+          "correct": true
+        },
+        {
+          "text": "un secreto",
+          "why": "Es un secret."
+        },
+        {
+          "text": "un descenso",
+          "why": "Es une descente."
+        },
+        {
+          "text": "una ley votada",
+          "why": "La loi se vota; el decreto lo dicta el gobierno."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e002",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un recours» es…",
+      "options": [
+        {
+          "text": "un recurso legal",
+          "correct": true
+        },
+        {
+          "text": "un recorrido",
+          "why": "Es un parcours."
+        },
+        {
+          "text": "un recuerdo",
+          "why": "Es un souvenir."
+        },
+        {
+          "text": "un curso",
+          "why": "Es un cours."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e003",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«La jurisprudence» es…",
+      "options": [
+        {
+          "text": "la jurisprudencia",
+          "correct": true
+        },
+        {
+          "text": "la prudencia",
+          "why": "Es la prudence."
+        },
+        {
+          "text": "el jurado",
+          "why": "Es le jury."
+        },
+        {
+          "text": "el juramento",
+          "why": "Es le serment."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e004",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«La liberté d'expression» es…",
+      "options": [
+        {
+          "text": "la libertad de expresión",
+          "correct": true
+        },
+        {
+          "text": "la libertad de prensa solo",
+          "why": "Es expresión en general."
+        },
+        {
+          "text": "la libertad de circulación",
+          "why": "Es de expresión."
+        },
+        {
+          "text": "la libertad condicional",
+          "why": "Es la liberté conditionnelle."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e005",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un mouvement social» es…",
+      "options": [
+        {
+          "text": "una movilización social",
+          "correct": true
+        },
+        {
+          "text": "una mudanza",
+          "why": "Es un déménagement."
+        },
+        {
+          "text": "un baile",
+          "why": "Es une danse."
+        },
+        {
+          "text": "un partido político",
+          "why": "Es un parti."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e006",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«La participation citoyenne» es…",
+      "options": [
+        {
+          "text": "la participación ciudadana",
+          "correct": true
+        },
+        {
+          "text": "el censo",
+          "why": "Es le recensement."
+        },
+        {
+          "text": "la ciudadanía legal",
+          "why": "Es la citoyenneté."
+        },
+        {
+          "text": "la policía municipal",
+          "why": "Es la police municipale."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e007",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Déposer un recours» significa…",
+      "options": [
+        {
+          "text": "presentar un recurso",
+          "correct": true
+        },
+        {
+          "text": "depositar dinero",
+          "why": "Es presentar."
+        },
+        {
+          "text": "retirar un recurso",
+          "why": "Es presentar."
+        },
+        {
+          "text": "ganar un juicio",
+          "why": "Es presentar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e008",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Le Conseil constitutionnel» controla…",
+      "options": [
+        {
+          "text": "la conformidad de las leyes con la Constitución",
+          "correct": true
+        },
+        {
+          "text": "las elecciones municipales solo",
+          "why": "Controla leyes."
+        },
+        {
+          "text": "los impuestos",
+          "why": "Controla leyes."
+        },
+        {
+          "text": "la policía",
+          "why": "Controla leyes."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e009",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Une pétition» es…",
+      "options": [
+        {
+          "text": "una recogida de firmas",
+          "correct": true
+        },
+        {
+          "text": "una petición de mano",
+          "why": "Es una recogida de firmas."
+        },
+        {
+          "text": "una multa",
+          "why": "Es une amende."
+        },
+        {
+          "text": "un juicio",
+          "why": "Es un procès."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e010",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Les droits de l'homme» son…",
+      "options": [
+        {
+          "text": "los derechos humanos",
+          "correct": true
+        },
+        {
+          "text": "los derechos del varón",
+          "why": "Es humanos."
+        },
+        {
+          "text": "las leyes del trabajo",
+          "why": "Es humanos."
+        },
+        {
+          "text": "los impuestos",
+          "why": "Es humanos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e011",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un projet de loi» es…",
+      "options": [
+        {
+          "text": "un proyecto de ley del gobierno",
+          "correct": true
+        },
+        {
+          "text": "una ley ya vigente",
+          "why": "Es un proyecto."
+        },
+        {
+          "text": "una proposición de los diputados",
+          "why": "Esa es une proposition de loi."
+        },
+        {
+          "text": "un decreto",
+          "why": "Es un proyecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e012",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«La désobéissance civile» es…",
+      "options": [
+        {
+          "text": "la desobediencia civil",
+          "correct": true
+        },
+        {
+          "text": "la falta de educación",
+          "why": "Es una forma de protesta."
+        },
+        {
+          "text": "la guerra civil",
+          "why": "Es la guerre civile."
+        },
+        {
+          "text": "el servicio civil",
+          "why": "Es le service civique."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e001",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "___ de la grève, le vol est annulé.",
+      "options": [
+        {
+          "text": "Du fait",
+          "correct": true
+        },
+        {
+          "text": "Malgré",
+          "why": "Es concesión."
+        },
+        {
+          "text": "Afin",
+          "why": "Es fin."
+        },
+        {
+          "text": "Au lieu",
+          "why": "Es sustitución."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e002",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "Du fait ___ la route est fermée, il faut un détour.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Ante oración: du fait que."
+        },
+        {
+          "text": "qu'il",
+          "why": "Sobra el pronombre."
+        },
+        {
+          "text": "à",
+          "why": "Du fait que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e003",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Du fait que» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Es causa real: indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "condicional siempre",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e004",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "___ des intempéries, la route est fermée.",
+      "options": [
+        {
+          "text": "En raison",
+          "correct": true
+        },
+        {
+          "text": "Grâce",
+          "why": "Grâce à es positivo y lleva à."
+        },
+        {
+          "text": "Faute",
+          "why": "Faute de es falta."
+        },
+        {
+          "text": "Pour",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e005",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Eu égard à» significa…",
+      "options": [
+        {
+          "text": "habida cuenta de",
+          "correct": true
+        },
+        {
+          "text": "igual que",
+          "why": "Es habida cuenta."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "en lugar de",
+          "why": "Es au lieu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e006",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "___ à son âge, il est exempté.",
+      "options": [
+        {
+          "text": "Eu égard",
+          "correct": true
+        },
+        {
+          "text": "Du fait",
+          "why": "Lleva de."
+        },
+        {
+          "text": "En raison",
+          "why": "Lleva de."
+        },
+        {
+          "text": "Faute",
+          "why": "Lleva de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e007",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«En raison de» es…",
+      "options": [
+        {
+          "text": "causa formal y neutra",
+          "correct": true
+        },
+        {
+          "text": "causa positiva",
+          "why": "Es neutra."
+        },
+        {
+          "text": "consecuencia",
+          "why": "Es causa."
+        },
+        {
+          "text": "finalidad",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e008",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "Para una causa positiva se prefiere…",
+      "options": [
+        {
+          "text": "grâce à",
+          "correct": true
+        },
+        {
+          "text": "à cause de",
+          "why": "Es negativa."
+        },
+        {
+          "text": "faute de",
+          "why": "Es falta."
+        },
+        {
+          "text": "en raison de",
+          "why": "Es neutra."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e009",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Vu la situation» significa…",
+      "options": [
+        {
+          "text": "dada la situación",
+          "correct": true
+        },
+        {
+          "text": "vista desde la situación",
+          "why": "Es dada."
+        },
+        {
+          "text": "pese a la situación",
+          "why": "Es malgré."
+        },
+        {
+          "text": "para la situación",
+          "why": "Es dada."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e010",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Attendu que» (jurídico) significa…",
+      "options": [
+        {
+          "text": "considerando que",
+          "correct": true
+        },
+        {
+          "text": "esperando que",
+          "why": "Es jurídico: considerando."
+        },
+        {
+          "text": "aunque",
+          "why": "Es considerando."
+        },
+        {
+          "text": "para que",
+          "why": "Es considerando."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e011",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Par suite de» significa…",
+      "options": [
+        {
+          "text": "a consecuencia de",
+          "correct": true
+        },
+        {
+          "text": "después de",
+          "why": "Es a consecuencia."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "en vez de",
+          "why": "Es au lieu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e012",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Compte tenu de» significa…",
+      "options": [
+        {
+          "text": "teniendo en cuenta",
+          "correct": true
+        },
+        {
+          "text": "contando con dinero",
+          "why": "Es teniendo en cuenta."
+        },
+        {
+          "text": "a cuenta de",
+          "why": "Es teniendo en cuenta."
+        },
+        {
+          "text": "sin contar",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e013",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Un ___ (decreto).",
+      "answers": [
+        "décret"
+      ],
+      "explanation": "Un décret."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e014",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Un ___ (recurso).",
+      "answers": [
+        "recours"
+      ],
+      "explanation": "Un recours."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e015",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "La ___ (jurisprudencia).",
+      "answers": [
+        "jurisprudence"
+      ],
+      "explanation": "La jurisprudence."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e016",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "La liberté d'___.",
+      "answers": [
+        "expression"
+      ],
+      "explanation": "La liberté d'expression."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e017",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Un mouvement ___.",
+      "answers": [
+        "social"
+      ],
+      "explanation": "Un mouvement social."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e018",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "La participation ___.",
+      "answers": [
+        "citoyenne"
+      ],
+      "explanation": "Citoyenne."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e019",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "___ un recours (presentar).",
+      "answers": [
+        "Déposer"
+      ],
+      "explanation": "Déposer."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e020",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Une ___ (recogida de firmas).",
+      "answers": [
+        "pétition"
+      ],
+      "explanation": "Une pétition."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e021",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Les droits de l'___.",
+      "answers": [
+        "homme"
+      ],
+      "explanation": "Les droits de l'homme."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e022",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Un projet de ___.",
+      "answers": [
+        "loi"
+      ],
+      "explanation": "Un projet de loi."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e023",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "La ___ civile (desobediencia).",
+      "answers": [
+        "désobéissance"
+      ],
+      "explanation": "La désobéissance."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e024",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Le Conseil ___.",
+      "answers": [
+        "constitutionnel"
+      ],
+      "explanation": "Le Conseil constitutionnel."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e025",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Un ___ (juicio).",
+      "answers": [
+        "procès"
+      ],
+      "explanation": "Un procès."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e026",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Une ___ (multa).",
+      "answers": [
+        "amende"
+      ],
+      "explanation": "Une amende."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e027",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "La ___ (ciudadanía).",
+      "answers": [
+        "citoyenneté"
+      ],
+      "explanation": "La citoyenneté."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e028",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Le ___ (derecho) de vote.",
+      "answers": [
+        "droit"
+      ],
+      "explanation": "Le droit."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e029",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Une ___ (manifestación).",
+      "answers": [
+        "manifestation"
+      ],
+      "explanation": "Une manifestation."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e030",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Un ___ (diputado).",
+      "answers": [
+        "député"
+      ],
+      "explanation": "Un député."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e031",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "Le ___ (Senado).",
+      "answers": [
+        "Sénat"
+      ],
+      "explanation": "Le Sénat."
+    },
+    {
+      "id": "fr-c2.u05.derechos.e032",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "gap",
+      "prompt": "___ (promulgar) une loi.",
+      "answers": [
+        "Promulguer"
+      ],
+      "explanation": "Promulguer."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e013",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Du ___ de la grève…",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Du fait de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e014",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Du fait ___ il pleut…",
+      "answers": [
+        "qu'"
+      ],
+      "explanation": "Du fait qu'."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e015",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "En ___ des intempéries…",
+      "answers": [
+        "raison"
+      ],
+      "explanation": "En raison de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e016",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Eu ___ à son âge…",
+      "answers": [
+        "égard"
+      ],
+      "explanation": "Eu égard à."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e017",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "___ la situation (dada)…",
+      "answers": [
+        "Vu"
+      ],
+      "explanation": "Vu."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e018",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "___ que (considerando, jurídico)…",
+      "answers": [
+        "Attendu"
+      ],
+      "explanation": "Attendu que."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e019",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Par ___ de (a consecuencia de)…",
+      "answers": [
+        "suite"
+      ],
+      "explanation": "Par suite de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e020",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Compte ___ de…",
+      "answers": [
+        "tenu"
+      ],
+      "explanation": "Compte tenu de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e021",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "___ à (gracias a) votre aide…",
+      "answers": [
+        "Grâce"
+      ],
+      "explanation": "Grâce à."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e022",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "À ___ de (por culpa de) la pluie…",
+      "answers": [
+        "cause"
+      ],
+      "explanation": "À cause de."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u05.l01",
+      "kind": "listening",
+      "title": "Une loi contestée",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Le décret sur la surveillance a été publié hier. Plusieurs associations ont déjà déposé un recours."
+        },
+        {
+          "speaker": "B",
+          "text": "Du fait de son atteinte à la vie privée, il pourrait être annulé."
+        },
+        {
+          "speaker": "A",
+          "text": "La jurisprudence va plutôt dans ce sens. Eu égard aux libertés fondamentales, les juges sont prudents."
+        },
+        {
+          "speaker": "B",
+          "text": "En attendant, une pétition a déjà réuni cent mille signatures."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u05.l01.q1",
+          "conceptId": "fr-c2.u05.derechos",
+          "prompt": "Qu'a-t-on publié hier ?",
+          "options": [
+            {
+              "text": "Un décret sur la surveillance",
+              "correct": true
+            },
+            {
+              "text": "Une loi sur les impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un livre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une pétition",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.l01.q2",
+          "conceptId": "fr-c2.u05.derechos",
+          "prompt": "Qu'ont fait les associations ?",
+          "options": [
+            {
+              "text": "Elles ont déposé un recours",
+              "correct": true
+            },
+            {
+              "text": "Elles ont applaudi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles se sont tues",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles ont signé le décret",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.l01.q3",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Pourquoi le décret pourrait-il être annulé ?",
+          "options": [
+            {
+              "text": "Du fait de son atteinte à la vie privée",
+              "correct": true
+            },
+            {
+              "text": "Faute de signatures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En raison de son coût",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Grâce au Sénat",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.l01.q4",
+          "conceptId": "fr-c2.u05.derechos",
+          "prompt": "Combien de signatures a réunies la pétition ?",
+          "options": [
+            {
+              "text": "Cent mille",
+              "correct": true
+            },
+            {
+              "text": "Dix mille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un million",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Mille",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.l02",
+      "kind": "listening",
+      "title": "Annulation",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "En raison des intempéries, le concert de ce soir est annulé."
+        },
+        {
+          "speaker": "B",
+          "text": "Et le remboursement ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Compte tenu des circonstances, il sera automatique."
+        },
+        {
+          "speaker": "B",
+          "text": "Grâce à cela, au moins, pas de démarches à faire."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u05.l02.q1",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Pourquoi le concert est-il annulé ?",
+          "options": [
+            {
+              "text": "À cause des intempéries",
+              "correct": true
+            },
+            {
+              "text": "Faute de public",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du fait d'une grève",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En raison d'une maladie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.l02.q2",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Comment sera le remboursement ?",
+          "options": [
+            {
+              "text": "Automatique",
+              "correct": true
+            },
+            {
+              "text": "Impossible",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Partiel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sur demande",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.l02.q3",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Pourquoi ?",
+          "options": [
+            {
+              "text": "Compte tenu des circonstances",
+              "correct": true
+            },
+            {
+              "text": "Grâce au chanteur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par erreur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Faute d'argent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.l02.q4",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Qu'apprécie B ?",
+          "options": [
+            {
+              "text": "Ne pas avoir de démarches",
+              "correct": true
+            },
+            {
+              "text": "Le concert",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La pluie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le prix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.r01",
+      "kind": "reading",
+      "title": "La désobéissance civile",
+      "text": "Peut-on désobéir à une loi injuste ? La désobéissance civile, théorisée par Thoreau, consiste à enfreindre publiquement une règle pour en dénoncer l'injustice, en acceptant la sanction. Du fait de son caractère non violent et public, elle se distingue de la simple délinquance. Elle n'en reste pas moins controversée : où s'arrête le droit de résister, et où commence le mépris de la démocratie ?",
+      "questions": [
+        {
+          "id": "fr-c2.u05.r01.q1",
+          "conceptId": "fr-c2.u05.derechos",
+          "prompt": "Qui a théorisé la désobéissance civile ?",
+          "options": [
+            {
+              "text": "Thoreau",
+              "correct": true
+            },
+            {
+              "text": "Voltaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rousseau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Montesquieu",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.r01.q2",
+          "conceptId": "fr-c2.u05.derechos",
+          "prompt": "En quoi consiste-t-elle ?",
+          "options": [
+            {
+              "text": "Enfreindre publiquement une règle en acceptant la sanction",
+              "correct": true
+            },
+            {
+              "text": "Fuir la loi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Voter contre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Écrire une pétition",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.r01.q3",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Qu'est-ce qui la distingue de la délinquance ?",
+          "options": [
+            {
+              "text": "Son caractère non violent et public",
+              "correct": true
+            },
+            {
+              "text": "Son coût",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son succès",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son secret",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.r01.q4",
+          "conceptId": "fr-c2.u05.derechos",
+          "prompt": "Quelle question reste ouverte ?",
+          "options": [
+            {
+              "text": "Les limites du droit de résister",
+              "correct": true
+            },
+            {
+              "text": "Le prix des amendes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le rôle du Sénat",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La durée des procès",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.r02",
+      "kind": "reading",
+      "title": "Les mots de la cause",
+      "text": "La langue administrative française dispose d'un arsenal pour exprimer la cause sans en juger : « en raison de », « du fait de », « compte tenu de ». À l'inverse, « grâce à » et « à cause de » prennent parti, l'un pour une cause heureuse, l'autre pour une cause fâcheuse. Choisir la bonne locution, c'est déjà prendre position, ou s'en abstenir.",
+      "questions": [
+        {
+          "id": "fr-c2.u05.r02.q1",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Que permettent « en raison de » et « du fait de » ?",
+          "options": [
+            {
+              "text": "Exprimer la cause sans la juger",
+              "correct": true
+            },
+            {
+              "text": "Exprimer la conséquence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Exprimer une opposition",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Exprimer un but",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.r02.q2",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Quelle locution marque une cause heureuse ?",
+          "options": [
+            {
+              "text": "Grâce à",
+              "correct": true
+            },
+            {
+              "text": "À cause de",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du fait de",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En raison de",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.r02.q3",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Et une cause fâcheuse ?",
+          "options": [
+            {
+              "text": "À cause de",
+              "correct": true
+            },
+            {
+              "text": "Grâce à",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Compte tenu de",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Eu égard à",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u05.r02.q4",
+          "conceptId": "fr-c2.u05.du-fait",
+          "prompt": "Que signifie choisir la locution ?",
+          "options": [
+            {
+              "text": "Prendre position ou s'en abstenir",
+              "correct": true
+            },
+            {
+              "text": "Faire une faute",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Être poli",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Gagner du temps",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el decreto",
+        "le décret"
+      ],
+      [
+        "el recurso",
+        "le recours"
+      ],
+      [
+        "la jurisprudencia",
+        "la jurisprudence"
+      ],
+      [
+        "la libertad de expresión",
+        "la liberté d'expression"
+      ],
+      [
+        "la movilización social",
+        "le mouvement social"
+      ],
+      [
+        "la participación ciudadana",
+        "la participation citoyenne"
+      ],
+      [
+        "la recogida de firmas",
+        "la pétition"
+      ],
+      [
+        "el juicio",
+        "le procès"
+      ],
+      [
+        "la multa",
+        "l'amende"
+      ],
+      [
+        "el diputado",
+        "le député"
+      ],
+      [
+        "promulgar",
+        "promulguer"
+      ],
+      [
+        "la ciudadanía",
+        "la citoyenneté"
+      ],
+      [
+        "a causa de",
+        "du fait de"
+      ],
+      [
+        "debido a",
+        "en raison de"
+      ],
+      [
+        "habida cuenta de",
+        "eu égard à"
+      ],
+      [
+        "considerando que",
+        "attendu que"
+      ],
+      [
+        "a consecuencia de",
+        "par suite de"
+      ],
+      [
+        "teniendo en cuenta",
+        "compte tenu de"
+      ],
+      [
+        "dada la situación",
+        "vu la situation"
+      ],
+      [
+        "gracias a",
+        "grâce à"
+      ]
+    ],
+    "related": [
+      [
+        "décréter",
+        "le décret"
+      ],
+      [
+        "recourir",
+        "le recours"
+      ],
+      [
+        "exprimer",
+        "l'expression"
+      ],
+      [
+        "participer",
+        "la participation"
+      ],
+      [
+        "pétitionner",
+        "la pétition"
+      ],
+      [
+        "désobéir",
+        "la désobéissance"
+      ],
+      [
+        "manifester",
+        "la manifestation"
+      ],
+      [
+        "légiférer",
+        "la législation"
+      ],
+      [
+        "juger",
+        "le jugement"
+      ],
+      [
+        "voter",
+        "le vote"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u05.derechos.p001",
+      "conceptId": "fr-c2.u05.derechos",
+      "sentence": "Un recours a été déposé contre le décret."
+    },
+    {
+      "id": "fr-c2.u05.derechos.p002",
+      "conceptId": "fr-c2.u05.derechos",
+      "sentence": "La liberté d'expression a des limites."
+    },
+    {
+      "id": "fr-c2.u05.derechos.p003",
+      "conceptId": "fr-c2.u05.derechos",
+      "sentence": "La participation citoyenne progresse."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.p001",
+      "conceptId": "fr-c2.u05.du-fait",
+      "sentence": "Du fait de la grève, le vol est annulé."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.p002",
+      "conceptId": "fr-c2.u05.du-fait",
+      "sentence": "En raison des intempéries, la route est fermée."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.p003",
+      "conceptId": "fr-c2.u05.du-fait",
+      "sentence": "Eu égard à son âge, il est exempté."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u05.w01",
+      "prompt": "Escribe una carta a un diputado para defender un derecho que consideras amenazado.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u05.derechos",
+        "fr-c2.u05.du-fait"
+      ]
+    },
+    {
+      "id": "fr-c2.u05.w02",
+      "prompt": "Redacta un comunicado oficial de anulación de un evento con causas formales.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u05.du-fait"
+      ]
+    },
+    {
+      "id": "fr-c2.u05.w03",
+      "prompt": "Explica un movimiento social reciente y sus reivindicaciones.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u05.derechos"
+      ]
+    },
+    {
+      "id": "fr-c2.u05.w04",
+      "prompt": "Examen (DALF C2): ensayo sobre los límites de la libertad de expresión.",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u05.derechos",
+        "fr-c2.u05.du-fait"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u05.du-fait.g-matices-001",
