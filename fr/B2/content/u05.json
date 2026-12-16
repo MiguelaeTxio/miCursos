@@ -1,7 +1,2011 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u05",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e001",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est temps que nous ___.",
+      "options": [
+        {
+          "text": "agissions",
+          "correct": true
+        },
+        {
+          "text": "agissons",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "agirons",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "agir",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e002",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est clair que la situation ___ changé.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Esa expresión de certeza lleva indicativo."
+        },
+        {
+          "text": "aura",
+          "why": "Presente perfecto: a changé."
+        },
+        {
+          "text": "avait",
+          "why": "Aquí, passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e003",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est dommage qu'il ___ parti.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Esa expresión lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e004",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est probable qu'il ___ demain.",
+      "options": [
+        {
+          "text": "viendra",
+          "correct": true
+        },
+        {
+          "text": "vienne",
+          "why": "Il est probable que lleva indicativo."
+        },
+        {
+          "text": "venir",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "vint",
+          "why": "Es passé simple."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e005",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il se peut qu'il ___ en retard.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Esa expresión lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e006",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est essentiel que chacun ___ son rôle.",
+      "options": [
+        {
+          "text": "comprenne",
+          "correct": true
+        },
+        {
+          "text": "comprend",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "comprendra",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "comprenait",
+          "why": "Esa expresión lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e007",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est certain que nous ___ réussir.",
+      "options": [
+        {
+          "text": "allons",
+          "correct": true
+        },
+        {
+          "text": "allions",
+          "why": "Esa expresión de certeza lleva indicativo."
+        },
+        {
+          "text": "aillons",
+          "why": "No existe."
+        },
+        {
+          "text": "irions",
+          "why": "Esa expresión de certeza lleva indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e008",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il semble que la crise ___ finie.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Il semble que suele llevar subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Esa expresión lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e009",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est normal que tu ___ peur.",
+      "options": [
+        {
+          "text": "aies",
+          "correct": true
+        },
+        {
+          "text": "as",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "auras",
+          "why": "Esa expresión lleva subjuntivo."
+        },
+        {
+          "text": "avais",
+          "why": "Esa expresión lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e010",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "choice",
+      "prompt": "Il est évident que tu ___ raison.",
+      "options": [
+        {
+          "text": "as",
+          "correct": true
+        },
+        {
+          "text": "aies",
+          "why": "Esa expresión de certeza lleva indicativo."
+        },
+        {
+          "text": "auras",
+          "why": "Presente."
+        },
+        {
+          "text": "eusses",
+          "why": "Es literario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e001",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Je suis content que tu ___ réussi.",
+      "options": [
+        {
+          "text": "aies",
+          "correct": true
+        },
+        {
+          "text": "as",
+          "why": "Content que + subjuntivo."
+        },
+        {
+          "text": "auras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "aie",
+          "why": "Aie es de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e002",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Je doute qu'il ___ déjà parti.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Partir: être."
+        },
+        {
+          "text": "est",
+          "why": "Douter: subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e003",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Subjonctif passé de finir con nous:",
+      "options": [
+        {
+          "text": "que nous ayons fini",
+          "correct": true
+        },
+        {
+          "text": "que nous avons fini",
+          "why": "Es indicativo."
+        },
+        {
+          "text": "que nous finissions",
+          "why": "Es subjonctif présent."
+        },
+        {
+          "text": "que nous soyons finis",
+          "why": "Finir: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e004",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Subjonctif passé de venir con elles:",
+      "options": [
+        {
+          "text": "qu'elles soient venues",
+          "correct": true
+        },
+        {
+          "text": "qu'elles aient venu",
+          "why": "Venir: être."
+        },
+        {
+          "text": "qu'elles viennent",
+          "why": "Es présent."
+        },
+        {
+          "text": "qu'elles sont venues",
+          "why": "Es indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e005",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "C'est dommage qu'elle ne ___ pas venue.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Venir: être."
+        },
+        {
+          "text": "est",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "fût",
+          "why": "Es literario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e006",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Je regrette que vous ___ attendu.",
+      "options": [
+        {
+          "text": "ayez",
+          "correct": true
+        },
+        {
+          "text": "avez",
+          "why": "Regretter que + subjuntivo."
+        },
+        {
+          "text": "soyez",
+          "why": "Attendre: avoir."
+        },
+        {
+          "text": "aurez",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e007",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "¿Qué expresa el subjonctif passé?",
+      "options": [
+        {
+          "text": "Una acción anterior a la del verbo principal",
+          "correct": true
+        },
+        {
+          "text": "Una acción futura",
+          "why": "Es anterior."
+        },
+        {
+          "text": "Una orden",
+          "why": "Es anterior."
+        },
+        {
+          "text": "Un hábito",
+          "why": "Es anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e008",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Bien qu'il ___ beaucoup travaillé, il a échoué.",
+      "options": [
+        {
+          "text": "ait",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Bien que + subjuntivo."
+        },
+        {
+          "text": "soit",
+          "why": "Travailler: avoir."
+        },
+        {
+          "text": "avait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e009",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Il faut que tu ___ fini avant midi.",
+      "options": [
+        {
+          "text": "aies",
+          "correct": true
+        },
+        {
+          "text": "as",
+          "why": "Il faut que + subjuntivo."
+        },
+        {
+          "text": "auras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "sois",
+          "why": "Finir: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e010",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "choice",
+      "prompt": "Je ne crois pas qu'ils ___ compris.",
+      "options": [
+        {
+          "text": "aient",
+          "correct": true
+        },
+        {
+          "text": "ont",
+          "why": "Negación: subjuntivo."
+        },
+        {
+          "text": "soient",
+          "why": "Comprendre: avoir."
+        },
+        {
+          "text": "auront",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e001",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«Le chômage» es…",
+      "options": [
+        {
+          "text": "el paro",
+          "correct": true
+        },
+        {
+          "text": "el chomaje",
+          "why": "Es el paro."
+        },
+        {
+          "text": "la jubilación",
+          "why": "Es la retraite."
+        },
+        {
+          "text": "la huelga",
+          "why": "Es la grève."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e002",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«La précarité» es…",
+      "options": [
+        {
+          "text": "la precariedad",
+          "correct": true
+        },
+        {
+          "text": "la prisa",
+          "why": "Es la hâte."
+        },
+        {
+          "text": "la pobreza extrema",
+          "why": "Es precariedad."
+        },
+        {
+          "text": "el precio",
+          "why": "Es le prix."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e003",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«Le vieillissement» es…",
+      "options": [
+        {
+          "text": "el envejecimiento",
+          "correct": true
+        },
+        {
+          "text": "la vejez de un objeto",
+          "why": "Es envejecimiento de población."
+        },
+        {
+          "text": "el viaje",
+          "why": "Es le voyage."
+        },
+        {
+          "text": "la jubilación",
+          "why": "Es la retraite."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e004",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«Les inégalités» son…",
+      "options": [
+        {
+          "text": "las desigualdades",
+          "correct": true
+        },
+        {
+          "text": "las igualdades",
+          "why": "Es al revés."
+        },
+        {
+          "text": "las injusticias legales",
+          "why": "Son desigualdades."
+        },
+        {
+          "text": "las diferencias de edad",
+          "why": "Son desigualdades."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e005",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«L'égalité des chances» es…",
+      "options": [
+        {
+          "text": "la igualdad de oportunidades",
+          "correct": true
+        },
+        {
+          "text": "la igualdad de suerte en el juego",
+          "why": "Es de oportunidades."
+        },
+        {
+          "text": "la ley de igualdad",
+          "why": "Es de oportunidades."
+        },
+        {
+          "text": "la oportunidad única",
+          "why": "Es de oportunidades."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e006",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«Un phénomène de société» es…",
+      "options": [
+        {
+          "text": "un fenómeno social",
+          "correct": true
+        },
+        {
+          "text": "una asociación",
+          "why": "Es fenómeno social."
+        },
+        {
+          "text": "una fiesta",
+          "why": "Es fenómeno social."
+        },
+        {
+          "text": "un problema privado",
+          "why": "Es social."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e007",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«La mixité sociale» es…",
+      "options": [
+        {
+          "text": "la mezcla social",
+          "correct": true
+        },
+        {
+          "text": "la mezcla de colores",
+          "why": "Es social."
+        },
+        {
+          "text": "la educación mixta solamente",
+          "why": "Es mezcla social."
+        },
+        {
+          "text": "la mística",
+          "why": "Es mezcla social."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e008",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«Le pouvoir d'achat» es…",
+      "options": [
+        {
+          "text": "el poder adquisitivo",
+          "correct": true
+        },
+        {
+          "text": "el poder político",
+          "why": "Es adquisitivo."
+        },
+        {
+          "text": "el poder de las tiendas",
+          "why": "Es adquisitivo."
+        },
+        {
+          "text": "el gasto público",
+          "why": "Es adquisitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e009",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«Un sans-abri» es…",
+      "options": [
+        {
+          "text": "una persona sin hogar",
+          "correct": true
+        },
+        {
+          "text": "un abrigo",
+          "why": "Un abrigo es un manteau."
+        },
+        {
+          "text": "una persona sin trabajo",
+          "why": "Es un chômeur."
+        },
+        {
+          "text": "un refugio",
+          "why": "Es un abri."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e010",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "choice",
+      "prompt": "«La solidarité» es…",
+      "options": [
+        {
+          "text": "la solidaridad",
+          "correct": true
+        },
+        {
+          "text": "la soledad",
+          "why": "Es la solitude."
+        },
+        {
+          "text": "la solidez",
+          "why": "Es la solidité."
+        },
+        {
+          "text": "la sociedad",
+          "why": "Es la société."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e001",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "«Sans doute» significa…",
+      "options": [
+        {
+          "text": "probablemente",
+          "correct": true
+        },
+        {
+          "text": "sin duda (seguro)",
+          "why": "Es probablemente."
+        },
+        {
+          "text": "sin dudar",
+          "why": "Es probablemente."
+        },
+        {
+          "text": "nunca",
+          "why": "Es probablemente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e002",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "Il n'est pas exclu qu'il ___.",
+      "options": [
+        {
+          "text": "pleuve",
+          "correct": true
+        },
+        {
+          "text": "pleut",
+          "why": "Il n'est pas exclu que + subjuntivo."
+        },
+        {
+          "text": "pleuvra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "pleuvait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e003",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "«Il va de soi que» significa…",
+      "options": [
+        {
+          "text": "ni que decir tiene que",
+          "correct": true
+        },
+        {
+          "text": "se va solo",
+          "why": "Es ni que decir tiene."
+        },
+        {
+          "text": "dudo que",
+          "why": "Es certeza."
+        },
+        {
+          "text": "es posible que",
+          "why": "Es certeza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e004",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "Je doute fort qu'il ___ la vérité.",
+      "options": [
+        {
+          "text": "dise",
+          "correct": true
+        },
+        {
+          "text": "dit",
+          "why": "Douter: subjuntivo."
+        },
+        {
+          "text": "dira",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "disait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e005",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "Para expresar certeza total:",
+      "options": [
+        {
+          "text": "Je suis persuadé que…",
+          "correct": true
+        },
+        {
+          "text": "Il se peut que…",
+          "why": "Es posibilidad."
+        },
+        {
+          "text": "Je doute que…",
+          "why": "Es duda."
+        },
+        {
+          "text": "Peut-être que…",
+          "why": "Es posibilidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e006",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "«Sans aucun doute» significa…",
+      "options": [
+        {
+          "text": "sin ninguna duda",
+          "correct": true
+        },
+        {
+          "text": "probablemente",
+          "why": "Es sans doute."
+        },
+        {
+          "text": "tal vez",
+          "why": "Es peut-être."
+        },
+        {
+          "text": "dudoso",
+          "why": "Es certeza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e007",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "Il est fort probable qu'il ___.",
+      "options": [
+        {
+          "text": "viendra",
+          "correct": true
+        },
+        {
+          "text": "vienne",
+          "why": "Probable: indicativo."
+        },
+        {
+          "text": "venir",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "vînt",
+          "why": "Es literario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e008",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "«Je ne suis pas certain que» va con…",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "Duda: subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Hay sujeto distinto."
+        },
+        {
+          "text": "conditionnel",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e009",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "«Peut-être» significa…",
+      "options": [
+        {
+          "text": "quizás",
+          "correct": true
+        },
+        {
+          "text": "puede ser que sí, seguro",
+          "why": "Es quizás."
+        },
+        {
+          "text": "seguro",
+          "why": "Es quizás."
+        },
+        {
+          "text": "nunca",
+          "why": "Es quizás."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e010",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "choice",
+      "prompt": "Il est impossible qu'il ___ là.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Imposible: subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e011",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est temps que tu ___ (partir).",
+      "answers": [
+        "partes"
+      ],
+      "explanation": "Il est temps que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e012",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est clair qu'il ___ (avoir) tort.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Certeza: indicativo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e013",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est dommage que vous ___ (être) malade.",
+      "answers": [
+        "soyez"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e014",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il se peut qu'elle ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e015",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est essentiel que nous ___ (savoir) la vérité.",
+      "answers": [
+        "sachions"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e016",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est probable qu'il ___ (pleuvoir).",
+      "answers": [
+        "pleuvra"
+      ],
+      "explanation": "Probable: indicativo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e017",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est normal qu'ils ___ (avoir) peur.",
+      "answers": [
+        "aient"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e018",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il semble qu'il ___ (faire) froid.",
+      "answers": [
+        "fasse"
+      ],
+      "explanation": "Il semble que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e019",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est important que tu ___ (pouvoir) choisir.",
+      "answers": [
+        "puisses"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.e020",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "type": "gap",
+      "prompt": "Il est évident qu'elle ___ (être) contente.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Evidencia: indicativo."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e011",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Je suis ravi que tu ___ (venir).",
+      "answers": [
+        "sois venu",
+        "sois venue"
+      ],
+      "explanation": "Subjonctif passé con être."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e012",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Je doute qu'il ___ (comprendre).",
+      "answers": [
+        "ait compris"
+      ],
+      "explanation": "Subjonctif passé."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e013",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "C'est dommage qu'ils ___ (partir).",
+      "answers": [
+        "soient partis"
+      ],
+      "explanation": "Partir: être."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e014",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Bien qu'elle ___ (finir), elle reste.",
+      "answers": [
+        "ait fini"
+      ],
+      "explanation": "Subjonctif passé."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e015",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Je regrette que tu ___ (attendre).",
+      "answers": [
+        "aies attendu"
+      ],
+      "explanation": "Subjonctif passé."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e016",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Il faut que vous ___ (lire) le texte avant lundi.",
+      "answers": [
+        "ayez lu"
+      ],
+      "explanation": "Subjonctif passé."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e017",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Je ne crois pas qu'il ___ (dire) ça.",
+      "answers": [
+        "ait dit"
+      ],
+      "explanation": "Subjonctif passé."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e018",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Je suis triste qu'elle ne soit pas ___ (venir).",
+      "answers": [
+        "venue"
+      ],
+      "explanation": "Venir: être; concuerda."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e019",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Il est possible qu'ils ___ (se tromper).",
+      "answers": [
+        "se soient trompés"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.e020",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "type": "gap",
+      "prompt": "Je suis content que nous ___ (gagner).",
+      "answers": [
+        "ayons gagné"
+      ],
+      "explanation": "Subjonctif passé."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e011",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "El paro: le ___.",
+      "answers": [
+        "chômage"
+      ],
+      "explanation": "Le chômage."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e012",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "La precariedad: la ___.",
+      "answers": [
+        "précarité"
+      ],
+      "explanation": "La précarité."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e013",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "El envejecimiento: le ___.",
+      "answers": [
+        "vieillissement"
+      ],
+      "explanation": "Le vieillissement."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e014",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "Las desigualdades: les ___.",
+      "answers": [
+        "inégalités"
+      ],
+      "explanation": "Les inégalités."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e015",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "Sin hogar: un sans-___.",
+      "answers": [
+        "abri"
+      ],
+      "explanation": "Un sans-abri."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e016",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "La solidaridad: la ___.",
+      "answers": [
+        "solidarité"
+      ],
+      "explanation": "La solidarité."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e017",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "El poder adquisitivo: le pouvoir d'___.",
+      "answers": [
+        "achat"
+      ],
+      "explanation": "Le pouvoir d'achat."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e018",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "La pobreza: la ___.",
+      "answers": [
+        "pauvreté"
+      ],
+      "explanation": "La pauvreté."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e019",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "La vivienda social: le logement ___.",
+      "answers": [
+        "social"
+      ],
+      "explanation": "Le logement social."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.e020",
+      "conceptId": "fr-b2.u05.sociedad",
+      "type": "gap",
+      "prompt": "La integración: l'___.",
+      "answers": [
+        "intégration"
+      ],
+      "explanation": "L'intégration."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e011",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Sans ___ (probablemente), il viendra.",
+      "answers": [
+        "doute"
+      ],
+      "explanation": "Sans doute."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e012",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Il n'est pas ___ qu'il pleuve.",
+      "answers": [
+        "exclu"
+      ],
+      "explanation": "Il n'est pas exclu."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e013",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Il va de ___ que…",
+      "answers": [
+        "soi"
+      ],
+      "explanation": "Il va de soi."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e014",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Je ___ fort qu'il vienne (dudo).",
+      "answers": [
+        "doute"
+      ],
+      "explanation": "Je doute fort."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e015",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Je suis ___ (convencido) qu'il a raison.",
+      "answers": [
+        "persuadé",
+        "persuadée",
+        "convaincu",
+        "convaincue"
+      ],
+      "explanation": "Persuadé / convaincu."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e016",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Sans aucun ___.",
+      "answers": [
+        "doute"
+      ],
+      "explanation": "Sans aucun doute."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e017",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Il est fort ___ qu'il pleuve demain.",
+      "answers": [
+        "possible"
+      ],
+      "explanation": "Il est fort possible que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e018",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "___-être (quizás).",
+      "answers": [
+        "Peut"
+      ],
+      "explanation": "Peut-être."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e019",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "Il est ___ (imposible) qu'il soit là.",
+      "answers": [
+        "impossible"
+      ],
+      "explanation": "Impossible."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.e020",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "type": "gap",
+      "prompt": "J'en suis ___ (seguro).",
+      "answers": [
+        "sûr",
+        "sûre",
+        "certain",
+        "certaine"
+      ],
+      "explanation": "Sûr / certain."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u05.l01",
+      "kind": "listening",
+      "title": "Le logement des jeunes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Il est clair que les jeunes ont de plus en plus de mal à se loger."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, avec la précarité de l'emploi, il est normal qu'ils restent chez leurs parents."
+        },
+        {
+          "speaker": "A",
+          "text": "Il est temps que l'État construise plus de logements sociaux."
+        },
+        {
+          "speaker": "B",
+          "text": "Sans doute, mais je doute fort que ça suffise."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u05.l01.q1",
+          "conceptId": "fr-b2.u05.sociedad",
+          "prompt": "Quel est le problème ?",
+          "options": [
+            {
+              "text": "Les jeunes ont du mal à se loger",
+              "correct": true
+            },
+            {
+              "text": "Les jeunes ne travaillent pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les loyers baissent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les parents partent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.l01.q2",
+          "conceptId": "fr-b2.u05.sociedad",
+          "prompt": "Pourquoi restent-ils chez leurs parents ?",
+          "options": [
+            {
+              "text": "La précarité de l'emploi",
+              "correct": true
+            },
+            {
+              "text": "Ils aiment leurs parents",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils étudient",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont paresseux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.l01.q3",
+          "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+          "prompt": "Que demande A ?",
+          "options": [
+            {
+              "text": "Plus de logements sociaux",
+              "correct": true
+            },
+            {
+              "text": "Des salaires plus hauts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins d'impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des prêts gratuits",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.l01.q4",
+          "conceptId": "fr-b2.u05.certeza-duda",
+          "prompt": "Que pense B ?",
+          "options": [
+            {
+              "text": "Que ça ne suffira pas",
+              "correct": true
+            },
+            {
+              "text": "Que c'est la solution",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que c'est inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il ne sait pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.l02",
+      "kind": "listening",
+      "title": "Une bonne nouvelle",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je suis contente que ma sœur ait enfin trouvé un travail."
+        },
+        {
+          "speaker": "B",
+          "text": "Super ! Il était temps, après deux ans de chômage."
+        },
+        {
+          "speaker": "A",
+          "text": "Oui. C'est dommage qu'elle ait dû déménager, mais elle est ravie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u05.l02.q1",
+          "conceptId": "fr-b2.u05.subjuntivo-pasado",
+          "prompt": "De quoi A est-elle contente ?",
+          "options": [
+            {
+              "text": "Sa sœur a trouvé un travail",
+              "correct": true
+            },
+            {
+              "text": "Sa sœur s'est mariée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa sœur a déménagé près d'elle",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa sœur a réussi un examen",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.l02.q2",
+          "conceptId": "fr-b2.u05.sociedad",
+          "prompt": "Combien de temps la sœur a-t-elle été au chômage ?",
+          "options": [
+            {
+              "text": "Deux ans",
+              "correct": true
+            },
+            {
+              "text": "Deux mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Six mois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.l02.q3",
+          "conceptId": "fr-b2.u05.subjuntivo-pasado",
+          "prompt": "Qu'est-ce qui est dommage ?",
+          "options": [
+            {
+              "text": "Qu'elle ait dû déménager",
+              "correct": true
+            },
+            {
+              "text": "Qu'elle gagne peu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elle travaille loin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elle soit fatiguée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.l02.q4",
+          "conceptId": "fr-b2.u05.subjuntivo-pasado",
+          "prompt": "Comment est la sœur ?",
+          "options": [
+            {
+              "text": "Ravie",
+              "correct": true
+            },
+            {
+              "text": "Triste",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Inquiète",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Fâchée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.r01",
+      "kind": "reading",
+      "title": "Le vieillissement de la population",
+      "text": "En France, une personne sur cinq a plus de 65 ans. Il est probable que cette proportion augmentera encore. Il est donc essentiel que la société s'adapte : logements accessibles, services de santé, transports. Il n'est pas exclu que le nombre d'aides à domicile doive doubler. Il va de soi que ce phénomène de société pose aussi la question du financement des retraites.",
+      "questions": [
+        {
+          "id": "fr-b2.u05.r01.q1",
+          "conceptId": "fr-b2.u05.sociedad",
+          "prompt": "Quelle proportion a plus de 65 ans ?",
+          "options": [
+            {
+              "text": "Une sur cinq",
+              "correct": true
+            },
+            {
+              "text": "Une sur deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une sur dix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une sur trois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.r01.q2",
+          "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+          "prompt": "Que faut-il, selon le texte ?",
+          "options": [
+            {
+              "text": "Que la société s'adapte",
+              "correct": true
+            },
+            {
+              "text": "Que les gens travaillent plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que les jeunes partent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que rien ne change",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.r01.q3",
+          "conceptId": "fr-b2.u05.certeza-duda",
+          "prompt": "Qu'est-ce qui n'est pas exclu ?",
+          "options": [
+            {
+              "text": "Que les aides à domicile doublent",
+              "correct": true
+            },
+            {
+              "text": "Que les retraites baissent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que la population diminue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que les hôpitaux ferment",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.r01.q4",
+          "conceptId": "fr-b2.u05.sociedad",
+          "prompt": "Quelle question est aussi posée ?",
+          "options": [
+            {
+              "text": "Le financement des retraites",
+              "correct": true
+            },
+            {
+              "text": "L'éducation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le climat",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le tourisme",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05.r02",
+      "kind": "reading",
+      "title": "Forum : l'égalité des chances existe-t-elle ?",
+      "text": "Karim : Il est évident que l'école ne suffit pas. Les enfants dont les parents ont fait des études partent avec un avantage. Julie : Je ne crois pas que ce soit une fatalité. Il est possible que des bourses et du soutien scolaire réduisent les inégalités. Karim : Sans doute, mais il est temps que l'on agisse vraiment.",
+      "questions": [
+        {
+          "id": "fr-b2.u05.r02.q1",
+          "conceptId": "fr-b2.u05.certeza-duda",
+          "prompt": "Que pense Karim de l'école ?",
+          "options": [
+            {
+              "text": "Qu'elle ne suffit pas",
+              "correct": true
+            },
+            {
+              "text": "Qu'elle est parfaite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elle est inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il faut la supprimer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.r02.q2",
+          "conceptId": "fr-b2.u05.sociedad",
+          "prompt": "Quels enfants ont un avantage ?",
+          "options": [
+            {
+              "text": "Ceux dont les parents ont fait des études",
+              "correct": true
+            },
+            {
+              "text": "Les enfants riches seulement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les plus jeunes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ceux des villes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.r02.q3",
+          "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+          "prompt": "Que propose Julie ?",
+          "options": [
+            {
+              "text": "Des bourses et du soutien scolaire",
+              "correct": true
+            },
+            {
+              "text": "Moins d'école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des examens plus durs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des écoles privées",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u05.r02.q4",
+          "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+          "prompt": "Que demande Karim à la fin ?",
+          "options": [
+            {
+              "text": "Qu'on agisse vraiment",
+              "correct": true
+            },
+            {
+              "text": "Qu'on attende",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'on vote",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'on en parle plus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el paro",
+        "le chômage"
+      ],
+      [
+        "la precariedad",
+        "la précarité"
+      ],
+      [
+        "el envejecimiento",
+        "le vieillissement"
+      ],
+      [
+        "la desigualdad",
+        "l'inégalité"
+      ],
+      [
+        "la pobreza",
+        "la pauvreté"
+      ],
+      [
+        "sin hogar",
+        "sans-abri"
+      ],
+      [
+        "la solidaridad",
+        "la solidarité"
+      ],
+      [
+        "el poder adquisitivo",
+        "le pouvoir d'achat"
+      ],
+      [
+        "la vivienda social",
+        "le logement social"
+      ],
+      [
+        "la jubilación",
+        "la retraite"
+      ],
+      [
+        "probablemente",
+        "sans doute"
+      ],
+      [
+        "quizás",
+        "peut-être"
+      ],
+      [
+        "ni que decir tiene",
+        "il va de soi"
+      ],
+      [
+        "no se descarta",
+        "il n'est pas exclu"
+      ],
+      [
+        "ya es hora",
+        "il est temps"
+      ],
+      [
+        "es una pena",
+        "il est dommage"
+      ],
+      [
+        "convencido",
+        "persuadé"
+      ],
+      [
+        "la tendencia",
+        "la tendance"
+      ],
+      [
+        "la sociedad",
+        "la société"
+      ],
+      [
+        "la encuesta",
+        "l'enquête"
+      ]
+    ],
+    "related": [
+      [
+        "vieillir",
+        "le vieillissement"
+      ],
+      [
+        "s'appauvrir",
+        "l'appauvrissement"
+      ],
+      [
+        "intégrer",
+        "l'intégration"
+      ],
+      [
+        "exclure",
+        "l'exclusion"
+      ],
+      [
+        "douter",
+        "le doute"
+      ],
+      [
+        "certifier",
+        "la certitude"
+      ],
+      [
+        "persuader",
+        "la persuasion"
+      ],
+      [
+        "supposer",
+        "la supposition"
+      ],
+      [
+        "évoluer",
+        "l'évolution"
+      ],
+      [
+        "aider",
+        "l'aide"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.p001",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "sentence": "Il est temps que nous agissions."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-impersonal.p002",
+      "conceptId": "fr-b2.u05.subjuntivo-impersonal",
+      "sentence": "Il est clair que la situation a changé."
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.p001",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "sentence": "Je suis contente que tu aies réussi."
+    },
+    {
+      "id": "fr-b2.u05.sociedad.p001",
+      "conceptId": "fr-b2.u05.sociedad",
+      "sentence": "Le vieillissement de la population pose des problèmes."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.p001",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "sentence": "Il n'est pas exclu qu'il pleuve."
+    },
+    {
+      "id": "fr-b2.u05.certeza-duda.p002",
+      "conceptId": "fr-b2.u05.certeza-duda",
+      "sentence": "Il viendra sans doute demain."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u05.w01",
+      "prompt": "Comenta un problema social de tu país: causas, consecuencias y lo que habría que hacer.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u05.sociedad",
+        "fr-b2.u05.subjuntivo-impersonal"
+      ]
+    },
+    {
+      "id": "fr-b2.u05.w02",
+      "prompt": "Escribe a un amigo que ha conseguido algo importante y expresa tus sentimientos.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u05.subjuntivo-pasado",
+        "fr-b2.u05.subjuntivo-impersonal"
+      ]
+    },
+    {
+      "id": "fr-b2.u05.w03",
+      "prompt": "Da tu opinión sobre si la igualdad de oportunidades existe, matizando tu grado de certeza.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u05.certeza-duda",
+        "fr-b2.u05.sociedad"
+      ]
+    },
+    {
+      "id": "fr-b2.u05.w04",
+      "prompt": "Examen: escribe un artículo sobre el envejecimiento de la población: lo que es seguro, lo probable y lo que habría que hacer.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u05.sociedad",
+        "fr-b2.u05.subjuntivo-impersonal",
+        "fr-b2.u05.subjuntivo-pasado",
+        "fr-b2.u05.certeza-duda"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-001",
