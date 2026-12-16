@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u01",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c2.u01.subjuntivo-c2.e001",
@@ -62,8 +62,8 @@
           "correct": true
         },
         {
-          "text": "sait",
-          "why": "Le seul qui + subjuntivo (registro cuidado)."
+          "text": "sachent",
+          "why": "El sujeto es singular."
         },
         {
           "text": "saura",
@@ -182,8 +182,8 @@
           "correct": true
         },
         {
-          "text": "ai",
-          "why": "Superlativo + que: subjuntivo frecuente."
+          "text": "aies",
+          "why": "Es tú."
         },
         {
           "text": "aurai",
@@ -797,9 +797,10 @@
       "type": "gap",
       "prompt": "C'est le seul qui ___ (comprendre).",
       "answers": [
-        "comprenne"
+        "comprenne",
+        "comprend"
       ],
-      "explanation": "Subjuntivo."
+      "explanation": "Subjuntivo (cuidado) o indicativo."
     },
     {
       "id": "fr-c2.u01.subjuntivo-c2.e016",
@@ -827,9 +828,10 @@
       "type": "gap",
       "prompt": "C'est la plus belle ville que je ___ (connaître).",
       "answers": [
-        "connaisse"
+        "connaisse",
+        "connais"
       ],
-      "explanation": "Subjuntivo."
+      "explanation": "Subjuntivo (cuidado) o indicativo."
     },
     {
       "id": "fr-c2.u01.subjuntivo-c2.e019",
