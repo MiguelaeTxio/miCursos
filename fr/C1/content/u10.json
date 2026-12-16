@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u10",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c1.u10.registros-c1.e001",
@@ -582,6 +582,390 @@
     {
       "id": "fr-c1.u10.registros-c1.e013",
       "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Je me casse» (familiar) en registro corriente:",
+      "options": [
+        {
+          "text": "je m'en vais",
+          "correct": true
+        },
+        {
+          "text": "je me rompo",
+          "why": "Aquí es irse."
+        },
+        {
+          "text": "je me marie",
+          "why": "Es casarse."
+        },
+        {
+          "text": "je me fatigue",
+          "why": "Es cansarse."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e014",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Les fringues» son…",
+      "options": [
+        {
+          "text": "la ropa (familiar)",
+          "correct": true
+        },
+        {
+          "text": "las fresas",
+          "why": "Son les fraises."
+        },
+        {
+          "text": "las franjas",
+          "why": "Son les franges."
+        },
+        {
+          "text": "los frenos",
+          "why": "Son les freins."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e015",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Une piaule» es…",
+      "options": [
+        {
+          "text": "una habitación (familiar)",
+          "correct": true
+        },
+        {
+          "text": "una pala",
+          "why": "Es une pelle."
+        },
+        {
+          "text": "un piano",
+          "why": "Es un piano."
+        },
+        {
+          "text": "una pila",
+          "why": "Es une pile."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e016",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Un toubib» es…",
+      "options": [
+        {
+          "text": "un médico (familiar)",
+          "correct": true
+        },
+        {
+          "text": "un tubo",
+          "why": "Es un tube."
+        },
+        {
+          "text": "un tambor",
+          "why": "Es un tambour."
+        },
+        {
+          "text": "un turista",
+          "why": "Es un touriste."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e017",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Se marrer» significa…",
+      "options": [
+        {
+          "text": "partirse de risa",
+          "correct": true
+        },
+        {
+          "text": "marearse",
+          "why": "Es avoir le mal de mer."
+        },
+        {
+          "text": "casarse",
+          "why": "Es se marier."
+        },
+        {
+          "text": "marcharse",
+          "why": "Es partir."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e018",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "Versión cuidada de «Ça me saoule»:",
+      "options": [
+        {
+          "text": "Cela m'importune",
+          "correct": true
+        },
+        {
+          "text": "Ça me gave",
+          "why": "Es familiar."
+        },
+        {
+          "text": "J'en ai ras le bol",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Ça me soûle grave",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e019",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Bosser» → corriente; «œuvrer» →",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Œuvrer es cuidado."
+        },
+        {
+          "text": "vulgar",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "argot",
+          "why": "Es cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e020",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "El registro literario se reconoce por…",
+      "options": [
+        {
+          "text": "léxico escogido, passé simple, inversiones",
+          "correct": true
+        },
+        {
+          "text": "abreviaturas",
+          "why": "Es oral."
+        },
+        {
+          "text": "dislocaciones",
+          "why": "Es oral."
+        },
+        {
+          "text": "verlan",
+          "why": "Es argot."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e013",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Il a les dents longues» significa…",
+      "options": [
+        {
+          "text": "es muy ambicioso",
+          "correct": true
+        },
+        {
+          "text": "tiene los dientes largos de verdad",
+          "why": "Es figurado."
+        },
+        {
+          "text": "tiene hambre",
+          "why": "Es ambicioso."
+        },
+        {
+          "text": "es viejo",
+          "why": "Es ambicioso."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e014",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Mettre son grain de sel» significa…",
+      "options": [
+        {
+          "text": "meter baza",
+          "correct": true
+        },
+        {
+          "text": "echar sal",
+          "why": "Es figurado."
+        },
+        {
+          "text": "ahorrar",
+          "why": "Es meter baza."
+        },
+        {
+          "text": "sembrar",
+          "why": "Es meter baza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e015",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Vert» y «ver» (gusano) son…",
+      "options": [
+        {
+          "text": "homófonos",
+          "correct": true
+        },
+        {
+          "text": "sinónimos",
+          "why": "Suenan igual."
+        },
+        {
+          "text": "antónimos",
+          "why": "Suenan igual."
+        },
+        {
+          "text": "homógrafos",
+          "why": "Se escriben distinto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e016",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Le temps, c'est de l'argent» es…",
+      "options": [
+        {
+          "text": "un refrán",
+          "correct": true
+        },
+        {
+          "text": "un juego de homófonos",
+          "why": "Es refrán."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es refrán."
+        },
+        {
+          "text": "un verlan",
+          "why": "Es refrán."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e017",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Se faire rouler dans la farine» significa…",
+      "options": [
+        {
+          "text": "dejarse engañar",
+          "correct": true
+        },
+        {
+          "text": "rebozarse",
+          "why": "Es figurado."
+        },
+        {
+          "text": "cocinar",
+          "why": "Es figurado."
+        },
+        {
+          "text": "caerse",
+          "why": "Es engañar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e018",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Poser un lapin» juega con…",
+      "options": [
+        {
+          "text": "una imagen absurda",
+          "correct": true
+        },
+        {
+          "text": "homofonía",
+          "why": "Es imagen."
+        },
+        {
+          "text": "una rima",
+          "why": "Es imagen."
+        },
+        {
+          "text": "un número",
+          "why": "Es imagen."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e019",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Être à cheval sur les principes» significa…",
+      "options": [
+        {
+          "text": "ser estricto con los principios",
+          "correct": true
+        },
+        {
+          "text": "montar a caballo",
+          "why": "Es figurado."
+        },
+        {
+          "text": "no tener principios",
+          "why": "Es estricto."
+        },
+        {
+          "text": "ir con prisa",
+          "why": "Es estricto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e020",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Avoir un chat dans la gorge» significa…",
+      "options": [
+        {
+          "text": "estar ronco",
+          "correct": true
+        },
+        {
+          "text": "tener un gato",
+          "why": "Es figurado."
+        },
+        {
+          "text": "tener miedo",
+          "why": "Es estar ronco."
+        },
+        {
+          "text": "tener hambre",
+          "why": "Es estar ronco."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e021",
+      "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Registro: familier, courant, ___ (cuidado).",
       "answers": [
@@ -590,7 +974,7 @@
       "explanation": "Soutenu."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e014",
+      "id": "fr-c1.u10.registros-c1.e022",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Une ___ (coche, familiar).",
@@ -600,7 +984,7 @@
       "explanation": "Une bagnole."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e015",
+      "id": "fr-c1.u10.registros-c1.e023",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "___ (trabajar, familiar).",
@@ -610,7 +994,7 @@
       "explanation": "Bosser."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e016",
+      "id": "fr-c1.u10.registros-c1.e024",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Le ___ (dinero, familiar).",
@@ -620,7 +1004,7 @@
       "explanation": "Le fric."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e017",
+      "id": "fr-c1.u10.registros-c1.e025",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Un ___ (tío, familiar).",
@@ -630,7 +1014,7 @@
       "explanation": "Un mec."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e018",
+      "id": "fr-c1.u10.registros-c1.e026",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Une ___ (mujer, verlan).",
@@ -640,7 +1024,7 @@
       "explanation": "Une meuf."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e019",
+      "id": "fr-c1.u10.registros-c1.e027",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Le ___ (argot que invierte sílabas).",
@@ -650,7 +1034,7 @@
       "explanation": "Le verlan."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e020",
+      "id": "fr-c1.u10.registros-c1.e028",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Versión cuidada de «ça»: ___.",
@@ -660,7 +1044,7 @@
       "explanation": "Cela."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e021",
+      "id": "fr-c1.u10.registros-c1.e029",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Versión cuidada de «habiter»: ___.",
@@ -670,7 +1054,7 @@
       "explanation": "Demeurer."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e022",
+      "id": "fr-c1.u10.registros-c1.e030",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Se ___ (irse, familiar).",
@@ -680,7 +1064,7 @@
       "explanation": "Se casser."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e023",
+      "id": "fr-c1.u10.registros-c1.e031",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Un ___ (libro, familiar).",
@@ -690,7 +1074,7 @@
       "explanation": "Un bouquin."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e024",
+      "id": "fr-c1.u10.registros-c1.e032",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "La ___ (comida, familiar).",
@@ -700,7 +1084,7 @@
       "explanation": "La bouffe."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e025",
+      "id": "fr-c1.u10.registros-c1.e033",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Un ___ (curro, familiar).",
@@ -710,7 +1094,7 @@
       "explanation": "Un boulot."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e026",
+      "id": "fr-c1.u10.registros-c1.e034",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "Les ___ (padres, verlan de parents)...",
@@ -720,7 +1104,7 @@
       "explanation": "Les rempes."
     },
     {
-      "id": "fr-c1.u10.registros-c1.e027",
+      "id": "fr-c1.u10.registros-c1.e035",
       "conceptId": "fr-c1.u10.registros-c1",
       "type": "gap",
       "prompt": "La ___ (dislocación): «moi, je…».",
@@ -730,7 +1114,7 @@
       "explanation": "La dislocation."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e013",
+      "id": "fr-c1.u10.juegos-palabras.e021",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Il a un ___ dans le nez.",
@@ -740,7 +1124,7 @@
       "explanation": "Un verre dans le nez."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e014",
+      "id": "fr-c1.u10.juegos-palabras.e022",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Ce n'est pas la ___ à boire.",
@@ -750,7 +1134,7 @@
       "explanation": "La mer à boire."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e015",
+      "id": "fr-c1.u10.juegos-palabras.e023",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Un ___ (juego de palabras).",
@@ -761,7 +1145,7 @@
       "explanation": "Un calembour."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e016",
+      "id": "fr-c1.u10.juegos-palabras.e024",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Les ___ (homófonos).",
@@ -771,7 +1155,7 @@
       "explanation": "Homophones."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e017",
+      "id": "fr-c1.u10.juegos-palabras.e025",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Les carottes sont ___.",
@@ -781,7 +1165,7 @@
       "explanation": "Les carottes sont cuites."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e018",
+      "id": "fr-c1.u10.juegos-palabras.e026",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Tomber dans les ___.",
@@ -791,7 +1175,7 @@
       "explanation": "Tomber dans les pommes."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e019",
+      "id": "fr-c1.u10.juegos-palabras.e027",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Avoir la ___ (estar en forma).",
@@ -801,7 +1185,7 @@
       "explanation": "Avoir la pêche."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e020",
+      "id": "fr-c1.u10.juegos-palabras.e028",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Poser une ___ (pregunta difícil).",
@@ -811,7 +1195,7 @@
       "explanation": "Poser une colle."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e021",
+      "id": "fr-c1.u10.juegos-palabras.e029",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Un double ___ (sentido).",
@@ -821,7 +1205,7 @@
       "explanation": "Un double sens."
     },
     {
-      "id": "fr-c1.u10.juegos-palabras.e022",
+      "id": "fr-c1.u10.juegos-palabras.e030",
       "conceptId": "fr-c1.u10.juegos-palabras",
       "type": "gap",
       "prompt": "Prendre au pied de la ___.",
@@ -829,6 +1213,157 @@
         "lettre"
       ],
       "explanation": "Au pied de la lettre."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e036",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Les ___ (ropa, familiar).",
+      "answers": [
+        "fringues"
+      ],
+      "explanation": "Fringues."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e037",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Une ___ (habitación, familiar).",
+      "answers": [
+        "piaule"
+      ],
+      "explanation": "Piaule."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e038",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Un ___ (médico, familiar).",
+      "answers": [
+        "toubib"
+      ],
+      "explanation": "Toubib."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e039",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Se ___ (partirse de risa).",
+      "answers": [
+        "marrer"
+      ],
+      "explanation": "Se marrer."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e040",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "___ (trabajar, cuidado) pour la paix.",
+      "answers": [
+        "Œuvrer"
+      ],
+      "explanation": "Œuvrer."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e031",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Il a les dents ___ (ambicioso).",
+      "answers": [
+        "longues"
+      ],
+      "explanation": "Les dents longues."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e032",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Mettre son grain de ___.",
+      "answers": [
+        "sel"
+      ],
+      "explanation": "Grain de sel."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e033",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Se faire rouler dans la ___.",
+      "answers": [
+        "farine"
+      ],
+      "explanation": "La farine."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e034",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Être à ___ sur les principes.",
+      "answers": [
+        "cheval"
+      ],
+      "explanation": "À cheval."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e035",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Avoir un ___ dans la gorge.",
+      "answers": [
+        "chat"
+      ],
+      "explanation": "Un chat."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e036",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Le temps, c'est de l'___.",
+      "answers": [
+        "argent"
+      ],
+      "explanation": "De l'argent."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e037",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Les homophones «mer», «mère» et «___» (alcalde).",
+      "answers": [
+        "maire"
+      ],
+      "explanation": "Maire."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e038",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "«Sans» y «___» (cien) son homófonos.",
+      "answers": [
+        "cent"
+      ],
+      "explanation": "Cent."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e039",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Un ___ (refrán).",
+      "answers": [
+        "proverbe",
+        "dicton"
+      ],
+      "explanation": "Proverbe."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e040",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Prendre une expression au pied de la ___.",
+      "answers": [
+        "lettre"
+      ],
+      "explanation": "De la lettre."
     }
   ],
   "comprehension": [
