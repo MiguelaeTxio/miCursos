@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u09",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-b1.u09.voz-pasiva.e001",
@@ -966,6 +966,966 @@
     {
       "id": "fr-b1.u09.voz-pasiva.e011",
       "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Pasiva de «Les pompiers ont sauvé l'enfant»:",
+      "options": [
+        {
+          "text": "L'enfant a été sauvé par les pompiers.",
+          "correct": true
+        },
+        {
+          "text": "L'enfant est sauvé par les pompiers.",
+          "why": "El tiempo es passé composé."
+        },
+        {
+          "text": "Les pompiers sont sauvés.",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "L'enfant a sauvé les pompiers.",
+          "why": "Es activa e invertida."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e012",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "La pasiva se forma con…",
+      "options": [
+        {
+          "text": "être + participio",
+          "correct": true
+        },
+        {
+          "text": "avoir + participio",
+          "why": "Eso es el passé composé activo."
+        },
+        {
+          "text": "se + verbo",
+          "why": "Es pasiva pronominal, otra forma."
+        },
+        {
+          "text": "faire + infinitivo",
+          "why": "Es causativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e013",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "La clinique ___ en 2010.",
+      "options": [
+        {
+          "text": "a été construite",
+          "correct": true
+        },
+        {
+          "text": "a construit",
+          "why": "Es activa."
+        },
+        {
+          "text": "est construit",
+          "why": "Clinique es femenino."
+        },
+        {
+          "text": "a été construit",
+          "why": "Concuerda: construite."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e014",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Les patients ___ demain par le chirurgien.",
+      "options": [
+        {
+          "text": "seront opérés",
+          "correct": true
+        },
+        {
+          "text": "opéreront",
+          "why": "Es activa."
+        },
+        {
+          "text": "seront opéré",
+          "why": "Concuerda en plural."
+        },
+        {
+          "text": "sont opérés",
+          "why": "Demain: futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e015",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "«Il est aimé de tous» usa «de» porque…",
+      "options": [
+        {
+          "text": "los verbos de sentimiento llevan de",
+          "correct": true
+        },
+        {
+          "text": "es un error",
+          "why": "Es correcto."
+        },
+        {
+          "text": "es pasado",
+          "why": "Es por el verbo."
+        },
+        {
+          "text": "es femenino",
+          "why": "Es por el verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e016",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Equivalente activo de «La lettre a été envoyée»:",
+      "options": [
+        {
+          "text": "On a envoyé la lettre.",
+          "correct": true
+        },
+        {
+          "text": "La lettre a envoyé.",
+          "why": "Falta sujeto."
+        },
+        {
+          "text": "On envoie la lettre.",
+          "why": "Cambia el tiempo."
+        },
+        {
+          "text": "On a été envoyé.",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e017",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Ce médicament ___ sans ordonnance.",
+      "options": [
+        {
+          "text": "est vendu",
+          "correct": true
+        },
+        {
+          "text": "vend",
+          "why": "Es activa."
+        },
+        {
+          "text": "est vendue",
+          "why": "Médicament es masculino."
+        },
+        {
+          "text": "a vendu",
+          "why": "Es activa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e018",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "La réunion ___ à cause du mauvais temps.",
+      "options": [
+        {
+          "text": "a été annulée",
+          "correct": true
+        },
+        {
+          "text": "a annulé",
+          "why": "Es activa."
+        },
+        {
+          "text": "a été annulé",
+          "why": "Concuerda: annulée."
+        },
+        {
+          "text": "est annulant",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e019",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Les résultats ___ (imparfait) affichés à l'entrée.",
+      "options": [
+        {
+          "text": "étaient",
+          "correct": true
+        },
+        {
+          "text": "ont été",
+          "why": "Pide imparfait."
+        },
+        {
+          "text": "seront",
+          "why": "Es futuro."
+        },
+        {
+          "text": "avaient",
+          "why": "Pasiva: être."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e020",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "En la pasiva, el participio concuerda con…",
+      "options": [
+        {
+          "text": "el sujeto",
+          "correct": true
+        },
+        {
+          "text": "el agente",
+          "why": "Con el sujeto."
+        },
+        {
+          "text": "nada",
+          "why": "Concuerda."
+        },
+        {
+          "text": "el complemento",
+          "why": "Con el sujeto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e011",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «gentil»:",
+      "options": [
+        {
+          "text": "gentiment",
+          "correct": true
+        },
+        {
+          "text": "gentilment",
+          "why": "Forma irregular: gentiment."
+        },
+        {
+          "text": "gentillement",
+          "why": "No existe."
+        },
+        {
+          "text": "gentilement",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e012",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «fréquent»:",
+      "options": [
+        {
+          "text": "fréquemment",
+          "correct": true
+        },
+        {
+          "text": "fréquentement",
+          "why": "-ent → -emment."
+        },
+        {
+          "text": "fréquamment",
+          "why": "-ent → -emment."
+        },
+        {
+          "text": "fréquement",
+          "why": "Doble m."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e013",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «suffisant»:",
+      "options": [
+        {
+          "text": "suffisamment",
+          "correct": true
+        },
+        {
+          "text": "suffisantement",
+          "why": "-ant → -amment."
+        },
+        {
+          "text": "suffisemment",
+          "why": "-ant → -amment."
+        },
+        {
+          "text": "suffisament",
+          "why": "Doble m."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e014",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «poli»:",
+      "options": [
+        {
+          "text": "poliment",
+          "correct": true
+        },
+        {
+          "text": "poliement",
+          "why": "Tras vocal: masculino + -ment."
+        },
+        {
+          "text": "polliment",
+          "why": "Una l."
+        },
+        {
+          "text": "polément",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e015",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «énorme»:",
+      "options": [
+        {
+          "text": "énormément",
+          "correct": true
+        },
+        {
+          "text": "énormement",
+          "why": "Lleva é: énormément."
+        },
+        {
+          "text": "énormment",
+          "why": "No existe."
+        },
+        {
+          "text": "énormant",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e016",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «précis»:",
+      "options": [
+        {
+          "text": "précisément",
+          "correct": true
+        },
+        {
+          "text": "précisement",
+          "why": "Lleva é."
+        },
+        {
+          "text": "précisment",
+          "why": "No existe."
+        },
+        {
+          "text": "précissement",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e017",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «franc»:",
+      "options": [
+        {
+          "text": "franchement",
+          "correct": true
+        },
+        {
+          "text": "francment",
+          "why": "Sobre el femenino: franche."
+        },
+        {
+          "text": "franquement",
+          "why": "No existe."
+        },
+        {
+          "text": "franchment",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e018",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «vif»:",
+      "options": [
+        {
+          "text": "vivement",
+          "correct": true
+        },
+        {
+          "text": "vifment",
+          "why": "Sobre el femenino: vive."
+        },
+        {
+          "text": "vivment",
+          "why": "No existe."
+        },
+        {
+          "text": "vifement",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e019",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «mal» (adjetivo mauvais) es…",
+      "options": [
+        {
+          "text": "mal",
+          "correct": true
+        },
+        {
+          "text": "mauvaisement",
+          "why": "Irregular: mal."
+        },
+        {
+          "text": "malement",
+          "why": "No existe."
+        },
+        {
+          "text": "mauvement",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e020",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Il marche ___ (lentamente) depuis son opération.",
+      "options": [
+        {
+          "text": "lentement",
+          "correct": true
+        },
+        {
+          "text": "lent",
+          "why": "Es adjetivo."
+        },
+        {
+          "text": "lentment",
+          "why": "Sobre el femenino."
+        },
+        {
+          "text": "lentamment",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e011",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Avoir mal au ventre» significa…",
+      "options": [
+        {
+          "text": "doler la tripa",
+          "correct": true
+        },
+        {
+          "text": "tener un mal día",
+          "why": "Es la barriga."
+        },
+        {
+          "text": "doler la espalda",
+          "why": "Es au dos."
+        },
+        {
+          "text": "doler los dientes",
+          "why": "Es aux dents."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e012",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Tousser» significa…",
+      "options": [
+        {
+          "text": "toser",
+          "correct": true
+        },
+        {
+          "text": "tostar",
+          "why": "Es griller."
+        },
+        {
+          "text": "tocar",
+          "why": "Es toucher."
+        },
+        {
+          "text": "estornudar",
+          "why": "Es éternuer."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e013",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Un comprimé» es…",
+      "options": [
+        {
+          "text": "una pastilla",
+          "correct": true
+        },
+        {
+          "text": "un comprimido de aire",
+          "why": "Es pastilla."
+        },
+        {
+          "text": "un jarabe",
+          "why": "Es un sirop."
+        },
+        {
+          "text": "una pomada",
+          "why": "Es une pommade."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e014",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Être enrhumé» significa…",
+      "options": [
+        {
+          "text": "estar resfriado",
+          "correct": true
+        },
+        {
+          "text": "estar enfadado",
+          "why": "Es être fâché."
+        },
+        {
+          "text": "estar en forma",
+          "why": "Es être en forme."
+        },
+        {
+          "text": "estar enamorado",
+          "why": "Es être amoureux."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e015",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Se casser la jambe» significa…",
+      "options": [
+        {
+          "text": "romperse la pierna",
+          "correct": true
+        },
+        {
+          "text": "cansarse de las piernas",
+          "why": "Es romperse."
+        },
+        {
+          "text": "depilarse",
+          "why": "Es se raser."
+        },
+        {
+          "text": "torcerse el tobillo",
+          "why": "Es se tordre la cheville."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e016",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Un arrêt maladie» es…",
+      "options": [
+        {
+          "text": "una baja médica",
+          "correct": true
+        },
+        {
+          "text": "una parada de autobús",
+          "why": "Es baja médica."
+        },
+        {
+          "text": "una enfermedad",
+          "why": "Es une maladie."
+        },
+        {
+          "text": "un hospital",
+          "why": "Es un hôpital."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e017",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Une piqûre» es…",
+      "options": [
+        {
+          "text": "una inyección o una picadura",
+          "correct": true
+        },
+        {
+          "text": "un picnic",
+          "why": "Es un pique-nique."
+        },
+        {
+          "text": "una píldora",
+          "why": "Es une pilule."
+        },
+        {
+          "text": "una pica",
+          "why": "Es inyección."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e018",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Prendre sa tension» significa…",
+      "options": [
+        {
+          "text": "tomar la tensión",
+          "correct": true
+        },
+        {
+          "text": "ponerse tenso",
+          "why": "Es la tensión arterial."
+        },
+        {
+          "text": "tomar pastillas",
+          "why": "Es la tensión."
+        },
+        {
+          "text": "relajarse",
+          "why": "Es la tensión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e019",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Le médecin généraliste» es…",
+      "options": [
+        {
+          "text": "el médico de cabecera",
+          "correct": true
+        },
+        {
+          "text": "el general médico",
+          "why": "Es de cabecera."
+        },
+        {
+          "text": "el cirujano",
+          "why": "Es le chirurgien."
+        },
+        {
+          "text": "el especialista",
+          "why": "Es le spécialiste."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e020",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Une mutuelle» es…",
+      "options": [
+        {
+          "text": "un seguro médico complementario",
+          "correct": true
+        },
+        {
+          "text": "una mutua laboral solo",
+          "why": "Es seguro médico."
+        },
+        {
+          "text": "una farmacia",
+          "why": "Es seguro médico."
+        },
+        {
+          "text": "una muleta",
+          "why": "Es une béquille."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e011",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Attention à la tête !» significa…",
+      "options": [
+        {
+          "text": "¡cuidado con la cabeza!",
+          "correct": true
+        },
+        {
+          "text": "¡atención a la cabeza de la lista!",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "¡piensa!",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "¡mira arriba!",
+          "why": "Es cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e012",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Tu ferais bien de…» significa…",
+      "options": [
+        {
+          "text": "harías bien en…",
+          "correct": true
+        },
+        {
+          "text": "lo haces bien",
+          "why": "Es harías bien en."
+        },
+        {
+          "text": "harías mal",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "hiciste bien",
+          "why": "Es harías bien."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e013",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Tu ferais bien ___ te reposer.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Faire bien de."
+        },
+        {
+          "text": "pour",
+          "why": "Faire bien de."
+        },
+        {
+          "text": "—",
+          "why": "Lleva de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e014",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Gare à toi si…» es…",
+      "options": [
+        {
+          "text": "una amenaza o advertencia fuerte",
+          "correct": true
+        },
+        {
+          "text": "una invitación",
+          "why": "Es advertencia."
+        },
+        {
+          "text": "una estación",
+          "why": "Aquí es cuidado."
+        },
+        {
+          "text": "un consejo suave",
+          "why": "Es fuerte."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e015",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Interdit de fumer» es…",
+      "options": [
+        {
+          "text": "una prohibición",
+          "correct": true
+        },
+        {
+          "text": "un consejo",
+          "why": "Es prohibición."
+        },
+        {
+          "text": "una invitación",
+          "why": "Es prohibición."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es prohibición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e016",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Para un consejo suave:",
+      "options": [
+        {
+          "text": "Tu devrais faire du sport.",
+          "correct": true
+        },
+        {
+          "text": "Fais du sport, point !",
+          "why": "Es orden."
+        },
+        {
+          "text": "Il est interdit de…",
+          "why": "Es prohibición."
+        },
+        {
+          "text": "Gare à toi !",
+          "why": "Es amenaza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e017",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Évitez ___ sel.",
+      "options": [
+        {
+          "text": "le",
+          "correct": true
+        },
+        {
+          "text": "de le",
+          "why": "Éviter + sustantivo: directo."
+        },
+        {
+          "text": "du",
+          "why": "Éviter le sel."
+        },
+        {
+          "text": "au",
+          "why": "Éviter le sel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e018",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Il est déconseillé ___ courir après le repas.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Déconseillé de."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        },
+        {
+          "text": "pour",
+          "why": "Déconseillé de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e019",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Prends garde !» significa…",
+      "options": [
+        {
+          "text": "¡ten cuidado!",
+          "correct": true
+        },
+        {
+          "text": "¡coge la guardia!",
+          "why": "Es ten cuidado."
+        },
+        {
+          "text": "¡guarda!",
+          "why": "Es ten cuidado."
+        },
+        {
+          "text": "¡espera!",
+          "why": "Es ten cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e020",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Ne t'inquiète pas» sirve para…",
+      "options": [
+        {
+          "text": "tranquilizar",
+          "correct": true
+        },
+        {
+          "text": "advertir de un peligro",
+          "why": "Tranquiliza."
+        },
+        {
+          "text": "prohibir",
+          "why": "Tranquiliza."
+        },
+        {
+          "text": "amenazar",
+          "why": "Tranquiliza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e021",
+      "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Le patient ___ (être, presente) soigné par le docteur.",
       "answers": [
@@ -974,7 +1934,7 @@
       "explanation": "Presente de être."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e012",
+      "id": "fr-b1.u09.voz-pasiva.e022",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "La lettre a été ___ (écrire) par Marie.",
@@ -984,7 +1944,7 @@
       "explanation": "Concuerda con la lettre."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e013",
+      "id": "fr-b1.u09.voz-pasiva.e023",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Les vaccins ___ (être, futuro) livrés lundi.",
@@ -994,7 +1954,7 @@
       "explanation": "Futuro de être."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e014",
+      "id": "fr-b1.u09.voz-pasiva.e024",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Le musée est visité ___ des milliers de touristes.",
@@ -1004,7 +1964,7 @@
       "explanation": "Agente: par."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e015",
+      "id": "fr-b1.u09.voz-pasiva.e025",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "La décision a ___ prise hier.",
@@ -1014,7 +1974,7 @@
       "explanation": "Passé composé pasivo: a été."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e016",
+      "id": "fr-b1.u09.voz-pasiva.e026",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Les enfants sont ___ (vacciner) à l'école.",
@@ -1024,7 +1984,7 @@
       "explanation": "Concuerda: vaccinés."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e017",
+      "id": "fr-b1.u09.voz-pasiva.e027",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Cette maison a été ___ (construire) en 1900.",
@@ -1034,7 +1994,7 @@
       "explanation": "Concuerda: construite."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e018",
+      "id": "fr-b1.u09.voz-pasiva.e028",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Le repas ___ (être, imparfait) servi à midi.",
@@ -1044,7 +2004,7 @@
       "explanation": "Imparfait de être."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e019",
+      "id": "fr-b1.u09.voz-pasiva.e029",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "Les patients seront ___ (informer).",
@@ -1054,7 +2014,7 @@
       "explanation": "Concuerda: informés."
     },
     {
-      "id": "fr-b1.u09.voz-pasiva.e020",
+      "id": "fr-b1.u09.voz-pasiva.e030",
       "conceptId": "fr-b1.u09.voz-pasiva",
       "type": "gap",
       "prompt": "La route est ___ (fermer) à cause de la neige.",
@@ -1064,7 +2024,7 @@
       "explanation": "Concuerda: fermée."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e011",
+      "id": "fr-b1.u09.adverbios-ment.e021",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de facile: ___.",
@@ -1074,7 +2034,7 @@
       "explanation": "Facile + ment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e012",
+      "id": "fr-b1.u09.adverbios-ment.e022",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de rapide: ___.",
@@ -1084,7 +2044,7 @@
       "explanation": "Rapide + ment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e013",
+      "id": "fr-b1.u09.adverbios-ment.e023",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de prudent: ___.",
@@ -1094,7 +2054,7 @@
       "explanation": "-ent → -emment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e014",
+      "id": "fr-b1.u09.adverbios-ment.e024",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de constant: ___.",
@@ -1104,7 +2064,7 @@
       "explanation": "-ant → -amment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e015",
+      "id": "fr-b1.u09.adverbios-ment.e025",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de sérieux: ___.",
@@ -1114,7 +2074,7 @@
       "explanation": "Sérieuse + ment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e016",
+      "id": "fr-b1.u09.adverbios-ment.e026",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de mauvais: ___.",
@@ -1124,7 +2084,7 @@
       "explanation": "Irregular: mal."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e017",
+      "id": "fr-b1.u09.adverbios-ment.e027",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de absolu: ___.",
@@ -1134,7 +2094,7 @@
       "explanation": "Tras vocal: absolument."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e018",
+      "id": "fr-b1.u09.adverbios-ment.e028",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de général: ___.",
@@ -1144,7 +2104,7 @@
       "explanation": "Générale + ment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e019",
+      "id": "fr-b1.u09.adverbios-ment.e029",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de patient: ___.",
@@ -1154,7 +2114,7 @@
       "explanation": "-ent → -emment."
     },
     {
-      "id": "fr-b1.u09.adverbios-ment.e020",
+      "id": "fr-b1.u09.adverbios-ment.e030",
       "conceptId": "fr-b1.u09.adverbios-ment",
       "type": "gap",
       "prompt": "Adverbio de complet: ___.",
@@ -1164,7 +2124,7 @@
       "explanation": "Complète + ment."
     },
     {
-      "id": "fr-b1.u09.salud.e011",
+      "id": "fr-b1.u09.salud.e021",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Receta médica: une ___.",
@@ -1174,7 +2134,7 @@
       "explanation": "Une ordonnance."
     },
     {
-      "id": "fr-b1.u09.salud.e012",
+      "id": "fr-b1.u09.salud.e022",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Curarse: ___.",
@@ -1184,7 +2144,7 @@
       "explanation": "Guérir."
     },
     {
-      "id": "fr-b1.u09.salud.e013",
+      "id": "fr-b1.u09.salud.e023",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Cita: un ___-vous.",
@@ -1194,7 +2154,7 @@
       "explanation": "Un rendez-vous."
     },
     {
-      "id": "fr-b1.u09.salud.e014",
+      "id": "fr-b1.u09.salud.e024",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Fiebre: la ___.",
@@ -1204,7 +2164,7 @@
       "explanation": "La fièvre."
     },
     {
-      "id": "fr-b1.u09.salud.e015",
+      "id": "fr-b1.u09.salud.e025",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Resfriado: un ___.",
@@ -1214,7 +2174,7 @@
       "explanation": "Un rhume."
     },
     {
-      "id": "fr-b1.u09.salud.e016",
+      "id": "fr-b1.u09.salud.e026",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Tratamiento: un ___.",
@@ -1224,7 +2184,7 @@
       "explanation": "Un traitement."
     },
     {
-      "id": "fr-b1.u09.salud.e017",
+      "id": "fr-b1.u09.salud.e027",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Vacunarse: se faire ___.",
@@ -1234,7 +2194,7 @@
       "explanation": "Se faire vacciner."
     },
     {
-      "id": "fr-b1.u09.salud.e018",
+      "id": "fr-b1.u09.salud.e028",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Dolor de cabeza: avoir mal à la ___.",
@@ -1244,7 +2204,7 @@
       "explanation": "Avoir mal à la tête."
     },
     {
-      "id": "fr-b1.u09.salud.e019",
+      "id": "fr-b1.u09.salud.e029",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "Urgencias: les ___.",
@@ -1254,7 +2214,7 @@
       "explanation": "Les urgences."
     },
     {
-      "id": "fr-b1.u09.salud.e020",
+      "id": "fr-b1.u09.salud.e030",
       "conceptId": "fr-b1.u09.salud",
       "type": "gap",
       "prompt": "El farmacéutico: le ___.",
@@ -1264,7 +2224,7 @@
       "explanation": "Le pharmacien."
     },
     {
-      "id": "fr-b1.u09.advertir.e011",
+      "id": "fr-b1.u09.advertir.e021",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "___ (cuidado) à la marche !",
@@ -1274,7 +2234,7 @@
       "explanation": "Attention à."
     },
     {
-      "id": "fr-b1.u09.advertir.e012",
+      "id": "fr-b1.u09.advertir.e022",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Il vaut ___ partir tôt.",
@@ -1284,7 +2244,7 @@
       "explanation": "Il vaut mieux."
     },
     {
-      "id": "fr-b1.u09.advertir.e013",
+      "id": "fr-b1.u09.advertir.e023",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Évite ___ fumer.",
@@ -1294,7 +2254,7 @@
       "explanation": "Éviter de."
     },
     {
-      "id": "fr-b1.u09.advertir.e014",
+      "id": "fr-b1.u09.advertir.e024",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Je te conseille ___ boire de l'eau.",
@@ -1304,7 +2264,7 @@
       "explanation": "Conseiller de."
     },
     {
-      "id": "fr-b1.u09.advertir.e015",
+      "id": "fr-b1.u09.advertir.e025",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Fais attention ___ ne pas glisser.",
@@ -1314,7 +2274,7 @@
       "explanation": "Faire attention de."
     },
     {
-      "id": "fr-b1.u09.advertir.e016",
+      "id": "fr-b1.u09.advertir.e026",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "N'oublie ___ ton écharpe.",
@@ -1324,7 +2284,7 @@
       "explanation": "N'oublie pas."
     },
     {
-      "id": "fr-b1.u09.advertir.e017",
+      "id": "fr-b1.u09.advertir.e027",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "___ (sobre todo), ne cours pas après manger.",
@@ -1334,7 +2294,7 @@
       "explanation": "Surtout."
     },
     {
-      "id": "fr-b1.u09.advertir.e018",
+      "id": "fr-b1.u09.advertir.e028",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Méfie-___ (desconfía) des produits miracles.",
@@ -1344,7 +2304,7 @@
       "explanation": "Se méfier: méfie-toi."
     },
     {
-      "id": "fr-b1.u09.advertir.e019",
+      "id": "fr-b1.u09.advertir.e029",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Je vous ___ (recomiendo) de marcher.",
@@ -1354,7 +2314,7 @@
       "explanation": "Recommander de."
     },
     {
-      "id": "fr-b1.u09.advertir.e020",
+      "id": "fr-b1.u09.advertir.e030",
       "conceptId": "fr-b1.u09.advertir",
       "type": "gap",
       "prompt": "Ne ___ (toques) pas, c'est chaud !",
@@ -1362,6 +2322,409 @@
         "touche"
       ],
       "explanation": "Imperativo negativo."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e031",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "L'enfant a été ___ (sauver) par les pompiers.",
+      "answers": [
+        "sauvé"
+      ],
+      "explanation": "Sauvé."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e032",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "La clinique a été ___ (construire) en 2010.",
+      "answers": [
+        "construite"
+      ],
+      "explanation": "Construite."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e033",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Les patients seront ___ (opérer) demain.",
+      "answers": [
+        "opérés"
+      ],
+      "explanation": "Opérés."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e034",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Il est aimé ___ tous.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Aimé de."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e035",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Ce médicament est ___ (vendre) sans ordonnance.",
+      "answers": [
+        "vendu"
+      ],
+      "explanation": "Vendu."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e036",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "La réunion a été ___ (annuler).",
+      "answers": [
+        "annulée"
+      ],
+      "explanation": "Annulée."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e037",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Les résultats ___ (être, imparfait) affichés.",
+      "answers": [
+        "étaient"
+      ],
+      "explanation": "Étaient."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e038",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Elle a été ___ (élire) présidente.",
+      "answers": [
+        "élue"
+      ],
+      "explanation": "Élue."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e039",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Les vitres sont ___ (nettoyer) chaque semaine.",
+      "answers": [
+        "nettoyées"
+      ],
+      "explanation": "Nettoyées."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e040",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Le voleur a été arrêté ___ la police.",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Par."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e031",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de gentil: ___.",
+      "answers": [
+        "gentiment"
+      ],
+      "explanation": "Gentiment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e032",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de fréquent: ___.",
+      "answers": [
+        "fréquemment"
+      ],
+      "explanation": "Fréquemment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e033",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de suffisant: ___.",
+      "answers": [
+        "suffisamment"
+      ],
+      "explanation": "Suffisamment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e034",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de poli: ___.",
+      "answers": [
+        "poliment"
+      ],
+      "explanation": "Poliment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e035",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de énorme: ___.",
+      "answers": [
+        "énormément"
+      ],
+      "explanation": "Énormément."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e036",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de précis: ___.",
+      "answers": [
+        "précisément"
+      ],
+      "explanation": "Précisément."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e037",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de franc: ___.",
+      "answers": [
+        "franchement"
+      ],
+      "explanation": "Franchement."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e038",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de vif: ___.",
+      "answers": [
+        "vivement"
+      ],
+      "explanation": "Vivement."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e039",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de bref: ___.",
+      "answers": [
+        "brièvement"
+      ],
+      "explanation": "Brièvement."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e040",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de vrai: ___.",
+      "answers": [
+        "vraiment"
+      ],
+      "explanation": "Vraiment."
+    },
+    {
+      "id": "fr-b1.u09.salud.e031",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "J'ai mal au ___ (barriga).",
+      "answers": [
+        "ventre"
+      ],
+      "explanation": "Au ventre."
+    },
+    {
+      "id": "fr-b1.u09.salud.e032",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "___ (toser).",
+      "answers": [
+        "Tousser"
+      ],
+      "explanation": "Tousser."
+    },
+    {
+      "id": "fr-b1.u09.salud.e033",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Un ___ (pastilla).",
+      "answers": [
+        "comprimé",
+        "cachet"
+      ],
+      "explanation": "Un comprimé."
+    },
+    {
+      "id": "fr-b1.u09.salud.e034",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Je suis ___ (resfriado).",
+      "answers": [
+        "enrhumé",
+        "enrhumée"
+      ],
+      "explanation": "Enrhumé(e)."
+    },
+    {
+      "id": "fr-b1.u09.salud.e035",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Il s'est cassé la ___ (pierna).",
+      "answers": [
+        "jambe"
+      ],
+      "explanation": "La jambe."
+    },
+    {
+      "id": "fr-b1.u09.salud.e036",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Un arrêt ___ (baja médica).",
+      "answers": [
+        "maladie"
+      ],
+      "explanation": "Arrêt maladie."
+    },
+    {
+      "id": "fr-b1.u09.salud.e037",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Une ___ (inyección).",
+      "answers": [
+        "piqûre"
+      ],
+      "explanation": "Une piqûre."
+    },
+    {
+      "id": "fr-b1.u09.salud.e038",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Le médecin ___ (de cabecera).",
+      "answers": [
+        "généraliste"
+      ],
+      "explanation": "Généraliste."
+    },
+    {
+      "id": "fr-b1.u09.salud.e039",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Je dois prendre ma ___ (tensión).",
+      "answers": [
+        "tension"
+      ],
+      "explanation": "Ma tension."
+    },
+    {
+      "id": "fr-b1.u09.salud.e040",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "___ (estornudar).",
+      "answers": [
+        "Éternuer"
+      ],
+      "explanation": "Éternuer."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e031",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Attention à la ___ (cabeza) !",
+      "answers": [
+        "tête"
+      ],
+      "explanation": "La tête."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e032",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Tu ferais ___ de te reposer.",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "Tu ferais bien."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e033",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "___ à toi si tu mens !",
+      "answers": [
+        "Gare"
+      ],
+      "explanation": "Gare à toi."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e034",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "___ (prohibido) de fumer.",
+      "answers": [
+        "Interdit"
+      ],
+      "explanation": "Interdit."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e035",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Tu ___ (deberías) faire du sport.",
+      "answers": [
+        "devrais"
+      ],
+      "explanation": "Devrais."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e036",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Évitez ___ sel (el).",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Le sel."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e037",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Il est ___ (desaconsejado) de courir.",
+      "answers": [
+        "déconseillé"
+      ],
+      "explanation": "Déconseillé."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e038",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Prends ___ ! (cuidado)",
+      "answers": [
+        "garde"
+      ],
+      "explanation": "Prends garde."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e039",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Ne t'___ pas (te preocupes).",
+      "answers": [
+        "inquiète"
+      ],
+      "explanation": "Ne t'inquiète pas."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e040",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Sois ___ (prudente) sur la route.",
+      "answers": [
+        "prudent",
+        "prudente"
+      ],
+      "explanation": "Prudent(e)."
     }
   ],
   "comprehension": [

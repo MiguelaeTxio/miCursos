@@ -4,7 +4,7 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "B1",
-  "version": 23,
+  "version": 24,
   "title": "Francés B1 (MCER)",
   "content": [
     {
@@ -50,7 +50,7 @@
     {
       "unitId": "fr-b1.u09",
       "path": "fr/B1/content/u09.json",
-      "version": 1
+      "version": 2
     },
     {
       "unitId": "fr-b1.u10",
