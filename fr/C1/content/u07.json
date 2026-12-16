@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u07",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-c1.u07.nominalizacion-c1.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-c1.u07.nominalizacion-c1.e011",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«On a supprimé des postes» →",
+      "options": [
+        {
+          "text": "la suppression de postes",
+          "correct": true
+        },
+        {
+          "text": "le supprimement",
+          "why": "No existe."
+        },
+        {
+          "text": "la suppressation",
+          "why": "No existe."
+        },
+        {
+          "text": "le supprimé",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e012",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«Les deux partis se sont rapprochés» →",
+      "options": [
+        {
+          "text": "le rapprochement des deux partis",
+          "correct": true
+        },
+        {
+          "text": "la rapprochation",
+          "why": "No existe."
+        },
+        {
+          "text": "le rapproché",
+          "why": "No existe."
+        },
+        {
+          "text": "la proximité des partis",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e013",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«Le chômage recule» →",
+      "options": [
+        {
+          "text": "le recul du chômage",
+          "correct": true
+        },
+        {
+          "text": "la reculade",
+          "why": "Matiz despectivo."
+        },
+        {
+          "text": "le reculement",
+          "why": "No se usa."
+        },
+        {
+          "text": "le reculé",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e014",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«On a renforcé les contrôles» →",
+      "options": [
+        {
+          "text": "le renforcement des contrôles",
+          "correct": true
+        },
+        {
+          "text": "la renforçation",
+          "why": "No existe."
+        },
+        {
+          "text": "le renfort",
+          "why": "Es refuerzo de personas."
+        },
+        {
+          "text": "la force des contrôles",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e015",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«Les négociations reprennent» →",
+      "options": [
+        {
+          "text": "la reprise des négociations",
+          "correct": true
+        },
+        {
+          "text": "le reprendement",
+          "why": "No existe."
+        },
+        {
+          "text": "la reprenation",
+          "why": "No existe."
+        },
+        {
+          "text": "le repris",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e016",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«On a adopté la loi» →",
+      "options": [
+        {
+          "text": "l'adoption de la loi",
+          "correct": true
+        },
+        {
+          "text": "l'adoptement",
+          "why": "No existe."
+        },
+        {
+          "text": "l'adopté",
+          "why": "Es la persona."
+        },
+        {
+          "text": "l'adaptation",
+          "why": "Es adaptación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e017",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«Les prix flambent» →",
+      "options": [
+        {
+          "text": "la flambée des prix",
+          "correct": true
+        },
+        {
+          "text": "la flamme des prix",
+          "why": "Es la flambée."
+        },
+        {
+          "text": "le flambage",
+          "why": "Es otra cosa."
+        },
+        {
+          "text": "le flambement",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e018",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«L'entreprise s'est implantée en Asie» →",
+      "options": [
+        {
+          "text": "l'implantation de l'entreprise en Asie",
+          "correct": true
+        },
+        {
+          "text": "l'implantement",
+          "why": "No existe."
+        },
+        {
+          "text": "l'implant",
+          "why": "Es un implante."
+        },
+        {
+          "text": "la plantation",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e019",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "«On a privatisé la poste» →",
+      "options": [
+        {
+          "text": "la privatisation de la poste",
+          "correct": true
+        },
+        {
+          "text": "le privatisement",
+          "why": "No existe."
+        },
+        {
+          "text": "la privation",
+          "why": "Es privación."
+        },
+        {
+          "text": "le privé",
+          "why": "No existe así."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e020",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "choice",
+      "prompt": "Un riesgo del estilo nominal es…",
+      "options": [
+        {
+          "text": "ocultar quién actúa",
+          "correct": true
+        },
+        {
+          "text": "alargar demasiado",
+          "why": "Condensa."
+        },
+        {
+          "text": "ser demasiado familiar",
+          "why": "Es formal."
+        },
+        {
+          "text": "usar muchos verbos",
+          "why": "Usa sustantivos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e011",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«La récession» es…",
+      "options": [
+        {
+          "text": "la recesión",
+          "correct": true
+        },
+        {
+          "text": "la recepción",
+          "why": "Es la réception."
+        },
+        {
+          "text": "la reelección",
+          "why": "Es la réélection."
+        },
+        {
+          "text": "la receta",
+          "why": "Es la recette."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e012",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«Le libre-échange» es…",
+      "options": [
+        {
+          "text": "el libre comercio",
+          "correct": true
+        },
+        {
+          "text": "el intercambio de estudiantes",
+          "why": "Es comercio."
+        },
+        {
+          "text": "la libertad",
+          "why": "Es la liberté."
+        },
+        {
+          "text": "el cambio de moneda",
+          "why": "Es le change."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e013",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«Le protectionnisme» es…",
+      "options": [
+        {
+          "text": "el proteccionismo",
+          "correct": true
+        },
+        {
+          "text": "la protección civil",
+          "why": "Es la protection civile."
+        },
+        {
+          "text": "el liberalismo",
+          "why": "Es le libéralisme."
+        },
+        {
+          "text": "el proteccionado",
+          "why": "Es proteccionismo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e014",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«Une coalition» es…",
+      "options": [
+        {
+          "text": "una coalición",
+          "correct": true
+        },
+        {
+          "text": "una colisión",
+          "why": "Es une collision."
+        },
+        {
+          "text": "una colación",
+          "why": "Es une collation."
+        },
+        {
+          "text": "una colecta",
+          "why": "Es une collecte."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e015",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«L'opposition» (política) es…",
+      "options": [
+        {
+          "text": "la oposición",
+          "correct": true
+        },
+        {
+          "text": "la oposición a un examen",
+          "why": "Es política."
+        },
+        {
+          "text": "el gobierno",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "la posición",
+          "why": "Es la position."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e016",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«Un mandat» es…",
+      "options": [
+        {
+          "text": "un mandato",
+          "correct": true
+        },
+        {
+          "text": "una orden de pago solo",
+          "why": "Aquí es mandato."
+        },
+        {
+          "text": "un mando",
+          "why": "Es une commande."
+        },
+        {
+          "text": "una mandíbula",
+          "why": "Es une mâchoire."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e017",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«Le budget de l'État» es…",
+      "options": [
+        {
+          "text": "los presupuestos del Estado",
+          "correct": true
+        },
+        {
+          "text": "la bolsa del Estado",
+          "why": "Es presupuesto."
+        },
+        {
+          "text": "los impuestos",
+          "why": "Son les impôts."
+        },
+        {
+          "text": "la deuda",
+          "why": "Es la dette."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e018",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«La décentralisation» es…",
+      "options": [
+        {
+          "text": "la descentralización",
+          "correct": true
+        },
+        {
+          "text": "la centralización",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "el descenso",
+          "why": "Es la descente."
+        },
+        {
+          "text": "el desconcierto",
+          "why": "Es le désarroi."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e019",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«Un lobby» es…",
+      "options": [
+        {
+          "text": "un grupo de presión",
+          "correct": true
+        },
+        {
+          "text": "un vestíbulo",
+          "why": "Aquí es grupo de presión."
+        },
+        {
+          "text": "un partido",
+          "why": "Es un parti."
+        },
+        {
+          "text": "un sindicato",
+          "why": "Es un syndicat."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e020",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "choice",
+      "prompt": "«La croissance ralentit» significa…",
+      "options": [
+        {
+          "text": "el crecimiento se frena",
+          "correct": true
+        },
+        {
+          "text": "el crecimiento se acelera",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "la creencia se ralentiza",
+          "why": "Es crecimiento."
+        },
+        {
+          "text": "el crecimiento se detiene del todo",
+          "why": "Se frena."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e011",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«L'auteur développe l'idée que…» significa…",
+      "options": [
+        {
+          "text": "el autor desarrolla la idea de que…",
+          "correct": true
+        },
+        {
+          "text": "el autor revela una foto",
+          "why": "Es desarrolla."
+        },
+        {
+          "text": "el autor rechaza",
+          "why": "Es desarrolla."
+        },
+        {
+          "text": "el autor resume",
+          "why": "Es desarrolla."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e012",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il illustre son propos par…» significa…",
+      "options": [
+        {
+          "text": "ilustra su idea con…",
+          "correct": true
+        },
+        {
+          "text": "ilumina",
+          "why": "Es ilustra."
+        },
+        {
+          "text": "niega",
+          "why": "Es ilustra."
+        },
+        {
+          "text": "resume",
+          "why": "Es ilustra."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e013",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il pointe du doigt…» significa…",
+      "options": [
+        {
+          "text": "señala, denuncia",
+          "correct": true
+        },
+        {
+          "text": "señala con el dedo literalmente",
+          "why": "Es figurado."
+        },
+        {
+          "text": "aplaude",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "puntúa",
+          "why": "Es señala."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e014",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il plaide pour…» significa…",
+      "options": [
+        {
+          "text": "aboga por…",
+          "correct": true
+        },
+        {
+          "text": "pleitea contra",
+          "why": "Aboga por."
+        },
+        {
+          "text": "se queja de",
+          "why": "Es se plaindre."
+        },
+        {
+          "text": "pliega",
+          "why": "Es plier."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e015",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il remet en cause…» significa…",
+      "options": [
+        {
+          "text": "cuestiona…",
+          "correct": true
+        },
+        {
+          "text": "vuelve a causar",
+          "why": "Es cuestiona."
+        },
+        {
+          "text": "confirma",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "devuelve",
+          "why": "Es cuestiona."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e016",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "En un resumen, los ejemplos…",
+      "options": [
+        {
+          "text": "se suprimen o se reducen",
+          "correct": true
+        },
+        {
+          "text": "se copian todos",
+          "why": "Se suprimen."
+        },
+        {
+          "text": "se amplían",
+          "why": "Se suprimen."
+        },
+        {
+          "text": "van al principio",
+          "why": "Se suprimen."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e017",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il s'interroge sur…» significa…",
+      "options": [
+        {
+          "text": "se pregunta sobre…",
+          "correct": true
+        },
+        {
+          "text": "se interroga a sí mismo en un juicio",
+          "why": "Es reflexiona."
+        },
+        {
+          "text": "afirma",
+          "why": "Se pregunta."
+        },
+        {
+          "text": "interrumpe",
+          "why": "Se pregunta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e018",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il oppose… à…» significa…",
+      "options": [
+        {
+          "text": "contrapone… a…",
+          "correct": true
+        },
+        {
+          "text": "se opone a",
+          "why": "Contrapone."
+        },
+        {
+          "text": "une",
+          "why": "Contrapone."
+        },
+        {
+          "text": "compara sin oponer",
+          "why": "Contrapone."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e019",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "«Il en conclut que…» significa…",
+      "options": [
+        {
+          "text": "concluye de ello que…",
+          "correct": true
+        },
+        {
+          "text": "lo encierra",
+          "why": "Es concluye."
+        },
+        {
+          "text": "empieza diciendo",
+          "why": "Es concluye."
+        },
+        {
+          "text": "lo incluye",
+          "why": "Es concluye."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e020",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "choice",
+      "prompt": "Para resumir sin copiar hay que…",
+      "options": [
+        {
+          "text": "reformular con palabras propias",
+          "correct": true
+        },
+        {
+          "text": "copiar frases clave enteras",
+          "why": "Se reformula."
+        },
+        {
+          "text": "añadir opinión",
+          "why": "Sin opinión."
+        },
+        {
+          "text": "cambiar el orden lógico",
+          "why": "Se respeta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e021",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ du chômage (bajada).",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "La baisse."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e012",
+      "id": "fr-c1.u07.nominalizacion-c1.e022",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ en place de la réforme.",
@@ -744,7 +1464,7 @@
       "explanation": "La mise en place."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e013",
+      "id": "fr-c1.u07.nominalizacion-c1.e023",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ en compte des avis.",
@@ -754,7 +1474,7 @@
       "explanation": "La prise en compte."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e014",
+      "id": "fr-c1.u07.nominalizacion-c1.e024",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "L'___ des prix (subida).",
@@ -765,7 +1485,7 @@
       "explanation": "L'augmentation / la hausse."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e015",
+      "id": "fr-c1.u07.nominalizacion-c1.e025",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ de l'usine (cierre).",
@@ -775,7 +1495,7 @@
       "explanation": "La fermeture."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e016",
+      "id": "fr-c1.u07.nominalizacion-c1.e026",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ d'emplois (creación).",
@@ -785,7 +1505,7 @@
       "explanation": "La création."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e017",
+      "id": "fr-c1.u07.nominalizacion-c1.e027",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ des ventes (caída).",
@@ -795,7 +1515,7 @@
       "explanation": "La chute."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e018",
+      "id": "fr-c1.u07.nominalizacion-c1.e028",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "Le ___ des salaires (congelación).",
@@ -805,7 +1525,7 @@
       "explanation": "Le gel."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e019",
+      "id": "fr-c1.u07.nominalizacion-c1.e029",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "La ___ des impôts (reducción).",
@@ -816,7 +1536,7 @@
       "explanation": "La réduction."
     },
     {
-      "id": "fr-c1.u07.nominalizacion-c1.e020",
+      "id": "fr-c1.u07.nominalizacion-c1.e030",
       "conceptId": "fr-c1.u07.nominalizacion-c1",
       "type": "gap",
       "prompt": "Le ___ des troupes (retirada).",
@@ -826,7 +1546,7 @@
       "explanation": "Le retrait."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e011",
+      "id": "fr-c1.u07.economia-politica.e021",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "La ___ économique (crecimiento).",
@@ -836,7 +1556,7 @@
       "explanation": "La croissance."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e012",
+      "id": "fr-c1.u07.economia-politica.e022",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "La ___ publique (deuda).",
@@ -846,7 +1566,7 @@
       "explanation": "La dette."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e013",
+      "id": "fr-c1.u07.economia-politica.e023",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "La ___ (sistema fiscal).",
@@ -856,7 +1576,7 @@
       "explanation": "La fiscalité."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e014",
+      "id": "fr-c1.u07.economia-politica.e024",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "Un ___ (votación).",
@@ -866,7 +1586,7 @@
       "explanation": "Un scrutin."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e015",
+      "id": "fr-c1.u07.economia-politica.e025",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "La ___ nationale (soberanía).",
@@ -876,7 +1596,7 @@
       "explanation": "La souveraineté."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e016",
+      "id": "fr-c1.u07.economia-politica.e026",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "La ___ (globalización).",
@@ -886,7 +1606,7 @@
       "explanation": "La mondialisation."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e017",
+      "id": "fr-c1.u07.economia-politica.e027",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "Le pouvoir ___ (legislativo).",
@@ -896,7 +1616,7 @@
       "explanation": "Législatif."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e018",
+      "id": "fr-c1.u07.economia-politica.e028",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "Le ___ (paro).",
@@ -906,7 +1626,7 @@
       "explanation": "Le chômage."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e019",
+      "id": "fr-c1.u07.economia-politica.e029",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "Le ___ (déficit).",
@@ -916,7 +1636,7 @@
       "explanation": "Le déficit."
     },
     {
-      "id": "fr-c1.u07.economia-politica.e020",
+      "id": "fr-c1.u07.economia-politica.e030",
       "conceptId": "fr-c1.u07.economia-politica",
       "type": "gap",
       "prompt": "Les ___ publiques (gastos).",
@@ -926,7 +1646,7 @@
       "explanation": "Les dépenses."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e011",
+      "id": "fr-c1.u07.resumir-c1.e021",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "L'auteur ___ (sostiene) que…",
@@ -937,7 +1657,7 @@
       "explanation": "Avancer / soutenir."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e012",
+      "id": "fr-c1.u07.resumir-c1.e022",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il s'___ à montrer que…",
@@ -947,7 +1667,7 @@
       "explanation": "S'attacher à."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e013",
+      "id": "fr-c1.u07.resumir-c1.e023",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il ___ (denuncia)…",
@@ -957,7 +1677,7 @@
       "explanation": "Dénoncer."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e014",
+      "id": "fr-c1.u07.resumir-c1.e024",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il met en ___…",
@@ -967,7 +1687,7 @@
       "explanation": "Mettre en évidence."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e015",
+      "id": "fr-c1.u07.resumir-c1.e025",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il ___ (matiza) son propos.",
@@ -977,7 +1697,7 @@
       "explanation": "Nuancer."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e016",
+      "id": "fr-c1.u07.resumir-c1.e026",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il ___ (concluye) que…",
@@ -987,7 +1707,7 @@
       "explanation": "Conclure."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e017",
+      "id": "fr-c1.u07.resumir-c1.e027",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "La ___ (tesis) de l'auteur.",
@@ -997,7 +1717,7 @@
       "explanation": "La thèse."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e018",
+      "id": "fr-c1.u07.resumir-c1.e028",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "___ (resumir) un texte.",
@@ -1007,7 +1727,7 @@
       "explanation": "Résumer."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e019",
+      "id": "fr-c1.u07.resumir-c1.e029",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il ___ (refuta) cette idée.",
@@ -1017,7 +1737,7 @@
       "explanation": "Réfuter."
     },
     {
-      "id": "fr-c1.u07.resumir-c1.e020",
+      "id": "fr-c1.u07.resumir-c1.e030",
       "conceptId": "fr-c1.u07.resumir-c1",
       "type": "gap",
       "prompt": "Il ___ (subraya) que…",
@@ -1025,6 +1745,309 @@
         "souligne"
       ],
       "explanation": "Souligner."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e031",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "La ___ (supresión) de postes.",
+      "answers": [
+        "suppression"
+      ],
+      "explanation": "Suppression."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e032",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "Le ___ (acercamiento) des partis.",
+      "answers": [
+        "rapprochement"
+      ],
+      "explanation": "Rapprochement."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e033",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "Le ___ (retroceso) du chômage.",
+      "answers": [
+        "recul"
+      ],
+      "explanation": "Recul."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e034",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "Le ___ (refuerzo) des contrôles.",
+      "answers": [
+        "renforcement"
+      ],
+      "explanation": "Renforcement."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e035",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "La ___ (reanudación) des négociations.",
+      "answers": [
+        "reprise"
+      ],
+      "explanation": "Reprise."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e036",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "L'___ (aprobación) de la loi.",
+      "answers": [
+        "adoption"
+      ],
+      "explanation": "Adoption."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e037",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "La ___ (subida brusca) des prix.",
+      "answers": [
+        "flambée"
+      ],
+      "explanation": "Flambée."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e038",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "L'___ (implantación) en Asie.",
+      "answers": [
+        "implantation"
+      ],
+      "explanation": "Implantation."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e039",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "La ___ (privatización) de la poste.",
+      "answers": [
+        "privatisation"
+      ],
+      "explanation": "Privatisation."
+    },
+    {
+      "id": "fr-c1.u07.nominalizacion-c1.e040",
+      "conceptId": "fr-c1.u07.nominalizacion-c1",
+      "type": "gap",
+      "prompt": "L'___ (aumento) des impôts.",
+      "answers": [
+        "augmentation",
+        "hausse"
+      ],
+      "explanation": "Augmentation."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e031",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "La ___ (recesión).",
+      "answers": [
+        "récession"
+      ],
+      "explanation": "Récession."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e032",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "Le libre-___ (comercio).",
+      "answers": [
+        "échange"
+      ],
+      "explanation": "Libre-échange."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e033",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "Le ___ (proteccionismo).",
+      "answers": [
+        "protectionnisme"
+      ],
+      "explanation": "Protectionnisme."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e034",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "Une ___ (coalición).",
+      "answers": [
+        "coalition"
+      ],
+      "explanation": "Coalition."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e035",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "L'___ (oposición) vote contre.",
+      "answers": [
+        "opposition"
+      ],
+      "explanation": "L'opposition."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e036",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "Un ___ (mandato) de cinq ans.",
+      "answers": [
+        "mandat"
+      ],
+      "explanation": "Mandat."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e037",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "Le ___ de l'État (presupuesto).",
+      "answers": [
+        "budget"
+      ],
+      "explanation": "Budget."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e038",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "La ___ (descentralización).",
+      "answers": [
+        "décentralisation"
+      ],
+      "explanation": "Décentralisation."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e039",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "Un ___ (grupo de presión).",
+      "answers": [
+        "lobby"
+      ],
+      "explanation": "Lobby."
+    },
+    {
+      "id": "fr-c1.u07.economia-politica.e040",
+      "conceptId": "fr-c1.u07.economia-politica",
+      "type": "gap",
+      "prompt": "La croissance ___ (se frena).",
+      "answers": [
+        "ralentit"
+      ],
+      "explanation": "Ralentit."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e031",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "L'auteur ___ (desarrolla) l'idée que…",
+      "answers": [
+        "développe"
+      ],
+      "explanation": "Développe."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e032",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il ___ (ilustra) son propos par…",
+      "answers": [
+        "illustre"
+      ],
+      "explanation": "Illustre."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e033",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il pointe du ___ (señala).",
+      "answers": [
+        "doigt"
+      ],
+      "explanation": "Du doigt."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e034",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il ___ (aboga) pour une réforme.",
+      "answers": [
+        "plaide"
+      ],
+      "explanation": "Plaide."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e035",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il remet en ___ (cuestiona)…",
+      "answers": [
+        "cause",
+        "question"
+      ],
+      "explanation": "Remettre en cause."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e036",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il s'___ (se pregunta) sur…",
+      "answers": [
+        "interroge"
+      ],
+      "explanation": "S'interroge."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e037",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il ___ (contrapone) deux modèles.",
+      "answers": [
+        "oppose"
+      ],
+      "explanation": "Oppose."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e038",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "Il en ___ (concluye) que…",
+      "answers": [
+        "conclut"
+      ],
+      "explanation": "Conclut."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e039",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "___ (reformular) sans copier.",
+      "answers": [
+        "Reformuler"
+      ],
+      "explanation": "Reformuler."
+    },
+    {
+      "id": "fr-c1.u07.resumir-c1.e040",
+      "conceptId": "fr-c1.u07.resumir-c1",
+      "type": "gap",
+      "prompt": "L'idée ___ (principal) du texte.",
+      "answers": [
+        "principale",
+        "directrice"
+      ],
+      "explanation": "Principale."
     }
   ],
   "comprehension": [
