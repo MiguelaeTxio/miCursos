@@ -1,7 +1,2019 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u08",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e001",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Tu vas à Lyon ? — Oui, j'___ vais demain.",
+      "options": [
+        {
+          "text": "y",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Y sustituye a un lugar o a un complemento con à."
+        },
+        {
+          "text": "le",
+          "why": "Le es complemento directo."
+        },
+        {
+          "text": "lui",
+          "why": "Lui es para personas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e002",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Des billets ? J'___ ai acheté deux.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "En sustituye a un complemento con de o a una cantidad."
+        },
+        {
+          "text": "les",
+          "why": "Con cantidad (deux): en."
+        },
+        {
+          "text": "leur",
+          "why": "Leur es para personas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e003",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Tu penses à ton voyage ? — Oui, j'___ pense souvent.",
+      "options": [
+        {
+          "text": "y",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Penser à: y."
+        },
+        {
+          "text": "le",
+          "why": "Penser rige à."
+        },
+        {
+          "text": "lui",
+          "why": "Para cosas: y."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e004",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Tu as besoin de la voiture ? — Oui, j'___ ai besoin.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "Avoir besoin de: en."
+        },
+        {
+          "text": "la",
+          "why": "Rige de."
+        },
+        {
+          "text": "lui",
+          "why": "Para cosas: en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e005",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Tu reviens de Paris ? — Oui, j'___ reviens.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "Venir de un lugar: en."
+        },
+        {
+          "text": "le",
+          "why": "Es un lugar."
+        },
+        {
+          "text": "lui",
+          "why": "Es un lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e006",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Il est allé au Maroc ? — Non, il n'___ est jamais allé.",
+      "options": [
+        {
+          "text": "y",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Y sustituye a un lugar o a un complemento con à."
+        },
+        {
+          "text": "le",
+          "why": "Es un lugar."
+        },
+        {
+          "text": "lui",
+          "why": "Es un lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e007",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Tu veux du café ? — Oui, j'___ veux bien.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "Partitivo: en."
+        },
+        {
+          "text": "le",
+          "why": "Con du: en."
+        },
+        {
+          "text": "lui",
+          "why": "Es una cosa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e008",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Il parle de ses vacances ? — Oui, il ___ parle.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "Parler de: en."
+        },
+        {
+          "text": "lui",
+          "why": "Para cosas: en."
+        },
+        {
+          "text": "les",
+          "why": "Rige de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e009",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Tu t'intéresses à l'art ? — Oui, je m'___ intéresse.",
+      "options": [
+        {
+          "text": "y",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "S'intéresser à: y."
+        },
+        {
+          "text": "le",
+          "why": "Rige à."
+        },
+        {
+          "text": "lui",
+          "why": "Para cosas: y."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e010",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "choice",
+      "prompt": "Combien de valises as-tu ? — J'___ ai trois.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "Cantidad: en."
+        },
+        {
+          "text": "les",
+          "why": "Con cantidad: en."
+        },
+        {
+          "text": "leur",
+          "why": "Es una cosa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e001",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Tu me prêtes ton guide ? — Oui, je ___ prête.",
+      "options": [
+        {
+          "text": "te le",
+          "correct": true
+        },
+        {
+          "text": "le te",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "te lui",
+          "why": "Guide: le."
+        },
+        {
+          "text": "lui le",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e002",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Tu as donné la clé à Marie ? — Oui, je ___ ai donnée.",
+      "options": [
+        {
+          "text": "la lui",
+          "correct": true
+        },
+        {
+          "text": "lui la",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "la leur",
+          "why": "Marie: lui."
+        },
+        {
+          "text": "le lui",
+          "why": "Clé es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e003",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Il t'a rendu les billets ? — Oui, il ___ a rendus.",
+      "options": [
+        {
+          "text": "me les",
+          "correct": true
+        },
+        {
+          "text": "les me",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "me leur",
+          "why": "Billets: les."
+        },
+        {
+          "text": "te les",
+          "why": "Me los ha devuelto a mí."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e004",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Vous avez envoyé les photos aux enfants ? — Oui, nous ___ avons envoyées.",
+      "options": [
+        {
+          "text": "les leur",
+          "correct": true
+        },
+        {
+          "text": "leur les",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "les lui",
+          "why": "Enfants: leur."
+        },
+        {
+          "text": "leur en",
+          "why": "Photos: les."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e005",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Il y a des taxis ? — Oui, il ___ a.",
+      "options": [
+        {
+          "text": "y en",
+          "correct": true
+        },
+        {
+          "text": "en y",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "y les",
+          "why": "Cantidad: en."
+        },
+        {
+          "text": "les y",
+          "why": "Es il y a: y en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e006",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Tu m'expliques le plan ? — Je ___ explique.",
+      "options": [
+        {
+          "text": "te l'",
+          "correct": true
+        },
+        {
+          "text": "le te",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "te lui",
+          "why": "Plan: le."
+        },
+        {
+          "text": "me l'",
+          "why": "Te lo explico a ti."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e007",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Tu as parlé du problème au guide ? — Oui, je ___ ai parlé.",
+      "options": [
+        {
+          "text": "lui en",
+          "correct": true
+        },
+        {
+          "text": "en lui",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "le lui",
+          "why": "Parler de: en."
+        },
+        {
+          "text": "lui y",
+          "why": "Parler de: en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e008",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Elle vous a montré la chambre ? — Oui, elle ___ a montrée.",
+      "options": [
+        {
+          "text": "nous l'",
+          "correct": true
+        },
+        {
+          "text": "l'nous",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "nous la",
+          "why": "Ante vocal: l'."
+        },
+        {
+          "text": "vous l'",
+          "why": "Nos la mostró a nosotros."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e009",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Tu emmènes les enfants au zoo ? — Oui, je ___ emmène.",
+      "options": [
+        {
+          "text": "les y",
+          "correct": true
+        },
+        {
+          "text": "y les",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "leur y",
+          "why": "Enfants es COD: les."
+        },
+        {
+          "text": "les en",
+          "why": "Au zoo: y."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e010",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "choice",
+      "prompt": "Il nous rapporte des souvenirs ? — Oui, il ___ rapporte.",
+      "options": [
+        {
+          "text": "nous en",
+          "correct": true
+        },
+        {
+          "text": "en nous",
+          "why": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+        },
+        {
+          "text": "nous les",
+          "why": "Des souvenirs: en."
+        },
+        {
+          "text": "leur en",
+          "why": "A nosotros: nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e001",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "«La demi-pension» incluye…",
+      "options": [
+        {
+          "text": "desayuno y una comida",
+          "correct": true
+        },
+        {
+          "text": "solo el desayuno",
+          "why": "Eso es chambre et petit-déjeuner."
+        },
+        {
+          "text": "todas las comidas",
+          "why": "Eso es la pension complète."
+        },
+        {
+          "text": "nada",
+          "why": "Incluye desayuno y una comida."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e002",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "«Une correspondance» en un viaje es…",
+      "options": [
+        {
+          "text": "un transbordo",
+          "correct": true
+        },
+        {
+          "text": "una carta",
+          "why": "En viajes: transbordo."
+        },
+        {
+          "text": "un billete",
+          "why": "Un billete es un billet."
+        },
+        {
+          "text": "una reserva",
+          "why": "Una reserva es une réservation."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e003",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "«Être remboursé» significa…",
+      "options": [
+        {
+          "text": "que te devuelvan el dinero",
+          "correct": true
+        },
+        {
+          "text": "pagar de nuevo",
+          "why": "Es al revés."
+        },
+        {
+          "text": "ser reembarcado",
+          "why": "Es reembolso."
+        },
+        {
+          "text": "perder el billete",
+          "why": "Es reembolso."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e004",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "Cancelar una reserva:",
+      "options": [
+        {
+          "text": "annuler",
+          "correct": true
+        },
+        {
+          "text": "canceller",
+          "why": "No existe."
+        },
+        {
+          "text": "réserver",
+          "why": "Es reservar."
+        },
+        {
+          "text": "confirmer",
+          "why": "Es confirmar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e005",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "«Le quai» en una estación es…",
+      "options": [
+        {
+          "text": "el andén",
+          "correct": true
+        },
+        {
+          "text": "la taquilla",
+          "why": "La taquilla es le guichet."
+        },
+        {
+          "text": "el muelle de carga",
+          "why": "En la estación: el andén."
+        },
+        {
+          "text": "la vía",
+          "why": "La vía es la voie."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e006",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "Habitación doble:",
+      "options": [
+        {
+          "text": "une chambre double",
+          "correct": true
+        },
+        {
+          "text": "une chambre pour deux lits",
+          "why": "Se dice chambre double."
+        },
+        {
+          "text": "une double chambre",
+          "why": "Orden: chambre double."
+        },
+        {
+          "text": "une chambre deuxième",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e007",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "«Un aller-retour» es…",
+      "options": [
+        {
+          "text": "un billete de ida y vuelta",
+          "correct": true
+        },
+        {
+          "text": "un billete de ida",
+          "why": "Eso es un aller simple."
+        },
+        {
+          "text": "una vuelta al mundo",
+          "why": "Es ida y vuelta."
+        },
+        {
+          "text": "un regreso",
+          "why": "Es ida y vuelta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e008",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "El equipaje:",
+      "options": [
+        {
+          "text": "les bagages",
+          "correct": true
+        },
+        {
+          "text": "l'équipage",
+          "why": "L'équipage es la tripulación."
+        },
+        {
+          "text": "les valises seulement",
+          "why": "Equipaje: bagages."
+        },
+        {
+          "text": "le baggage",
+          "why": "Se dice les bagages."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e009",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "Completa: Le vol a deux heures de ___.",
+      "options": [
+        {
+          "text": "retard",
+          "correct": true
+        },
+        {
+          "text": "retardé",
+          "why": "Avoir du retard: retard."
+        },
+        {
+          "text": "avance",
+          "why": "Avance es adelanto."
+        },
+        {
+          "text": "attente",
+          "why": "Attente es espera."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e010",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "choice",
+      "prompt": "«Composter son billet» significa…",
+      "options": [
+        {
+          "text": "validar el billete",
+          "correct": true
+        },
+        {
+          "text": "comprar el billete",
+          "why": "Es validar."
+        },
+        {
+          "text": "perder el billete",
+          "why": "Es validar."
+        },
+        {
+          "text": "compostar",
+          "why": "Es validar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e001",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Para quejarse con cortesía:",
+      "options": [
+        {
+          "text": "Je voudrais me plaindre du bruit.",
+          "correct": true
+        },
+        {
+          "text": "C'est nul, votre hôtel !",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Je me plains à bruit.",
+          "why": "Se plaindre de."
+        },
+        {
+          "text": "Bruit !",
+          "why": "No es una frase."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e002",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Completa: Ce n'est pas normal que la chambre ne ___ pas prête.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Ce n'est pas normal que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "être",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e003",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Pedir un reembolso:",
+      "options": [
+        {
+          "text": "Je souhaiterais être remboursé.",
+          "correct": true
+        },
+        {
+          "text": "Rends-moi l'argent !",
+          "why": "Es brusco y tutea."
+        },
+        {
+          "text": "Je veux rembourser.",
+          "why": "Es devolver tú el dinero."
+        },
+        {
+          "text": "Remboursez.",
+          "why": "Es brusco."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e004",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "«Je ne suis pas satisfait de…» significa…",
+      "options": [
+        {
+          "text": "no estoy satisfecho con…",
+          "correct": true
+        },
+        {
+          "text": "no estoy saciado",
+          "why": "Es satisfecho."
+        },
+        {
+          "text": "no estoy seguro de",
+          "why": "Es satisfecho."
+        },
+        {
+          "text": "no estoy sentado",
+          "why": "Es satisfecho."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e005",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Para pedir hablar con el responsable:",
+      "options": [
+        {
+          "text": "Pourrais-je parler au responsable ?",
+          "correct": true
+        },
+        {
+          "text": "Je veux le chef, vite.",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Où est le patron ?",
+          "why": "Es poco cortés."
+        },
+        {
+          "text": "Responsable !",
+          "why": "No es una frase."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e006",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Completa: La climatisation ne ___ pas.",
+      "options": [
+        {
+          "text": "marche",
+          "correct": true
+        },
+        {
+          "text": "marcher",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "marche-t-elle",
+          "why": "No es pregunta."
+        },
+        {
+          "text": "marchez",
+          "why": "Persona equivocada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e007",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "«Une réclamation» es…",
+      "options": [
+        {
+          "text": "una reclamación",
+          "correct": true
+        },
+        {
+          "text": "una reclamada",
+          "why": "Es una reclamación."
+        },
+        {
+          "text": "un anuncio",
+          "why": "Es une annonce."
+        },
+        {
+          "text": "una recomendación",
+          "why": "Es une recommandation."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e008",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Respuesta del hotel a una queja:",
+      "options": [
+        {
+          "text": "Nous sommes désolés pour ce désagrément.",
+          "correct": true
+        },
+        {
+          "text": "C'est votre problème.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Et alors ?",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Tant pis.",
+          "why": "Es indiferente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e009",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Completa: Il y a ___ erreur sur la facture.",
+      "options": [
+        {
+          "text": "une",
+          "correct": true
+        },
+        {
+          "text": "un",
+          "why": "Erreur es femenino."
+        },
+        {
+          "text": "des",
+          "why": "Singular."
+        },
+        {
+          "text": "de",
+          "why": "Hace falta el artículo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e010",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "choice",
+      "prompt": "Para exigir una solución:",
+      "options": [
+        {
+          "text": "Je vous demande de trouver une solution rapidement.",
+          "correct": true
+        },
+        {
+          "text": "Débrouillez-vous.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Trouve une solution.",
+          "why": "Tutea."
+        },
+        {
+          "text": "Solution !",
+          "why": "No es una frase."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e011",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu vas au marché ? — Oui, j'___ vais.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Y sustituye a un lugar o a un complemento con à."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e012",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu as des enfants ? — Oui, j'___ ai deux.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En sustituye a un complemento con de o a una cantidad."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e013",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu penses à ton examen ? — Oui, j'___ pense.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Penser à: y."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e014",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu viens de la plage ? — Oui, j'___ viens.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Venir de: en."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e015",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu veux de l'eau ? — Oui, j'___ veux.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Partitivo: en."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e016",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Elle habite à Rome ? — Oui, elle ___ habite.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Lugar: y."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e017",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Il parle de son travail ? — Oui, il ___ parle.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Parler de: en."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e018",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu réponds à la lettre ? — Oui, j'___ réponds.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Répondre à (cosa): y."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e019",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu as peur des chiens ? — Oui, j'___ ai peur.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Avoir peur de: en."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.e020",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "type": "gap",
+      "prompt": "Tu joues au tennis ? — Oui, j'___ joue.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Jouer à: y."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e011",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Je te donne le livre → je ___ donne.",
+      "answers": [
+        "te le"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e012",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Il donne la clé à Paul → il ___ donne.",
+      "answers": [
+        "la lui"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e013",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Elle nous montre les photos → elle ___ montre.",
+      "answers": [
+        "nous les"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e014",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Je donne des fleurs à ma mère → je ___ donne.",
+      "answers": [
+        "lui en"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e015",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Il envoie le colis à ses parents → il ___ envoie.",
+      "answers": [
+        "le leur"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e016",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Tu me prêtes ta voiture ? → Tu ___ prêtes ?",
+      "answers": [
+        "me la"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e017",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Il y a du pain → il ___ a.",
+      "answers": [
+        "y en"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e018",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Je vous explique la règle → je ___ explique.",
+      "answers": [
+        "vous l'"
+      ],
+      "explanation": "Ante vocal: l'."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e019",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "Elle te rend tes livres → elle ___ rend.",
+      "answers": [
+        "te les"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.e020",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "type": "gap",
+      "prompt": "J'emmène les enfants à l'école → je ___ emmène.",
+      "answers": [
+        "les y"
+      ],
+      "explanation": "Orden: me/te/se/nous/vous + le/la/les + lui/leur + y + en."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e011",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "Reservar: ___.",
+      "answers": [
+        "réserver"
+      ],
+      "explanation": "Réserver."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e012",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "Cancelar: ___.",
+      "answers": [
+        "annuler"
+      ],
+      "explanation": "Annuler."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e013",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "Billete de ida y vuelta: un aller-___.",
+      "answers": [
+        "retour"
+      ],
+      "explanation": "Aller-retour."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e014",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "El andén: le ___.",
+      "answers": [
+        "quai"
+      ],
+      "explanation": "Le quai."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e015",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "El transbordo: la ___.",
+      "answers": [
+        "correspondance"
+      ],
+      "explanation": "La correspondance."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e016",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "Media pensión: la demi-___.",
+      "answers": [
+        "pension"
+      ],
+      "explanation": "La demi-pension."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e017",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "El retraso: le ___.",
+      "answers": [
+        "retard"
+      ],
+      "explanation": "Le retard."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e018",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "El equipaje: les ___.",
+      "answers": [
+        "bagages"
+      ],
+      "explanation": "Les bagages."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e019",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "La salida: le ___.",
+      "answers": [
+        "départ"
+      ],
+      "explanation": "Le départ."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.e020",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "type": "gap",
+      "prompt": "La taquilla: le ___.",
+      "answers": [
+        "guichet"
+      ],
+      "explanation": "Le guichet."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e011",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Je voudrais me ___ (quejarme) du service.",
+      "answers": [
+        "plaindre"
+      ],
+      "explanation": "Se plaindre de."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e012",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Je souhaiterais être ___ (reembolsado).",
+      "answers": [
+        "remboursé",
+        "remboursée"
+      ],
+      "explanation": "Être remboursé(e)."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e013",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Ce n'est pas normal que le chauffage ne ___ (marcher) pas.",
+      "answers": [
+        "marche"
+      ],
+      "explanation": "Que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e014",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Je ne suis pas ___ (satisfecho) de la chambre.",
+      "answers": [
+        "satisfait",
+        "satisfaite"
+      ],
+      "explanation": "Satisfait(e)."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e015",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Il y a une ___ (error) sur la facture.",
+      "answers": [
+        "erreur"
+      ],
+      "explanation": "Une erreur."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e016",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Nous sommes ___ (lo sentimos) pour ce problème.",
+      "answers": [
+        "désolés",
+        "désolées"
+      ],
+      "explanation": "Désolés."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e017",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Je voudrais faire une ___ (reclamación).",
+      "answers": [
+        "réclamation"
+      ],
+      "explanation": "Une réclamation."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e018",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "La douche est en ___ (averiada).",
+      "answers": [
+        "panne"
+      ],
+      "explanation": "En panne."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e019",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "Pourrais-je parler au ___ (responsable) ?",
+      "answers": [
+        "responsable"
+      ],
+      "explanation": "Le responsable."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.e020",
+      "conceptId": "fr-b1.u08.reclamar",
+      "type": "gap",
+      "prompt": "La chambre est ___ (sucia).",
+      "answers": [
+        "sale"
+      ],
+      "explanation": "Sale."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u08.l01",
+      "kind": "listening",
+      "title": "À la réception de l'hôtel",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, j'ai réservé une chambre double au nom de Martin."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, pour trois nuits en demi-pension. Voici votre clé, chambre 24."
+        },
+        {
+          "speaker": "A",
+          "text": "Le petit-déjeuner est servi à quelle heure ?"
+        },
+        {
+          "speaker": "B",
+          "text": "De sept heures à dix heures, au rez-de-chaussée."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le parking ? J'en ai besoin pour ma voiture."
+        },
+        {
+          "speaker": "B",
+          "text": "Il y en a un derrière l'hôtel. Je vous le montre ?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u08.l01.q1",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Pour combien de nuits ?",
+          "options": [
+            {
+              "text": "Trois",
+              "correct": true
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.l01.q2",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Quel est le numéro de la chambre ?",
+          "options": [
+            {
+              "text": "24",
+              "correct": true
+            },
+            {
+              "text": "14",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "42",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "34",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.l01.q3",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Jusqu'à quelle heure sert-on le petit-déjeuner ?",
+          "options": [
+            {
+              "text": "Dix heures",
+              "correct": true
+            },
+            {
+              "text": "Neuf heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Onze heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sept heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.l01.q4",
+          "conceptId": "fr-b1.u08.pronombres-en-y",
+          "prompt": "Où est le parking ?",
+          "options": [
+            {
+              "text": "Derrière l'hôtel",
+              "correct": true
+            },
+            {
+              "text": "Devant l'hôtel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sous l'hôtel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il n'y en a pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.l02",
+      "kind": "listening",
+      "title": "Une réclamation",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excusez-moi, je voudrais me plaindre. La climatisation ne marche pas et il y a beaucoup de bruit."
+        },
+        {
+          "speaker": "B",
+          "text": "Je suis désolé. Je peux vous proposer une autre chambre."
+        },
+        {
+          "speaker": "A",
+          "text": "Merci. Et ce n'est pas normal que le wifi ne fonctionne pas."
+        },
+        {
+          "speaker": "B",
+          "text": "Vous avez raison. Nous vous offrons le dîner ce soir."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u08.l02.q1",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Qu'est-ce qui ne marche pas ?",
+          "options": [
+            {
+              "text": "La climatisation",
+              "correct": true
+            },
+            {
+              "text": "La télévision",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La douche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'ascenseur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.l02.q2",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Quel autre problème y a-t-il ?",
+          "options": [
+            {
+              "text": "Le bruit",
+              "correct": true
+            },
+            {
+              "text": "La saleté",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le froid",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les odeurs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.l02.q3",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Que propose B d'abord ?",
+          "options": [
+            {
+              "text": "Une autre chambre",
+              "correct": true
+            },
+            {
+              "text": "Un remboursement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un réparateur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un taxi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.l02.q4",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Que lui offre-t-on ?",
+          "options": [
+            {
+              "text": "Le dîner",
+              "correct": true
+            },
+            {
+              "text": "Une nuit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le parking",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le petit-déjeuner",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.r01",
+      "kind": "reading",
+      "title": "Conditions de réservation",
+      "text": "Toute réservation doit être confirmée par e-mail. Vous pouvez l'annuler sans frais jusqu'à 48 heures avant votre arrivée ; après, la première nuit sera facturée. Les animaux sont acceptés avec un supplément de dix euros par nuit. Le parking est gratuit pour nos clients. En cas de problème, notre équipe vous répondra dans les plus brefs délais.",
+      "questions": [
+        {
+          "id": "fr-b1.u08.r01.q1",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Comment confirmer la réservation ?",
+          "options": [
+            {
+              "text": "Par e-mail",
+              "correct": true
+            },
+            {
+              "text": "Par téléphone",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sur place",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par courrier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.r01.q2",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Jusqu'à quand peut-on annuler sans frais ?",
+          "options": [
+            {
+              "text": "48 heures avant",
+              "correct": true
+            },
+            {
+              "text": "24 heures avant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une semaine avant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le jour même",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.r01.q3",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Combien coûtent les animaux ?",
+          "options": [
+            {
+              "text": "Dix euros par nuit",
+              "correct": true
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dix euros par séjour",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.r01.q4",
+          "conceptId": "fr-b1.u08.viajes-alojamiento",
+          "prompt": "Le parking est…",
+          "options": [
+            {
+              "text": "gratuit",
+              "correct": true
+            },
+            {
+              "text": "payant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "fermé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "réservé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08.r02",
+      "kind": "reading",
+      "title": "Lettre de réclamation",
+      "text": "Madame, Monsieur, j'ai séjourné dans votre hôtel du 3 au 6 août. La chambre n'était pas propre et la douche était en panne. J'en ai parlé à la réception, mais personne n'est venu la réparer. Je ne suis pas satisfait de votre service et je souhaiterais être remboursé d'une nuit. Dans l'attente de votre réponse, veuillez agréer mes salutations distinguées.",
+      "questions": [
+        {
+          "id": "fr-b1.u08.r02.q1",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Combien de nuits a-t-il passées ?",
+          "options": [
+            {
+              "text": "Trois",
+              "correct": true
+            },
+            {
+              "text": "Six",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.r02.q2",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Qu'est-ce qui était en panne ?",
+          "options": [
+            {
+              "text": "La douche",
+              "correct": true
+            },
+            {
+              "text": "La télévision",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La climatisation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le chauffage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.r02.q3",
+          "conceptId": "fr-b1.u08.pronombres-en-y",
+          "prompt": "À qui en a-t-il parlé ?",
+          "options": [
+            {
+              "text": "À la réception",
+              "correct": true
+            },
+            {
+              "text": "Au directeur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À personne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la police",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u08.r02.q4",
+          "conceptId": "fr-b1.u08.reclamar",
+          "prompt": "Que demande-t-il ?",
+          "options": [
+            {
+              "text": "Le remboursement d'une nuit",
+              "correct": true
+            },
+            {
+              "text": "Une nuit gratuite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des excuses",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le remboursement total",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "reservar",
+        "réserver"
+      ],
+      [
+        "cancelar",
+        "annuler"
+      ],
+      [
+        "el andén",
+        "le quai"
+      ],
+      [
+        "el transbordo",
+        "la correspondance"
+      ],
+      [
+        "el retraso",
+        "le retard"
+      ],
+      [
+        "el equipaje",
+        "les bagages"
+      ],
+      [
+        "la taquilla",
+        "le guichet"
+      ],
+      [
+        "la salida",
+        "le départ"
+      ],
+      [
+        "la llegada",
+        "l'arrivée"
+      ],
+      [
+        "ida y vuelta",
+        "aller-retour"
+      ],
+      [
+        "el reembolso",
+        "le remboursement"
+      ],
+      [
+        "la queja",
+        "la plainte"
+      ],
+      [
+        "averiado",
+        "en panne"
+      ],
+      [
+        "la factura",
+        "la facture"
+      ],
+      [
+        "la recepción",
+        "la réception"
+      ],
+      [
+        "la llave",
+        "la clé"
+      ],
+      [
+        "la maleta",
+        "la valise"
+      ],
+      [
+        "el vuelo",
+        "le vol"
+      ],
+      [
+        "el alojamiento",
+        "l'hébergement"
+      ],
+      [
+        "sucio",
+        "sale"
+      ]
+    ],
+    "related": [
+      [
+        "réserver",
+        "la réservation"
+      ],
+      [
+        "annuler",
+        "l'annulation"
+      ],
+      [
+        "rembourser",
+        "le remboursement"
+      ],
+      [
+        "partir",
+        "le départ"
+      ],
+      [
+        "arriver",
+        "l'arrivée"
+      ],
+      [
+        "voyager",
+        "le voyage"
+      ],
+      [
+        "loger",
+        "le logement"
+      ],
+      [
+        "accueillir",
+        "l'accueil"
+      ],
+      [
+        "réclamer",
+        "la réclamation"
+      ],
+      [
+        "visiter",
+        "la visite"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u08.pronombres-en-y.p001",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "sentence": "Tu vas à Lyon ? — Oui, j'y vais demain."
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.p002",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "sentence": "Des billets ? J'en ai acheté deux."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.p001",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "sentence": "Je te le prête volontiers."
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.p002",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "sentence": "Il y en a beaucoup."
+    },
+    {
+      "id": "fr-b1.u08.viajes-alojamiento.p001",
+      "conceptId": "fr-b1.u08.viajes-alojamiento",
+      "sentence": "Le train a deux heures de retard."
+    },
+    {
+      "id": "fr-b1.u08.reclamar.p001",
+      "conceptId": "fr-b1.u08.reclamar",
+      "sentence": "Je voudrais me plaindre du bruit."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u08.w01",
+      "prompt": "Escribe un correo a un hotel para reservar una habitación y hacer preguntas sobre los servicios.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u08.viajes-alojamiento",
+        "fr-b1.u08.pronombres-en-y"
+      ]
+    },
+    {
+      "id": "fr-b1.u08.w02",
+      "prompt": "Cuenta un viaje en el que algo salió mal y cómo lo resolviste.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u08.viajes-alojamiento",
+        "fr-b1.u08.reclamar"
+      ]
+    },
+    {
+      "id": "fr-b1.u08.w03",
+      "prompt": "Explica a un amigo cómo llegar a tu ciudad y qué llevar, usando y, en y dobles pronombres.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u08.pronombres-en-y",
+        "fr-b1.u08.doble-pronombre"
+      ]
+    },
+    {
+      "id": "fr-b1.u08.w04",
+      "prompt": "Examen: escribe una carta de reclamación a una agencia de viajes por un viaje con problemas.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u08.reclamar",
+        "fr-b1.u08.viajes-alojamiento",
+        "fr-b1.u08.pronombres-en-y",
+        "fr-b1.u08.doble-pronombre"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u08.pronombres-en-y.g-pronombres-001",
