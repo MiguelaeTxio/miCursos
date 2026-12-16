@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u10",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-b1.u10.puesta-de-relieve.e001",
@@ -1494,11 +1494,7 @@
         },
         {
           "speaker": "B",
-          "text": "Oui, je l'ai trouvé émouvant. Je le recommande."
-        },
-        {
-          "speaker": "C",
-          "text": "Moi, je n'ai pas accroché. Il y a trop de personnages."
+          "text": "Oui, je l'ai trouvé émouvant. Je le recommande. Mais mon amie Chloé n'a pas accroché : il y a trop de personnages, d'après elle."
         },
         {
           "speaker": "A",
@@ -1555,7 +1551,7 @@
         {
           "id": "fr-b1.u10.l02.q3",
           "conceptId": "fr-b1.u10.valorar-obra",
-          "prompt": "Pourquoi C n'a pas accroché ?",
+          "prompt": "Pourquoi Chloé n'a pas accroché ?",
           "options": [
             {
               "text": "Trop de personnages",
