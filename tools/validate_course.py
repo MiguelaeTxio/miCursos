@@ -33,6 +33,10 @@ COMPREHENSION_KINDS = ("listening", "reading")
 SPEAKERS = ("A", "B")
 MIN_QUESTIONS = 3
 PAIR_GAMES = ("related", "bilingual", "participles")
+QUICK_PACES = ("quick", "read", "listen")
+QUICK_MIN_OPTIONS = 2
+QUICK_MAX_OPTIONS = 4
+QUICK_OPTIONAL_TEXTS = ("hint", "say", "why")
 
 _log_file = None
 
@@ -178,6 +182,7 @@ def validate_course(path, expected, root):
                      "app está en castellano")
     _check_teaching(report, course.get("teaching"))
     content_entries = course.get("content")
+    games = _check_games(report, course.get("games"))
 
     course_id = course.get("id", "")
     source_ids = set()
@@ -245,11 +250,43 @@ def validate_course(path, expected, root):
         _log("  Unidad %d: %d conceptos revisados"
              % (unit_index, len(concepts)))
     if content_entries is not None:
-        _check_content_entries(report, course, content_entries, root)
+        _check_content_entries(report, course, content_entries, root,
+                               games)
     return report
 
 
-def _check_content_entries(report, course, entries, root):
+def _check_games(report, games):
+    """
+    Checks the optional "games" catalog of course.json (quick-choice
+    games of miA2F, S7) and returns {id: pace}.
+    ---
+    Comprueba el catálogo opcional «games» de course.json (juegos de
+    elección rápida de miA2F, S7) y devuelve {id: ritmo}.
+    """
+    found = {}
+    if games is None:
+        return found
+    if not isinstance(games, list):
+        report.error("games", "debe ser una lista")
+        return found
+    for index, game in enumerate(games, start=1):
+        where = "games[%d]" % index
+        game_id = _require(report, game, "id", str, where)
+        for key in ("title", "icon", "description"):
+            _require(report, game, key, str, where)
+        pace = game.get("pace", "quick") if isinstance(game, dict) \
+            else "quick"
+        if pace not in QUICK_PACES:
+            report.error(where, "pace debe ser uno de %s"
+                         % ", ".join(QUICK_PACES))
+        if game_id:
+            if game_id in found:
+                report.error(where, "id de juego repetido '%s'" % game_id)
+            found[game_id] = pace
+    return found
+
+
+def _check_content_entries(report, course, entries, root, games):
     """
     Checks the optional "content" list of course.json (one entry per
     unit with its file and version) and validates each file.
@@ -277,7 +314,7 @@ def _check_content_entries(report, course, entries, root):
             report.error(where, "unidad repetida '%s'" % unit_id)
         seen.add(unit_id)
         validate_content(report, os.path.join(root, rel), units[unit_id],
-                         version)
+                         version, games)
 
 
 def _check_choice(report, item, where):
@@ -336,7 +373,7 @@ def _check_concept(report, item, where, concept_ids, key="conceptId"):
     return concept
 
 
-def validate_content(report, path, unit, version):
+def validate_content(report, path, unit, version, games):
     """
     Validates one unit content file. Errors go to the course report;
     the log shows the bank size per concept.
@@ -466,6 +503,9 @@ def validate_content(report, path, unit, version):
             if concept not in concept_ids:
                 report.error(where, "concepto desconocido '%s'" % concept)
 
+    per_game = _check_quick_items(report, content.get("games", []),
+                                  where_file, concept_ids, games, seen)
+
     counts = ", ".join("%s=%d" % (c.rsplit(".", 1)[-1], n)
                        for c, n in sorted(per_concept.items()))
     _log("    Ejercicios por concepto: %s" % counts)
@@ -475,6 +515,56 @@ def validate_content(report, path, unit, version):
              {g: len(v or []) for g, v in pairs.items()},
              len(content.get("pronunciation", [])),
              len(content.get("writing", []))))
+    _log("    Juegos «Elige rápido»: %s" % (per_game or "ninguno"))
+
+
+def _check_quick_items(report, items, where_file, concept_ids, games,
+                       seen):
+    """
+    Checks the questions of the quick-choice games of a unit: known
+    game and concept, 2 to 4 different options, the answer among them,
+    and the text to say in listening games. Returns the count per game.
+    ---
+    Comprueba las preguntas de los juegos de elección rápida de una
+    unidad: juego y concepto conocidos, de 2 a 4 opciones distintas, la
+    respuesta entre ellas y el texto que se dice en los juegos de oído.
+    Devuelve cuántas hay por juego.
+    """
+    per_game = {}
+    if not isinstance(items, list):
+        report.error(where_file, "games debe ser una lista")
+        return per_game
+    for index, item in enumerate(items, start=1):
+        where = "%s.games[%d]" % (where_file, index)
+        concept = _check_concept(report, item, where, concept_ids)
+        if concept:
+            _check_ids(report, item, where, concept, seen)
+        game = _require(report, item, "game", str, where)
+        if game and game not in games:
+            report.error(where, "juego desconocido '%s'" % game)
+        elif game:
+            per_game[game] = per_game.get(game, 0) + 1
+        _require(report, item, "prompt", str, where)
+        for key in QUICK_OPTIONAL_TEXTS:
+            value = item.get(key) if isinstance(item, dict) else None
+            if value is not None and (not isinstance(value, str) or
+                                      not value.strip()):
+                report.error(where, "'%s' debe ser texto no vacío" % key)
+        if game and games.get(game) == "listen":
+            _require(report, item, "say", str, where)
+        options = _require(report, item, "options", list, where) or []
+        if options and not (QUICK_MIN_OPTIONS <= len(options) <=
+                            QUICK_MAX_OPTIONS):
+            report.error(where, "debe tener de %d a %d opciones"
+                         % (QUICK_MIN_OPTIONS, QUICK_MAX_OPTIONS))
+        _check_text_list(report, options, where + ".options")
+        texts = [o.strip() for o in options if isinstance(o, str)]
+        if len(set(texts)) != len(texts):
+            report.error(where, "opciones repetidas")
+        answer = _require(report, item, "answer", str, where)
+        if answer and answer.strip() not in texts:
+            report.error(where, "la respuesta no está entre las opciones")
+    return per_game
 
 
 def main(root):

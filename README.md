@@ -156,6 +156,31 @@ de nuevo) y estas listas, todas opcionales:
 | `pairs` | Diccionarios de los juegos de parejas: `related` (verbo, sustantivo), `bilingual` (castellano, idioma del curso) y `participles` (infinitivo, participio). Cada pareja es `[izquierda, derecha]`; una palabra puede tener varias parejas y el juego no pone en el tablero dos que choquen. |
 | `pronunciation` | Frases para la práctica de pronunciación: `id` (prefijo: su concepto), `conceptId`, `sentence`. |
 | `writing` | Tareas de redacción (las corrige Gemini): `id` con prefijo de la unidad, `prompt`, `minWords`, `maxWords`, `conceptIds`; `"exam": true` en las del examen de la unidad. |
+| `games` | Preguntas de los juegos «Elige rápido» (ver abajo): `id` (prefijo: su concepto), `game` (id del juego en el catálogo `games` de `course.json`), `conceptId`, `prompt` (puede llevar un hueco `___`), `options` (de 2 a 4 textos distintos), `answer` (uno de ellos) y, opcionales, `hint` (línea corta encima del enunciado, p. ej. el infinitivo o la traducción), `say` (lo dice la voz del móvil; obligatorio en los juegos de oído) y `why` (por qué es esa respuesta; sale en «Para repasar»). |
+
+### `games` (juegos «Elige rápido», S7 de miA2F)
+
+`course.json` puede llevar un catálogo de juegos de elección rápida:
+
+```json
+"games": [
+  {"id": "conjugue", "title": "Conjuga al vuelo", "icon": "🔁",
+   "description": "Sale un sujeto con un infinitivo y eliges la forma",
+   "pace": "quick"}
+]
+```
+
+| Campo | Regla |
+|---|---|
+| `id` | Único en el curso. Las preguntas lo citan en su campo `game`. |
+| `title`, `icon`, `description` | Ficha del juego en la pantalla de Juegos y su presentación. |
+| `pace` | `quick` (respuesta corta, por defecto), `read` (hay que leer una frase entera) o `listen` (juego de oído: la voz del móvil dice `say` y el enunciado se ve al contestar). |
+
+Las preguntas van en la lista `games` de cada unidad, así un juego
+solo usa lo que el alumno ya ha alcanzado. La app pide al menos 12
+preguntas para abrir un juego. Además de estos, la app tiene
+«Contrarreloj», que juega los ejercicios `choice` del banco y no
+necesita nada aquí.
 
 **Tamaño del banco:** del orden de 40 ejercicios por concepto (salvo
 los de fonética, que se practican con la pronunciación), para que no
@@ -187,8 +212,9 @@ nada.
 
 Lo que **no** viaja con el curso y sigue siendo de la app: los juegos
 con datos propios de un idioma («Être o avoir» y «Concordancias» solo
-salen en cursos de francés). Los juegos de vocabulario los prepara
-Gemini y sirven para cualquier idioma.
+salen en cursos de francés). Los juegos de parejas usan los
+diccionarios `pairs` (o Gemini si faltan) y los «Elige rápido», el
+catálogo `games`: sirven para cualquier idioma.
 
 ### Validación
 
