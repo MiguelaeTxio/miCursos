@@ -4,13 +4,13 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "B1",
-  "version": 14,
+  "version": 15,
   "title": "Francés B1 (MCER)",
   "content": [
     {
       "unitId": "fr-b1.u01",
       "path": "fr/B1/content/u01.json",
-      "version": 2
+      "version": 3
     },
     {
       "unitId": "fr-b1.u02",
