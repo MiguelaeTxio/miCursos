@@ -1,7 +1,1666 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u04",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u04.condicional-c2.e001",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "Sans cette découverte, la médecine n'___ pas progressé.",
+      "options": [
+        {
+          "text": "aurait",
+          "correct": true
+        },
+        {
+          "text": "aura",
+          "why": "Contrafáctico pasado: conditionnel passé."
+        },
+        {
+          "text": "avait",
+          "why": "Conditionnel passé."
+        },
+        {
+          "text": "a",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e002",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "«On l'aura compris : rien n'est réglé.» El futur antérieur aquí…",
+      "options": [
+        {
+          "text": "supone que el lector ya lo ha deducido",
+          "correct": true
+        },
+        {
+          "text": "anuncia un hecho futuro",
+          "why": "Es de previsión crítica."
+        },
+        {
+          "text": "expresa duda sobre el pasado",
+          "why": "Es complicidad con el lector."
+        },
+        {
+          "text": "es un error",
+          "why": "Es un uso estilístico."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e003",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "«Il aura oublié ses clés» puede significar…",
+      "options": [
+        {
+          "text": "seguramente ha olvidado sus llaves",
+          "correct": true
+        },
+        {
+          "text": "olvidará sus llaves",
+          "why": "Eso sería il oubliera."
+        },
+        {
+          "text": "no las olvidó",
+          "why": "Es probable."
+        },
+        {
+          "text": "las olvidaba siempre",
+          "why": "Es probable."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e004",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "Sans ton aide, je n'y ___ jamais arrivé.",
+      "options": [
+        {
+          "text": "serais",
+          "correct": true
+        },
+        {
+          "text": "serai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "étais",
+          "why": "Conditionnel passé."
+        },
+        {
+          "text": "suis",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e005",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "Un razonamiento contrafáctico imagina…",
+      "options": [
+        {
+          "text": "lo que habría pasado si algo hubiera sido distinto",
+          "correct": true
+        },
+        {
+          "text": "el futuro seguro",
+          "why": "Es irreal."
+        },
+        {
+          "text": "un hecho real",
+          "why": "Es irreal."
+        },
+        {
+          "text": "una costumbre",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e006",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "«Il serait l'auteur du vol» (prensa) significa…",
+      "options": [
+        {
+          "text": "sería el autor, según se dice",
+          "correct": true
+        },
+        {
+          "text": "es seguro el autor",
+          "why": "Es rumor."
+        },
+        {
+          "text": "será el autor",
+          "why": "Es rumor."
+        },
+        {
+          "text": "quisiera ser el autor",
+          "why": "Es rumor."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e007",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "Si Napoléon avait gagné à Waterloo, l'Europe ___ différente.",
+      "options": [
+        {
+          "text": "aurait été",
+          "correct": true
+        },
+        {
+          "text": "sera",
+          "why": "Contrafáctico."
+        },
+        {
+          "text": "était",
+          "why": "Contrafáctico."
+        },
+        {
+          "text": "a été",
+          "why": "Contrafáctico."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e008",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "«À l'en croire, tout irait bien» significa…",
+      "options": [
+        {
+          "text": "según él, todo iría bien",
+          "correct": true
+        },
+        {
+          "text": "todo irá bien seguro",
+          "why": "Es según él."
+        },
+        {
+          "text": "hay que creerle",
+          "why": "Es según él."
+        },
+        {
+          "text": "todo fue bien",
+          "why": "Es según él."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e009",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "«On aurait tort de croire que…» significa…",
+      "options": [
+        {
+          "text": "sería un error creer que…",
+          "correct": true
+        },
+        {
+          "text": "hemos creído que…",
+          "why": "Es advertencia."
+        },
+        {
+          "text": "tenemos razón",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "creeremos que…",
+          "why": "Es advertencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e010",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "choice",
+      "prompt": "«Il aurait fallu agir plus tôt» expresa…",
+      "options": [
+        {
+          "text": "reproche retrospectivo",
+          "correct": true
+        },
+        {
+          "text": "una orden futura",
+          "why": "Es pasado."
+        },
+        {
+          "text": "una alegría",
+          "why": "Es reproche."
+        },
+        {
+          "text": "una predicción",
+          "why": "Es reproche."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e001",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "Pour riche qu'il ___, il n'est pas heureux.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Pour… que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e002",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Lui qui était si prudent, il a tout risqué» expresa…",
+      "options": [
+        {
+          "text": "concesión (y sorpresa)",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Aquí sorprende."
+        },
+        {
+          "text": "fin",
+          "why": "Concesión."
+        },
+        {
+          "text": "tiempo",
+          "why": "Concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e003",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "Quand bien même il ___, je refuserais.",
+      "options": [
+        {
+          "text": "insisterait",
+          "correct": true
+        },
+        {
+          "text": "insiste",
+          "why": "Quand bien même + condicional."
+        },
+        {
+          "text": "insistera",
+          "why": "Condicional."
+        },
+        {
+          "text": "insiste-t-il",
+          "why": "Condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e004",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Pour… que» equivale a…",
+      "options": [
+        {
+          "text": "si… que (concesivo)",
+          "correct": true
+        },
+        {
+          "text": "pour que (fin)",
+          "why": "Es concesivo."
+        },
+        {
+          "text": "parce que",
+          "why": "Es concesivo."
+        },
+        {
+          "text": "dès que",
+          "why": "Es concesivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e005",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Elle, qui avait tant voyagé, ne connaissait pas Paris» expresa…",
+      "options": [
+        {
+          "text": "concesión",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Opone."
+        },
+        {
+          "text": "fin",
+          "why": "Opone."
+        },
+        {
+          "text": "consecuencia",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e006",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Moi qui croyais bien faire…» expresa…",
+      "options": [
+        {
+          "text": "decepción concesiva",
+          "correct": true
+        },
+        {
+          "text": "orgullo",
+          "why": "Es decepción."
+        },
+        {
+          "text": "orden",
+          "why": "Es decepción."
+        },
+        {
+          "text": "pregunta",
+          "why": "Es decepción."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e007",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "Pour peu qu'il ___ attention, il réussira.",
+      "options": [
+        {
+          "text": "fasse",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "Pour peu que + subjuntivo."
+        },
+        {
+          "text": "fera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "ferait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e008",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Pour peu que» significa…",
+      "options": [
+        {
+          "text": "con tal de que, por poco que",
+          "correct": true
+        },
+        {
+          "text": "aunque mucho",
+          "why": "Es condición mínima."
+        },
+        {
+          "text": "para que",
+          "why": "Es condición."
+        },
+        {
+          "text": "porque",
+          "why": "Es condición."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e009",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Tout intelligent qu'il est, il se trompe» expresa…",
+      "options": [
+        {
+          "text": "concesión",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Opone."
+        },
+        {
+          "text": "comparación",
+          "why": "Opone."
+        },
+        {
+          "text": "fin",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e010",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "choice",
+      "prompt": "«Tout… que» admite…",
+      "options": [
+        {
+          "text": "indicativo o subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "solo infinitivo",
+          "why": "Indicativo o subjuntivo."
+        },
+        {
+          "text": "solo condicional",
+          "why": "Indicativo o subjuntivo."
+        },
+        {
+          "text": "nada",
+          "why": "Indicativo o subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e001",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "Il est plus motivé que ___.",
+      "options": [
+        {
+          "text": "jamais",
+          "correct": true
+        },
+        {
+          "text": "toujours",
+          "why": "Plus… que jamais."
+        },
+        {
+          "text": "rien",
+          "why": "Plus… que jamais."
+        },
+        {
+          "text": "personne",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e002",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "Le projet a coûté moins que ___.",
+      "options": [
+        {
+          "text": "prévu",
+          "correct": true
+        },
+        {
+          "text": "prévoir",
+          "why": "Moins que prévu."
+        },
+        {
+          "text": "prévoyant",
+          "why": "Moins que prévu."
+        },
+        {
+          "text": "prévision",
+          "why": "Moins que prévu."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e003",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«Autant que faire se peut» significa…",
+      "options": [
+        {
+          "text": "en la medida de lo posible",
+          "correct": true
+        },
+        {
+          "text": "tanto como hacer",
+          "why": "Es una locución."
+        },
+        {
+          "text": "todo lo que se hace",
+          "why": "Es en la medida."
+        },
+        {
+          "text": "sin poder",
+          "why": "Es en la medida."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e004",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«Ce n'est pas tout à fait exact» significa…",
+      "options": [
+        {
+          "text": "no es del todo exacto",
+          "correct": true
+        },
+        {
+          "text": "es totalmente falso",
+          "why": "Matiza."
+        },
+        {
+          "text": "es exacto",
+          "why": "Matiza."
+        },
+        {
+          "text": "no es nada exacto",
+          "why": "Es pas du tout."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e005",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«Pas du tout» frente a «pas tout à fait»:",
+      "options": [
+        {
+          "text": "nada / no del todo",
+          "correct": true
+        },
+        {
+          "text": "igual",
+          "why": "Son distintos."
+        },
+        {
+          "text": "del todo / nada",
+          "why": "Al revés."
+        },
+        {
+          "text": "mucho / poco",
+          "why": "Nada / no del todo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e006",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«Pas vraiment» significa…",
+      "options": [
+        {
+          "text": "no realmente, no mucho",
+          "correct": true
+        },
+        {
+          "text": "de verdad que sí",
+          "why": "Es no mucho."
+        },
+        {
+          "text": "en absoluto",
+          "why": "Es pas du tout."
+        },
+        {
+          "text": "verdaderamente",
+          "why": "Es no mucho."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e007",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "Il travaille ___ que d'habitude.",
+      "options": [
+        {
+          "text": "plus",
+          "correct": true
+        },
+        {
+          "text": "plus de",
+          "why": "Comparativo de verbo: plus que."
+        },
+        {
+          "text": "davantage de",
+          "why": "Va con sustantivo."
+        },
+        {
+          "text": "le plus",
+          "why": "Es superlativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e008",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«De plus en plus» significa…",
+      "options": [
+        {
+          "text": "cada vez más",
+          "correct": true
+        },
+        {
+          "text": "además",
+          "why": "Es de plus."
+        },
+        {
+          "text": "más o menos",
+          "why": "Es plus ou moins."
+        },
+        {
+          "text": "lo más",
+          "why": "Es le plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e009",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«Il n'en est rien» significa…",
+      "options": [
+        {
+          "text": "no es así en absoluto",
+          "correct": true
+        },
+        {
+          "text": "no hay nada",
+          "why": "Es negación de lo dicho."
+        },
+        {
+          "text": "es así",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "no importa",
+          "why": "Es negación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e010",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "choice",
+      "prompt": "«Tant bien que mal» significa…",
+      "options": [
+        {
+          "text": "mal que bien, como se pudo",
+          "correct": true
+        },
+        {
+          "text": "tanto bien como mal",
+          "why": "Es una locución."
+        },
+        {
+          "text": "perfectamente",
+          "why": "Es como se pudo."
+        },
+        {
+          "text": "muy mal",
+          "why": "Es como se pudo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e011",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "Sans lui, nous n'___ (avoir) pas gagné.",
+      "answers": [
+        "aurions"
+      ],
+      "explanation": "Aurions."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e012",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "On l'___ (avoir) compris (futur antérieur).",
+      "answers": [
+        "aura"
+      ],
+      "explanation": "On l'aura compris."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e013",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "Il ___ (avoir) oublié (probabilidad).",
+      "answers": [
+        "aura"
+      ],
+      "explanation": "Il aura oublié."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e014",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "L'accord ___ (être) signé (rumor).",
+      "answers": [
+        "serait"
+      ],
+      "explanation": "Serait."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e015",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "Il aurait ___ (falloir) agir.",
+      "answers": [
+        "fallu"
+      ],
+      "explanation": "Fallu."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e016",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "On aurait ___ (equivocarse) de croire…",
+      "answers": [
+        "tort"
+      ],
+      "explanation": "Avoir tort."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e017",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "À l'en ___ (creer), tout va bien.",
+      "answers": [
+        "croire"
+      ],
+      "explanation": "À l'en croire."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e018",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "Sans cette erreur, il ___ (réussir) [cond. passé].",
+      "answers": [
+        "aurait réussi"
+      ],
+      "explanation": "Aurait réussi."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e019",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "Ils ___ (être) partis (probabilidad, futur antérieur).",
+      "answers": [
+        "seront"
+      ],
+      "explanation": "Seront partis."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.e020",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "type": "gap",
+      "prompt": "Le suspect ___ (avoir) fui (rumor).",
+      "answers": [
+        "aurait"
+      ],
+      "explanation": "Aurait fui."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e011",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Pour riche qu'il ___ (être)…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e012",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Quand bien ___ il viendrait…",
+      "answers": [
+        "même"
+      ],
+      "explanation": "Quand bien même."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e013",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Pour peu qu'il ___ (pleuvoir)…",
+      "answers": [
+        "pleuve"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e014",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Lui ___ était si prudent…",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Lui qui."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e015",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Moi qui ___ (croire) bien faire…",
+      "answers": [
+        "croyais"
+      ],
+      "explanation": "Croyais."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e016",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Tout ___ (rico) qu'il est…",
+      "answers": [
+        "riche"
+      ],
+      "explanation": "Tout riche."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e017",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Pour ___ (poco) qu'on l'aide…",
+      "answers": [
+        "peu"
+      ],
+      "explanation": "Pour peu."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e018",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Pour intelligente qu'elle ___ (être)…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e019",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Quand bien même tu ___ (avoir) raison…",
+      "answers": [
+        "aurais"
+      ],
+      "explanation": "Condicional."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.e020",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "type": "gap",
+      "prompt": "Elle, qui ___ (avoir) tant voyagé…",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Avait."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e011",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Plus motivé que ___.",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Que jamais."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e012",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Moins que ___ (previsto).",
+      "answers": [
+        "prévu"
+      ],
+      "explanation": "Que prévu."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e013",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Autant que faire se ___.",
+      "answers": [
+        "peut"
+      ],
+      "explanation": "Autant que faire se peut."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e014",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Pas tout à ___.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Pas tout à fait."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e015",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Pas du ___ (en absoluto).",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Pas du tout."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e016",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Pas ___ (realmente).",
+      "answers": [
+        "vraiment"
+      ],
+      "explanation": "Pas vraiment."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e017",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "De plus en ___.",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "De plus en plus."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e018",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Il n'en est ___.",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Il n'en est rien."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e019",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Tant bien que ___.",
+      "answers": [
+        "mal"
+      ],
+      "explanation": "Tant bien que mal."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.e020",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "type": "gap",
+      "prompt": "Mieux vaut tard que ___.",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Mieux vaut tard que jamais."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u04.l01",
+      "kind": "listening",
+      "title": "Histoire contrefactuelle",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sans l'invention de l'imprimerie, la Réforme n'aurait sans doute pas eu le même succès."
+        },
+        {
+          "speaker": "B",
+          "text": "Pour décisive qu'elle soit, l'imprimerie n'explique pas tout."
+        },
+        {
+          "speaker": "A",
+          "text": "Pas tout à fait, je l'admets. Mais les idées ont circulé plus vite que jamais."
+        },
+        {
+          "speaker": "B",
+          "text": "On l'aura compris : l'histoire ne tient jamais à une seule cause."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u04.l01.q1",
+          "conceptId": "fr-c2.u04.condicional-c2",
+          "prompt": "Selon A, sans l'imprimerie…",
+          "options": [
+            {
+              "text": "la Réforme aurait eu moins de succès",
+              "correct": true
+            },
+            {
+              "text": "rien n'aurait changé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "la Réforme aurait réussi plus vite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "il n'y aurait pas de livres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.l01.q2",
+          "conceptId": "fr-c2.u04.concesivas-c2",
+          "prompt": "Que concède B ?",
+          "options": [
+            {
+              "text": "L'imprimerie est décisive",
+              "correct": true
+            },
+            {
+              "text": "L'imprimerie est inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "A a totalement raison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.l01.q3",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Comment les idées ont-elles circulé ?",
+          "options": [
+            {
+              "text": "Plus vite que jamais",
+              "correct": true
+            },
+            {
+              "text": "Moins vite que prévu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pas du tout",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme avant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.l01.q4",
+          "conceptId": "fr-c2.u04.condicional-c2",
+          "prompt": "Quelle est la conclusion ?",
+          "options": [
+            {
+              "text": "L'histoire ne tient jamais à une seule cause",
+              "correct": true
+            },
+            {
+              "text": "L'imprimerie explique tout",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La Réforme a échoué",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "A a tort",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.l02",
+      "kind": "listening",
+      "title": "Bilan d'un projet",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Le chantier a coûté moins que prévu."
+        },
+        {
+          "speaker": "B",
+          "text": "Lui qui était si pessimiste au départ !"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, mais les délais, eux, ont été tenus tant bien que mal."
+        },
+        {
+          "speaker": "B",
+          "text": "Il aurait fallu plus de personnel. Autant que faire se peut, on en tiendra compte la prochaine fois."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u04.l02.q1",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Combien a coûté le chantier ?",
+          "options": [
+            {
+              "text": "Moins que prévu",
+              "correct": true
+            },
+            {
+              "text": "Plus que prévu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le double",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.l02.q2",
+          "conceptId": "fr-c2.u04.concesivas-c2",
+          "prompt": "Comment était « lui » au départ ?",
+          "options": [
+            {
+              "text": "Pessimiste",
+              "correct": true
+            },
+            {
+              "text": "Optimiste",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Absent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Indifférent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.l02.q3",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Comment les délais ont-ils été tenus ?",
+          "options": [
+            {
+              "text": "Tant bien que mal",
+              "correct": true
+            },
+            {
+              "text": "Parfaitement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pas du tout",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En avance",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.l02.q4",
+          "conceptId": "fr-c2.u04.condicional-c2",
+          "prompt": "Qu'aurait-il fallu ?",
+          "options": [
+            {
+              "text": "Plus de personnel",
+              "correct": true
+            },
+            {
+              "text": "Plus d'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins de temps",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un autre chantier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.r01",
+      "kind": "reading",
+      "title": "Et si…",
+      "text": "L'histoire contrefactuelle a mauvaise réputation chez les historiens : imaginer ce qui serait arrivé si César n'avait pas franchi le Rubicon relèverait du roman. Pour fragile qu'il soit, l'exercice a pourtant une vertu : il oblige à hiérarchiser les causes. Car si un événement n'aurait pas eu lieu sans tel facteur, c'est que ce facteur était décisif. On l'aura compris : le « et si » n'est pas qu'un jeu.",
+      "questions": [
+        {
+          "id": "fr-c2.u04.r01.q1",
+          "conceptId": "fr-c2.u04.condicional-c2",
+          "prompt": "Quelle réputation a l'histoire contrefactuelle ?",
+          "options": [
+            {
+              "text": "Mauvaise",
+              "correct": true
+            },
+            {
+              "text": "Excellente",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Inconnue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moyenne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.r01.q2",
+          "conceptId": "fr-c2.u04.condicional-c2",
+          "prompt": "À quoi la compare-t-on ?",
+          "options": [
+            {
+              "text": "Au roman",
+              "correct": true
+            },
+            {
+              "text": "À la science",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au journalisme",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la poésie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.r01.q3",
+          "conceptId": "fr-c2.u04.concesivas-c2",
+          "prompt": "Quelle vertu a l'exercice malgré sa fragilité ?",
+          "options": [
+            {
+              "text": "Il oblige à hiérarchiser les causes",
+              "correct": true
+            },
+            {
+              "text": "Il amuse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est facile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est exact",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.r01.q4",
+          "conceptId": "fr-c2.u04.condicional-c2",
+          "prompt": "Que montre « on l'aura compris » ?",
+          "options": [
+            {
+              "text": "Le lecteur a déjà tiré la conclusion",
+              "correct": true
+            },
+            {
+              "text": "Une prévision",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une hypothèse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un doute",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04.r02",
+      "kind": "reading",
+      "title": "Nuancer sa pensée",
+      "text": "Dire « ce n'est pas faux » plutôt que « c'est vrai », « pas tout à fait » plutôt que « non » : le français cultivé aime les nuances. Ces tournures elliptiques évitent l'affrontement et laissent place au dialogue. Elles exigent cependant une écoute fine, car « pas vraiment » peut cacher un refus catégorique.",
+      "questions": [
+        {
+          "id": "fr-c2.u04.r02.q1",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Que préfère le français cultivé ?",
+          "options": [
+            {
+              "text": "Les nuances",
+              "correct": true
+            },
+            {
+              "text": "Les affirmations directes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les silences",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les gestes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.r02.q2",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Que permettent ces tournures ?",
+          "options": [
+            {
+              "text": "D'éviter l'affrontement",
+              "correct": true
+            },
+            {
+              "text": "De gagner du temps",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De mentir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De parler plus vite",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.r02.q3",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Qu'exigent-elles ?",
+          "options": [
+            {
+              "text": "Une écoute fine",
+              "correct": true
+            },
+            {
+              "text": "Un bon accent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un dictionnaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la patience",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u04.r02.q4",
+          "conceptId": "fr-c2.u04.comparacion-eliptica",
+          "prompt": "Que peut cacher « pas vraiment » ?",
+          "options": [
+            {
+              "text": "Un refus catégorique",
+              "correct": true
+            },
+            {
+              "text": "Un accord total",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une question",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une blague",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "no habría progresado",
+        "n'aurait pas progressé"
+      ],
+      [
+        "como se habrá entendido",
+        "on l'aura compris"
+      ],
+      [
+        "habrá olvidado",
+        "il aura oublié"
+      ],
+      [
+        "según él",
+        "à l'en croire"
+      ],
+      [
+        "sería un error",
+        "on aurait tort"
+      ],
+      [
+        "habría hecho falta",
+        "il aurait fallu"
+      ],
+      [
+        "por rico que sea",
+        "pour riche qu'il soit"
+      ],
+      [
+        "aun en el caso de que",
+        "quand bien même"
+      ],
+      [
+        "con tal de que",
+        "pour peu que"
+      ],
+      [
+        "él, que era tan prudente",
+        "lui qui était si prudent"
+      ],
+      [
+        "más que nunca",
+        "plus que jamais"
+      ],
+      [
+        "menos de lo previsto",
+        "moins que prévu"
+      ],
+      [
+        "en la medida de lo posible",
+        "autant que faire se peut"
+      ],
+      [
+        "no del todo",
+        "pas tout à fait"
+      ],
+      [
+        "en absoluto",
+        "pas du tout"
+      ],
+      [
+        "no mucho",
+        "pas vraiment"
+      ],
+      [
+        "cada vez más",
+        "de plus en plus"
+      ],
+      [
+        "no es así",
+        "il n'en est rien"
+      ],
+      [
+        "como se pudo",
+        "tant bien que mal"
+      ],
+      [
+        "más vale tarde que nunca",
+        "mieux vaut tard que jamais"
+      ]
+    ],
+    "related": [
+      [
+        "supposer",
+        "la supposition"
+      ],
+      [
+        "prévoir",
+        "la prévision"
+      ],
+      [
+        "concéder",
+        "la concession"
+      ],
+      [
+        "comparer",
+        "la comparaison"
+      ],
+      [
+        "raisonner",
+        "le raisonnement"
+      ],
+      [
+        "déduire",
+        "la déduction"
+      ],
+      [
+        "hypothétique",
+        "l'hypothèse"
+      ],
+      [
+        "probable",
+        "la probabilité"
+      ],
+      [
+        "nuancer",
+        "la nuance"
+      ],
+      [
+        "douter",
+        "le doute"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u04.condicional-c2.p001",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "sentence": "Sans cette découverte, la médecine n'aurait pas progressé."
+    },
+    {
+      "id": "fr-c2.u04.condicional-c2.p002",
+      "conceptId": "fr-c2.u04.condicional-c2",
+      "sentence": "On l'aura compris : rien n'est réglé."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.p001",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "sentence": "Pour riche qu'il soit, il n'est pas heureux."
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.p002",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "sentence": "Lui qui était si prudent, il a tout risqué."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.p001",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "sentence": "Il est plus motivé que jamais."
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.p002",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "sentence": "Ce n'est pas tout à fait exact."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u04.w01",
+      "prompt": "Imagina cómo sería hoy el mundo si un invento no hubiera existido.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u04.condicional-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u04.w02",
+      "prompt": "Defiende una idea concediendo sus límites con concesivas de nivel C2.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u04.concesivas-c2",
+        "fr-c2.u04.comparacion-eliptica"
+      ]
+    },
+    {
+      "id": "fr-c2.u04.w03",
+      "prompt": "Haz el balance de un proyecto con comparaciones y matices.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u04.comparacion-eliptica",
+        "fr-c2.u04.condicional-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u04.w04",
+      "prompt": "Examen (DALF C2): ensayo sobre el papel del azar en la historia, con razonamientos contrafácticos y concesiones.",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u04.condicional-c2",
+        "fr-c2.u04.concesivas-c2",
+        "fr-c2.u04.comparacion-eliptica"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u04.concesivas-c2.g-matices-001",
