@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u08",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-c1.u08.tipos-escritos.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-c1.u08.tipos-escritos.e011",
       "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "La introducción de un ensayo contiene…",
+      "options": [
+        {
+          "text": "el tema, la problemática y el plan",
+          "correct": true
+        },
+        {
+          "text": "la conclusión",
+          "why": "Va al final."
+        },
+        {
+          "text": "solo una cita",
+          "why": "Tema, problemática y plan."
+        },
+        {
+          "text": "la bibliografía",
+          "why": "Va al final."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e012",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Une lettre de motivation» es…",
+      "options": [
+        {
+          "text": "una carta de presentación",
+          "correct": true
+        },
+        {
+          "text": "una carta de ánimo",
+          "why": "Es de presentación."
+        },
+        {
+          "text": "un currículum",
+          "why": "Es un CV."
+        },
+        {
+          "text": "una carta de despido",
+          "why": "Es de presentación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e013",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Un procès-verbal» (reunión) es…",
+      "options": [
+        {
+          "text": "un acta",
+          "correct": true
+        },
+        {
+          "text": "un juicio verbal",
+          "why": "Es acta."
+        },
+        {
+          "text": "una multa solo",
+          "why": "Aquí es acta."
+        },
+        {
+          "text": "un discurso",
+          "why": "Es acta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e014",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Une note de service» es…",
+      "options": [
+        {
+          "text": "una circular interna",
+          "correct": true
+        },
+        {
+          "text": "una nota musical",
+          "why": "Es circular."
+        },
+        {
+          "text": "una nota de examen",
+          "why": "Es circular."
+        },
+        {
+          "text": "una factura",
+          "why": "Es circular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e015",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Un plan dialectique» sigue el orden…",
+      "options": [
+        {
+          "text": "tesis, antítesis, síntesis",
+          "correct": true
+        },
+        {
+          "text": "causas, consecuencias",
+          "why": "Ese es analítico."
+        },
+        {
+          "text": "cronológico",
+          "why": "Es dialéctico."
+        },
+        {
+          "text": "problema, solución",
+          "why": "Es otro plan."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e016",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Un plan analytique» suele seguir…",
+      "options": [
+        {
+          "text": "constatación, causas, soluciones",
+          "correct": true
+        },
+        {
+          "text": "tesis y antítesis",
+          "why": "Es dialéctico."
+        },
+        {
+          "text": "orden alfabético",
+          "why": "Es analítico."
+        },
+        {
+          "text": "solo ejemplos",
+          "why": "Es analítico."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e017",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "Una transición sirve para…",
+      "options": [
+        {
+          "text": "enlazar dos partes",
+          "correct": true
+        },
+        {
+          "text": "empezar",
+          "why": "Enlaza."
+        },
+        {
+          "text": "concluir",
+          "why": "Enlaza."
+        },
+        {
+          "text": "citar",
+          "why": "Enlaza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e018",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Une synthèse de documents» exige…",
+      "options": [
+        {
+          "text": "reunir ideas de varios textos sin opinión",
+          "correct": true
+        },
+        {
+          "text": "dar la opinión",
+          "why": "Sin opinión."
+        },
+        {
+          "text": "resumir uno solo",
+          "why": "Varios textos."
+        },
+        {
+          "text": "copiar los textos",
+          "why": "Se reformula."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e019",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Un courriel professionnel» empieza a menudo con…",
+      "options": [
+        {
+          "text": "Bonjour Madame, / Madame,",
+          "correct": true
+        },
+        {
+          "text": "Coucou !",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Salut !",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Hé !",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e020",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "choice",
+      "prompt": "«Une annexe» es…",
+      "options": [
+        {
+          "text": "un anexo",
+          "correct": true
+        },
+        {
+          "text": "un anexo de la casa",
+          "why": "Es documento."
+        },
+        {
+          "text": "una nota al pie",
+          "why": "Es une note de bas de page."
+        },
+        {
+          "text": "un índice",
+          "why": "Es une table des matières."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e011",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Je me permets de vous relancer» significa…",
+      "options": [
+        {
+          "text": "me permito recordarle (insistir)",
+          "correct": true
+        },
+        {
+          "text": "le lanzo otra vez",
+          "why": "Es recordar."
+        },
+        {
+          "text": "le despido",
+          "why": "Es recordar."
+        },
+        {
+          "text": "le invito",
+          "why": "Es recordar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e012",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Je vous saurais gré de…» significa…",
+      "options": [
+        {
+          "text": "le agradecería que…",
+          "correct": true
+        },
+        {
+          "text": "le sabría grado",
+          "why": "Es le agradecería."
+        },
+        {
+          "text": "le saludaría",
+          "why": "Es agradecería."
+        },
+        {
+          "text": "le obligo a",
+          "why": "Es agradecería."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e013",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Je ne puis» frente a «je ne peux»:",
+      "options": [
+        {
+          "text": "más culto / corriente",
+          "correct": true
+        },
+        {
+          "text": "más familiar / culto",
+          "why": "Al revés."
+        },
+        {
+          "text": "incorrecto",
+          "why": "Es culto."
+        },
+        {
+          "text": "iguales",
+          "why": "Cambia el registro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e014",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Il sied de…» (muy culto) significa…",
+      "options": [
+        {
+          "text": "conviene, es apropiado",
+          "correct": true
+        },
+        {
+          "text": "se sienta",
+          "why": "Es conviene."
+        },
+        {
+          "text": "sigue",
+          "why": "Es conviene."
+        },
+        {
+          "text": "siete",
+          "why": "Es conviene."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e015",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Daignez accepter…» significa…",
+      "options": [
+        {
+          "text": "dígnese aceptar…",
+          "correct": true
+        },
+        {
+          "text": "deje de aceptar",
+          "why": "Es dígnese."
+        },
+        {
+          "text": "acepte rápido",
+          "why": "Es dígnese."
+        },
+        {
+          "text": "no acepte",
+          "why": "Es dígnese."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e016",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "Para un correo formal se evita…",
+      "options": [
+        {
+          "text": "la abreviatura «stp»",
+          "correct": true
+        },
+        {
+          "text": "je vous prie",
+          "why": "Es formal."
+        },
+        {
+          "text": "veuillez",
+          "why": "Es formal."
+        },
+        {
+          "text": "Madame",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e017",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Je reviens vers vous» (oficina) significa…",
+      "options": [
+        {
+          "text": "le contesto / vuelvo a escribirle",
+          "correct": true
+        },
+        {
+          "text": "me acerco a usted",
+          "why": "Es figurado."
+        },
+        {
+          "text": "vuelvo a su casa",
+          "why": "Es figurado."
+        },
+        {
+          "text": "me voy",
+          "why": "Es contesto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e018",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "Inversión del sujeto en registro formal:",
+      "options": [
+        {
+          "text": "Pourriez-vous confirmer ?",
+          "correct": true
+        },
+        {
+          "text": "Vous pouvez confirmer ?",
+          "why": "Es corriente."
+        },
+        {
+          "text": "Tu peux confirmer ?",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Confirmez, quoi.",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e019",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Je ne cesse de…» significa…",
+      "options": [
+        {
+          "text": "no dejo de…",
+          "correct": true
+        },
+        {
+          "text": "no empiezo",
+          "why": "Es no dejo."
+        },
+        {
+          "text": "no paro de hablar solo",
+          "why": "Es no dejo."
+        },
+        {
+          "text": "no sé",
+          "why": "Es no dejo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e020",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "choice",
+      "prompt": "«Il appartient à chacun de…» significa…",
+      "options": [
+        {
+          "text": "corresponde a cada uno…",
+          "correct": true
+        },
+        {
+          "text": "pertenece a cada uno",
+          "why": "Es corresponde."
+        },
+        {
+          "text": "cada uno aparta",
+          "why": "Es corresponde."
+        },
+        {
+          "text": "se prohíbe a cada uno",
+          "why": "Es corresponde."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e011",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Il est ___ content.",
+      "options": [
+        {
+          "text": "tout",
+          "correct": true
+        },
+        {
+          "text": "tous",
+          "why": "Es singular."
+        },
+        {
+          "text": "toute",
+          "why": "Es masculino."
+        },
+        {
+          "text": "toutes",
+          "why": "Es masculino singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e012",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Elles sont ___ contentes.",
+      "options": [
+        {
+          "text": "toutes",
+          "correct": true
+        },
+        {
+          "text": "tout",
+          "why": "Ante consonante femenina: toutes."
+        },
+        {
+          "text": "toute",
+          "why": "Es plural."
+        },
+        {
+          "text": "tous",
+          "why": "Es femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e013",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Elle semblait ___ émue.",
+      "options": [
+        {
+          "text": "tout",
+          "correct": true
+        },
+        {
+          "text": "toute",
+          "why": "Ante vocal: tout invariable."
+        },
+        {
+          "text": "toutes",
+          "why": "Es singular."
+        },
+        {
+          "text": "tous",
+          "why": "Es femenino singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e014",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Des jupes ___.",
+      "options": [
+        {
+          "text": "bleu foncé",
+          "correct": true
+        },
+        {
+          "text": "bleues foncées",
+          "why": "Color compuesto: invariable."
+        },
+        {
+          "text": "bleu foncées",
+          "why": "Invariable."
+        },
+        {
+          "text": "bleues foncé",
+          "why": "Invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e015",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Des yeux ___ (castaños).",
+      "options": [
+        {
+          "text": "noisette",
+          "correct": true
+        },
+        {
+          "text": "noisettes",
+          "why": "Color de cosa: invariable."
+        },
+        {
+          "text": "noisetté",
+          "why": "No existe."
+        },
+        {
+          "text": "noisettés",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e016",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Les efforts qu'il a ___ ont payé.",
+      "options": [
+        {
+          "text": "faits",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "COD delante: concuerda."
+        },
+        {
+          "text": "faites",
+          "why": "Efforts es masculino."
+        },
+        {
+          "text": "faite",
+          "why": "Es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e017",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Les enfants qu'on a ___ jouer étaient heureux.",
+      "options": [
+        {
+          "text": "entendus",
+          "correct": true
+        },
+        {
+          "text": "entendu",
+          "why": "Ellos juegan: concuerda."
+        },
+        {
+          "text": "entendues",
+          "why": "Es masculino."
+        },
+        {
+          "text": "entendre",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e018",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "La chanson qu'on a ___ chanter était belle.",
+      "options": [
+        {
+          "text": "entendu",
+          "correct": true
+        },
+        {
+          "text": "entendue",
+          "why": "La canción es cantada: no concuerda."
+        },
+        {
+          "text": "entendues",
+          "why": "Es singular."
+        },
+        {
+          "text": "entendre",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e019",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Les trois heures qu'il a ___ (dormir).",
+      "options": [
+        {
+          "text": "dormi",
+          "correct": true
+        },
+        {
+          "text": "dormies",
+          "why": "Complemento de tiempo: no concuerda."
+        },
+        {
+          "text": "dormis",
+          "why": "No concuerda."
+        },
+        {
+          "text": "dormie",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e020",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "choice",
+      "prompt": "Les sommes qu'il a ___ (coûter) étaient énormes.",
+      "options": [
+        {
+          "text": "coûté",
+          "correct": true
+        },
+        {
+          "text": "coûtées",
+          "why": "Coûter sin COD: no concuerda."
+        },
+        {
+          "text": "coûtés",
+          "why": "No concuerda."
+        },
+        {
+          "text": "coûtée",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e021",
+      "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "La note de ___ (síntesis).",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "La note de synthèse."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e012",
+      "id": "fr-c1.u08.tipos-escritos.e022",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Dans un premier ___…",
@@ -744,7 +1464,7 @@
       "explanation": "Dans un premier temps."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e013",
+      "id": "fr-c1.u08.tipos-escritos.e023",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Dans un second ___…",
@@ -754,7 +1474,7 @@
       "explanation": "Dans un second temps."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e014",
+      "id": "fr-c1.u08.tipos-escritos.e024",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "La ___ (pregunta central).",
@@ -764,7 +1484,7 @@
       "explanation": "La problématique."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e015",
+      "id": "fr-c1.u08.tipos-escritos.e025",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Le ___ (informe).",
@@ -774,7 +1494,7 @@
       "explanation": "Le rapport."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e016",
+      "id": "fr-c1.u08.tipos-escritos.e026",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Le compte ___ (acta).",
@@ -784,7 +1504,7 @@
       "explanation": "Le compte rendu."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e017",
+      "id": "fr-c1.u08.tipos-escritos.e027",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "En guise de ___.",
@@ -794,7 +1514,7 @@
       "explanation": "En guise de conclusion."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e018",
+      "id": "fr-c1.u08.tipos-escritos.e028",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Annoncer le ___ (plan).",
@@ -804,7 +1524,7 @@
       "explanation": "Le plan."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e019",
+      "id": "fr-c1.u08.tipos-escritos.e029",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Une ___ (disertación).",
@@ -814,7 +1534,7 @@
       "explanation": "Une dissertation."
     },
     {
-      "id": "fr-c1.u08.tipos-escritos.e020",
+      "id": "fr-c1.u08.tipos-escritos.e030",
       "conceptId": "fr-c1.u08.tipos-escritos",
       "type": "gap",
       "prompt": "Une ___ (transición).",
@@ -824,7 +1544,7 @@
       "explanation": "Une transition."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e011",
+      "id": "fr-c1.u08.registro-formal.e021",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "___-vous m'indiquer la date ?",
@@ -834,7 +1554,7 @@
       "explanation": "Pourriez-vous."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e012",
+      "id": "fr-c1.u08.registro-formal.e022",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Je ne ___ vous dire.",
@@ -844,7 +1564,7 @@
       "explanation": "Je ne saurais."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e013",
+      "id": "fr-c1.u08.registro-formal.e023",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Il ___ de rappeler les faits.",
@@ -854,7 +1574,7 @@
       "explanation": "Il convient."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e014",
+      "id": "fr-c1.u08.registro-formal.e024",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Il ___ de souligner…",
@@ -864,7 +1584,7 @@
       "explanation": "Il importe."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e015",
+      "id": "fr-c1.u08.registro-formal.e025",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Veuillez trouver ci-___…",
@@ -874,7 +1594,7 @@
       "explanation": "Ci-joint."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e016",
+      "id": "fr-c1.u08.registro-formal.e026",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Je vous saurais ___ de…",
@@ -884,7 +1604,7 @@
       "explanation": "Je vous saurais gré."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e017",
+      "id": "fr-c1.u08.registro-formal.e027",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Je vous prie d'___…",
@@ -894,7 +1614,7 @@
       "explanation": "Agréer."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e018",
+      "id": "fr-c1.u08.registro-formal.e028",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Mes salutations ___.",
@@ -904,7 +1624,7 @@
       "explanation": "Distinguées."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e019",
+      "id": "fr-c1.u08.registro-formal.e029",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Je n'___ le croire.",
@@ -914,7 +1634,7 @@
       "explanation": "Je n'ose."
     },
     {
-      "id": "fr-c1.u08.registro-formal.e020",
+      "id": "fr-c1.u08.registro-formal.e030",
       "conceptId": "fr-c1.u08.registro-formal",
       "type": "gap",
       "prompt": "Dans l'___ d'une réponse…",
@@ -924,7 +1644,7 @@
       "explanation": "Dans l'attente."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e011",
+      "id": "fr-c1.u08.ortografia-c1.e021",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Elle était ___ étonnée.",
@@ -934,7 +1654,7 @@
       "explanation": "Tout invariable."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e012",
+      "id": "fr-c1.u08.ortografia-c1.e022",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Elles étaient ___ honteuses (h aspirada).",
@@ -944,7 +1664,7 @@
       "explanation": "Ante h aspirada: toutes."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e013",
+      "id": "fr-c1.u08.ortografia-c1.e023",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Des yeux ___ (marrón).",
@@ -954,7 +1674,7 @@
       "explanation": "Invariable."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e014",
+      "id": "fr-c1.u08.ortografia-c1.e024",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Des robes bleu ___ (claro).",
@@ -964,7 +1684,7 @@
       "explanation": "Invariable."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e015",
+      "id": "fr-c1.u08.ortografia-c1.e025",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Les lettres que j'ai ___ (écrire).",
@@ -974,7 +1694,7 @@
       "explanation": "Concuerda."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e016",
+      "id": "fr-c1.u08.ortografia-c1.e026",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Elle s'est ___ (laver) les mains.",
@@ -984,7 +1704,7 @@
       "explanation": "No concuerda."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e017",
+      "id": "fr-c1.u08.ortografia-c1.e027",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Elles se sont ___ (laver).",
@@ -994,7 +1714,7 @@
       "explanation": "Concuerda."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e018",
+      "id": "fr-c1.u08.ortografia-c1.e028",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Ils se sont ___ (téléphoner).",
@@ -1004,7 +1724,7 @@
       "explanation": "No concuerda."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e019",
+      "id": "fr-c1.u08.ortografia-c1.e029",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "La maison qu'ils ont ___ (faire) construire.",
@@ -1014,7 +1734,7 @@
       "explanation": "Fait + infinitivo: invariable."
     },
     {
-      "id": "fr-c1.u08.ortografia-c1.e020",
+      "id": "fr-c1.u08.ortografia-c1.e030",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
       "prompt": "Des pulls ___ (orange).",
@@ -1022,6 +1742,307 @@
         "orange"
       ],
       "explanation": "Invariable."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e031",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Une lettre de ___ (presentación).",
+      "answers": [
+        "motivation"
+      ],
+      "explanation": "Motivation."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e032",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Un procès-___ (acta).",
+      "answers": [
+        "verbal"
+      ],
+      "explanation": "Procès-verbal."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e033",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Une note de ___ (circular).",
+      "answers": [
+        "service"
+      ],
+      "explanation": "Note de service."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e034",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Un plan ___ (tesis, antítesis, síntesis).",
+      "answers": [
+        "dialectique"
+      ],
+      "explanation": "Dialectique."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e035",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Un plan ___ (constatación, causas, soluciones).",
+      "answers": [
+        "analytique"
+      ],
+      "explanation": "Analytique."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e036",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Une synthèse de ___.",
+      "answers": [
+        "documents"
+      ],
+      "explanation": "De documents."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e037",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Une ___ (anexo).",
+      "answers": [
+        "annexe"
+      ],
+      "explanation": "Une annexe."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e038",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "La ___ (introducción) annonce le plan.",
+      "answers": [
+        "introduction"
+      ],
+      "explanation": "Introduction."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e039",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Le ___ (desarrollo) en deux parties.",
+      "answers": [
+        "développement"
+      ],
+      "explanation": "Développement."
+    },
+    {
+      "id": "fr-c1.u08.tipos-escritos.e040",
+      "conceptId": "fr-c1.u08.tipos-escritos",
+      "type": "gap",
+      "prompt": "Une note de bas de ___ (pie).",
+      "answers": [
+        "page"
+      ],
+      "explanation": "Note de bas de page."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e031",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Je me permets de vous ___ (recordar).",
+      "answers": [
+        "relancer"
+      ],
+      "explanation": "Relancer."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e032",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Je ne ___ (puedo, culto) accepter.",
+      "answers": [
+        "puis"
+      ],
+      "explanation": "Je ne puis."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e033",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Il ___ (conviene, muy culto) de…",
+      "answers": [
+        "sied"
+      ],
+      "explanation": "Il sied."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e034",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "___ (dígnese) accepter mes excuses.",
+      "answers": [
+        "Daignez"
+      ],
+      "explanation": "Daignez."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e035",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Je ___ vers vous (vuelvo).",
+      "answers": [
+        "reviens"
+      ],
+      "explanation": "Je reviens vers vous."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e036",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "___-vous confirmer ? (podría)",
+      "answers": [
+        "Pourriez"
+      ],
+      "explanation": "Pourriez-vous."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e037",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Je ne ___ de penser à…",
+      "answers": [
+        "cesse"
+      ],
+      "explanation": "Je ne cesse."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e038",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Il ___ (corresponde) à chacun de…",
+      "answers": [
+        "appartient"
+      ],
+      "explanation": "Il appartient."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e039",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Je vous prie de bien vouloir ___ (excusar) mon retard.",
+      "answers": [
+        "excuser"
+      ],
+      "explanation": "Excuser."
+    },
+    {
+      "id": "fr-c1.u08.registro-formal.e040",
+      "conceptId": "fr-c1.u08.registro-formal",
+      "type": "gap",
+      "prompt": "Veuillez ___ (recibir) mes salutations.",
+      "answers": [
+        "recevoir",
+        "agréer"
+      ],
+      "explanation": "Recevoir."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e031",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Il est ___ content. (escríbelo)",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Tout."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e032",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Elles sont ___ contentes. (escríbelo)",
+      "answers": [
+        "toutes"
+      ],
+      "explanation": "Toutes."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e033",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Des jupes bleu ___ (oscuro).",
+      "answers": [
+        "foncé"
+      ],
+      "explanation": "Foncé."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e034",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Des yeux ___ (avellana).",
+      "answers": [
+        "noisette"
+      ],
+      "explanation": "Noisette."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e035",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Les efforts qu'il a ___ (faire).",
+      "answers": [
+        "faits"
+      ],
+      "explanation": "Faits."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e036",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Les enfants qu'on a ___ (entendre) jouer.",
+      "answers": [
+        "entendus"
+      ],
+      "explanation": "Entendus."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e037",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Les heures qu'il a ___ (dormir).",
+      "answers": [
+        "dormi"
+      ],
+      "explanation": "Dormi."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e038",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Les sommes qu'il a ___ (coûter).",
+      "answers": [
+        "coûté"
+      ],
+      "explanation": "Coûté."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e039",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Des cheveux ___ (marrones).",
+      "answers": [
+        "marron"
+      ],
+      "explanation": "Marron."
+    },
+    {
+      "id": "fr-c1.u08.ortografia-c1.e040",
+      "conceptId": "fr-c1.u08.ortografia-c1",
+      "type": "gap",
+      "prompt": "Des fleurs ___ (malva).",
+      "answers": [
+        "mauves"
+      ],
+      "explanation": "Mauves."
     }
   ],
   "comprehension": [
