@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u05",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c2.u05.derechos.e001",
@@ -582,6 +582,390 @@
     {
       "id": "fr-c2.u05.derechos.e013",
       "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un arrêté municipal» es…",
+      "options": [
+        {
+          "text": "una ordenanza municipal",
+          "correct": true
+        },
+        {
+          "text": "una detención",
+          "why": "Es une arrestation."
+        },
+        {
+          "text": "una parada de autobús",
+          "why": "Es un arrêt."
+        },
+        {
+          "text": "un alcalde",
+          "why": "Es un maire."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e014",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Une plainte» (justicia) es…",
+      "options": [
+        {
+          "text": "una denuncia",
+          "correct": true
+        },
+        {
+          "text": "un lamento solo",
+          "why": "Aquí es denuncia."
+        },
+        {
+          "text": "una planta",
+          "why": "Es une plante."
+        },
+        {
+          "text": "un plano",
+          "why": "Es un plan."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e015",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Porter plainte» significa…",
+      "options": [
+        {
+          "text": "poner una denuncia",
+          "correct": true
+        },
+        {
+          "text": "llevar una planta",
+          "why": "Es denunciar."
+        },
+        {
+          "text": "quejarse en voz alta",
+          "why": "Es denunciar."
+        },
+        {
+          "text": "retirar una denuncia",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e016",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Le droit d'asile» es…",
+      "options": [
+        {
+          "text": "el derecho de asilo",
+          "correct": true
+        },
+        {
+          "text": "el derecho a la guardería",
+          "why": "Es asilo."
+        },
+        {
+          "text": "el derecho de voto",
+          "why": "Es de vote."
+        },
+        {
+          "text": "el derecho a la vivienda",
+          "why": "Es au logement."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e017",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«La présomption d'innocence» es…",
+      "options": [
+        {
+          "text": "la presunción de inocencia",
+          "correct": true
+        },
+        {
+          "text": "la presunción de culpa",
+          "why": "Es de inocencia."
+        },
+        {
+          "text": "la arrogancia",
+          "why": "Es de inocencia."
+        },
+        {
+          "text": "la absolución",
+          "why": "Es l'acquittement."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e018",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un avocat» es…",
+      "options": [
+        {
+          "text": "un abogado",
+          "correct": true
+        },
+        {
+          "text": "un aguacate solo",
+          "why": "Aquí es abogado."
+        },
+        {
+          "text": "un juez",
+          "why": "Es un juge."
+        },
+        {
+          "text": "un fiscal",
+          "why": "Es un procureur."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e019",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Faire appel» (justicia) significa…",
+      "options": [
+        {
+          "text": "recurrir una sentencia",
+          "correct": true
+        },
+        {
+          "text": "llamar por teléfono",
+          "why": "Aquí es recurrir."
+        },
+        {
+          "text": "apelar a la calma",
+          "why": "Es recurrir."
+        },
+        {
+          "text": "aceptar la sentencia",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e020",
+      "conceptId": "fr-c2.u05.derechos",
+      "type": "choice",
+      "prompt": "«Un vide juridique» es…",
+      "options": [
+        {
+          "text": "un vacío legal",
+          "correct": true
+        },
+        {
+          "text": "un juicio vacío",
+          "why": "Es vacío legal."
+        },
+        {
+          "text": "una ley nueva",
+          "why": "Es vacío."
+        },
+        {
+          "text": "un juzgado vacío",
+          "why": "Es vacío legal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e013",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Par suite d'une erreur» significa…",
+      "options": [
+        {
+          "text": "a consecuencia de un error",
+          "correct": true
+        },
+        {
+          "text": "después de un error",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "a pesar de un error",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "en lugar de un error",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e014",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Au vu de» significa…",
+      "options": [
+        {
+          "text": "a la vista de",
+          "correct": true
+        },
+        {
+          "text": "a la vez",
+          "why": "Es à la fois."
+        },
+        {
+          "text": "al votar",
+          "why": "Es a la vista."
+        },
+        {
+          "text": "a la ida",
+          "why": "Es a la vista."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e015",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "___ des circonstances, la réunion est reportée.",
+      "options": [
+        {
+          "text": "Compte tenu",
+          "correct": true
+        },
+        {
+          "text": "Grâce",
+          "why": "Grâce à: positiva y con à."
+        },
+        {
+          "text": "Faute",
+          "why": "Faute de: falta."
+        },
+        {
+          "text": "Malgré",
+          "why": "Es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e016",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Du fait de» se diferencia de «à cause de» por…",
+      "options": [
+        {
+          "text": "ser más neutro y formal",
+          "correct": true
+        },
+        {
+          "text": "ser positivo",
+          "why": "Es neutro."
+        },
+        {
+          "text": "ser familiar",
+          "why": "Es formal."
+        },
+        {
+          "text": "expresar fin",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e017",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Eu égard à» pertenece al registro…",
+      "options": [
+        {
+          "text": "administrativo y jurídico",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Es formal."
+        },
+        {
+          "text": "poético",
+          "why": "Es formal."
+        },
+        {
+          "text": "infantil",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e018",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Dans la mesure où» puede expresar…",
+      "options": [
+        {
+          "text": "causa o condición",
+          "correct": true
+        },
+        {
+          "text": "finalidad",
+          "why": "Causa o condición."
+        },
+        {
+          "text": "concesión siempre",
+          "why": "Causa o condición."
+        },
+        {
+          "text": "tiempo",
+          "why": "Causa o condición."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e019",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "«Sous l'effet de» significa…",
+      "options": [
+        {
+          "text": "bajo el efecto de",
+          "correct": true
+        },
+        {
+          "text": "sobre el efecto",
+          "why": "Es bajo."
+        },
+        {
+          "text": "a pesar del efecto",
+          "why": "Es bajo."
+        },
+        {
+          "text": "sin efecto",
+          "why": "Es bajo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e020",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "choice",
+      "prompt": "___ qu'il a reconnu les faits, sa peine est réduite.",
+      "options": [
+        {
+          "text": "Du fait",
+          "correct": true
+        },
+        {
+          "text": "En raison",
+          "why": "Ante que se usa du fait que."
+        },
+        {
+          "text": "Eu égard",
+          "why": "Lleva à."
+        },
+        {
+          "text": "Compte tenu",
+          "why": "Lleva de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05.derechos.e021",
+      "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Un ___ (decreto).",
       "answers": [
@@ -590,7 +974,7 @@
       "explanation": "Un décret."
     },
     {
-      "id": "fr-c2.u05.derechos.e014",
+      "id": "fr-c2.u05.derechos.e022",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Un ___ (recurso).",
@@ -600,7 +984,7 @@
       "explanation": "Un recours."
     },
     {
-      "id": "fr-c2.u05.derechos.e015",
+      "id": "fr-c2.u05.derechos.e023",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "La ___ (jurisprudencia).",
@@ -610,7 +994,7 @@
       "explanation": "La jurisprudence."
     },
     {
-      "id": "fr-c2.u05.derechos.e016",
+      "id": "fr-c2.u05.derechos.e024",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "La liberté d'___.",
@@ -620,7 +1004,7 @@
       "explanation": "La liberté d'expression."
     },
     {
-      "id": "fr-c2.u05.derechos.e017",
+      "id": "fr-c2.u05.derechos.e025",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Un mouvement ___.",
@@ -630,7 +1014,7 @@
       "explanation": "Un mouvement social."
     },
     {
-      "id": "fr-c2.u05.derechos.e018",
+      "id": "fr-c2.u05.derechos.e026",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "La participation ___.",
@@ -640,7 +1024,7 @@
       "explanation": "Citoyenne."
     },
     {
-      "id": "fr-c2.u05.derechos.e019",
+      "id": "fr-c2.u05.derechos.e027",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "___ un recours (presentar).",
@@ -650,7 +1034,7 @@
       "explanation": "Déposer."
     },
     {
-      "id": "fr-c2.u05.derechos.e020",
+      "id": "fr-c2.u05.derechos.e028",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Une ___ (recogida de firmas).",
@@ -660,7 +1044,7 @@
       "explanation": "Une pétition."
     },
     {
-      "id": "fr-c2.u05.derechos.e021",
+      "id": "fr-c2.u05.derechos.e029",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Les droits de l'___.",
@@ -670,7 +1054,7 @@
       "explanation": "Les droits de l'homme."
     },
     {
-      "id": "fr-c2.u05.derechos.e022",
+      "id": "fr-c2.u05.derechos.e030",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Un projet de ___.",
@@ -680,7 +1064,7 @@
       "explanation": "Un projet de loi."
     },
     {
-      "id": "fr-c2.u05.derechos.e023",
+      "id": "fr-c2.u05.derechos.e031",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "La ___ civile (desobediencia).",
@@ -690,7 +1074,7 @@
       "explanation": "La désobéissance."
     },
     {
-      "id": "fr-c2.u05.derechos.e024",
+      "id": "fr-c2.u05.derechos.e032",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Le Conseil ___.",
@@ -700,7 +1084,7 @@
       "explanation": "Le Conseil constitutionnel."
     },
     {
-      "id": "fr-c2.u05.derechos.e025",
+      "id": "fr-c2.u05.derechos.e033",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Un ___ (juicio).",
@@ -710,7 +1094,7 @@
       "explanation": "Un procès."
     },
     {
-      "id": "fr-c2.u05.derechos.e026",
+      "id": "fr-c2.u05.derechos.e034",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Une ___ (multa).",
@@ -720,7 +1104,7 @@
       "explanation": "Une amende."
     },
     {
-      "id": "fr-c2.u05.derechos.e027",
+      "id": "fr-c2.u05.derechos.e035",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "La ___ (ciudadanía).",
@@ -730,7 +1114,7 @@
       "explanation": "La citoyenneté."
     },
     {
-      "id": "fr-c2.u05.derechos.e028",
+      "id": "fr-c2.u05.derechos.e036",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Le ___ (derecho) de vote.",
@@ -740,7 +1124,7 @@
       "explanation": "Le droit."
     },
     {
-      "id": "fr-c2.u05.derechos.e029",
+      "id": "fr-c2.u05.derechos.e037",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Une ___ (manifestación).",
@@ -750,7 +1134,7 @@
       "explanation": "Une manifestation."
     },
     {
-      "id": "fr-c2.u05.derechos.e030",
+      "id": "fr-c2.u05.derechos.e038",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Un ___ (diputado).",
@@ -760,7 +1144,7 @@
       "explanation": "Un député."
     },
     {
-      "id": "fr-c2.u05.derechos.e031",
+      "id": "fr-c2.u05.derechos.e039",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "Le ___ (Senado).",
@@ -770,7 +1154,7 @@
       "explanation": "Le Sénat."
     },
     {
-      "id": "fr-c2.u05.derechos.e032",
+      "id": "fr-c2.u05.derechos.e040",
       "conceptId": "fr-c2.u05.derechos",
       "type": "gap",
       "prompt": "___ (promulgar) une loi.",
@@ -780,7 +1164,7 @@
       "explanation": "Promulguer."
     },
     {
-      "id": "fr-c2.u05.du-fait.e013",
+      "id": "fr-c2.u05.du-fait.e021",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "Du ___ de la grève…",
@@ -790,7 +1174,7 @@
       "explanation": "Du fait de."
     },
     {
-      "id": "fr-c2.u05.du-fait.e014",
+      "id": "fr-c2.u05.du-fait.e022",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "Du fait ___ il pleut…",
@@ -800,7 +1184,7 @@
       "explanation": "Du fait qu'."
     },
     {
-      "id": "fr-c2.u05.du-fait.e015",
+      "id": "fr-c2.u05.du-fait.e023",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "En ___ des intempéries…",
@@ -810,7 +1194,7 @@
       "explanation": "En raison de."
     },
     {
-      "id": "fr-c2.u05.du-fait.e016",
+      "id": "fr-c2.u05.du-fait.e024",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "Eu ___ à son âge…",
@@ -820,7 +1204,7 @@
       "explanation": "Eu égard à."
     },
     {
-      "id": "fr-c2.u05.du-fait.e017",
+      "id": "fr-c2.u05.du-fait.e025",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "___ la situation (dada)…",
@@ -830,7 +1214,7 @@
       "explanation": "Vu."
     },
     {
-      "id": "fr-c2.u05.du-fait.e018",
+      "id": "fr-c2.u05.du-fait.e026",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "___ que (considerando, jurídico)…",
@@ -840,7 +1224,7 @@
       "explanation": "Attendu que."
     },
     {
-      "id": "fr-c2.u05.du-fait.e019",
+      "id": "fr-c2.u05.du-fait.e027",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "Par ___ de (a consecuencia de)…",
@@ -850,7 +1234,7 @@
       "explanation": "Par suite de."
     },
     {
-      "id": "fr-c2.u05.du-fait.e020",
+      "id": "fr-c2.u05.du-fait.e028",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "Compte ___ de…",
@@ -860,7 +1244,7 @@
       "explanation": "Compte tenu de."
     },
     {
-      "id": "fr-c2.u05.du-fait.e021",
+      "id": "fr-c2.u05.du-fait.e029",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "___ à (gracias a) votre aide…",
@@ -870,7 +1254,7 @@
       "explanation": "Grâce à."
     },
     {
-      "id": "fr-c2.u05.du-fait.e022",
+      "id": "fr-c2.u05.du-fait.e030",
       "conceptId": "fr-c2.u05.du-fait",
       "type": "gap",
       "prompt": "À ___ de (por culpa de) la pluie…",
@@ -878,6 +1262,106 @@
         "cause"
       ],
       "explanation": "À cause de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e031",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Par ___ d'une erreur…",
+      "answers": [
+        "suite"
+      ],
+      "explanation": "Par suite de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e032",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Au ___ de (a la vista de)…",
+      "answers": [
+        "vu"
+      ],
+      "explanation": "Au vu de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e033",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Compte ___ des circonstances…",
+      "answers": [
+        "tenu"
+      ],
+      "explanation": "Compte tenu de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e034",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Eu ___ à la situation…",
+      "answers": [
+        "égard"
+      ],
+      "explanation": "Eu égard à."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e035",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Dans la ___ où…",
+      "answers": [
+        "mesure"
+      ],
+      "explanation": "Dans la mesure où."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e036",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Sous l'___ de la fatigue…",
+      "answers": [
+        "effet"
+      ],
+      "explanation": "Sous l'effet de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e037",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Du ___ qu'il a reconnu les faits…",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Du fait que."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e038",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "En ___ de travaux (debido a)…",
+      "answers": [
+        "raison"
+      ],
+      "explanation": "En raison de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e039",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "À la ___ de (a raíz de) l'accident…",
+      "answers": [
+        "suite"
+      ],
+      "explanation": "À la suite de."
+    },
+    {
+      "id": "fr-c2.u05.du-fait.e040",
+      "conceptId": "fr-c2.u05.du-fait",
+      "type": "gap",
+      "prompt": "Faute de ___ (pruebas)…",
+      "answers": [
+        "preuves"
+      ],
+      "explanation": "Faute de preuves."
     }
   ],
   "comprehension": [
