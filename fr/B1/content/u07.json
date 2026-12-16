@@ -1,7 +1,2024 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u07",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e001",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "___ il pleuvait, nous sommes restés.",
+      "options": [
+        {
+          "text": "Comme",
+          "correct": true
+        },
+        {
+          "text": "Donc",
+          "why": "Donc introduce la consecuencia."
+        },
+        {
+          "text": "Car",
+          "why": "Car no va al principio de la frase."
+        },
+        {
+          "text": "Pourtant",
+          "why": "Pourtant es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e002",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "J'ai réussi ___ toi.",
+      "options": [
+        {
+          "text": "grâce à",
+          "correct": true
+        },
+        {
+          "text": "à cause de",
+          "why": "Resultado positivo: grâce à."
+        },
+        {
+          "text": "malgré",
+          "why": "Malgré es concesión."
+        },
+        {
+          "text": "pour",
+          "why": "Pour es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e003",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Le match est annulé ___ la pluie.",
+      "options": [
+        {
+          "text": "à cause de",
+          "correct": true
+        },
+        {
+          "text": "grâce à",
+          "why": "Resultado negativo: à cause de."
+        },
+        {
+          "text": "parce que",
+          "why": "Parce que va con un verbo."
+        },
+        {
+          "text": "donc",
+          "why": "Donc es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e004",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il est malade, ___ il reste au lit.",
+      "options": [
+        {
+          "text": "donc",
+          "correct": true
+        },
+        {
+          "text": "car",
+          "why": "Car introduce la causa."
+        },
+        {
+          "text": "puisque",
+          "why": "Puisque es causa."
+        },
+        {
+          "text": "bien que",
+          "why": "Bien que es concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e005",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "___ tu es là, aide-moi.",
+      "options": [
+        {
+          "text": "Puisque",
+          "correct": true
+        },
+        {
+          "text": "Parce que",
+          "why": "Para una causa conocida al principio: puisque."
+        },
+        {
+          "text": "Donc",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "Malgré",
+          "why": "Es concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e006",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il a trop mangé, ___ il a mal au ventre.",
+      "options": [
+        {
+          "text": "c'est pourquoi",
+          "correct": true
+        },
+        {
+          "text": "parce qu'",
+          "why": "Es consecuencia, no causa."
+        },
+        {
+          "text": "comme",
+          "why": "Comme introduce la causa."
+        },
+        {
+          "text": "pour qu'",
+          "why": "Es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e007",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Je ne viens pas ___ je suis fatigué.",
+      "options": [
+        {
+          "text": "parce que",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Es causa."
+        },
+        {
+          "text": "pour que",
+          "why": "Es causa, no finalidad."
+        },
+        {
+          "text": "alors que",
+          "why": "Alors que es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e008",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il parlait très vite, ___ personne ne comprenait.",
+      "options": [
+        {
+          "text": "si bien que",
+          "correct": true
+        },
+        {
+          "text": "bien que",
+          "why": "Bien que es concesión."
+        },
+        {
+          "text": "puisque",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "afin que",
+          "why": "Es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e009",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Puisque» se usa cuando la causa…",
+      "options": [
+        {
+          "text": "es conocida por los dos",
+          "correct": true
+        },
+        {
+          "text": "es nueva para el oyente",
+          "why": "Eso es parce que."
+        },
+        {
+          "text": "es una finalidad",
+          "why": "Es causa."
+        },
+        {
+          "text": "es negativa",
+          "why": "Eso es à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e010",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il a raté le bus, ___ il est arrivé en retard.",
+      "options": [
+        {
+          "text": "alors",
+          "correct": true
+        },
+        {
+          "text": "car",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "comme",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "grâce à",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e001",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Il est riche ___ il n'est pas heureux.",
+      "options": [
+        {
+          "text": "mais",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Es oposición."
+        },
+        {
+          "text": "car",
+          "why": "Es oposición."
+        },
+        {
+          "text": "puisque",
+          "why": "Es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e002",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "___ la pluie, nous sommes sortis.",
+      "options": [
+        {
+          "text": "Malgré",
+          "correct": true
+        },
+        {
+          "text": "Bien que",
+          "why": "Bien que va con un verbo."
+        },
+        {
+          "text": "Grâce à",
+          "why": "Es concesión, no causa."
+        },
+        {
+          "text": "Même si",
+          "why": "Même si va con un verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e003",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Bien qu'il ___ fatigué, il continue.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Bien que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e004",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Même s'il ___ froid, je sors.",
+      "options": [
+        {
+          "text": "fait",
+          "correct": true
+        },
+        {
+          "text": "fasse",
+          "why": "Même si + indicativo."
+        },
+        {
+          "text": "ferait",
+          "why": "Indicativo presente."
+        },
+        {
+          "text": "faire",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e005",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Il a beaucoup étudié ; ___, il a raté l'examen.",
+      "options": [
+        {
+          "text": "pourtant",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "El resultado contradice lo esperado."
+        },
+        {
+          "text": "ainsi",
+          "why": "Ainsi es consecuencia."
+        },
+        {
+          "text": "car",
+          "why": "Car es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e006",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Moi, j'aime la mer, ___ mon frère préfère la montagne.",
+      "options": [
+        {
+          "text": "alors que",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Es oposición."
+        },
+        {
+          "text": "pour que",
+          "why": "Es oposición."
+        },
+        {
+          "text": "donc",
+          "why": "Es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e007",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Par contre» significa…",
+      "options": [
+        {
+          "text": "en cambio",
+          "correct": true
+        },
+        {
+          "text": "por contrato",
+          "why": "Es una locución."
+        },
+        {
+          "text": "por lo tanto",
+          "why": "Eso es donc."
+        },
+        {
+          "text": "contra",
+          "why": "Es en cambio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e008",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Cependant» equivale a…",
+      "options": [
+        {
+          "text": "pourtant",
+          "correct": true
+        },
+        {
+          "text": "pendant",
+          "why": "Pendant es durante."
+        },
+        {
+          "text": "donc",
+          "why": "Donc es consecuencia."
+        },
+        {
+          "text": "ensuite",
+          "why": "Ensuite es después."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e009",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Bien que ___ tard, il travaille encore.",
+      "options": [
+        {
+          "text": "ce soit",
+          "correct": true
+        },
+        {
+          "text": "c'est",
+          "why": "Bien que + subjuntivo."
+        },
+        {
+          "text": "ce sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "c'était",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e010",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Il fait beau ; ___, il fait froid.",
+      "options": [
+        {
+          "text": "par contre",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Es contraste."
+        },
+        {
+          "text": "car",
+          "why": "Es contraste."
+        },
+        {
+          "text": "comme",
+          "why": "Es contraste."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e001",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je travaille ___ gagner ma vie.",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Mismo sujeto: pour + infinitivo."
+        },
+        {
+          "text": "parce que",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "afin qu'",
+          "why": "Mismo sujeto: afin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e002",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je t'explique ___ tu comprennes.",
+      "options": [
+        {
+          "text": "pour que",
+          "correct": true
+        },
+        {
+          "text": "pour",
+          "why": "Sujetos distintos: pour que + subjuntivo."
+        },
+        {
+          "text": "parce que",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "afin de",
+          "why": "Sujetos distintos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e003",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Parle fort pour qu'on t'___.",
+      "options": [
+        {
+          "text": "entende",
+          "correct": true
+        },
+        {
+          "text": "entend",
+          "why": "Pour que + subjuntivo."
+        },
+        {
+          "text": "entendra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "entendre",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e004",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Il économise ___ acheter une voiture.",
+      "options": [
+        {
+          "text": "afin d'",
+          "correct": true
+        },
+        {
+          "text": "afin qu'",
+          "why": "Con infinitivo: afin de."
+        },
+        {
+          "text": "pour qu'",
+          "why": "Con infinitivo: pour."
+        },
+        {
+          "text": "parce qu'",
+          "why": "Es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e005",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Nous partons tôt afin ___ arriver à l'heure.",
+      "options": [
+        {
+          "text": "d'",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: afin de."
+        },
+        {
+          "text": "pour",
+          "why": "Afin de."
+        },
+        {
+          "text": "à",
+          "why": "Afin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e006",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je laisse la porte ouverte pour que le chat ___ entrer.",
+      "options": [
+        {
+          "text": "puisse",
+          "correct": true
+        },
+        {
+          "text": "peut",
+          "why": "Pour que + subjuntivo."
+        },
+        {
+          "text": "pourra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "pouvoir",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e007",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "«Afin de» equivale a…",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "à cause de",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "malgré",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "grâce à",
+          "why": "Es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e008",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je répète pour que vous ___ bien.",
+      "options": [
+        {
+          "text": "compreniez",
+          "correct": true
+        },
+        {
+          "text": "comprenez",
+          "why": "Pour que + subjuntivo."
+        },
+        {
+          "text": "comprendrez",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "compreniez-vous",
+          "why": "No lleva inversión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e009",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Il fait du sport ___ rester en forme.",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Mismo sujeto."
+        },
+        {
+          "text": "parce que",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "puisque",
+          "why": "Es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e010",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je vous écris afin que vous me ___ des informations.",
+      "options": [
+        {
+          "text": "donniez",
+          "correct": true
+        },
+        {
+          "text": "donnez",
+          "why": "Afin que + subjuntivo."
+        },
+        {
+          "text": "donnerez",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "donner",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e001",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Il me semble que» significa…",
+      "options": [
+        {
+          "text": "me parece que",
+          "correct": true
+        },
+        {
+          "text": "se me parece",
+          "why": "Es una locución."
+        },
+        {
+          "text": "estoy seguro de que",
+          "why": "Es más prudente."
+        },
+        {
+          "text": "me molesta que",
+          "why": "Es dar opinión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e002",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Desacuerdo matizado:",
+      "options": [
+        {
+          "text": "Je ne suis pas tout à fait d'accord.",
+          "correct": true
+        },
+        {
+          "text": "C'est n'importe quoi !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Tu as tort, point.",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Absolument pas !",
+          "why": "Es categórico."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e003",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Acuerdo parcial:",
+      "options": [
+        {
+          "text": "C'est vrai, mais…",
+          "correct": true
+        },
+        {
+          "text": "Pas du tout.",
+          "why": "Es desacuerdo total."
+        },
+        {
+          "text": "Exactement !",
+          "why": "Es acuerdo total."
+        },
+        {
+          "text": "Je m'en fiche.",
+          "why": "Es indiferencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e004",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«J'ai l'impression que» significa…",
+      "options": [
+        {
+          "text": "tengo la impresión de que",
+          "correct": true
+        },
+        {
+          "text": "imprimo que",
+          "why": "Es una locución."
+        },
+        {
+          "text": "me impresiona que",
+          "why": "Es opinión."
+        },
+        {
+          "text": "tengo miedo de que",
+          "why": "Eso es j'ai peur que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e005",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Je suis plutôt d'accord» expresa…",
+      "options": [
+        {
+          "text": "acuerdo con matices",
+          "correct": true
+        },
+        {
+          "text": "desacuerdo total",
+          "why": "Es acuerdo."
+        },
+        {
+          "text": "indiferencia",
+          "why": "Es acuerdo."
+        },
+        {
+          "text": "acuerdo total",
+          "why": "Plutôt matiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e006",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Para pedir la opinión:",
+      "options": [
+        {
+          "text": "Qu'est-ce que tu en penses ?",
+          "correct": true
+        },
+        {
+          "text": "Qu'est-ce que tu penses à ça ?",
+          "why": "Se dice en penses."
+        },
+        {
+          "text": "Tu penses de quoi ?",
+          "why": "No es correcto."
+        },
+        {
+          "text": "Ça te pense ?",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e007",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«À mon avis» significa…",
+      "options": [
+        {
+          "text": "en mi opinión",
+          "correct": true
+        },
+        {
+          "text": "a mi aviso",
+          "why": "Es en mi opinión."
+        },
+        {
+          "text": "a mi parecer físico",
+          "why": "Es opinión."
+        },
+        {
+          "text": "según me avisan",
+          "why": "Es opinión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e008",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Para expresar duda:",
+      "options": [
+        {
+          "text": "Je n'en suis pas sûr.",
+          "correct": true
+        },
+        {
+          "text": "J'en suis certain.",
+          "why": "Es certeza."
+        },
+        {
+          "text": "C'est évident.",
+          "why": "Es certeza."
+        },
+        {
+          "text": "Bien sûr.",
+          "why": "Es certeza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e009",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Tu as raison» significa…",
+      "options": [
+        {
+          "text": "tienes razón",
+          "correct": true
+        },
+        {
+          "text": "tienes una razón",
+          "why": "Es tienes razón."
+        },
+        {
+          "text": "tienes cabeza",
+          "why": "Es tienes razón."
+        },
+        {
+          "text": "estás razonando",
+          "why": "Es tienes razón."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e010",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Completa: Je suis d'accord ___ toi.",
+      "options": [
+        {
+          "text": "avec",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "D'accord avec."
+        },
+        {
+          "text": "à",
+          "why": "D'accord avec."
+        },
+        {
+          "text": "pour",
+          "why": "D'accord avec."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e011",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "___ (como) il faisait froid, j'ai mis un manteau.",
+      "answers": [
+        "Comme"
+      ],
+      "explanation": "Comme al principio."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e012",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "J'ai réussi ___ à mes parents (gracias a).",
+      "answers": [
+        "grâce"
+      ],
+      "explanation": "Grâce à."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e013",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Le vol est annulé à ___ de la neige.",
+      "answers": [
+        "cause"
+      ],
+      "explanation": "À cause de."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e014",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il pleut, ___ (por lo tanto) je prends un parapluie.",
+      "answers": [
+        "donc"
+      ],
+      "explanation": "Donc."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e015",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "___ (ya que) tu insistes, je viens.",
+      "answers": [
+        "Puisque"
+      ],
+      "explanation": "Puisque."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e016",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Je reste ___ que je suis malade.",
+      "answers": [
+        "parce"
+      ],
+      "explanation": "Parce que."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e017",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il était tard, c'est ___ nous sommes partis.",
+      "answers": [
+        "pourquoi"
+      ],
+      "explanation": "C'est pourquoi."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e018",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il a crié, si ___ que tout le monde l'a entendu.",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "Si bien que."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e019",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Elle est absente ___ (porque, culto) elle est malade.",
+      "answers": [
+        "car"
+      ],
+      "explanation": "Car."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e020",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il est fatigué, ___ (entonces) il dort.",
+      "answers": [
+        "alors"
+      ],
+      "explanation": "Alors."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e011",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "___ (a pesar de) le froid, il nage.",
+      "answers": [
+        "Malgré"
+      ],
+      "explanation": "Malgré + sustantivo."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e012",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Bien qu'il ___ (pleuvoir), on sort.",
+      "answers": [
+        "pleuve"
+      ],
+      "explanation": "Bien que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e013",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Même s'il ___ (pleuvoir), on sort.",
+      "answers": [
+        "pleut"
+      ],
+      "explanation": "Même si + indicativo."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e014",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Il est gentil ; ___ (sin embargo), il ment souvent.",
+      "answers": [
+        "pourtant",
+        "cependant"
+      ],
+      "explanation": "Pourtant o cependant."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e015",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Je suis brune ___ que ma sœur est blonde.",
+      "answers": [
+        "alors"
+      ],
+      "explanation": "Alors que."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e016",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "C'est cher ; par ___, c'est de qualité.",
+      "answers": [
+        "contre"
+      ],
+      "explanation": "Par contre."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e017",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Bien qu'elle ___ (avoir) peu de temps, elle aide.",
+      "answers": [
+        "ait"
+      ],
+      "explanation": "Bien que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e018",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Il est petit ___ (pero) fort.",
+      "answers": [
+        "mais"
+      ],
+      "explanation": "Mais."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e019",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Malgré ___ efforts, il a échoué (sus).",
+      "answers": [
+        "ses"
+      ],
+      "explanation": "Malgré ses efforts."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e020",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Même ___ tu ne veux pas, tu dois venir.",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Même si."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e011",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je travaille ___ (para) payer mes études.",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Pour + infinitivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e012",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je parle lentement pour que tu ___ (comprendre).",
+      "answers": [
+        "comprennes"
+      ],
+      "explanation": "Pour que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e013",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Afin ___ réussir, il faut travailler.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Afin de."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e014",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je te donne ma clé afin que tu ___ (pouvoir) entrer.",
+      "answers": [
+        "puisses"
+      ],
+      "explanation": "Afin que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e015",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Il court pour ne ___ rater le train.",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Pour ne pas + infinitivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e016",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je t'écris pour que tu ___ (savoir) la vérité.",
+      "answers": [
+        "saches"
+      ],
+      "explanation": "Pour que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e017",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Elle étudie ___ devenir médecin.",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Pour + infinitivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e018",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Fermez la fenêtre pour que le bébé ne ___ (avoir) pas froid.",
+      "answers": [
+        "ait"
+      ],
+      "explanation": "Pour que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e019",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Nous économisons afin ___ acheter une maison.",
+      "answers": [
+        "d'"
+      ],
+      "explanation": "Afin d' ante vocal."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e020",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je te le dis pour que tu ___ (faire) attention.",
+      "answers": [
+        "fasses"
+      ],
+      "explanation": "Pour que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e011",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Il me ___ que c'est trop cher.",
+      "answers": [
+        "semble"
+      ],
+      "explanation": "Il me semble que."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e012",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je suis ___ (más bien) d'accord.",
+      "answers": [
+        "plutôt"
+      ],
+      "explanation": "Plutôt."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e013",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je ne suis pas tout à ___ d'accord.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Pas tout à fait."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e014",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "J'ai l'___ qu'il ment.",
+      "answers": [
+        "impression"
+      ],
+      "explanation": "J'ai l'impression que."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e015",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "À mon ___, il a tort.",
+      "answers": [
+        "avis"
+      ],
+      "explanation": "À mon avis."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e016",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Qu'est-ce que tu ___ penses ?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Qu'est-ce que tu en penses."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e017",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Tu as ___ (razón).",
+      "answers": [
+        "raison"
+      ],
+      "explanation": "Avoir raison."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e018",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Il a ___ (no tiene razón).",
+      "answers": [
+        "tort"
+      ],
+      "explanation": "Avoir tort."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e019",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "C'est ___ (verdad), mais…",
+      "answers": [
+        "vrai"
+      ],
+      "explanation": "C'est vrai."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e020",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je partage ton ___ (opinión).",
+      "answers": [
+        "avis"
+      ],
+      "explanation": "Partager l'avis."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u07.l01",
+      "kind": "listening",
+      "title": "Pour ou contre la voiture en ville ?",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "À mon avis, il faudrait interdire les voitures dans le centre, parce que la pollution est terrible."
+        },
+        {
+          "speaker": "B",
+          "text": "Je ne suis pas tout à fait d'accord. Il y a des gens qui en ont besoin pour travailler."
+        },
+        {
+          "speaker": "A",
+          "text": "C'est vrai, mais il y a des bus et des vélos."
+        },
+        {
+          "speaker": "B",
+          "text": "Même s'il y a des bus, ils ne passent pas assez souvent."
+        },
+        {
+          "speaker": "A",
+          "text": "Alors il faut plus de bus pour que les gens laissent leur voiture."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u07.l01.q1",
+          "conceptId": "fr-b1.u07.opinion-matizada",
+          "prompt": "Que propose A ?",
+          "options": [
+            {
+              "text": "Interdire les voitures dans le centre",
+              "correct": true
+            },
+            {
+              "text": "Construire des parkings",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Supprimer les bus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Baisser le prix de l'essence",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.l01.q2",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Pour quelle raison ?",
+          "options": [
+            {
+              "text": "La pollution",
+              "correct": true
+            },
+            {
+              "text": "Le bruit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les accidents",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le prix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.l01.q3",
+          "conceptId": "fr-b1.u07.oposicion-concesion",
+          "prompt": "Quel est le problème des bus selon B ?",
+          "options": [
+            {
+              "text": "Ils ne passent pas assez souvent",
+              "correct": true
+            },
+            {
+              "text": "Ils sont trop chers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont sales",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont lents",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.l01.q4",
+          "conceptId": "fr-b1.u07.finalidad",
+          "prompt": "Pourquoi faut-il plus de bus ?",
+          "options": [
+            {
+              "text": "Pour que les gens laissent leur voiture",
+              "correct": true
+            },
+            {
+              "text": "Pour créer des emplois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour décorer la ville",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour aller plus vite",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.l02",
+      "kind": "listening",
+      "title": "Pourquoi tu apprends le français ?",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Pourquoi tu apprends le français ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Comme je travaille avec des clients belges, c'est très utile. Et puis j'adore la culture française."
+        },
+        {
+          "speaker": "A",
+          "text": "Ce n'est pas trop difficile ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Si, la grammaire est compliquée. Pourtant, je progresse grâce à mon professeur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u07.l02.q1",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Avec qui travaille B ?",
+          "options": [
+            {
+              "text": "Des clients belges",
+              "correct": true
+            },
+            {
+              "text": "Des clients suisses",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des collègues français",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des étudiants",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.l02.q2",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Qu'adore B ?",
+          "options": [
+            {
+              "text": "La culture française",
+              "correct": true
+            },
+            {
+              "text": "La grammaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La cuisine belge",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Voyager",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.l02.q3",
+          "conceptId": "fr-b1.u07.oposicion-concesion",
+          "prompt": "Qu'est-ce qui est compliqué ?",
+          "options": [
+            {
+              "text": "La grammaire",
+              "correct": true
+            },
+            {
+              "text": "La prononciation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le vocabulaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les clients",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.l02.q4",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Grâce à qui progresse-t-il ?",
+          "options": [
+            {
+              "text": "Son professeur",
+              "correct": true
+            },
+            {
+              "text": "Ses clients",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ses amis",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Internet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.r01",
+      "kind": "reading",
+      "title": "Le télétravail : avantages et inconvénients",
+      "text": "Le télétravail a de nombreux avantages. Comme on ne perd pas de temps dans les transports, on est souvent moins fatigué. Par ailleurs, on pollue moins. Pourtant, il présente aussi des inconvénients : bien qu'on soit plus libre, on se sent parfois seul. C'est pourquoi beaucoup d'entreprises proposent deux jours à la maison et trois au bureau, afin que les salariés gardent le contact avec leurs collègues.",
+      "questions": [
+        {
+          "id": "fr-b1.u07.r01.q1",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Pourquoi est-on moins fatigué ?",
+          "options": [
+            {
+              "text": "On ne perd pas de temps dans les transports",
+              "correct": true
+            },
+            {
+              "text": "On dort plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On travaille moins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On mange mieux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.r01.q2",
+          "conceptId": "fr-b1.u07.oposicion-concesion",
+          "prompt": "Quel inconvénient est cité ?",
+          "options": [
+            {
+              "text": "On se sent parfois seul",
+              "correct": true
+            },
+            {
+              "text": "On gagne moins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On travaille plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On pollue plus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.r01.q3",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Que proposent beaucoup d'entreprises ?",
+          "options": [
+            {
+              "text": "Deux jours à la maison et trois au bureau",
+              "correct": true
+            },
+            {
+              "text": "Le télétravail total",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq jours au bureau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un jour à la maison",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.r01.q4",
+          "conceptId": "fr-b1.u07.finalidad",
+          "prompt": "Dans quel but ?",
+          "options": [
+            {
+              "text": "Garder le contact avec les collègues",
+              "correct": true
+            },
+            {
+              "text": "Économiser de l'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins polluer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Travailler plus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.r02",
+      "kind": "reading",
+      "title": "Forum : faut-il interdire les portables à l'école ?",
+      "text": "Sophie : À mon avis, oui, parce que les élèves sont distraits. Marc : Je ne suis pas tout à fait d'accord. Le portable peut être utile pour chercher des informations. Léa : C'est vrai, mais il me semble qu'il faudrait des règles claires pour que les élèves l'utilisent seulement en classe, avec le professeur.",
+      "questions": [
+        {
+          "id": "fr-b1.u07.r02.q1",
+          "conceptId": "fr-b1.u07.opinion-matizada",
+          "prompt": "Que pense Sophie ?",
+          "options": [
+            {
+              "text": "Qu'il faut les interdire",
+              "correct": true
+            },
+            {
+              "text": "Qu'ils sont utiles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il faut des règles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elle ne sait pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.r02.q2",
+          "conceptId": "fr-b1.u07.causa-consecuencia",
+          "prompt": "Pourquoi selon elle ?",
+          "options": [
+            {
+              "text": "Les élèves sont distraits",
+              "correct": true
+            },
+            {
+              "text": "Ils coûtent cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont dangereux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les professeurs le veulent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.r02.q3",
+          "conceptId": "fr-b1.u07.opinion-matizada",
+          "prompt": "Quelle est la position de Marc ?",
+          "options": [
+            {
+              "text": "Pas tout à fait d'accord",
+              "correct": true
+            },
+            {
+              "text": "Totalement d'accord",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Indifférent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne donne pas son avis",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u07.r02.q4",
+          "conceptId": "fr-b1.u07.finalidad",
+          "prompt": "Que propose Léa ?",
+          "options": [
+            {
+              "text": "Des règles claires",
+              "correct": true
+            },
+            {
+              "text": "L'interdiction totale",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La liberté totale",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "porque",
+        "parce que"
+      ],
+      [
+        "ya que",
+        "puisque"
+      ],
+      [
+        "gracias a",
+        "grâce à"
+      ],
+      [
+        "a causa de",
+        "à cause de"
+      ],
+      [
+        "por lo tanto",
+        "donc"
+      ],
+      [
+        "por eso",
+        "c'est pourquoi"
+      ],
+      [
+        "sin embargo",
+        "pourtant"
+      ],
+      [
+        "en cambio",
+        "par contre"
+      ],
+      [
+        "a pesar de",
+        "malgré"
+      ],
+      [
+        "aunque",
+        "bien que"
+      ],
+      [
+        "mientras que",
+        "alors que"
+      ],
+      [
+        "para que",
+        "pour que"
+      ],
+      [
+        "a fin de",
+        "afin de"
+      ],
+      [
+        "me parece que",
+        "il me semble que"
+      ],
+      [
+        "tener razón",
+        "avoir raison"
+      ],
+      [
+        "equivocarse",
+        "avoir tort"
+      ],
+      [
+        "la ventaja",
+        "l'avantage"
+      ],
+      [
+        "el inconveniente",
+        "l'inconvénient"
+      ],
+      [
+        "el argumento",
+        "l'argument"
+      ],
+      [
+        "estar de acuerdo",
+        "être d'accord"
+      ]
+    ],
+    "related": [
+      [
+        "causer",
+        "la cause"
+      ],
+      [
+        "conclure",
+        "la conclusion"
+      ],
+      [
+        "opposer",
+        "l'opposition"
+      ],
+      [
+        "argumenter",
+        "l'argument"
+      ],
+      [
+        "penser",
+        "la pensée"
+      ],
+      [
+        "juger",
+        "le jugement"
+      ],
+      [
+        "accepter",
+        "l'acceptation"
+      ],
+      [
+        "refuser",
+        "le refus"
+      ],
+      [
+        "préférer",
+        "la préférence"
+      ],
+      [
+        "douter",
+        "le doute"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u07.entonacion-expresiva.p001",
+      "conceptId": "fr-b1.u07.entonacion-expresiva",
+      "sentence": "Ah bon ? Tu pars demain ?!"
+    },
+    {
+      "id": "fr-b1.u07.entonacion-expresiva.p002",
+      "conceptId": "fr-b1.u07.entonacion-expresiva",
+      "sentence": "Mais c'est pas possible !"
+    },
+    {
+      "id": "fr-b1.u07.entonacion-expresiva.p003",
+      "conceptId": "fr-b1.u07.entonacion-expresiva",
+      "sentence": "Quoi ? Il a gagné ?!"
+    },
+    {
+      "id": "fr-b1.u07.entonacion-expresiva.p004",
+      "conceptId": "fr-b1.u07.entonacion-expresiva",
+      "sentence": "Bravo, c'est génial !"
+    },
+    {
+      "id": "fr-b1.u07.entonacion-expresiva.p005",
+      "conceptId": "fr-b1.u07.entonacion-expresiva",
+      "sentence": "Oh non, quel dommage…"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.p001",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "sentence": "Comme il pleuvait, nous sommes restés."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.p001",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "sentence": "Bien qu'il soit fatigué, il continue."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.p001",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "sentence": "Je ne suis pas tout à fait d'accord avec toi."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u07.w01",
+      "prompt": "Da tu opinión sobre el teletrabajo con causas, consecuencias y un contraargumento.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u07.causa-consecuencia",
+        "fr-b1.u07.oposicion-concesion",
+        "fr-b1.u07.opinion-matizada"
+      ]
+    },
+    {
+      "id": "fr-b1.u07.w02",
+      "prompt": "Escribe en un foro a favor o en contra de prohibir los coches en el centro de tu ciudad.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u07.opinion-matizada",
+        "fr-b1.u07.finalidad"
+      ]
+    },
+    {
+      "id": "fr-b1.u07.w03",
+      "prompt": "Explica por qué estudias francés y para qué te sirve.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u07.causa-consecuencia",
+        "fr-b1.u07.finalidad"
+      ]
+    },
+    {
+      "id": "fr-b1.u07.w04",
+      "prompt": "Examen: escribe un texto argumentado sobre las redes sociales: ventajas, inconvenientes y tu opinión final.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u07.causa-consecuencia",
+        "fr-b1.u07.oposicion-concesion",
+        "fr-b1.u07.finalidad",
+        "fr-b1.u07.opinion-matizada"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u07.oposicion-concesion.g-modo-001",
