@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u06",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-c1.u06.critica.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-c1.u06.critica.e011",
       "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le film souffre de longueurs» significa…",
+      "options": [
+        {
+          "text": "el film tiene momentos demasiado largos",
+          "correct": true
+        },
+        {
+          "text": "el film sufre mucho",
+          "why": "Es figurado."
+        },
+        {
+          "text": "el film es corto",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "el film es triste",
+          "why": "Son longueurs."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e012",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Une œuvre inégale» es…",
+      "options": [
+        {
+          "text": "una obra irregular",
+          "correct": true
+        },
+        {
+          "text": "una obra única",
+          "why": "Es irregular."
+        },
+        {
+          "text": "una obra igual a otra",
+          "why": "Es irregular."
+        },
+        {
+          "text": "una obra perfecta",
+          "why": "Es irregular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e013",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le roman se lit d'une traite» significa…",
+      "options": [
+        {
+          "text": "se lee de un tirón",
+          "correct": true
+        },
+        {
+          "text": "se lee a trozos",
+          "why": "Es de un tirón."
+        },
+        {
+          "text": "se lee mal",
+          "why": "Es de un tirón."
+        },
+        {
+          "text": "se lee con trampa",
+          "why": "Es de un tirón."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e014",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«L'auteur parvient à…» significa…",
+      "options": [
+        {
+          "text": "el autor consigue…",
+          "correct": true
+        },
+        {
+          "text": "el autor llega tarde",
+          "why": "Es consigue."
+        },
+        {
+          "text": "el autor previene",
+          "why": "Es prévenir."
+        },
+        {
+          "text": "el autor fracasa",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e015",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Un propos convenu» es…",
+      "options": [
+        {
+          "text": "un discurso trillado",
+          "correct": true
+        },
+        {
+          "text": "un discurso pactado",
+          "why": "Es trillado."
+        },
+        {
+          "text": "un discurso original",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "un discurso conveniente",
+          "why": "Es trillado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e016",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le parti pris esthétique» es…",
+      "options": [
+        {
+          "text": "la opción estética deliberada",
+          "correct": true
+        },
+        {
+          "text": "el partido político",
+          "why": "Es opción."
+        },
+        {
+          "text": "el error estético",
+          "why": "Es opción."
+        },
+        {
+          "text": "la parte final",
+          "why": "Es opción."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e017",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Une interprétation magistrale» es…",
+      "options": [
+        {
+          "text": "una interpretación magistral",
+          "correct": true
+        },
+        {
+          "text": "una interpretación del maestro de escuela",
+          "why": "Es magistral."
+        },
+        {
+          "text": "una interpretación mala",
+          "why": "Es magistral."
+        },
+        {
+          "text": "una interpretación oficial",
+          "why": "Es magistral."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e018",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le film a vieilli» significa…",
+      "options": [
+        {
+          "text": "el film ha envejecido mal",
+          "correct": true
+        },
+        {
+          "text": "el film es para mayores",
+          "why": "Ha envejecido."
+        },
+        {
+          "text": "el film es nuevo",
+          "why": "Ha envejecido."
+        },
+        {
+          "text": "el film dura mucho",
+          "why": "Ha envejecido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e019",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«On reste sur sa faim» significa…",
+      "options": [
+        {
+          "text": "se queda uno con ganas de más",
+          "correct": true
+        },
+        {
+          "text": "se tiene hambre",
+          "why": "Es figurado."
+        },
+        {
+          "text": "está saciado",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "se aburre",
+          "why": "Es ganas de más."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e020",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Une réussite incontestable» es…",
+      "options": [
+        {
+          "text": "un éxito indiscutible",
+          "correct": true
+        },
+        {
+          "text": "un éxito discutible",
+          "why": "Es indiscutible."
+        },
+        {
+          "text": "un fracaso",
+          "why": "Es éxito."
+        },
+        {
+          "text": "un éxito a medias",
+          "why": "Es demi-teinte."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e011",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Pour paraphraser…» significa…",
+      "options": [
+        {
+          "text": "parafraseando a…",
+          "correct": true
+        },
+        {
+          "text": "citando textualmente",
+          "why": "Es parafrasear."
+        },
+        {
+          "text": "contradiciendo",
+          "why": "Es parafrasear."
+        },
+        {
+          "text": "traduciendo",
+          "why": "Es parafrasear."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e012",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Selon la formule de…» significa…",
+      "options": [
+        {
+          "text": "según la fórmula de…",
+          "correct": true
+        },
+        {
+          "text": "según la fórmula química",
+          "why": "Es expresión."
+        },
+        {
+          "text": "según el formulario",
+          "why": "Es expresión."
+        },
+        {
+          "text": "según la forma",
+          "why": "Es expresión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e013",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "Una cita debe ser…",
+      "options": [
+        {
+          "text": "exacta y atribuida",
+          "correct": true
+        },
+        {
+          "text": "aproximada",
+          "why": "Exacta."
+        },
+        {
+          "text": "anónima",
+          "why": "Atribuida."
+        },
+        {
+          "text": "larguísima",
+          "why": "Breve y exacta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e014",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Comme l'écrivait Voltaire» usa el imparfait porque…",
+      "options": [
+        {
+          "text": "el autor ya no vive y la cita es del pasado",
+          "correct": true
+        },
+        {
+          "text": "es un error",
+          "why": "Es correcto."
+        },
+        {
+          "text": "es futuro",
+          "why": "Es pasado."
+        },
+        {
+          "text": "es irónico",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e015",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "Una cita «tronquée» es…",
+      "options": [
+        {
+          "text": "una cita cortada (a veces manipulada)",
+          "correct": true
+        },
+        {
+          "text": "una cita completa",
+          "why": "Está cortada."
+        },
+        {
+          "text": "una cita traducida",
+          "why": "Está cortada."
+        },
+        {
+          "text": "una cita inventada",
+          "why": "Está cortada."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e016",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«[…]» dentro de una cita indica…",
+      "options": [
+        {
+          "text": "un fragmento omitido",
+          "correct": true
+        },
+        {
+          "text": "un error",
+          "why": "Indica omisión."
+        },
+        {
+          "text": "una traducción",
+          "why": "Indica omisión."
+        },
+        {
+          "text": "un énfasis",
+          "why": "Indica omisión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e017",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Je cite de mémoire» significa…",
+      "options": [
+        {
+          "text": "cito de memoria",
+          "correct": true
+        },
+        {
+          "text": "cito el libro Mémoires",
+          "why": "Es de memoria."
+        },
+        {
+          "text": "cito textual",
+          "why": "Es de memoria."
+        },
+        {
+          "text": "no cito",
+          "why": "Es de memoria."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e018",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Faire sienne une citation» significa…",
+      "options": [
+        {
+          "text": "hacer suya una cita",
+          "correct": true
+        },
+        {
+          "text": "inventarla",
+          "why": "Es adoptarla."
+        },
+        {
+          "text": "criticarla",
+          "why": "Es adoptarla."
+        },
+        {
+          "text": "olvidarla",
+          "why": "Es adoptarla."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e019",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«L'épigraphe» es…",
+      "options": [
+        {
+          "text": "la cita al comienzo de un libro o capítulo",
+          "correct": true
+        },
+        {
+          "text": "el epígrafe de una tumba",
+          "why": "Es cita inicial."
+        },
+        {
+          "text": "el epílogo",
+          "why": "Es l'épilogue."
+        },
+        {
+          "text": "la epidemia",
+          "why": "Es l'épidémie."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e020",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "En francés, dentro de una cita, las comillas internas son…",
+      "options": [
+        {
+          "text": "“ ”",
+          "correct": true
+        },
+        {
+          "text": "« » otra vez",
+          "why": "Se usan “ ”."
+        },
+        {
+          "text": "( )",
+          "why": "Son paréntesis."
+        },
+        {
+          "text": "[ ]",
+          "why": "Son corchetes."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e011",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un long-métrage» es…",
+      "options": [
+        {
+          "text": "un largometraje",
+          "correct": true
+        },
+        {
+          "text": "un metraje largo de tela",
+          "why": "Es película."
+        },
+        {
+          "text": "un cortometraje",
+          "why": "Es un court-métrage."
+        },
+        {
+          "text": "una serie",
+          "why": "Es une série."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e012",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un roman d'apprentissage» es…",
+      "options": [
+        {
+          "text": "una novela de formación",
+          "correct": true
+        },
+        {
+          "text": "un manual",
+          "why": "Es novela."
+        },
+        {
+          "text": "una novela de aprendiz de cocina",
+          "why": "Es de formación."
+        },
+        {
+          "text": "una novela policíaca",
+          "why": "Es un polar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e013",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un polar» es…",
+      "options": [
+        {
+          "text": "una novela o película policíaca",
+          "correct": true
+        },
+        {
+          "text": "un polo",
+          "why": "Es figurado."
+        },
+        {
+          "text": "una película polaca",
+          "why": "Es policíaca."
+        },
+        {
+          "text": "un documental",
+          "why": "Es un documentaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e014",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Le nœud de l'intrigue» es…",
+      "options": [
+        {
+          "text": "el nudo de la trama",
+          "correct": true
+        },
+        {
+          "text": "el desenlace",
+          "why": "Es le dénouement."
+        },
+        {
+          "text": "el título",
+          "why": "Es le titre."
+        },
+        {
+          "text": "el prólogo",
+          "why": "Es le prologue."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e015",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un personnage secondaire» es…",
+      "options": [
+        {
+          "text": "un personaje secundario",
+          "correct": true
+        },
+        {
+          "text": "una persona de segunda",
+          "why": "Es personaje."
+        },
+        {
+          "text": "el protagonista",
+          "why": "Es principal."
+        },
+        {
+          "text": "un extra",
+          "why": "Es un figurant."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e016",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un figurant» es…",
+      "options": [
+        {
+          "text": "un extra",
+          "correct": true
+        },
+        {
+          "text": "una figura",
+          "why": "Es extra."
+        },
+        {
+          "text": "un figurín",
+          "why": "Es extra."
+        },
+        {
+          "text": "el protagonista",
+          "why": "Es extra."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e017",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«La palme d'or» es…",
+      "options": [
+        {
+          "text": "el premio principal de Cannes",
+          "correct": true
+        },
+        {
+          "text": "una palmera dorada de decoración",
+          "why": "Es premio."
+        },
+        {
+          "text": "un óscar",
+          "why": "Es Cannes."
+        },
+        {
+          "text": "un aplauso",
+          "why": "Es premio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e018",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Une rétrospective» es…",
+      "options": [
+        {
+          "text": "una retrospectiva",
+          "correct": true
+        },
+        {
+          "text": "una perspectiva",
+          "why": "Es une perspective."
+        },
+        {
+          "text": "un retroceso",
+          "why": "Es un recul."
+        },
+        {
+          "text": "un estreno",
+          "why": "Es une première."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e019",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un essai» (literatura) es…",
+      "options": [
+        {
+          "text": "un ensayo",
+          "correct": true
+        },
+        {
+          "text": "un intento",
+          "why": "Aquí es ensayo."
+        },
+        {
+          "text": "un examen",
+          "why": "Es ensayo."
+        },
+        {
+          "text": "una prueba de vestuario",
+          "why": "Es ensayo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e020",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un recueil» es…",
+      "options": [
+        {
+          "text": "una recopilación (de poemas, cuentos…)",
+          "correct": true
+        },
+        {
+          "text": "un recuerdo",
+          "why": "Es un souvenir."
+        },
+        {
+          "text": "un recibo",
+          "why": "Es un reçu."
+        },
+        {
+          "text": "un recorrido",
+          "why": "Es un parcours."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e021",
+      "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "L'œuvre s'___ dans une tradition.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "S'inscrire."
     },
     {
-      "id": "fr-c1.u06.critica.e012",
+      "id": "fr-c1.u06.critica.e022",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Une réussite en demi-___.",
@@ -744,7 +1464,7 @@
       "explanation": "En demi-teinte."
     },
     {
-      "id": "fr-c1.u06.critica.e013",
+      "id": "fr-c1.u06.critica.e023",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "On ___ (destacará) la qualité des dialogues.",
@@ -754,7 +1474,7 @@
       "explanation": "On retiendra."
     },
     {
-      "id": "fr-c1.u06.critica.e014",
+      "id": "fr-c1.u06.critica.e024",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Le parti ___ de l'auteur.",
@@ -764,7 +1484,7 @@
       "explanation": "Le parti pris."
     },
     {
-      "id": "fr-c1.u06.critica.e015",
+      "id": "fr-c1.u06.critica.e025",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Le film peine à ___.",
@@ -774,7 +1494,7 @@
       "explanation": "Peine à convaincre."
     },
     {
-      "id": "fr-c1.u06.critica.e016",
+      "id": "fr-c1.u06.critica.e026",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Le film tient ses ___.",
@@ -784,7 +1504,7 @@
       "explanation": "Tient ses promesses."
     },
     {
-      "id": "fr-c1.u06.critica.e017",
+      "id": "fr-c1.u06.critica.e027",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Un coup de ___ (obra magistral).",
@@ -794,7 +1514,7 @@
       "explanation": "Un coup de maître."
     },
     {
-      "id": "fr-c1.u06.critica.e018",
+      "id": "fr-c1.u06.critica.e028",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Le rythme s'___ (decae).",
@@ -804,7 +1524,7 @@
       "explanation": "S'essouffler."
     },
     {
-      "id": "fr-c1.u06.critica.e019",
+      "id": "fr-c1.u06.critica.e029",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Une critique ___ (elogiosa).",
@@ -814,7 +1534,7 @@
       "explanation": "Élogieuse."
     },
     {
-      "id": "fr-c1.u06.critica.e020",
+      "id": "fr-c1.u06.critica.e030",
       "conceptId": "fr-c1.u06.critica",
       "type": "gap",
       "prompt": "Une critique ___ (demoledora).",
@@ -824,7 +1544,7 @@
       "explanation": "Assassine."
     },
     {
-      "id": "fr-c1.u06.citas.e011",
+      "id": "fr-c1.u06.citas.e021",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Comme le ___ Pascal…",
@@ -835,7 +1555,7 @@
       "explanation": "Comme le disait."
     },
     {
-      "id": "fr-c1.u06.citas.e012",
+      "id": "fr-c1.u06.citas.e022",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Selon les ___ de l'auteur…",
@@ -845,7 +1565,7 @@
       "explanation": "Selon les mots de."
     },
     {
-      "id": "fr-c1.u06.citas.e013",
+      "id": "fr-c1.u06.citas.e023",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Pour reprendre l'___ de…",
@@ -855,7 +1575,7 @@
       "explanation": "L'expression."
     },
     {
-      "id": "fr-c1.u06.citas.e014",
+      "id": "fr-c1.u06.citas.e024",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Les ___ françaises « ».",
@@ -865,7 +1585,7 @@
       "explanation": "Les guillemets."
     },
     {
-      "id": "fr-c1.u06.citas.e015",
+      "id": "fr-c1.u06.citas.e025",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Je ___ : « … »",
@@ -875,7 +1595,7 @@
       "explanation": "Je cite."
     },
     {
-      "id": "fr-c1.u06.citas.e016",
+      "id": "fr-c1.u06.citas.e026",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Fin de ___.",
@@ -885,7 +1605,7 @@
       "explanation": "Fin de citation."
     },
     {
-      "id": "fr-c1.u06.citas.e017",
+      "id": "fr-c1.u06.citas.e027",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Comme le ___ l'auteur (subraya)…",
@@ -895,7 +1615,7 @@
       "explanation": "Souligner."
     },
     {
-      "id": "fr-c1.u06.citas.e018",
+      "id": "fr-c1.u06.citas.e028",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Ouvrir les ___.",
@@ -905,7 +1625,7 @@
       "explanation": "Ouvrir les guillemets."
     },
     {
-      "id": "fr-c1.u06.citas.e019",
+      "id": "fr-c1.u06.citas.e029",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Pour ___ Montaigne (citar)…",
@@ -915,7 +1635,7 @@
       "explanation": "Pour citer Montaigne."
     },
     {
-      "id": "fr-c1.u06.citas.e020",
+      "id": "fr-c1.u06.citas.e030",
       "conceptId": "fr-c1.u06.citas",
       "type": "gap",
       "prompt": "Une ___ (cita) célèbre.",
@@ -925,7 +1645,7 @@
       "explanation": "Une citation."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e011",
+      "id": "fr-c1.u06.cultura-c1.e021",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Un chef-d'___.",
@@ -935,7 +1655,7 @@
       "explanation": "Un chef-d'œuvre."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e012",
+      "id": "fr-c1.u06.cultura-c1.e022",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "La ___ (alcance) politique du roman.",
@@ -945,7 +1665,7 @@
       "explanation": "La portée."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e013",
+      "id": "fr-c1.u06.cultura-c1.e023",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Le ___ (intención) de l'auteur.",
@@ -955,7 +1675,7 @@
       "explanation": "Le propos."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e014",
+      "id": "fr-c1.u06.cultura-c1.e024",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Un ___ (obra, libro).",
@@ -965,7 +1685,7 @@
       "explanation": "Un ouvrage."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e015",
+      "id": "fr-c1.u06.cultura-c1.e025",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Un huis ___.",
@@ -975,7 +1695,7 @@
       "explanation": "Un huis clos."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e016",
+      "id": "fr-c1.u06.cultura-c1.e026",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Une ___ au cinéma.",
@@ -985,7 +1705,7 @@
       "explanation": "Une adaptation."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e017",
+      "id": "fr-c1.u06.cultura-c1.e027",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Le ___ (desenlace).",
@@ -995,7 +1715,7 @@
       "explanation": "Le dénouement."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e018",
+      "id": "fr-c1.u06.cultura-c1.e028",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "La mise en ___.",
@@ -1005,7 +1725,7 @@
       "explanation": "La mise en scène."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e019",
+      "id": "fr-c1.u06.cultura-c1.e029",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Un ___ (película mala).",
@@ -1015,7 +1735,7 @@
       "explanation": "Un navet."
     },
     {
-      "id": "fr-c1.u06.cultura-c1.e020",
+      "id": "fr-c1.u06.cultura-c1.e030",
       "conceptId": "fr-c1.u06.cultura-c1",
       "type": "gap",
       "prompt": "Le ___ (reparto) du film.",
@@ -1023,6 +1743,306 @@
         "casting"
       ],
       "explanation": "Le casting."
+    },
+    {
+      "id": "fr-c1.u06.critica.e031",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le film souffre de ___ (momentos largos).",
+      "answers": [
+        "longueurs"
+      ],
+      "explanation": "Longueurs."
+    },
+    {
+      "id": "fr-c1.u06.critica.e032",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Une œuvre ___ (irregular).",
+      "answers": [
+        "inégale"
+      ],
+      "explanation": "Inégale."
+    },
+    {
+      "id": "fr-c1.u06.critica.e033",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le roman se lit d'une ___ (de un tirón).",
+      "answers": [
+        "traite"
+      ],
+      "explanation": "D'une traite."
+    },
+    {
+      "id": "fr-c1.u06.critica.e034",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "L'auteur ___ (consigue) à émouvoir.",
+      "answers": [
+        "parvient"
+      ],
+      "explanation": "Parvient."
+    },
+    {
+      "id": "fr-c1.u06.critica.e035",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Un propos ___ (trillado).",
+      "answers": [
+        "convenu"
+      ],
+      "explanation": "Convenu."
+    },
+    {
+      "id": "fr-c1.u06.critica.e036",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Une interprétation ___ (magistral).",
+      "answers": [
+        "magistrale"
+      ],
+      "explanation": "Magistrale."
+    },
+    {
+      "id": "fr-c1.u06.critica.e037",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le film a ___ (envejecido).",
+      "answers": [
+        "vieilli"
+      ],
+      "explanation": "Vieilli."
+    },
+    {
+      "id": "fr-c1.u06.critica.e038",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "On reste sur sa ___.",
+      "answers": [
+        "faim"
+      ],
+      "explanation": "Sur sa faim."
+    },
+    {
+      "id": "fr-c1.u06.critica.e039",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Une réussite ___ (indiscutible).",
+      "answers": [
+        "incontestable"
+      ],
+      "explanation": "Incontestable."
+    },
+    {
+      "id": "fr-c1.u06.critica.e040",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Un film ___ (decepcionante).",
+      "answers": [
+        "décevant"
+      ],
+      "explanation": "Décevant."
+    },
+    {
+      "id": "fr-c1.u06.citas.e031",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Pour ___ (parafrasear) Pascal…",
+      "answers": [
+        "paraphraser"
+      ],
+      "explanation": "Paraphraser."
+    },
+    {
+      "id": "fr-c1.u06.citas.e032",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Selon la ___ de (la fórmula)…",
+      "answers": [
+        "formule"
+      ],
+      "explanation": "La formule."
+    },
+    {
+      "id": "fr-c1.u06.citas.e033",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Comme l'___ (escribía) Voltaire…",
+      "answers": [
+        "écrivait"
+      ],
+      "explanation": "Écrivait."
+    },
+    {
+      "id": "fr-c1.u06.citas.e034",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Une citation ___ (cortada).",
+      "answers": [
+        "tronquée"
+      ],
+      "explanation": "Tronquée."
+    },
+    {
+      "id": "fr-c1.u06.citas.e035",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Je cite de ___.",
+      "answers": [
+        "mémoire"
+      ],
+      "explanation": "De mémoire."
+    },
+    {
+      "id": "fr-c1.u06.citas.e036",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Faire ___ une citation (suya).",
+      "answers": [
+        "sienne"
+      ],
+      "explanation": "Faire sienne."
+    },
+    {
+      "id": "fr-c1.u06.citas.e037",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "L'___ (epígrafe) du roman.",
+      "answers": [
+        "épigraphe"
+      ],
+      "explanation": "L'épigraphe."
+    },
+    {
+      "id": "fr-c1.u06.citas.e038",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Ouvrir les ___ (comillas).",
+      "answers": [
+        "guillemets"
+      ],
+      "explanation": "Les guillemets."
+    },
+    {
+      "id": "fr-c1.u06.citas.e039",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Une ___ (cita) célèbre. (escríbelo)",
+      "answers": [
+        "citation"
+      ],
+      "explanation": "Citation."
+    },
+    {
+      "id": "fr-c1.u06.citas.e040",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Comme le ___ (subraya) l'auteur…",
+      "answers": [
+        "souligne"
+      ],
+      "explanation": "Souligne."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e031",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un long-___ (largometraje).",
+      "answers": [
+        "métrage"
+      ],
+      "explanation": "Long-métrage."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e032",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un roman d'___ (formación).",
+      "answers": [
+        "apprentissage"
+      ],
+      "explanation": "D'apprentissage."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e033",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un ___ (policíaca).",
+      "answers": [
+        "polar"
+      ],
+      "explanation": "Un polar."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e034",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un personnage ___ (secundario).",
+      "answers": [
+        "secondaire"
+      ],
+      "explanation": "Secondaire."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e035",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un ___ (extra de cine).",
+      "answers": [
+        "figurant"
+      ],
+      "explanation": "Un figurant."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e036",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "La palme d'___.",
+      "answers": [
+        "or"
+      ],
+      "explanation": "La palme d'or."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e037",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Une ___ (retrospectiva).",
+      "answers": [
+        "rétrospective"
+      ],
+      "explanation": "Rétrospective."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e038",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un ___ (ensayo literario).",
+      "answers": [
+        "essai"
+      ],
+      "explanation": "Un essai."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e039",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un ___ de poèmes.",
+      "answers": [
+        "recueil"
+      ],
+      "explanation": "Un recueil."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e040",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un court-___ (cortometraje).",
+      "answers": [
+        "métrage"
+      ],
+      "explanation": "Court-métrage."
     }
   ],
   "comprehension": [
