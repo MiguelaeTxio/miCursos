@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u02",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u02.verbos-irregulares.e001",
@@ -6003,6 +6003,482 @@
       "answer": "douchent",
       "why": "se doucher: je me douche, tu te douches, il se douche, nous nous douchons, vous vous douchez, ils se douchent.",
       "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-001",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "8 h 45",
+      "hint": "Il est…",
+      "options": [
+        "dix heures moins le quart",
+        "neuf heures moins le quart",
+        "huit heures et quart"
+      ],
+      "answer": "neuf heures moins le quart",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (neuf heures moins le quart).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-002",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "6 h 40",
+      "hint": "Il est…",
+      "options": [
+        "sept heures moins vingt",
+        "six heures moins vingt",
+        "huit heures moins vingt"
+      ],
+      "answer": "sept heures moins vingt",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (sept heures moins vingt).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-003",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "7 h 10",
+      "hint": "Il est…",
+      "options": [
+        "six heures dix",
+        "sept heures dix",
+        "huit heures dix"
+      ],
+      "answer": "sept heures dix",
+      "why": "Hora y minutos: sept heures dix.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-004",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "4 h",
+      "hint": "Il est…",
+      "options": [
+        "trois heures",
+        "quatre heures et quart",
+        "quatre heures"
+      ],
+      "answer": "quatre heures",
+      "why": "Hora y minutos: quatre heures.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-005",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "2 h 20",
+      "hint": "Il est…",
+      "options": [
+        "trois heures vingt",
+        "trois heures moins dix",
+        "deux heures vingt"
+      ],
+      "answer": "deux heures vingt",
+      "why": "Hora y minutos: deux heures vingt.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-006",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "4 h 30",
+      "hint": "Il est…",
+      "options": [
+        "quatre heures",
+        "quatre heures et demie",
+        "cinq heures et demie"
+      ],
+      "answer": "quatre heures et demie",
+      "why": "y cuarto: et quart; y media: et demie (quatre heures et demie).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-007",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "7 h",
+      "hint": "Il est…",
+      "options": [
+        "huit heures",
+        "sept heures",
+        "sept heures et quart"
+      ],
+      "answer": "sept heures",
+      "why": "Hora y minutos: sept heures.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-008",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "7 h 55",
+      "hint": "Il est…",
+      "options": [
+        "sept heures vingt-cinq",
+        "huit heures moins cinq",
+        "sept heures moins cinq"
+      ],
+      "answer": "huit heures moins cinq",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (huit heures moins cinq).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-009",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "4 h 25",
+      "hint": "Il est…",
+      "options": [
+        "cinq heures moins vingt-cinq",
+        "trois heures vingt-cinq",
+        "quatre heures vingt-cinq"
+      ],
+      "answer": "quatre heures vingt-cinq",
+      "why": "Hora y minutos: quatre heures vingt-cinq.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-010",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "9 h 05",
+      "hint": "Il est…",
+      "options": [
+        "neuf heures cinq",
+        "huit heures cinq",
+        "dix heures cinq"
+      ],
+      "answer": "neuf heures cinq",
+      "why": "Hora y minutos: neuf heures cinq.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-011",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "7 h 15",
+      "hint": "Il est…",
+      "options": [
+        "six heures et quart",
+        "sept heures et quart",
+        "huit heures moins le quart"
+      ],
+      "answer": "sept heures et quart",
+      "why": "y cuarto: et quart; y media: et demie (sept heures et quart).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-012",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "1 h 20",
+      "hint": "Il est…",
+      "options": [
+        "deux heures moins dix",
+        "deux heures vingt",
+        "une heure vingt"
+      ],
+      "answer": "une heure vingt",
+      "why": "Hora y minutos: une heure vingt.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-013",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "2 h 55",
+      "hint": "Il est…",
+      "options": [
+        "deux heures moins cinq",
+        "deux heures cinq",
+        "trois heures moins cinq"
+      ],
+      "answer": "trois heures moins cinq",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (trois heures moins cinq).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-014",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "6 h 50",
+      "hint": "Il est…",
+      "options": [
+        "six heures dix",
+        "six heures vingt",
+        "sept heures moins dix"
+      ],
+      "answer": "sept heures moins dix",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (sept heures moins dix).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-015",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "8 h 15",
+      "hint": "Il est…",
+      "options": [
+        "sept heures et quart",
+        "huit heures et quart",
+        "neuf heures moins le quart"
+      ],
+      "answer": "huit heures et quart",
+      "why": "y cuarto: et quart; y media: et demie (huit heures et quart).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-016",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "1 h 30",
+      "hint": "Il est…",
+      "options": [
+        "deux heures moins le quart",
+        "une heure et demie",
+        "midi et demie"
+      ],
+      "answer": "une heure et demie",
+      "why": "y cuarto: et quart; y media: et demie (une heure et demie).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-017",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "6 h 05",
+      "hint": "Il est…",
+      "options": [
+        "sept heures cinq",
+        "six heures cinq",
+        "cinq heures cinq"
+      ],
+      "answer": "six heures cinq",
+      "why": "Hora y minutos: six heures cinq.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-018",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "9 h 30",
+      "hint": "Il est…",
+      "options": [
+        "dix heures moins le quart",
+        "dix heures et demie",
+        "neuf heures et demie"
+      ],
+      "answer": "neuf heures et demie",
+      "why": "y cuarto: et quart; y media: et demie (neuf heures et demie).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-019",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "7 h 50",
+      "hint": "Il est…",
+      "options": [
+        "sept heures vingt",
+        "sept heures dix",
+        "huit heures moins dix"
+      ],
+      "answer": "huit heures moins dix",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (huit heures moins dix).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-020",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "9 h 25",
+      "hint": "Il est…",
+      "options": [
+        "neuf heures vingt-cinq",
+        "dix heures moins cinq",
+        "dix heures vingt-cinq"
+      ],
+      "answer": "neuf heures vingt-cinq",
+      "why": "Hora y minutos: neuf heures vingt-cinq.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-021",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "1 h",
+      "hint": "Il est…",
+      "options": [
+        "deux heures",
+        "une heure",
+        "une heure et quart"
+      ],
+      "answer": "une heure",
+      "why": "Hora y minutos: une heure.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-022",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "1 h 35",
+      "hint": "Il est…",
+      "options": [
+        "trois heures moins vingt-cinq",
+        "une heure vingt-cinq",
+        "deux heures moins vingt-cinq"
+      ],
+      "answer": "deux heures moins vingt-cinq",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (deux heures moins vingt-cinq).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-023",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "6 h 20",
+      "hint": "Il est…",
+      "options": [
+        "sept heures moins vingt",
+        "six heures vingt",
+        "sept heures vingt"
+      ],
+      "answer": "six heures vingt",
+      "why": "Hora y minutos: six heures vingt.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-024",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "9 h 20",
+      "hint": "Il est…",
+      "options": [
+        "neuf heures vingt",
+        "dix heures moins vingt",
+        "huit heures vingt"
+      ],
+      "answer": "neuf heures vingt",
+      "why": "Hora y minutos: neuf heures vingt.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-025",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "10 h 10",
+      "hint": "Il est…",
+      "options": [
+        "dix heures dix",
+        "neuf heures dix",
+        "onze heures dix"
+      ],
+      "answer": "dix heures dix",
+      "why": "Hora y minutos: dix heures dix.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-026",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "9 h 10",
+      "hint": "Il est…",
+      "options": [
+        "dix heures moins vingt",
+        "neuf heures dix",
+        "dix heures dix"
+      ],
+      "answer": "neuf heures dix",
+      "why": "Hora y minutos: neuf heures dix.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-027",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "1 h 15",
+      "hint": "Il est…",
+      "options": [
+        "deux heures moins le quart",
+        "deux heures et quart",
+        "une heure et quart"
+      ],
+      "answer": "une heure et quart",
+      "why": "y cuarto: et quart; y media: et demie (une heure et quart).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-028",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "2 h 10",
+      "hint": "Il est…",
+      "options": [
+        "trois heures dix",
+        "une heure dix",
+        "deux heures dix"
+      ],
+      "answer": "deux heures dix",
+      "why": "Hora y minutos: deux heures dix.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-029",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "11 h",
+      "hint": "Il est…",
+      "options": [
+        "midi",
+        "dix heures",
+        "onze heures"
+      ],
+      "answer": "onze heures",
+      "why": "Hora y minutos: onze heures.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-030",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "11 h 45",
+      "hint": "Il est…",
+      "options": [
+        "onze heures et quart",
+        "onze heures moins le quart",
+        "midi moins le quart"
+      ],
+      "answer": "midi moins le quart",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (midi moins le quart).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-031",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "12 h",
+      "hint": "Il est…",
+      "options": [
+        "midi",
+        "onze heures",
+        "midi et quart"
+      ],
+      "answer": "midi",
+      "why": "Hora y minutos: midi.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-032",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "12 h 30",
+      "hint": "Il est…",
+      "options": [
+        "onze heures et demie",
+        "une heure et demie",
+        "midi et demie"
+      ],
+      "answer": "midi et demie",
+      "why": "y cuarto: et quart; y media: et demie (midi et demie).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-033",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "11 h 45",
+      "hint": "Il est…",
+      "options": [
+        "midi moins le quart",
+        "onze heures et quart",
+        "onze heures moins le quart"
+      ],
+      "answer": "midi moins le quart",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (midi moins le quart).",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.hora-frecuencia.g-hora-034",
+      "conceptId": "fr-a2.u02.hora-frecuencia",
+      "prompt": "11 h 50",
+      "hint": "Il est…",
+      "options": [
+        "onze heures dix",
+        "onze heures moins dix",
+        "midi moins dix"
+      ],
+      "answer": "midi moins dix",
+      "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (midi moins dix).",
+      "game": "hora"
     }
   ]
 }

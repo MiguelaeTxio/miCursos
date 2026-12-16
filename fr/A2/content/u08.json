@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u08",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u08.preposiciones-lugares.e001",
@@ -4695,6 +4695,426 @@
       "answer": "à",
       "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
       "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-001",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "30/11",
+      "hint": "La date",
+      "options": [
+        "le trente décembre",
+        "le treize novembre",
+        "le trente novembre"
+      ],
+      "answer": "le trente novembre",
+      "why": "Las fechas van con le y el número: le trente novembre; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-002",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "13/4",
+      "hint": "La date",
+      "options": [
+        "le trente avril",
+        "le treize mai",
+        "le treize avril"
+      ],
+      "answer": "le treize avril",
+      "why": "Las fechas van con le y el número: le treize avril; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-003",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "1/5",
+      "hint": "La date",
+      "options": [
+        "le premier mai",
+        "le onze mai",
+        "le premier juin"
+      ],
+      "answer": "le premier mai",
+      "why": "Las fechas van con le y el número: le premier mai; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-004",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "14/7",
+      "hint": "La date",
+      "options": [
+        "le quatorze août",
+        "le quatorze juillet",
+        "le quatre juillet"
+      ],
+      "answer": "le quatorze juillet",
+      "why": "Las fechas van con le y el número: le quatorze juillet; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-005",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "21/3",
+      "hint": "La date",
+      "options": [
+        "le vingt et un avril",
+        "le vingt et un mars",
+        "le vingt mars"
+      ],
+      "answer": "le vingt et un mars",
+      "why": "Las fechas van con le y el número: le vingt et un mars; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-006",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "16/12",
+      "hint": "La date",
+      "options": [
+        "le seize janvier",
+        "le seize décembre",
+        "le six décembre"
+      ],
+      "answer": "le seize décembre",
+      "why": "Las fechas van con le y el número: le seize décembre; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-007",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "4/10",
+      "hint": "La date",
+      "options": [
+        "le quatre octobre",
+        "le quatre novembre",
+        "le quatorze octobre"
+      ],
+      "answer": "le quatre octobre",
+      "why": "Las fechas van con le y el número: le quatre octobre; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-008",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "25/12",
+      "hint": "La date",
+      "options": [
+        "le vingt-six décembre",
+        "le vingt-cinq janvier",
+        "le vingt-cinq décembre"
+      ],
+      "answer": "le vingt-cinq décembre",
+      "why": "Las fechas van con le y el número: le vingt-cinq décembre; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-009",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "12/1",
+      "hint": "La date",
+      "options": [
+        "le deux janvier",
+        "le douze février",
+        "le douze janvier"
+      ],
+      "answer": "le douze janvier",
+      "why": "Las fechas van con le y el número: le douze janvier; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-010",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "31/8",
+      "hint": "La date",
+      "options": [
+        "le trente et un septembre",
+        "le trente et un août",
+        "le treize août"
+      ],
+      "answer": "le trente et un août",
+      "why": "Las fechas van con le y el número: le trente et un août; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-011",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "17/6",
+      "hint": "La date",
+      "options": [
+        "le dix-sept juin",
+        "le sept juin",
+        "le dix-sept juillet"
+      ],
+      "answer": "le dix-sept juin",
+      "why": "Las fechas van con le y el número: le dix-sept juin; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-012",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "6/2",
+      "hint": "La date",
+      "options": [
+        "le six février",
+        "le seize février",
+        "le six mars"
+      ],
+      "answer": "le six février",
+      "why": "Las fechas van con le y el número: le six février; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-013",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "19/9",
+      "hint": "La date",
+      "options": [
+        "le neuf septembre",
+        "le dix-neuf septembre",
+        "le dix-neuf octobre"
+      ],
+      "answer": "le dix-neuf septembre",
+      "why": "Las fechas van con le y el número: le dix-neuf septembre; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-014",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "8/5",
+      "hint": "La date",
+      "options": [
+        "le huit juin",
+        "le dix-huit mai",
+        "le huit mai"
+      ],
+      "answer": "le huit mai",
+      "why": "Las fechas van con le y el número: le huit mai; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-015",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "2/4",
+      "hint": "La date",
+      "options": [
+        "le douze avril",
+        "le deux avril",
+        "le deux mai"
+      ],
+      "answer": "le deux avril",
+      "why": "Las fechas van con le y el número: le deux avril; el día 1 es «le premier».",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-016",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "70 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingts euros",
+        "soixante-dix euros",
+        "soixante euros"
+      ],
+      "answer": "soixante-dix euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: soixante-dix.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-017",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "80 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingts euros",
+        "soixante-dix euros",
+        "quatre-vingt-dix euros"
+      ],
+      "answer": "quatre-vingts euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingts.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-018",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "90 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-dix euros",
+        "quatre-vingts euros",
+        "soixante-dix euros"
+      ],
+      "answer": "quatre-vingt-dix euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingt-dix.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-019",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "75 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-quinze euros",
+        "soixante-quinze euros",
+        "soixante-cinq euros"
+      ],
+      "answer": "soixante-quinze euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: soixante-quinze.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-020",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "92 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-deux euros",
+        "quatre-vingt-douze euros",
+        "soixante-douze euros"
+      ],
+      "answer": "quatre-vingt-douze euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingt-douze.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-021",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "71 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-onze euros",
+        "soixante et onze euros",
+        "soixante et un euros"
+      ],
+      "answer": "soixante et onze euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: soixante et onze.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-022",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "66 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-six euros",
+        "soixante-six euros",
+        "soixante-seize euros"
+      ],
+      "answer": "soixante-six euros",
+      "why": "soixante-six.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-023",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "18 €",
+      "hint": "Le prix",
+      "options": [
+        "dix-huit euros",
+        "quatre-vingts euros",
+        "huit euros"
+      ],
+      "answer": "dix-huit euros",
+      "why": "dix-huit.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-024",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "81 €",
+      "hint": "Le prix",
+      "options": [
+        "soixante et onze euros",
+        "quatre-vingt-onze euros",
+        "quatre-vingt-un euros"
+      ],
+      "answer": "quatre-vingt-un euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingt-un.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-025",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "97 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-dix-sept euros",
+        "soixante-dix-sept euros",
+        "quatre-vingt-sept euros"
+      ],
+      "answer": "quatre-vingt-dix-sept euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingt-dix-sept.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-026",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "60 €",
+      "hint": "Le prix",
+      "options": [
+        "soixante euros",
+        "soixante-dix euros",
+        "seize euros"
+      ],
+      "answer": "soixante euros",
+      "why": "soixante.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-027",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "84 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-quatorze euros",
+        "quatre-vingt-quatre euros",
+        "soixante-quatorze euros"
+      ],
+      "answer": "quatre-vingt-quatre euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingt-quatre.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-028",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "15 €",
+      "hint": "Le prix",
+      "options": [
+        "quinze euros",
+        "cinquante euros",
+        "cinq euros"
+      ],
+      "answer": "quinze euros",
+      "why": "quinze.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-029",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "13 €",
+      "hint": "Le prix",
+      "options": [
+        "treize euros",
+        "trois euros",
+        "trente euros"
+      ],
+      "answer": "treize euros",
+      "why": "treize.",
+      "game": "hora"
+    },
+    {
+      "id": "fr-a2.u08.fechas-precios.g-hora-030",
+      "conceptId": "fr-a2.u08.fechas-precios",
+      "prompt": "99 €",
+      "hint": "Le prix",
+      "options": [
+        "quatre-vingt-dix-neuf euros",
+        "soixante-dix-neuf euros",
+        "quatre-vingt-neuf euros"
+      ],
+      "answer": "quatre-vingt-dix-neuf euros",
+      "why": "Del 70 al 99 se cuenta con soixante y quatre-vingt: quatre-vingt-dix-neuf.",
+      "game": "hora"
     }
   ]
 }
