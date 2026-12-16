@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u03",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c2.u03.frase-nominal.e001",
@@ -966,6 +966,966 @@
     {
       "id": "fr-c2.u03.frase-nominal.e011",
       "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Le gouvernement a annoncé de nouvelles mesures» en titular:",
+      "options": [
+        {
+          "text": "Nouvelles mesures du gouvernement",
+          "correct": true
+        },
+        {
+          "text": "Gouvernement annoncer mesures",
+          "why": "No es nominal correcto."
+        },
+        {
+          "text": "Annoncé le gouvernement",
+          "why": "No es titular."
+        },
+        {
+          "text": "Le gouvernement annonçant",
+          "why": "No es nominal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e012",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Les salaires vont augmenter» en titular:",
+      "options": [
+        {
+          "text": "Hausse des salaires en vue",
+          "correct": true
+        },
+        {
+          "text": "Salaires augmenter",
+          "why": "No es nominal."
+        },
+        {
+          "text": "Augmentant salaires",
+          "why": "No existe."
+        },
+        {
+          "text": "Les salaires hausse",
+          "why": "Orden incorrecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e013",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Le pont s'est effondré» en titular:",
+      "options": [
+        {
+          "text": "Effondrement du pont",
+          "correct": true
+        },
+        {
+          "text": "Effondrer le pont",
+          "why": "Es verbo."
+        },
+        {
+          "text": "Pont effondrant",
+          "why": "No existe."
+        },
+        {
+          "text": "L'effondré pont",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e014",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "La frase nominal en la literatura sirve para…",
+      "options": [
+        {
+          "text": "crear un ritmo seco y visual",
+          "correct": true
+        },
+        {
+          "text": "alargar la frase",
+          "why": "Es seco."
+        },
+        {
+          "text": "explicar causas",
+          "why": "Es visual."
+        },
+        {
+          "text": "dar órdenes",
+          "why": "Es visual."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e015",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Défense d'entrer.» es…",
+      "options": [
+        {
+          "text": "una frase nominal de prohibición",
+          "correct": true
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es prohibición."
+        },
+        {
+          "text": "un error",
+          "why": "Es correcta."
+        },
+        {
+          "text": "una frase familiar",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e016",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Les élèves ont réussi en masse» en titular:",
+      "options": [
+        {
+          "text": "Réussite massive des élèves",
+          "correct": true
+        },
+        {
+          "text": "Réussir élèves",
+          "why": "No es nominal."
+        },
+        {
+          "text": "Élèves réussissant",
+          "why": "No existe."
+        },
+        {
+          "text": "La masse réussie",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e017",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Il fait très froid à Paris» en titular:",
+      "options": [
+        {
+          "text": "Grand froid sur Paris",
+          "correct": true
+        },
+        {
+          "text": "Faire froid Paris",
+          "why": "No es nominal."
+        },
+        {
+          "text": "Paris froidir",
+          "why": "No existe."
+        },
+        {
+          "text": "Froidement Paris",
+          "why": "No es titular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e018",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«On a retrouvé l'enfant» en titular:",
+      "options": [
+        {
+          "text": "L'enfant retrouvé",
+          "correct": true
+        },
+        {
+          "text": "Retrouver l'enfant",
+          "why": "Es infinitivo."
+        },
+        {
+          "text": "Enfant retrouvant",
+          "why": "No existe."
+        },
+        {
+          "text": "Le retrouvé enfant",
+          "why": "Orden incorrecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e019",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "En un titular, el participio solo («L'enfant retrouvé») equivale a…",
+      "options": [
+        {
+          "text": "una pasiva sin auxiliar",
+          "correct": true
+        },
+        {
+          "text": "una orden",
+          "why": "Es pasiva."
+        },
+        {
+          "text": "un futuro",
+          "why": "Es pasiva."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es pasiva."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e020",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Ouverture des soldes mercredi» equivale a…",
+      "options": [
+        {
+          "text": "Les soldes ouvrent mercredi",
+          "correct": true
+        },
+        {
+          "text": "Les soldes sont fermés",
+          "why": "Es apertura."
+        },
+        {
+          "text": "On a ouvert hier",
+          "why": "Es mercredi."
+        },
+        {
+          "text": "Ouvrez mercredi",
+          "why": "Es aviso."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e011",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "Une fois le contrat ___, les travaux commencèrent.",
+      "options": [
+        {
+          "text": "signé",
+          "correct": true
+        },
+        {
+          "text": "signant",
+          "why": "Construcción absoluta: participio pasado."
+        },
+        {
+          "text": "signer",
+          "why": "Participio."
+        },
+        {
+          "text": "signée",
+          "why": "Contrat es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e012",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "___ par le bruit, le garçon se réveilla.",
+      "options": [
+        {
+          "text": "Effrayé",
+          "correct": true
+        },
+        {
+          "text": "Effrayant",
+          "why": "Él sufre: participio pasado."
+        },
+        {
+          "text": "Effrayer",
+          "why": "Participio."
+        },
+        {
+          "text": "Effrayée",
+          "why": "Garçon es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e013",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Partie avant l'aube, elle arriva à midi» expresa…",
+      "options": [
+        {
+          "text": "anterioridad",
+          "correct": true
+        },
+        {
+          "text": "simultaneidad",
+          "why": "Partie: anterior."
+        },
+        {
+          "text": "causa sola",
+          "why": "Tiempo."
+        },
+        {
+          "text": "finalidad",
+          "why": "Tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e014",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "¿Cuál es incorrecta (sujeto distinto)?",
+      "options": [
+        {
+          "text": "En attendant le bus, la pluie tomba.",
+          "correct": true
+        },
+        {
+          "text": "En attendant le bus, il lisait.",
+          "why": "Es correcta."
+        },
+        {
+          "text": "Attendant le bus, il lisait.",
+          "why": "Es correcta."
+        },
+        {
+          "text": "Il lisait en attendant le bus.",
+          "why": "Es correcta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e015",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Sitôt arrivé, il se coucha» significa…",
+      "options": [
+        {
+          "text": "nada más llegar, se acostó",
+          "correct": true
+        },
+        {
+          "text": "llegó tarde",
+          "why": "Es nada más llegar."
+        },
+        {
+          "text": "siempre llegaba",
+          "why": "Es nada más llegar."
+        },
+        {
+          "text": "si llegaba",
+          "why": "Es nada más llegar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e016",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«La nuit tombée, ils allumèrent un feu» es…",
+      "options": [
+        {
+          "text": "construcción absoluta",
+          "correct": true
+        },
+        {
+          "text": "pasiva",
+          "why": "Es absoluta."
+        },
+        {
+          "text": "gerundio",
+          "why": "Es absoluta."
+        },
+        {
+          "text": "error",
+          "why": "Es correcta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e017",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "___ à la hâte, la lettre contenait des fautes.",
+      "options": [
+        {
+          "text": "Écrite",
+          "correct": true
+        },
+        {
+          "text": "Écrivant",
+          "why": "La carta es escrita: participio pasado."
+        },
+        {
+          "text": "Écrit",
+          "why": "Concuerda con lettre."
+        },
+        {
+          "text": "Écrire",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e018",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Tout en souriant, il refusa» expresa…",
+      "options": [
+        {
+          "text": "simultaneidad con matiz de oposición",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Oposición."
+        },
+        {
+          "text": "finalidad",
+          "why": "Oposición."
+        },
+        {
+          "text": "consecuencia",
+          "why": "Oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e019",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "___ de tous, il dut démissionner (abandonado).",
+      "options": [
+        {
+          "text": "Abandonné",
+          "correct": true
+        },
+        {
+          "text": "Abandonnant",
+          "why": "Él sufre: participio pasado."
+        },
+        {
+          "text": "Abandonner",
+          "why": "Participio."
+        },
+        {
+          "text": "En abandonnant",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e020",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Ceci dit» y «cela fait» son…",
+      "options": [
+        {
+          "text": "construcciones participiales fijas",
+          "correct": true
+        },
+        {
+          "text": "errores",
+          "why": "Son correctas."
+        },
+        {
+          "text": "pasivas",
+          "why": "Son fijas."
+        },
+        {
+          "text": "subjuntivos",
+          "why": "Son participiales."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e011",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«C'est en forgeant qu'on devient forgeron» usa…",
+      "options": [
+        {
+          "text": "una estructura sentenciosa",
+          "correct": true
+        },
+        {
+          "text": "una anáfora",
+          "why": "Es sentencia."
+        },
+        {
+          "text": "un quiasmo",
+          "why": "Es sentencia."
+        },
+        {
+          "text": "una litote",
+          "why": "Es sentencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e012",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Il faut vivre pour aimer et aimer pour vivre» es…",
+      "options": [
+        {
+          "text": "un quiasmo",
+          "correct": true
+        },
+        {
+          "text": "una anáfora",
+          "why": "AB / BA."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "AB / BA."
+        },
+        {
+          "text": "una litote",
+          "why": "AB / BA."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e013",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "La «polysyndète» repite…",
+      "options": [
+        {
+          "text": "la conjunción (et… et… et)",
+          "correct": true
+        },
+        {
+          "text": "el sujeto",
+          "why": "Repite la conjunción."
+        },
+        {
+          "text": "el verbo",
+          "why": "La conjunción."
+        },
+        {
+          "text": "nada",
+          "why": "La conjunción."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e014",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "El «asyndète» suprime…",
+      "options": [
+        {
+          "text": "las conjunciones",
+          "correct": true
+        },
+        {
+          "text": "los verbos",
+          "why": "Las conjunciones."
+        },
+        {
+          "text": "los sujetos",
+          "why": "Las conjunciones."
+        },
+        {
+          "text": "los adjetivos",
+          "why": "Las conjunciones."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e015",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Je suis venu, j'ai vu, j'ai vaincu» es…",
+      "options": [
+        {
+          "text": "un asíndeton con ritmo ternario",
+          "correct": true
+        },
+        {
+          "text": "una polisíndeton",
+          "why": "No hay et."
+        },
+        {
+          "text": "un quiasmo",
+          "why": "Es asíndeton."
+        },
+        {
+          "text": "una litote",
+          "why": "Es asíndeton."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e016",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "La «gradation» ordena…",
+      "options": [
+        {
+          "text": "de menor a mayor intensidad",
+          "correct": true
+        },
+        {
+          "text": "al azar",
+          "why": "Por intensidad."
+        },
+        {
+          "text": "alfabéticamente",
+          "why": "Por intensidad."
+        },
+        {
+          "text": "por fechas",
+          "why": "Por intensidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e017",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Ni… ni… ni…» repetido es…",
+      "options": [
+        {
+          "text": "una polisíndeton negativa",
+          "correct": true
+        },
+        {
+          "text": "un asíndeton",
+          "why": "Repite ni."
+        },
+        {
+          "text": "un quiasmo",
+          "why": "Repite ni."
+        },
+        {
+          "text": "una litote",
+          "why": "Repite ni."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e018",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "El efecto de la anáfora en un discurso político es…",
+      "options": [
+        {
+          "text": "insistir y movilizar",
+          "correct": true
+        },
+        {
+          "text": "atenuar",
+          "why": "Insiste."
+        },
+        {
+          "text": "confundir",
+          "why": "Insiste."
+        },
+        {
+          "text": "abreviar",
+          "why": "Insiste."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e019",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Plus… plus…» («Plus on est de fous, plus on rit») es…",
+      "options": [
+        {
+          "text": "un paralelismo proporcional",
+          "correct": true
+        },
+        {
+          "text": "una anáfora sola",
+          "why": "Es paralelismo."
+        },
+        {
+          "text": "un quiasmo",
+          "why": "Es paralelismo."
+        },
+        {
+          "text": "un error",
+          "why": "Es correcto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e020",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "La anadiplosis repite…",
+      "options": [
+        {
+          "text": "la última palabra de una frase al inicio de la siguiente",
+          "correct": true
+        },
+        {
+          "text": "la primera palabra de cada frase",
+          "why": "Es la anáfora."
+        },
+        {
+          "text": "la conjunción",
+          "why": "Es la polisíndeton."
+        },
+        {
+          "text": "el orden invertido",
+          "why": "Es el quiasmo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e011",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Elle s'est vu ___ la porte au nez.",
+      "options": [
+        {
+          "text": "claquer",
+          "correct": true
+        },
+        {
+          "text": "claquée",
+          "why": "Se voir + infinitivo."
+        },
+        {
+          "text": "claqué",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "claquant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e012",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Se voir + participio» («il s'est vu obligé») expresa…",
+      "options": [
+        {
+          "text": "una situación sufrida",
+          "correct": true
+        },
+        {
+          "text": "una acción voluntaria",
+          "why": "Es sufrida."
+        },
+        {
+          "text": "un futuro",
+          "why": "Es sufrida."
+        },
+        {
+          "text": "una orden",
+          "why": "Es sufrida."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e013",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Il s'est vu ___ de partir.",
+      "options": [
+        {
+          "text": "obligé",
+          "correct": true
+        },
+        {
+          "text": "obligeait",
+          "why": "Participio pasado: se voir obligé."
+        },
+        {
+          "text": "obligeant",
+          "why": "Participio pasado."
+        },
+        {
+          "text": "obligés",
+          "why": "Es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e014",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Ils se sont fait avoir» (familiar) significa…",
+      "options": [
+        {
+          "text": "les engañaron",
+          "correct": true
+        },
+        {
+          "text": "se hicieron con algo",
+          "why": "Les engañaron."
+        },
+        {
+          "text": "se tuvieron",
+          "why": "Les engañaron."
+        },
+        {
+          "text": "se hicieron ricos",
+          "why": "Les engañaron."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e015",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Pasiva con «on»: «On a volé ma voiture» frente a «Ma voiture a été volée»:",
+      "options": [
+        {
+          "text": "misma idea, distinto foco",
+          "correct": true
+        },
+        {
+          "text": "sentidos opuestos",
+          "why": "Misma idea."
+        },
+        {
+          "text": "la segunda es familiar",
+          "why": "Es neutra."
+        },
+        {
+          "text": "la primera es incorrecta",
+          "why": "Es correcta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e016",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "La pasiva sin agente se usa para…",
+      "options": [
+        {
+          "text": "ocultar o ignorar al responsable",
+          "correct": true
+        },
+        {
+          "text": "insistir en el responsable",
+          "why": "Lo oculta."
+        },
+        {
+          "text": "expresar futuro",
+          "why": "Lo oculta."
+        },
+        {
+          "text": "dar órdenes",
+          "why": "Lo oculta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e017",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Ce genre de chose ne se ___ pas.",
+      "options": [
+        {
+          "text": "dit",
+          "correct": true
+        },
+        {
+          "text": "dire",
+          "why": "Conjugado."
+        },
+        {
+          "text": "dite",
+          "why": "Pasiva pronominal: se dit."
+        },
+        {
+          "text": "disant",
+          "why": "Conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e018",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Le musée sera ___ au public en mai.",
+      "options": [
+        {
+          "text": "ouvert",
+          "correct": true
+        },
+        {
+          "text": "ouvrit",
+          "why": "Es passé simple."
+        },
+        {
+          "text": "ouvrant",
+          "why": "Participio pasado."
+        },
+        {
+          "text": "ouverte",
+          "why": "Musée es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e019",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Elles se sont laissé ___ (convencer).",
+      "options": [
+        {
+          "text": "convaincre",
+          "correct": true
+        },
+        {
+          "text": "convaincues",
+          "why": "Se laisser + infinitivo."
+        },
+        {
+          "text": "convaincu",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "convainquant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e020",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Il a été fait chevalier» significa…",
+      "options": [
+        {
+          "text": "fue nombrado caballero",
+          "correct": true
+        },
+        {
+          "text": "hizo de caballero",
+          "why": "Es nombrado."
+        },
+        {
+          "text": "se disfrazó",
+          "why": "Es nombrado."
+        },
+        {
+          "text": "fabricó un caballero",
+          "why": "Es nombrado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e021",
+      "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (huelga) générale demain.",
       "answers": [
@@ -974,7 +1934,7 @@
       "explanation": "Grève."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e012",
+      "id": "fr-c2.u03.frase-nominal.e022",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (dimisión) du ministre.",
@@ -984,7 +1944,7 @@
       "explanation": "Démission."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e013",
+      "id": "fr-c2.u03.frase-nominal.e023",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "Forte ___ (subida) des prix.",
@@ -994,7 +1954,7 @@
       "explanation": "Hausse."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e014",
+      "id": "fr-c2.u03.frase-nominal.e024",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (detención) du suspect.",
@@ -1004,7 +1964,7 @@
       "explanation": "Arrestation."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e015",
+      "id": "fr-c2.u03.frase-nominal.e025",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (fracaso) des négociations.",
@@ -1014,7 +1974,7 @@
       "explanation": "Échec."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e016",
+      "id": "fr-c2.u03.frase-nominal.e026",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (prohibición) de fumer.",
@@ -1024,7 +1984,7 @@
       "explanation": "Interdiction."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e017",
+      "id": "fr-c2.u03.frase-nominal.e027",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "Silence ___ dans la salle.",
@@ -1034,7 +1994,7 @@
       "explanation": "Total."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e018",
+      "id": "fr-c2.u03.frase-nominal.e028",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "Nuit ___. Pas un bruit.",
@@ -1044,7 +2004,7 @@
       "explanation": "Noire."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e019",
+      "id": "fr-c2.u03.frase-nominal.e029",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (cierre) de l'usine.",
@@ -1054,7 +2014,7 @@
       "explanation": "Fermeture."
     },
     {
-      "id": "fr-c2.u03.frase-nominal.e020",
+      "id": "fr-c2.u03.frase-nominal.e030",
       "conceptId": "fr-c2.u03.frase-nominal",
       "type": "gap",
       "prompt": "___ (llegada) du printemps.",
@@ -1064,7 +2024,7 @@
       "explanation": "Arrivée."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e011",
+      "id": "fr-c2.u03.participio-desprendido.e021",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "___ (llegar) à la gare, il comprit.",
@@ -1074,7 +2034,7 @@
       "explanation": "Arrivé."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e012",
+      "id": "fr-c2.u03.participio-desprendido.e022",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "___ (habiendo) terminé, il sortit.",
@@ -1084,7 +2044,7 @@
       "explanation": "Ayant."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e013",
+      "id": "fr-c2.u03.participio-desprendido.e023",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "___ (estando) malade, il resta.",
@@ -1094,7 +2054,7 @@
       "explanation": "Étant."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e014",
+      "id": "fr-c2.u03.participio-desprendido.e024",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "Tout en ___ (reconocer) ses torts…",
@@ -1104,7 +2064,7 @@
       "explanation": "Reconnaissant."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e015",
+      "id": "fr-c2.u03.participio-desprendido.e025",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "Une fois la décision ___ (tomada)…",
@@ -1114,7 +2074,7 @@
       "explanation": "Prise."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e016",
+      "id": "fr-c2.u03.participio-desprendido.e026",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "Le repas ___ (terminado)…",
@@ -1124,7 +2084,7 @@
       "explanation": "Terminé."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e017",
+      "id": "fr-c2.u03.participio-desprendido.e027",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "___ (nacido) en Bretagne, il aimait la mer.",
@@ -1134,7 +2094,7 @@
       "explanation": "Né."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e018",
+      "id": "fr-c2.u03.participio-desprendido.e028",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "___ (partidas) tôt, elles arrivèrent.",
@@ -1144,7 +2104,7 @@
       "explanation": "Parties."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e019",
+      "id": "fr-c2.u03.participio-desprendido.e029",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "___ (cansada), elle dormit.",
@@ -1154,7 +2114,7 @@
       "explanation": "Fatiguée."
     },
     {
-      "id": "fr-c2.u03.participio-desprendido.e020",
+      "id": "fr-c2.u03.participio-desprendido.e030",
       "conceptId": "fr-c2.u03.participio-desprendido",
       "type": "gap",
       "prompt": "Les travaux ___ (acabados), on déménagea.",
@@ -1165,7 +2125,7 @@
       "explanation": "Finis."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e011",
+      "id": "fr-c2.u03.paralelismo-anafora.e021",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "La ___ (anáfora).",
@@ -1175,7 +2135,7 @@
       "explanation": "L'anaphore."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e012",
+      "id": "fr-c2.u03.paralelismo-anafora.e022",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "Le ___ (paralelismo).",
@@ -1185,7 +2145,7 @@
       "explanation": "Le parallélisme."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e013",
+      "id": "fr-c2.u03.paralelismo-anafora.e023",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "L'___ (epífora).",
@@ -1195,7 +2155,7 @@
       "explanation": "L'épiphore."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e014",
+      "id": "fr-c2.u03.paralelismo-anafora.e024",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "Le ___ (quiasmo).",
@@ -1205,7 +2165,7 @@
       "explanation": "Le chiasme."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e015",
+      "id": "fr-c2.u03.paralelismo-anafora.e025",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "L'___ (enumeración).",
@@ -1215,7 +2175,7 @@
       "explanation": "L'énumération."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e016",
+      "id": "fr-c2.u03.paralelismo-anafora.e026",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "Le rythme ___ (ternario).",
@@ -1225,7 +2185,7 @@
       "explanation": "Ternaire."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e017",
+      "id": "fr-c2.u03.paralelismo-anafora.e027",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "___ on lit, plus on comprend.",
@@ -1235,7 +2195,7 @@
       "explanation": "Plus… plus."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e018",
+      "id": "fr-c2.u03.paralelismo-anafora.e028",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "Ni oubli, ___ pardon.",
@@ -1245,7 +2205,7 @@
       "explanation": "Ni… ni."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e019",
+      "id": "fr-c2.u03.paralelismo-anafora.e029",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "Manger pour vivre et non vivre pour ___.",
@@ -1255,7 +2215,7 @@
       "explanation": "Quiasmo."
     },
     {
-      "id": "fr-c2.u03.paralelismo-anafora.e020",
+      "id": "fr-c2.u03.paralelismo-anafora.e030",
       "conceptId": "fr-c2.u03.paralelismo-anafora",
       "type": "gap",
       "prompt": "Nous voulons la paix, nous ___ la justice.",
@@ -1265,7 +2225,7 @@
       "explanation": "Anáfora."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e011",
+      "id": "fr-c2.u03.pasiva-c2.e021",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Elle s'est vu ___ (offrir) un poste.",
@@ -1275,7 +2235,7 @@
       "explanation": "Infinitivo."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e012",
+      "id": "fr-c2.u03.pasiva-c2.e022",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Il s'est vu ___ (refuser) l'entrée.",
@@ -1285,7 +2245,7 @@
       "explanation": "Infinitivo."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e013",
+      "id": "fr-c2.u03.pasiva-c2.e023",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "La décision a été ___ (tomar).",
@@ -1295,7 +2255,7 @@
       "explanation": "Prise."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e014",
+      "id": "fr-c2.u03.pasiva-c2.e024",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Il s'est fait ___ (robar) son sac.",
@@ -1305,7 +2265,7 @@
       "explanation": "Se faire + infinitivo."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e015",
+      "id": "fr-c2.u03.pasiva-c2.e025",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Ce vin se ___ (beber) frais.",
@@ -1315,7 +2275,7 @@
       "explanation": "Se boit."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e016",
+      "id": "fr-c2.u03.pasiva-c2.e026",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Les résultats seront ___ (publicar).",
@@ -1325,7 +2285,7 @@
       "explanation": "Publiés."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e017",
+      "id": "fr-c2.u03.pasiva-c2.e027",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Il se ___ (deja) convaincre.",
@@ -1335,7 +2295,7 @@
       "explanation": "Se laisser."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e018",
+      "id": "fr-c2.u03.pasiva-c2.e028",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "La loi a été ___ (votar) hier.",
@@ -1345,7 +2305,7 @@
       "explanation": "Votée."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e019",
+      "id": "fr-c2.u03.pasiva-c2.e029",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Elles se sont vu ___ (remettre) un prix.",
@@ -1355,7 +2315,7 @@
       "explanation": "Infinitivo."
     },
     {
-      "id": "fr-c2.u03.pasiva-c2.e020",
+      "id": "fr-c2.u03.pasiva-c2.e030",
       "conceptId": "fr-c2.u03.pasiva-c2",
       "type": "gap",
       "prompt": "Ça ne se ___ (hace) pas.",
@@ -1363,6 +2323,406 @@
         "fait"
       ],
       "explanation": "Ça ne se fait pas."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e031",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "Nouvelles ___ (medidas) du gouvernement.",
+      "answers": [
+        "mesures"
+      ],
+      "explanation": "Mesures."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e032",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (subida) des salaires en vue.",
+      "answers": [
+        "Hausse"
+      ],
+      "explanation": "Hausse."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e033",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (hundimiento) du pont.",
+      "answers": [
+        "Effondrement"
+      ],
+      "explanation": "Effondrement."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e034",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ d'entrer (prohibido).",
+      "answers": [
+        "Défense"
+      ],
+      "explanation": "Défense."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e035",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ massive des élèves (éxito).",
+      "answers": [
+        "Réussite"
+      ],
+      "explanation": "Réussite."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e036",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "Grand ___ sur Paris.",
+      "answers": [
+        "froid"
+      ],
+      "explanation": "Froid."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e037",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "L'enfant ___ (encontrado).",
+      "answers": [
+        "retrouvé"
+      ],
+      "explanation": "Retrouvé."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e038",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (apertura) des soldes mercredi.",
+      "answers": [
+        "Ouverture"
+      ],
+      "explanation": "Ouverture."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e039",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (victoria) de l'équipe de France.",
+      "answers": [
+        "Victoire"
+      ],
+      "explanation": "Victoire."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e040",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (llegada) du Tour à Paris.",
+      "answers": [
+        "Arrivée"
+      ],
+      "explanation": "Arrivée."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e031",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Une fois le contrat ___ (signer)…",
+      "answers": [
+        "signé"
+      ],
+      "explanation": "Signé."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e032",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (asustado) par le bruit, il se réveilla.",
+      "answers": [
+        "Effrayé"
+      ],
+      "explanation": "Effrayé."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e033",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (partida) avant l'aube, elle arriva.",
+      "answers": [
+        "Partie"
+      ],
+      "explanation": "Partie."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e034",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Sitôt ___ (llegado), il se coucha.",
+      "answers": [
+        "arrivé"
+      ],
+      "explanation": "Arrivé."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e035",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "La nuit ___ (caída), ils firent un feu.",
+      "answers": [
+        "tombée"
+      ],
+      "explanation": "Tombée."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e036",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Tout en ___ (sonreír), il refusa.",
+      "answers": [
+        "souriant"
+      ],
+      "explanation": "Souriant."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e037",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (abandonado) de tous, il partit.",
+      "answers": [
+        "Abandonné"
+      ],
+      "explanation": "Abandonné."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e038",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Cela ___ (hecho), on passa à table.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Cela fait."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e039",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Les invités ___ (partidos), on rangea.",
+      "answers": [
+        "partis"
+      ],
+      "explanation": "Partis."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e040",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (habiendo) compris, elle se tut.",
+      "answers": [
+        "Ayant"
+      ],
+      "explanation": "Ayant."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e031",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "C'est en forgeant qu'on devient ___.",
+      "answers": [
+        "forgeron"
+      ],
+      "explanation": "Forgeron."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e032",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Vivre pour aimer et aimer pour ___.",
+      "answers": [
+        "vivre"
+      ],
+      "explanation": "Quiasmo."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e033",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "La ___ (polisíndeton).",
+      "answers": [
+        "polysyndète"
+      ],
+      "explanation": "Polysyndète."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e034",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "L'___ (asíndeton).",
+      "answers": [
+        "asyndète"
+      ],
+      "explanation": "Asyndète."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e035",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Je suis venu, j'ai vu, j'ai ___.",
+      "answers": [
+        "vaincu"
+      ],
+      "explanation": "Vaincu."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e036",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "La ___ (gradación).",
+      "answers": [
+        "gradation"
+      ],
+      "explanation": "Gradation."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e037",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Plus on est de fous, plus on ___.",
+      "answers": [
+        "rit"
+      ],
+      "explanation": "Rit."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e038",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "L'___ (epífora). (escríbelo)",
+      "answers": [
+        "épiphore"
+      ],
+      "explanation": "Épiphore."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e039",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Ni or ___ argent.",
+      "answers": [
+        "ni"
+      ],
+      "explanation": "Ni."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e040",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Le ___ (quiasmo). (escríbelo)",
+      "answers": [
+        "chiasme"
+      ],
+      "explanation": "Chiasme."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e031",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Elle s'est vu ___ (claquer) la porte au nez.",
+      "answers": [
+        "claquer"
+      ],
+      "explanation": "Claquer."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e032",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Il s'est vu ___ (obligar) de partir.",
+      "answers": [
+        "obligé"
+      ],
+      "explanation": "Obligé."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e033",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Ils se sont fait ___ (engañar, familiar).",
+      "answers": [
+        "avoir"
+      ],
+      "explanation": "Se faire avoir."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e034",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Ma voiture a été ___ (voler).",
+      "answers": [
+        "volée"
+      ],
+      "explanation": "Volée."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e035",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Ça ne se ___ (dire) pas.",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Se dit."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e036",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Le musée sera ___ (ouvrir) en mai.",
+      "answers": [
+        "ouvert"
+      ],
+      "explanation": "Ouvert."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e037",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Elles se sont laissé ___ (convaincre).",
+      "answers": [
+        "convaincre"
+      ],
+      "explanation": "Convaincre."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e038",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Il a été ___ (hacer) chevalier.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Fait."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e039",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "La loi a été ___ (adopter) hier.",
+      "answers": [
+        "adoptée"
+      ],
+      "explanation": "Adoptée."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e040",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Les coupables seront ___ (punir).",
+      "answers": [
+        "punis"
+      ],
+      "explanation": "Punis."
     }
   ],
   "comprehension": [
