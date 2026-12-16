@@ -1,0 +1,2007 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u11",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-b1.u11.negaciones-b1.e001",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "«Je n'ai qu'une heure» significa…",
+      "options": [
+        {
+          "text": "solo tengo una hora",
+          "correct": true
+        },
+        {
+          "text": "no tengo una hora",
+          "why": "Ne… que: solo."
+        },
+        {
+          "text": "tengo más de una hora",
+          "why": "Ne… que: solo."
+        },
+        {
+          "text": "no tengo ni una hora",
+          "why": "Ne… que: solo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e002",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "No tiene ni coche ni bici:",
+      "options": [
+        {
+          "text": "Il n'a ni voiture ni vélo.",
+          "correct": true
+        },
+        {
+          "text": "Il n'a pas voiture ni vélo.",
+          "why": "Ne… ni… ni."
+        },
+        {
+          "text": "Il a ni voiture ni vélo.",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Il n'a ni voiture et vélo.",
+          "why": "Ni… ni, no ni… et."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e003",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "No lo encuentro en ninguna parte:",
+      "options": [
+        {
+          "text": "Je ne le trouve nulle part.",
+          "correct": true
+        },
+        {
+          "text": "Je ne le trouve aucune part.",
+          "why": "Nulle part."
+        },
+        {
+          "text": "Je le trouve nulle part.",
+          "why": "Falta ne."
+        },
+        {
+          "text": "Je ne le trouve pas nulle part.",
+          "why": "Sin pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e004",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "No he leído ningún libro:",
+      "options": [
+        {
+          "text": "Je n'ai lu aucun livre.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai pas lu aucun livre.",
+          "why": "Sin pas."
+        },
+        {
+          "text": "Je n'ai lu aucuns livres.",
+          "why": "Aucun en singular."
+        },
+        {
+          "text": "Je n'ai lu nul livre.",
+          "why": "Se dice aucun."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e005",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Todavía no ha llegado:",
+      "options": [
+        {
+          "text": "Il n'est pas encore arrivé.",
+          "correct": true
+        },
+        {
+          "text": "Il n'est plus arrivé.",
+          "why": "Ne… plus es ya no."
+        },
+        {
+          "text": "Il n'est encore pas arrivé.",
+          "why": "Orden: pas encore."
+        },
+        {
+          "text": "Il est pas encore arrivé.",
+          "why": "Falta ne (registro escrito)."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e006",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Completa: Je n'ai ___ idée.",
+      "options": [
+        {
+          "text": "aucune",
+          "correct": true
+        },
+        {
+          "text": "aucun",
+          "why": "Idée es femenino."
+        },
+        {
+          "text": "pas",
+          "why": "Ne… aucune idée."
+        },
+        {
+          "text": "rien",
+          "why": "Rien no lleva sustantivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e007",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Completa: Il ne mange ___ des légumes (solo).",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "pas",
+          "why": "Solo: ne… que."
+        },
+        {
+          "text": "rien",
+          "why": "Solo: ne… que."
+        },
+        {
+          "text": "plus",
+          "why": "Solo: ne… que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e008",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Completa: Elle n'aime ni le thé ___ le café.",
+      "options": [
+        {
+          "text": "ni",
+          "correct": true
+        },
+        {
+          "text": "ou",
+          "why": "Ne… ni… ni."
+        },
+        {
+          "text": "et",
+          "why": "Ne… ni… ni."
+        },
+        {
+          "text": "pas",
+          "why": "Ne… ni… ni."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e009",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "«Ne… plus» significa…",
+      "options": [
+        {
+          "text": "ya no",
+          "correct": true
+        },
+        {
+          "text": "más",
+          "why": "Ya no."
+        },
+        {
+          "text": "todavía no",
+          "why": "Eso es pas encore."
+        },
+        {
+          "text": "nunca",
+          "why": "Eso es jamais."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e010",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Completa: Aucun voisin ne ___ venu.",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "sont",
+          "why": "Aucun va con singular."
+        },
+        {
+          "text": "n'est",
+          "why": "El ne ya está."
+        },
+        {
+          "text": "pas",
+          "why": "Falta el verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e001",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: J'ai arrêté ___ fumer.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Arrêter de."
+        },
+        {
+          "text": "pour",
+          "why": "Arrêter de."
+        },
+        {
+          "text": "—",
+          "why": "Lleva preposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e002",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: Je pense ___ toi.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Penser à."
+        },
+        {
+          "text": "en",
+          "why": "Penser à."
+        },
+        {
+          "text": "sur",
+          "why": "Penser à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e003",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: Il s'occupe ___ la réservation.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "S'occuper de."
+        },
+        {
+          "text": "en",
+          "why": "S'occuper de."
+        },
+        {
+          "text": "pour",
+          "why": "S'occuper de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e004",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: Tu te souviens ___ moi ?",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Se souvenir de."
+        },
+        {
+          "text": "sur",
+          "why": "Se souvenir de."
+        },
+        {
+          "text": "pour",
+          "why": "Se souvenir de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e005",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: J'ai réussi ___ réparer la machine.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Réussir à."
+        },
+        {
+          "text": "pour",
+          "why": "Réussir à."
+        },
+        {
+          "text": "en",
+          "why": "Réussir à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e006",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: Il a commencé ___ pleuvoir.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Commencer à."
+        },
+        {
+          "text": "par",
+          "why": "Commencer à + infinitivo."
+        },
+        {
+          "text": "en",
+          "why": "Commencer à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e007",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: Essaie ___ comprendre.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Essayer de."
+        },
+        {
+          "text": "pour",
+          "why": "Essayer de."
+        },
+        {
+          "text": "—",
+          "why": "Lleva preposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e008",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: J'ai besoin ___ aide.",
+      "options": [
+        {
+          "text": "d'",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Avoir besoin de."
+        },
+        {
+          "text": "de l'",
+          "why": "Avoir besoin d'aide (sin artículo)."
+        },
+        {
+          "text": "pour",
+          "why": "Avoir besoin de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e009",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: Elle apprend ___ conduire.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Apprendre à."
+        },
+        {
+          "text": "pour",
+          "why": "Apprendre à."
+        },
+        {
+          "text": "en",
+          "why": "Apprendre à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e010",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Completa: N'oublie pas ___ fermer la porte.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Oublier de."
+        },
+        {
+          "text": "pour",
+          "why": "Oublier de."
+        },
+        {
+          "text": "que",
+          "why": "Oublier de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e001",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Le loyer» es…",
+      "options": [
+        {
+          "text": "el alquiler (lo que se paga)",
+          "correct": true
+        },
+        {
+          "text": "el lujo",
+          "why": "Es el alquiler."
+        },
+        {
+          "text": "la ley",
+          "why": "Es el alquiler."
+        },
+        {
+          "text": "el inquilino",
+          "why": "Es le locataire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e002",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Le locataire» es…",
+      "options": [
+        {
+          "text": "el inquilino",
+          "correct": true
+        },
+        {
+          "text": "el propietario",
+          "why": "Es le propriétaire."
+        },
+        {
+          "text": "el local",
+          "why": "Es el inquilino."
+        },
+        {
+          "text": "el vecino",
+          "why": "Es le voisin."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e003",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Déménager» significa…",
+      "options": [
+        {
+          "text": "mudarse",
+          "correct": true
+        },
+        {
+          "text": "desmayarse",
+          "why": "Es mudarse."
+        },
+        {
+          "text": "despedir",
+          "why": "Es mudarse."
+        },
+        {
+          "text": "amueblar",
+          "why": "Amueblar es meubler."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e004",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Les charges» de un piso son…",
+      "options": [
+        {
+          "text": "los gastos de comunidad",
+          "correct": true
+        },
+        {
+          "text": "las cargas pesadas",
+          "why": "En vivienda: gastos."
+        },
+        {
+          "text": "el alquiler",
+          "why": "Es le loyer."
+        },
+        {
+          "text": "los muebles",
+          "why": "Son les meubles."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e005",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Une panne» es…",
+      "options": [
+        {
+          "text": "una avería",
+          "correct": true
+        },
+        {
+          "text": "un pan",
+          "why": "Es une avería."
+        },
+        {
+          "text": "una pana",
+          "why": "Es una avería."
+        },
+        {
+          "text": "una pena",
+          "why": "Es una avería."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e006",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«La garantie» es…",
+      "options": [
+        {
+          "text": "la garantía",
+          "correct": true
+        },
+        {
+          "text": "la ganancia",
+          "why": "Es la garantía."
+        },
+        {
+          "text": "el garaje",
+          "why": "Es le garage."
+        },
+        {
+          "text": "la factura",
+          "why": "Es la facture."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e007",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "Un electrodoméstico:",
+      "options": [
+        {
+          "text": "un appareil électroménager",
+          "correct": true
+        },
+        {
+          "text": "un électrodomestique",
+          "why": "No existe."
+        },
+        {
+          "text": "un appareil électrique domestique",
+          "why": "Se dice électroménager."
+        },
+        {
+          "text": "une électricité",
+          "why": "Es la electricidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e008",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Le propriétaire» es…",
+      "options": [
+        {
+          "text": "el propietario / casero",
+          "correct": true
+        },
+        {
+          "text": "el inquilino",
+          "why": "Es le locataire."
+        },
+        {
+          "text": "el portero",
+          "why": "Es le gardien."
+        },
+        {
+          "text": "el agente",
+          "why": "Es l'agent."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e009",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Un deux-pièces» es…",
+      "options": [
+        {
+          "text": "un piso de dos habitaciones (salón y dormitorio)",
+          "correct": true
+        },
+        {
+          "text": "dos piezas de un puzzle",
+          "why": "Es un piso."
+        },
+        {
+          "text": "dos pisos",
+          "why": "Es un piso."
+        },
+        {
+          "text": "dos dormitorios y salón",
+          "why": "Deux pièces en total."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e010",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "Reparar:",
+      "options": [
+        {
+          "text": "réparer",
+          "correct": true
+        },
+        {
+          "text": "préparer",
+          "why": "Préparer es preparar."
+        },
+        {
+          "text": "repérer",
+          "why": "Repérer es localizar."
+        },
+        {
+          "text": "séparer",
+          "why": "Séparer es separar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e001",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Exponer un problema:",
+      "options": [
+        {
+          "text": "Le problème, c'est que le chauffage ne marche pas.",
+          "correct": true
+        },
+        {
+          "text": "Le chauffage, c'est bien.",
+          "why": "No expone problema."
+        },
+        {
+          "text": "Problème chauffage.",
+          "why": "No es una frase."
+        },
+        {
+          "text": "Ça marche.",
+          "why": "No hay problema."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e002",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Proponer una solución:",
+      "options": [
+        {
+          "text": "On pourrait appeler un technicien.",
+          "correct": true
+        },
+        {
+          "text": "On a appelé un technicien hier.",
+          "why": "Es un hecho pasado."
+        },
+        {
+          "text": "Un technicien, c'est cher.",
+          "why": "No propone."
+        },
+        {
+          "text": "Je déteste les techniciens.",
+          "why": "No propone."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e003",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Completa: Je propose que nous ___ un plombier.",
+      "options": [
+        {
+          "text": "appelions",
+          "correct": true
+        },
+        {
+          "text": "appelons",
+          "why": "Proposer que + subjuntivo."
+        },
+        {
+          "text": "appellerons",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "appeler",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e004",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«La meilleure solution serait de…» significa…",
+      "options": [
+        {
+          "text": "la mejor solución sería…",
+          "correct": true
+        },
+        {
+          "text": "la mejor solución fue…",
+          "why": "Es conditionnel."
+        },
+        {
+          "text": "la peor solución es…",
+          "why": "Es la mejor."
+        },
+        {
+          "text": "no hay solución",
+          "why": "Es la mejor."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e005",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Completa: Il faudrait ___ le contrat.",
+      "options": [
+        {
+          "text": "vérifier",
+          "correct": true
+        },
+        {
+          "text": "vérifie",
+          "why": "Il faudrait + infinitivo."
+        },
+        {
+          "text": "de vérifier",
+          "why": "Sin de."
+        },
+        {
+          "text": "que vérifier",
+          "why": "Sin que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e006",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Para expresar que algo urge:",
+      "options": [
+        {
+          "text": "C'est urgent, il faut agir vite.",
+          "correct": true
+        },
+        {
+          "text": "On a le temps.",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "Ce n'est pas grave.",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "Plus tard.",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e007",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Et si on changeait de fournisseur ?» es…",
+      "options": [
+        {
+          "text": "una propuesta",
+          "correct": true
+        },
+        {
+          "text": "una queja",
+          "why": "Es una propuesta."
+        },
+        {
+          "text": "una orden",
+          "why": "Es una propuesta."
+        },
+        {
+          "text": "un reproche",
+          "why": "Es una propuesta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e008",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Completa: Le souci, c'est ___ la machine fait du bruit.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "C'est que + oración."
+        },
+        {
+          "text": "dont",
+          "why": "C'est que."
+        },
+        {
+          "text": "quoi",
+          "why": "C'est que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e009",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Para pedir ayuda:",
+      "options": [
+        {
+          "text": "Est-ce que vous pourriez m'aider à résoudre ce problème ?",
+          "correct": true
+        },
+        {
+          "text": "Aide-moi !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Résolvez ça.",
+          "why": "Es brusco."
+        },
+        {
+          "text": "C'est votre problème.",
+          "why": "Es grosero."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e010",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Résoudre» significa…",
+      "options": [
+        {
+          "text": "resolver",
+          "correct": true
+        },
+        {
+          "text": "resonar",
+          "why": "Es resolver."
+        },
+        {
+          "text": "respirar",
+          "why": "Es resolver."
+        },
+        {
+          "text": "disolver",
+          "why": "Disolver es dissoudre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e011",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je n'ai ___ dix euros (solo).",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Ne… que."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e012",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Il ne boit ___ vin ni bière.",
+      "answers": [
+        "ni"
+      ],
+      "explanation": "Ne… ni… ni."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e013",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je ne vais nulle ___.",
+      "answers": [
+        "part"
+      ],
+      "explanation": "Nulle part."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e014",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Il n'y a ___ problème (ningún).",
+      "answers": [
+        "aucun"
+      ],
+      "explanation": "Aucun."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e015",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Elle n'est pas ___ prête (todavía).",
+      "answers": [
+        "encore"
+      ],
+      "explanation": "Pas encore."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e016",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je ne fume ___ (ya no).",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Ne… plus."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e017",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Il ne voit ___ (nunca) ses amis.",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Ne… jamais."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e018",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je n'ai ___ (ninguna) envie.",
+      "answers": [
+        "aucune"
+      ],
+      "explanation": "Aucune (envie es femenino)."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e019",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Il ne dit ___ (nada).",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Ne… rien."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e020",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je ne connais ___ (nadie).",
+      "answers": [
+        "personne"
+      ],
+      "explanation": "Ne… personne."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e011",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "J'ai arrêté ___ travailler.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Arrêter de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e012",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je pense ___ mes vacances.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Penser à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e013",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il s'occupe ___ enfants.",
+      "answers": [
+        "des"
+      ],
+      "explanation": "S'occuper de + les."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e014",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je me souviens ___ ce jour.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Se souvenir de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e015",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Elle a réussi ___ son examen.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Réussir à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e016",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il commence ___ faire froid.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Commencer à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e017",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Essaie ___ dormir.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Essayer de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e018",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "J'ai envie ___ partir.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Avoir envie de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e019",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il apprend ___ nager.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Apprendre à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e020",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je refuse ___ payer.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Refuser de."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e011",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "El alquiler: le ___.",
+      "answers": [
+        "loyer"
+      ],
+      "explanation": "Le loyer."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e012",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "El inquilino: le ___.",
+      "answers": [
+        "locataire"
+      ],
+      "explanation": "Le locataire."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e013",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "El propietario: le ___.",
+      "answers": [
+        "propriétaire"
+      ],
+      "explanation": "Le propriétaire."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e014",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Mudarse: ___.",
+      "answers": [
+        "déménager"
+      ],
+      "explanation": "Déménager."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e015",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Una avería: une ___.",
+      "answers": [
+        "panne"
+      ],
+      "explanation": "Une panne."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e016",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Reparar: ___.",
+      "answers": [
+        "réparer"
+      ],
+      "explanation": "Réparer."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e017",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "La garantía: la ___.",
+      "answers": [
+        "garantie"
+      ],
+      "explanation": "La garantie."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e018",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "La lavadora: le lave-___.",
+      "answers": [
+        "linge"
+      ],
+      "explanation": "Le lave-linge."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e019",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "La calefacción: le ___.",
+      "answers": [
+        "chauffage"
+      ],
+      "explanation": "Le chauffage."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e020",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Los gastos de comunidad: les ___.",
+      "answers": [
+        "charges"
+      ],
+      "explanation": "Les charges."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e011",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Le ___, c'est que la porte ne ferme pas.",
+      "answers": [
+        "problème"
+      ],
+      "explanation": "Le problème, c'est que."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e012",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "On ___ (podría) changer la serrure.",
+      "answers": [
+        "pourrait"
+      ],
+      "explanation": "Conditionnel."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e013",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Il ___ (haría falta) appeler un électricien.",
+      "answers": [
+        "faudrait"
+      ],
+      "explanation": "Il faudrait."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e014",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Je propose que tu ___ (faire) un devis.",
+      "answers": [
+        "fasses"
+      ],
+      "explanation": "Proposer que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e015",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "La meilleure solution ___ (sería) de déménager.",
+      "answers": [
+        "serait"
+      ],
+      "explanation": "Conditionnel."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e016",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Il faut ___ (resolver) ce problème.",
+      "answers": [
+        "résoudre"
+      ],
+      "explanation": "Résoudre."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e017",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "C'est ___ (urgente) !",
+      "answers": [
+        "urgent"
+      ],
+      "explanation": "Urgent."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e018",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Et ___ on demandait au propriétaire ?",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Et si + imparfait."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e019",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Le ___ (la pega), c'est le prix.",
+      "answers": [
+        "souci",
+        "problème"
+      ],
+      "explanation": "Le souci / le problème."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e020",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Vous ___ (podría) m'aider ?",
+      "answers": [
+        "pourriez"
+      ],
+      "explanation": "Conditionnel de cortesía."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u11.l01",
+      "kind": "listening",
+      "title": "Appel au propriétaire",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour monsieur, c'est votre locataire du deuxième. Le chauffage est en panne depuis trois jours."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, je suis désolé. Vous avez essayé de le redémarrer ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, mais il ne marche toujours pas. Et il ne fait que douze degrés dans l'appartement !"
+        },
+        {
+          "speaker": "B",
+          "text": "J'appelle un technicien. Il pourrait passer demain matin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u11.l01.q1",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Qui appelle ?",
+          "options": [
+            {
+              "text": "Le locataire",
+              "correct": true
+            },
+            {
+              "text": "Le propriétaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le technicien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un voisin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.l01.q2",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Qu'est-ce qui est en panne ?",
+          "options": [
+            {
+              "text": "Le chauffage",
+              "correct": true
+            },
+            {
+              "text": "Le lave-linge",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La douche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'ascenseur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.l01.q3",
+          "conceptId": "fr-b1.u11.negaciones-b1",
+          "prompt": "Quelle température fait-il ?",
+          "options": [
+            {
+              "text": "Douze degrés",
+              "correct": true
+            },
+            {
+              "text": "Deux degrés",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt degrés",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seize degrés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.l01.q4",
+          "conceptId": "fr-b1.u11.problema-soluciones",
+          "prompt": "Quelle solution propose B ?",
+          "options": [
+            {
+              "text": "Un technicien demain matin",
+              "correct": true
+            },
+            {
+              "text": "Un nouveau chauffage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un autre appartement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Baisser le loyer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.l02",
+      "kind": "listening",
+      "title": "Au service client",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mon lave-linge est tombé en panne, il a seulement huit mois."
+        },
+        {
+          "speaker": "B",
+          "text": "Il est encore sous garantie. Vous avez votre facture ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Je ne la trouve nulle part !"
+        },
+        {
+          "speaker": "B",
+          "text": "Pas de problème, je peux la retrouver avec votre nom. Je propose qu'on vous envoie un réparateur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u11.l02.q1",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Quel appareil est en panne ?",
+          "options": [
+            {
+              "text": "Le lave-linge",
+              "correct": true
+            },
+            {
+              "text": "Le frigo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le four",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le chauffage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.l02.q2",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Quel âge a l'appareil ?",
+          "options": [
+            {
+              "text": "Huit mois",
+              "correct": true
+            },
+            {
+              "text": "Huit ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.l02.q3",
+          "conceptId": "fr-b1.u11.negaciones-b1",
+          "prompt": "Où est la facture ?",
+          "options": [
+            {
+              "text": "A ne la trouve nulle part",
+              "correct": true
+            },
+            {
+              "text": "Dans un tiroir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chez le vendeur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sur la machine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.l02.q4",
+          "conceptId": "fr-b1.u11.problema-soluciones",
+          "prompt": "Que propose B ?",
+          "options": [
+            {
+              "text": "D'envoyer un réparateur",
+              "correct": true
+            },
+            {
+              "text": "Un remboursement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un appareil neuf",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.r01",
+      "kind": "reading",
+      "title": "Petites annonces",
+      "text": "À louer : deux-pièces lumineux, 45 m², centre-ville, troisième étage sans ascenseur. Loyer : 650 euros, charges comprises. Cuisine équipée, mais ni lave-vaisselle ni balcon. Animaux non acceptés. Disponible dès le 1er septembre. Le locataire devra verser un mois de dépôt de garantie.",
+      "questions": [
+        {
+          "id": "fr-b1.u11.r01.q1",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Quelle est la surface ?",
+          "options": [
+            {
+              "text": "45 m²",
+              "correct": true
+            },
+            {
+              "text": "65 m²",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "35 m²",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "54 m²",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.r01.q2",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Combien coûte le loyer ?",
+          "options": [
+            {
+              "text": "650 euros charges comprises",
+              "correct": true
+            },
+            {
+              "text": "650 euros plus les charges",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "560 euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "450 euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.r01.q3",
+          "conceptId": "fr-b1.u11.negaciones-b1",
+          "prompt": "Qu'est-ce qu'il n'y a pas ?",
+          "options": [
+            {
+              "text": "Ni lave-vaisselle ni balcon",
+              "correct": true
+            },
+            {
+              "text": "Ni cuisine ni salle de bains",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ni ascenseur ni chauffage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ni chambre ni salon",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.r01.q4",
+          "conceptId": "fr-b1.u11.vivienda-consumo",
+          "prompt": "Que doit verser le locataire ?",
+          "options": [
+            {
+              "text": "Un mois de dépôt de garantie",
+              "correct": true
+            },
+            {
+              "text": "Trois mois de loyer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les meubles",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.r02",
+      "kind": "reading",
+      "title": "Réunion des copropriétaires",
+      "text": "Le problème principal, c'est le bruit de l'ascenseur, qui tombe souvent en panne. Plusieurs solutions ont été proposées : on pourrait le réparer encore une fois, mais cela coûte cher. La meilleure solution serait de le changer. Aucun copropriétaire n'a refusé, mais certains ont demandé de payer en plusieurs fois.",
+      "questions": [
+        {
+          "id": "fr-b1.u11.r02.q1",
+          "conceptId": "fr-b1.u11.problema-soluciones",
+          "prompt": "Quel est le problème principal ?",
+          "options": [
+            {
+              "text": "L'ascenseur",
+              "correct": true
+            },
+            {
+              "text": "Le chauffage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les voisins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le loyer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.r02.q2",
+          "conceptId": "fr-b1.u11.problema-soluciones",
+          "prompt": "Pourquoi ne pas le réparer ?",
+          "options": [
+            {
+              "text": "C'est cher",
+              "correct": true
+            },
+            {
+              "text": "C'est impossible",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne ne veut",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est trop long",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.r02.q3",
+          "conceptId": "fr-b1.u11.problema-soluciones",
+          "prompt": "Quelle est la meilleure solution ?",
+          "options": [
+            {
+              "text": "Le changer",
+              "correct": true
+            },
+            {
+              "text": "Le réparer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le supprimer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne rien faire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u11.r02.q4",
+          "conceptId": "fr-b1.u11.negaciones-b1",
+          "prompt": "Combien ont refusé ?",
+          "options": [
+            {
+              "text": "Aucun",
+              "correct": true
+            },
+            {
+              "text": "Certains",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La moitié",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el alquiler",
+        "le loyer"
+      ],
+      [
+        "el inquilino",
+        "le locataire"
+      ],
+      [
+        "el casero",
+        "le propriétaire"
+      ],
+      [
+        "mudarse",
+        "déménager"
+      ],
+      [
+        "la avería",
+        "la panne"
+      ],
+      [
+        "reparar",
+        "réparer"
+      ],
+      [
+        "la garantía",
+        "la garantie"
+      ],
+      [
+        "la lavadora",
+        "le lave-linge"
+      ],
+      [
+        "el lavavajillas",
+        "le lave-vaisselle"
+      ],
+      [
+        "la calefacción",
+        "le chauffage"
+      ],
+      [
+        "el ascensor",
+        "l'ascenseur"
+      ],
+      [
+        "el presupuesto",
+        "le devis"
+      ],
+      [
+        "la fianza",
+        "le dépôt de garantie"
+      ],
+      [
+        "amueblado",
+        "meublé"
+      ],
+      [
+        "el vecino",
+        "le voisin"
+      ],
+      [
+        "el fontanero",
+        "le plombier"
+      ],
+      [
+        "la cerradura",
+        "la serrure"
+      ],
+      [
+        "solo",
+        "ne… que"
+      ],
+      [
+        "ninguna parte",
+        "nulle part"
+      ],
+      [
+        "resolver",
+        "résoudre"
+      ]
+    ],
+    "related": [
+      [
+        "louer",
+        "la location"
+      ],
+      [
+        "déménager",
+        "le déménagement"
+      ],
+      [
+        "réparer",
+        "la réparation"
+      ],
+      [
+        "chauffer",
+        "le chauffage"
+      ],
+      [
+        "acheter",
+        "l'achat"
+      ],
+      [
+        "garantir",
+        "la garantie"
+      ],
+      [
+        "meubler",
+        "les meubles"
+      ],
+      [
+        "résoudre",
+        "la solution"
+      ],
+      [
+        "proposer",
+        "la proposition"
+      ],
+      [
+        "habiter",
+        "l'habitation"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u11.negaciones-b1.p001",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "sentence": "Je n'ai qu'une heure."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.p002",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "sentence": "Il n'a ni voiture ni vélo."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.p001",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "sentence": "J'ai arrêté de fumer."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.p001",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "sentence": "Le loyer augmente chaque année."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.p001",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "sentence": "Le problème, c'est que le chauffage ne marche pas."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.p002",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "sentence": "On pourrait appeler un technicien."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u11.w01",
+      "prompt": "Describe tu casa o tu piso ideal y lo que no podría faltar.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u11.vivienda-consumo",
+        "fr-b1.u11.negaciones-b1"
+      ]
+    },
+    {
+      "id": "fr-b1.u11.w02",
+      "prompt": "Escribe a tu casero para explicarle una avería y proponer una solución.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u11.problema-soluciones",
+        "fr-b1.u11.vivienda-consumo"
+      ]
+    },
+    {
+      "id": "fr-b1.u11.w03",
+      "prompt": "Cuenta un problema con una compra (un aparato, un pedido) y cómo lo resolviste.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u11.problema-soluciones",
+        "fr-b1.u11.verbos-preposicion"
+      ]
+    },
+    {
+      "id": "fr-b1.u11.w04",
+      "prompt": "Examen: escribe a la comunidad de vecinos para exponer un problema del edificio y proponer dos soluciones.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u11.problema-soluciones",
+        "fr-b1.u11.negaciones-b1",
+        "fr-b1.u11.verbos-preposicion",
+        "fr-b1.u11.vivienda-consumo"
+      ],
+      "exam": true
+    }
+  ]
+}
