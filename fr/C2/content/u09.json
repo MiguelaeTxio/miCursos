@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u09",
-  "version": 3,
+  "version": 5,
   "exercises": [
     {
       "id": "fr-c2.u09.argot-verlan.e001",
@@ -366,6 +366,126 @@
     {
       "id": "fr-c2.u09.argot-verlan.e016",
       "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«La thune» es…",
+      "options": [
+        {
+          "text": "el dinero",
+          "correct": true
+        },
+        {
+          "text": "el atún",
+          "why": "Es le thon."
+        },
+        {
+          "text": "la tuna",
+          "why": "Es dinero."
+        },
+        {
+          "text": "la tienda",
+          "why": "Es la boutique."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e017",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Un keuf» (verlan) es…",
+      "options": [
+        {
+          "text": "un policía",
+          "correct": true
+        },
+        {
+          "text": "un cocinero",
+          "why": "Es un flic."
+        },
+        {
+          "text": "un jefe",
+          "why": "Es un flic."
+        },
+        {
+          "text": "un café",
+          "why": "Es un flic."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e018",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Vénère» (verlan de énervé) significa…",
+      "options": [
+        {
+          "text": "cabreado",
+          "correct": true
+        },
+        {
+          "text": "venerado",
+          "why": "Es cabreado."
+        },
+        {
+          "text": "venenoso",
+          "why": "Es cabreado."
+        },
+        {
+          "text": "viejo",
+          "why": "Es cabreado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e019",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Bouffon» (argot juvenil) es…",
+      "options": [
+        {
+          "text": "un idiota (insulto leve)",
+          "correct": true
+        },
+        {
+          "text": "un bufón de corte solo",
+          "why": "Aquí es insulto."
+        },
+        {
+          "text": "un amigo",
+          "why": "Es insulto."
+        },
+        {
+          "text": "un cocinero",
+          "why": "Es insulto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e020",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Avoir la dalle» significa…",
+      "options": [
+        {
+          "text": "tener hambre",
+          "correct": true
+        },
+        {
+          "text": "tener una losa",
+          "why": "Es figurado."
+        },
+        {
+          "text": "tener prisa",
+          "why": "Es hambre."
+        },
+        {
+          "text": "tener sueño",
+          "why": "Es hambre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e021",
+      "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Le ___ (dinero, argot).",
       "answers": [
@@ -374,7 +494,7 @@
       "explanation": "Le fric."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e017",
+      "id": "fr-c2.u09.argot-verlan.e022",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Le ___ (trabajo, argot).",
@@ -384,7 +504,7 @@
       "explanation": "Le boulot."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e018",
+      "id": "fr-c2.u09.argot-verlan.e023",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Un ___ (policía, argot).",
@@ -394,7 +514,7 @@
       "explanation": "Un flic."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e019",
+      "id": "fr-c2.u09.argot-verlan.e024",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "___ (comer, argot).",
@@ -404,7 +524,7 @@
       "explanation": "Bouffer."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e020",
+      "id": "fr-c2.u09.argot-verlan.e025",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Une ___ (mujer, verlan).",
@@ -414,7 +534,7 @@
       "explanation": "Une meuf."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e021",
+      "id": "fr-c2.u09.argot-verlan.e026",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Il est trop ___ (pesado, verlan).",
@@ -424,7 +544,7 @@
       "explanation": "Relou."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e022",
+      "id": "fr-c2.u09.argot-verlan.e027",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "C'est ___ (raro, verlan).",
@@ -434,7 +554,7 @@
       "explanation": "Chelou."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e023",
+      "id": "fr-c2.u09.argot-verlan.e028",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Un truc de ___ (loco, verlan).",
@@ -444,7 +564,7 @@
       "explanation": "Ouf."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e024",
+      "id": "fr-c2.u09.argot-verlan.e029",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Mon ___ (colega).",
@@ -454,7 +574,7 @@
       "explanation": "Mon pote."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e025",
+      "id": "fr-c2.u09.argot-verlan.e030",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Je ___ (me encanta) ce film.",
@@ -464,7 +584,7 @@
       "explanation": "Kiffer."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e026",
+      "id": "fr-c2.u09.argot-verlan.e031",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Une ___ (fiesta, verlan).",
@@ -474,7 +594,7 @@
       "explanation": "Une teuf."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e027",
+      "id": "fr-c2.u09.argot-verlan.e032",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "J'ai ___ (pasarlas canutas) pour trouver.",
@@ -484,7 +604,7 @@
       "explanation": "Galérer."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e028",
+      "id": "fr-c2.u09.argot-verlan.e033",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "J'ai la ___ (pereza).",
@@ -494,7 +614,7 @@
       "explanation": "La flemme."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e029",
+      "id": "fr-c2.u09.argot-verlan.e034",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Il s'est ___ (largado).",
@@ -504,7 +624,7 @@
       "explanation": "Se barrer."
     },
     {
-      "id": "fr-c2.u09.argot-verlan.e030",
+      "id": "fr-c2.u09.argot-verlan.e035",
       "conceptId": "fr-c2.u09.argot-verlan",
       "type": "gap",
       "prompt": "Le ___ (argot que invierte).",
@@ -512,6 +632,57 @@
         "verlan"
       ],
       "explanation": "Le verlan."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e036",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "La ___ (dinero, argot).",
+      "answers": [
+        "thune",
+        "tune"
+      ],
+      "explanation": "La thune."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e037",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Les ___ (policías, verlan).",
+      "answers": [
+        "keufs"
+      ],
+      "explanation": "Les keufs."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e038",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Il est ___ (cabreado, verlan).",
+      "answers": [
+        "vénère"
+      ],
+      "explanation": "Vénère."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e039",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Avoir la ___ (hambre).",
+      "answers": [
+        "dalle"
+      ],
+      "explanation": "La dalle."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e040",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Il a ___ (pasarlas canutas) toute la journée.",
+      "answers": [
+        "galéré"
+      ],
+      "explanation": "Galérer."
     }
   ],
   "comprehension": [
