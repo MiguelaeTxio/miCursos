@@ -1,7 +1,1166 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u09",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u09.argot-verlan.e001",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Le fric» es…",
+      "options": [
+        {
+          "text": "el dinero",
+          "correct": true
+        },
+        {
+          "text": "el frío",
+          "why": "Es le froid."
+        },
+        {
+          "text": "la nevera",
+          "why": "Es le frigo."
+        },
+        {
+          "text": "la fritura",
+          "why": "Es la friture."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e002",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Le boulot» es…",
+      "options": [
+        {
+          "text": "el trabajo",
+          "correct": true
+        },
+        {
+          "text": "la bola",
+          "why": "Es la boule."
+        },
+        {
+          "text": "el pan",
+          "why": "Es le pain."
+        },
+        {
+          "text": "el bulevar",
+          "why": "Es le boulevard."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e003",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Un flic» es…",
+      "options": [
+        {
+          "text": "un policía",
+          "correct": true
+        },
+        {
+          "text": "un ladrón",
+          "why": "Es un voleur."
+        },
+        {
+          "text": "un amigo",
+          "why": "Es un pote."
+        },
+        {
+          "text": "un chiste",
+          "why": "Es une blague."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e004",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Bouffer» significa…",
+      "options": [
+        {
+          "text": "comer",
+          "correct": true
+        },
+        {
+          "text": "bufar",
+          "why": "Es comer."
+        },
+        {
+          "text": "soplar",
+          "why": "Es souffler."
+        },
+        {
+          "text": "beber",
+          "why": "Es boire."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e005",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Une meuf» (verlan) es…",
+      "options": [
+        {
+          "text": "una mujer, una chica",
+          "correct": true
+        },
+        {
+          "text": "una madre",
+          "why": "Es femme."
+        },
+        {
+          "text": "un mueble",
+          "why": "Es femme."
+        },
+        {
+          "text": "una amiga íntima",
+          "why": "Es mujer en general."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e006",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Relou» (verlan de lourd) significa…",
+      "options": [
+        {
+          "text": "pesado, molesto",
+          "correct": true
+        },
+        {
+          "text": "ligero",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "lento",
+          "why": "Es pesado."
+        },
+        {
+          "text": "loco",
+          "why": "Es ouf."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e007",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Chelou» (verlan de louche) significa…",
+      "options": [
+        {
+          "text": "raro, sospechoso",
+          "correct": true
+        },
+        {
+          "text": "chulo",
+          "why": "Es raro."
+        },
+        {
+          "text": "feo",
+          "why": "Es moche."
+        },
+        {
+          "text": "caro",
+          "why": "Es cher."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e008",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«C'est un truc de ouf !» significa…",
+      "options": [
+        {
+          "text": "¡es una locura!",
+          "correct": true
+        },
+        {
+          "text": "es una cosa de huevos",
+          "why": "Ouf es fou."
+        },
+        {
+          "text": "es aburrido",
+          "why": "Es asombroso."
+        },
+        {
+          "text": "es un alivio",
+          "why": "Ouf! solo es alivio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e009",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Un pote» es…",
+      "options": [
+        {
+          "text": "un colega, un amigo",
+          "correct": true
+        },
+        {
+          "text": "una olla",
+          "why": "Es une marmite."
+        },
+        {
+          "text": "un bote",
+          "why": "Es un pot."
+        },
+        {
+          "text": "un poeta",
+          "why": "Es un poète."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e010",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Kiffer» significa…",
+      "options": [
+        {
+          "text": "gustar mucho",
+          "correct": true
+        },
+        {
+          "text": "odiar",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "fumar",
+          "why": "Es gustar."
+        },
+        {
+          "text": "besar",
+          "why": "Es gustar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e011",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Une teuf» (verlan) es…",
+      "options": [
+        {
+          "text": "una fiesta",
+          "correct": true
+        },
+        {
+          "text": "un teléfono",
+          "why": "Es fête."
+        },
+        {
+          "text": "un tío",
+          "why": "Es fête."
+        },
+        {
+          "text": "una tienda",
+          "why": "Es fête."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e012",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Galérer» significa…",
+      "options": [
+        {
+          "text": "pasarlas canutas",
+          "correct": true
+        },
+        {
+          "text": "ir en barco",
+          "why": "Es figurado."
+        },
+        {
+          "text": "pasear",
+          "why": "Es sufrir."
+        },
+        {
+          "text": "ganar",
+          "why": "Es sufrir."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e013",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Avoir la flemme» significa…",
+      "options": [
+        {
+          "text": "tener pereza",
+          "correct": true
+        },
+        {
+          "text": "tener fiebre",
+          "why": "Es pereza."
+        },
+        {
+          "text": "tener prisa",
+          "why": "Es pereza."
+        },
+        {
+          "text": "tener hambre",
+          "why": "Es pereza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e014",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "«Se barrer» significa…",
+      "options": [
+        {
+          "text": "largarse",
+          "correct": true
+        },
+        {
+          "text": "barrer",
+          "why": "Es largarse."
+        },
+        {
+          "text": "pelearse",
+          "why": "Es largarse."
+        },
+        {
+          "text": "encerrarse",
+          "why": "Es largarse."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e015",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "choice",
+      "prompt": "El verlan se forma…",
+      "options": [
+        {
+          "text": "invirtiendo las sílabas",
+          "correct": true
+        },
+        {
+          "text": "añadiendo -os",
+          "why": "Invierte."
+        },
+        {
+          "text": "abreviando siempre",
+          "why": "Invierte."
+        },
+        {
+          "text": "con palabras inglesas",
+          "why": "Invierte."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e016",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Le ___ (dinero, argot).",
+      "answers": [
+        "fric"
+      ],
+      "explanation": "Le fric."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e017",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Le ___ (trabajo, argot).",
+      "answers": [
+        "boulot"
+      ],
+      "explanation": "Le boulot."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e018",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Un ___ (policía, argot).",
+      "answers": [
+        "flic"
+      ],
+      "explanation": "Un flic."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e019",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "___ (comer, argot).",
+      "answers": [
+        "Bouffer"
+      ],
+      "explanation": "Bouffer."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e020",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Une ___ (mujer, verlan).",
+      "answers": [
+        "meuf"
+      ],
+      "explanation": "Une meuf."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e021",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Il est trop ___ (pesado, verlan).",
+      "answers": [
+        "relou"
+      ],
+      "explanation": "Relou."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e022",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "C'est ___ (raro, verlan).",
+      "answers": [
+        "chelou"
+      ],
+      "explanation": "Chelou."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e023",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Un truc de ___ (loco, verlan).",
+      "answers": [
+        "ouf"
+      ],
+      "explanation": "Ouf."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e024",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Mon ___ (colega).",
+      "answers": [
+        "pote"
+      ],
+      "explanation": "Mon pote."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e025",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Je ___ (me encanta) ce film.",
+      "answers": [
+        "kiffe"
+      ],
+      "explanation": "Kiffer."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e026",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Une ___ (fiesta, verlan).",
+      "answers": [
+        "teuf"
+      ],
+      "explanation": "Une teuf."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e027",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "J'ai ___ (pasarlas canutas) pour trouver.",
+      "answers": [
+        "galéré"
+      ],
+      "explanation": "Galérer."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e028",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "J'ai la ___ (pereza).",
+      "answers": [
+        "flemme"
+      ],
+      "explanation": "La flemme."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e029",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Il s'est ___ (largado).",
+      "answers": [
+        "barré"
+      ],
+      "explanation": "Se barrer."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.e030",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "type": "gap",
+      "prompt": "Le ___ (argot que invierte).",
+      "answers": [
+        "verlan"
+      ],
+      "explanation": "Le verlan."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u09.l01",
+      "kind": "listening",
+      "title": "Conversation de jeunes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "T'as vu la teuf d'hier ? C'était un truc de ouf !"
+        },
+        {
+          "speaker": "B",
+          "text": "Ouais, mais le mec à l'entrée était trop relou."
+        },
+        {
+          "speaker": "A",
+          "text": "Et le DJ, un peu chelou, non ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bof. Moi, j'avais la flemme de danser. Je me suis barré à minuit."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u09.l01.q1",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "De quoi parlent-ils ?",
+          "options": [
+            {
+              "text": "D'une fête",
+              "correct": true
+            },
+            {
+              "text": "D'un examen",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'un film",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'un voyage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.l01.q2",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "Comment était la fête selon A ?",
+          "options": [
+            {
+              "text": "Incroyable",
+              "correct": true
+            },
+            {
+              "text": "Ennuyeuse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Triste",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Annulée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.l01.q3",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "Comment était l'homme à l'entrée ?",
+          "options": [
+            {
+              "text": "Pénible",
+              "correct": true
+            },
+            {
+              "text": "Gentil",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Drôle",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Absent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.l01.q4",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "Quand B est-il parti ?",
+          "options": [
+            {
+              "text": "À minuit",
+              "correct": true
+            },
+            {
+              "text": "Au matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À dix heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il n'est pas parti",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.l02",
+      "kind": "listening",
+      "title": "Accents de France et d'ailleurs",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu reconnais l'accent du Midi : « une bonneu journéeu » ? Les e finaux se prononcent."
+        },
+        {
+          "speaker": "B",
+          "text": "Et au Québec, « tu » sonne presque comme « tsu »."
+        },
+        {
+          "speaker": "A",
+          "text": "Dans le discours long, fais attention aussi à la mélodie : elle descend pour un ordre, elle monte pour un doute."
+        },
+        {
+          "speaker": "B",
+          "text": "« Sortez ! » qui descend, et « Ah oui ? Vraiment ? » qui monte."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u09.l02.q1",
+          "conceptId": "fr-c2.u09.acentos",
+          "prompt": "Que fait l'accent du Midi ?",
+          "options": [
+            {
+              "text": "Il prononce les e finaux",
+              "correct": true
+            },
+            {
+              "text": "Il supprime les voyelles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il parle plus vite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il roule les r",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.l02.q2",
+          "conceptId": "fr-c2.u09.acentos",
+          "prompt": "Comment sonne « tu » au Québec ?",
+          "options": [
+            {
+              "text": "Presque « tsu »",
+              "correct": true
+            },
+            {
+              "text": "Comme « tou »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme « ti »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme « du »",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.l02.q3",
+          "conceptId": "fr-c2.u09.entonacion-c2",
+          "prompt": "Que fait la mélodie pour un ordre ?",
+          "options": [
+            {
+              "text": "Elle descend",
+              "correct": true
+            },
+            {
+              "text": "Elle monte",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle reste plate",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle disparaît",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.l02.q4",
+          "conceptId": "fr-c2.u09.entonacion-c2",
+          "prompt": "Et pour un doute ?",
+          "options": [
+            {
+              "text": "Elle monte",
+              "correct": true
+            },
+            {
+              "text": "Elle descend",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle reste plate",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle s'arrête",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.r01",
+      "kind": "reading",
+      "title": "Le verlan",
+      "text": "Né dans les banlieues, le verlan consiste à inverser les syllabes : « l'envers » devient « verlan », « fou » devient « ouf ». D'abord langue codée, destinée à n'être comprise que des initiés, il a gagné toute la société : « meuf » ou « relou » figurent aujourd'hui dans les dictionnaires. Certains mots ont même été « reverlanisés » : « beur » a donné « rebeu ».",
+      "questions": [
+        {
+          "id": "fr-c2.u09.r01.q1",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "Où est né le verlan ?",
+          "options": [
+            {
+              "text": "Dans les banlieues",
+              "correct": true
+            },
+            {
+              "text": "À l'Académie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au Québec",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la campagne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.r01.q2",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "D'où vient le mot « verlan » ?",
+          "options": [
+            {
+              "text": "De « l'envers »",
+              "correct": true
+            },
+            {
+              "text": "De « vert »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De « vers »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'un nom propre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.r01.q3",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "Quel était son but au départ ?",
+          "options": [
+            {
+              "text": "N'être compris que des initiés",
+              "correct": true
+            },
+            {
+              "text": "Être poli",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Être écrit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Remplacer le français",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.r01.q4",
+          "conceptId": "fr-c2.u09.argot-verlan",
+          "prompt": "Que s'est-il passé avec certains mots ?",
+          "options": [
+            {
+              "text": "Ils ont été reverlanisés",
+              "correct": true
+            },
+            {
+              "text": "Ils ont disparu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont devenus anglais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ont été interdits",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09.r02",
+      "kind": "reading",
+      "title": "Accents et préjugés",
+      "text": "Avoir un accent, c'est le lot de tous : le Parisien en a un aux oreilles du Marseillais. Pourtant, certains accents régionaux restent associés à des préjugés, au point qu'on parle de « glottophobie » pour désigner la discrimination par la prononciation. Lutter contre elle, c'est rappeler qu'aucun accent n'est plus correct qu'un autre.",
+      "questions": [
+        {
+          "id": "fr-c2.u09.r02.q1",
+          "conceptId": "fr-c2.u09.acentos",
+          "prompt": "Qui a un accent selon le texte ?",
+          "options": [
+            {
+              "text": "Tout le monde",
+              "correct": true
+            },
+            {
+              "text": "Seulement les étrangers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seulement les Marseillais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.r02.q2",
+          "conceptId": "fr-c2.u09.acentos",
+          "prompt": "À quoi restent associés certains accents ?",
+          "options": [
+            {
+              "text": "À des préjugés",
+              "correct": true
+            },
+            {
+              "text": "À la richesse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la musique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'école",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.r02.q3",
+          "conceptId": "fr-c2.u09.acentos",
+          "prompt": "Que désigne « glottophobie » ?",
+          "options": [
+            {
+              "text": "La discrimination par la prononciation",
+              "correct": true
+            },
+            {
+              "text": "La peur de parler",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une maladie de la gorge",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'amour des langues",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u09.r02.q4",
+          "conceptId": "fr-c2.u09.acentos",
+          "prompt": "Que rappelle la lutte contre elle ?",
+          "options": [
+            {
+              "text": "Aucun accent n'est plus correct qu'un autre",
+              "correct": true
+            },
+            {
+              "text": "L'accent parisien est le bon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faut perdre son accent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les accents disparaissent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el dinero (argot)",
+        "le fric"
+      ],
+      [
+        "el trabajo (argot)",
+        "le boulot"
+      ],
+      [
+        "el poli",
+        "le flic"
+      ],
+      [
+        "comer (argot)",
+        "bouffer"
+      ],
+      [
+        "la tía (verlan)",
+        "la meuf"
+      ],
+      [
+        "pesado (verlan)",
+        "relou"
+      ],
+      [
+        "raro (verlan)",
+        "chelou"
+      ],
+      [
+        "loco (verlan)",
+        "ouf"
+      ],
+      [
+        "el colega",
+        "le pote"
+      ],
+      [
+        "encantar (argot)",
+        "kiffer"
+      ],
+      [
+        "la fiesta (verlan)",
+        "la teuf"
+      ],
+      [
+        "pasarlas canutas",
+        "galérer"
+      ],
+      [
+        "tener pereza",
+        "avoir la flemme"
+      ],
+      [
+        "largarse",
+        "se barrer"
+      ],
+      [
+        "el acento",
+        "l'accent"
+      ],
+      [
+        "la entonación",
+        "l'intonation"
+      ],
+      [
+        "la melodía",
+        "la mélodie"
+      ],
+      [
+        "la pronunciación",
+        "la prononciation"
+      ],
+      [
+        "el prejuicio",
+        "le préjugé"
+      ],
+      [
+        "el sur de Francia",
+        "le Midi"
+      ]
+    ],
+    "related": [
+      [
+        "femme",
+        "meuf"
+      ],
+      [
+        "lourd",
+        "relou"
+      ],
+      [
+        "louche",
+        "chelou"
+      ],
+      [
+        "fou",
+        "ouf"
+      ],
+      [
+        "fête",
+        "teuf"
+      ],
+      [
+        "l'envers",
+        "verlan"
+      ],
+      [
+        "mère",
+        "reum"
+      ],
+      [
+        "père",
+        "reup"
+      ],
+      [
+        "laisse tomber",
+        "laisse béton"
+      ],
+      [
+        "comme ça",
+        "comme ça"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u09.acentos.p001",
+      "conceptId": "fr-c2.u09.acentos",
+      "sentence": "Une bonne journée à Marseille."
+    },
+    {
+      "id": "fr-c2.u09.acentos.p002",
+      "conceptId": "fr-c2.u09.acentos",
+      "sentence": "Tu dis que tu viens du Québec ?"
+    },
+    {
+      "id": "fr-c2.u09.acentos.p003",
+      "conceptId": "fr-c2.u09.acentos",
+      "sentence": "Il fait beau sur la place du marché."
+    },
+    {
+      "id": "fr-c2.u09.entonacion-c2.p001",
+      "conceptId": "fr-c2.u09.entonacion-c2",
+      "sentence": "Sortez !"
+    },
+    {
+      "id": "fr-c2.u09.entonacion-c2.p002",
+      "conceptId": "fr-c2.u09.entonacion-c2",
+      "sentence": "Ah oui ? Vraiment ?"
+    },
+    {
+      "id": "fr-c2.u09.entonacion-c2.p003",
+      "conceptId": "fr-c2.u09.entonacion-c2",
+      "sentence": "Il faut acheter du pain, du lait, des œufs et du fromage."
+    },
+    {
+      "id": "fr-c2.u09.entonacion-c2.p004",
+      "conceptId": "fr-c2.u09.entonacion-c2",
+      "sentence": "Je vous l'ai dit et je vous le répète : c'est non."
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.p001",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "sentence": "C'est un truc de ouf !"
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u09.w01",
+      "prompt": "Traduce al francés estándar un diálogo lleno de argot y verlan, y comenta las diferencias.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u09.argot-verlan"
+      ]
+    },
+    {
+      "id": "fr-c2.u09.w02",
+      "prompt": "Describe los acentos del francés que conoces y cómo te afectan al escuchar.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u09.acentos",
+        "fr-c2.u09.entonacion-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u09.w03",
+      "prompt": "Escribe un artículo sobre el argot juvenil: ¿empobrece o enriquece la lengua?",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u09.argot-verlan",
+        "fr-c2.u09.acentos"
+      ]
+    },
+    {
+      "id": "fr-c2.u09.w04",
+      "prompt": "Examen (DALF C2): ensayo sobre la norma y la variación: ¿existe un buen francés?",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u09.argot-verlan",
+        "fr-c2.u09.acentos",
+        "fr-c2.u09.entonacion-c2"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u09.argot-verlan.g-variedades-001",
