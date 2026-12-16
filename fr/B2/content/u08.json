@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u08",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b2.u08.relativos-preposicion.e001",
@@ -966,6 +966,966 @@
     {
       "id": "fr-b2.u08.relativos-preposicion.e011",
       "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "Le musée devant ___ nous attendions était fermé.",
+      "options": [
+        {
+          "text": "lequel",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Para cosas tras preposición: lequel."
+        },
+        {
+          "text": "que",
+          "why": "Tras preposición no va que."
+        },
+        {
+          "text": "laquelle",
+          "why": "Musée es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e012",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "La peintre pour ___ j'ai posé était célèbre.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Tras preposición: qui."
+        },
+        {
+          "text": "dont",
+          "why": "Con pour: qui."
+        },
+        {
+          "text": "quoi",
+          "why": "Para personas: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e013",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "Les tableaux parmi ___ il a choisi sont anciens.",
+      "options": [
+        {
+          "text": "lesquels",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Tras parmi: lesquels."
+        },
+        {
+          "text": "lesquelles",
+          "why": "Tableaux es masculino."
+        },
+        {
+          "text": "dont",
+          "why": "Tras parmi: lesquels."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e014",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "C'est une chose à ___ je n'avais pas pensé.",
+      "options": [
+        {
+          "text": "laquelle",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Para cosas: laquelle."
+        },
+        {
+          "text": "lequel",
+          "why": "Chose es femenino."
+        },
+        {
+          "text": "dont",
+          "why": "Penser à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e015",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "Il n'y a rien à ___ je tienne plus.",
+      "options": [
+        {
+          "text": "quoi",
+          "correct": true
+        },
+        {
+          "text": "lequel",
+          "why": "Tras rien: quoi."
+        },
+        {
+          "text": "qui",
+          "why": "Es una cosa."
+        },
+        {
+          "text": "dont",
+          "why": "Tenir à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e016",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "L'exposition ___ je t'ai parlé ouvre demain.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "laquelle",
+          "why": "Parler de: dont."
+        },
+        {
+          "text": "que",
+          "why": "Parler de: dont."
+        },
+        {
+          "text": "où",
+          "why": "No es lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e017",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "Les artistes avec ___ elle travaille sont jeunes.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Tras preposición: qui."
+        },
+        {
+          "text": "dont",
+          "why": "Con avec: qui."
+        },
+        {
+          "text": "quoi",
+          "why": "Personas: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e018",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "Le théâtre en face ___ j'habite.",
+      "options": [
+        {
+          "text": "duquel",
+          "correct": true
+        },
+        {
+          "text": "de qui",
+          "why": "Es una cosa."
+        },
+        {
+          "text": "dont",
+          "why": "Tras locución prepositiva: duquel."
+        },
+        {
+          "text": "lequel",
+          "why": "En face de: duquel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e019",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "L'époque à ___ il a vécu.",
+      "options": [
+        {
+          "text": "laquelle",
+          "correct": true
+        },
+        {
+          "text": "lequel",
+          "why": "Époque es femenino."
+        },
+        {
+          "text": "qui",
+          "why": "Cosa: laquelle."
+        },
+        {
+          "text": "quoi",
+          "why": "Con antecedente: laquelle."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e020",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "choice",
+      "prompt": "«Ce à quoi» se usa cuando…",
+      "options": [
+        {
+          "text": "el antecedente es «ce» y el verbo rige à",
+          "correct": true
+        },
+        {
+          "text": "el verbo rige de",
+          "why": "Ese es ce dont."
+        },
+        {
+          "text": "el antecedente es una persona",
+          "why": "Es ce."
+        },
+        {
+          "text": "no hay preposición",
+          "why": "Lleva à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e011",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "Ce qui me plaît, ___ les couleurs.",
+      "options": [
+        {
+          "text": "ce sont",
+          "correct": true
+        },
+        {
+          "text": "c'est que",
+          "why": "Sobra que."
+        },
+        {
+          "text": "il y a",
+          "why": "Es ce sont."
+        },
+        {
+          "text": "sont",
+          "why": "Falta ce."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e012",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "C'est moi ___ ai peint ce tableau.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "lequel",
+          "why": "Tras c'est: qui."
+        },
+        {
+          "text": "dont",
+          "why": "No hay de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e013",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "C'est de ce livre ___ je parle.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "Ya hay de: que."
+        },
+        {
+          "text": "qui",
+          "why": "No es sujeto."
+        },
+        {
+          "text": "duquel",
+          "why": "Ya hay de: que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e014",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "La mise en scène, je l'___ trouvée audacieuse.",
+      "options": [
+        {
+          "text": "ai",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Je: ai."
+        },
+        {
+          "text": "suis",
+          "why": "Trouver va con avoir."
+        },
+        {
+          "text": "avais",
+          "why": "Passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e015",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "Le théâtre, il ___ adore.",
+      "options": [
+        {
+          "text": "l'",
+          "correct": true
+        },
+        {
+          "text": "y",
+          "why": "Adorer algo: complemento directo, l'."
+        },
+        {
+          "text": "en",
+          "why": "No hay de."
+        },
+        {
+          "text": "lui",
+          "why": "Es una cosa, complemento directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e016",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "La dislocación («le cinéma, je l'adore») es propia…",
+      "options": [
+        {
+          "text": "del oral",
+          "correct": true
+        },
+        {
+          "text": "del registro literario",
+          "why": "Es oral."
+        },
+        {
+          "text": "de los contratos",
+          "why": "Es oral."
+        },
+        {
+          "text": "solo de la poesía",
+          "why": "Es oral."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e017",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "C'est en voyant ce film ___ j'ai voulu devenir acteur.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "où",
+          "why": "Tras c'est + complemento: que."
+        },
+        {
+          "text": "qui",
+          "why": "No es sujeto."
+        },
+        {
+          "text": "dont",
+          "why": "No hay de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e018",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "Des expositions, j'___ ai vu trois cette année.",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "les",
+          "why": "Cantidad: en."
+        },
+        {
+          "text": "y",
+          "why": "Cantidad: en."
+        },
+        {
+          "text": "leur",
+          "why": "Cantidad: en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e019",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "Ce dont je suis fier, c'est ___ mon travail.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "—",
+          "why": "Repite de: c'est de."
+        },
+        {
+          "text": "à",
+          "why": "Être fier de."
+        },
+        {
+          "text": "que",
+          "why": "Repite de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e020",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "choice",
+      "prompt": "Ce qui compte, c'est ___ tu sois heureux.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "ce que",
+          "why": "Ante oración: que."
+        },
+        {
+          "text": "qui",
+          "why": "No es sujeto."
+        },
+        {
+          "text": "dont",
+          "why": "No hay de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e011",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Un tournage» es…",
+      "options": [
+        {
+          "text": "un rodaje",
+          "correct": true
+        },
+        {
+          "text": "un torneo",
+          "why": "Es un tournoi."
+        },
+        {
+          "text": "un turno",
+          "why": "Es un tour."
+        },
+        {
+          "text": "un torno",
+          "why": "Es un tour (machine)."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e012",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Le décor» es…",
+      "options": [
+        {
+          "text": "el decorado",
+          "correct": true
+        },
+        {
+          "text": "el decoro",
+          "why": "Es la décence."
+        },
+        {
+          "text": "la decoración de casa solo",
+          "why": "Aquí es escenografía."
+        },
+        {
+          "text": "el vestuario",
+          "why": "Son les costumes."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e013",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Les costumes» (teatro) son…",
+      "options": [
+        {
+          "text": "el vestuario",
+          "correct": true
+        },
+        {
+          "text": "las costumbres",
+          "why": "Son les coutumes."
+        },
+        {
+          "text": "los trajes de oficina solo",
+          "why": "Aquí es vestuario."
+        },
+        {
+          "text": "los decorados",
+          "why": "Son les décors."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e014",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Une toile» (pintura) es…",
+      "options": [
+        {
+          "text": "un lienzo",
+          "correct": true
+        },
+        {
+          "text": "una toalla",
+          "why": "Es une serviette."
+        },
+        {
+          "text": "un telar",
+          "why": "Es un métier à tisser."
+        },
+        {
+          "text": "una tela de araña",
+          "why": "Es une toile d'araignée."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e015",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Un auteur-compositeur» es…",
+      "options": [
+        {
+          "text": "un cantautor",
+          "correct": true
+        },
+        {
+          "text": "un compositor de obras",
+          "why": "Es cantautor."
+        },
+        {
+          "text": "un autor de novelas",
+          "why": "Es cantautor."
+        },
+        {
+          "text": "un director",
+          "why": "Es cantautor."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e016",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Un spectacle vivant» es…",
+      "options": [
+        {
+          "text": "un espectáculo en directo",
+          "correct": true
+        },
+        {
+          "text": "un espectáculo animado",
+          "why": "Es en directo."
+        },
+        {
+          "text": "un espectáculo muy animado",
+          "why": "Es en directo."
+        },
+        {
+          "text": "una película",
+          "why": "Es en directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e017",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Un mécène» es…",
+      "options": [
+        {
+          "text": "un mecenas",
+          "correct": true
+        },
+        {
+          "text": "un mecánico",
+          "why": "Es un mécanicien."
+        },
+        {
+          "text": "un médico",
+          "why": "Es un médecin."
+        },
+        {
+          "text": "un mesonero",
+          "why": "Es un aubergiste."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e018",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«La réalisatrice» es…",
+      "options": [
+        {
+          "text": "la directora (de cine)",
+          "correct": true
+        },
+        {
+          "text": "la realizadora de tareas",
+          "why": "Es directora."
+        },
+        {
+          "text": "la actriz",
+          "why": "Es l'actrice."
+        },
+        {
+          "text": "la productora",
+          "why": "Es la productrice."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e019",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Une représentation» (teatro) es…",
+      "options": [
+        {
+          "text": "una función",
+          "correct": true
+        },
+        {
+          "text": "una representación comercial",
+          "why": "Aquí es función."
+        },
+        {
+          "text": "un ensayo",
+          "why": "Es une répétition."
+        },
+        {
+          "text": "un estreno",
+          "why": "Es une première."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.artes.e020",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "choice",
+      "prompt": "«Une répétition» (teatro) es…",
+      "options": [
+        {
+          "text": "un ensayo",
+          "correct": true
+        },
+        {
+          "text": "una repetición de curso",
+          "why": "Aquí es ensayo."
+        },
+        {
+          "text": "una función",
+          "why": "Es une représentation."
+        },
+        {
+          "text": "un estreno",
+          "why": "Es une première."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e011",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Le scénario manque de cohérence» critica…",
+      "options": [
+        {
+          "text": "la coherencia del guion",
+          "correct": true
+        },
+        {
+          "text": "los actores",
+          "why": "El guion."
+        },
+        {
+          "text": "la música",
+          "why": "El guion."
+        },
+        {
+          "text": "el precio",
+          "why": "El guion."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e012",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Les acteurs crèvent l'écran» significa…",
+      "options": [
+        {
+          "text": "los actores brillan en pantalla",
+          "correct": true
+        },
+        {
+          "text": "rompen la pantalla",
+          "why": "Es figurado."
+        },
+        {
+          "text": "actúan mal",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "se cansan",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e013",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Une mise en scène sobre» significa…",
+      "options": [
+        {
+          "text": "una dirección sobria",
+          "correct": true
+        },
+        {
+          "text": "una dirección sobrante",
+          "why": "Es sobria."
+        },
+        {
+          "text": "una dirección borracha",
+          "why": "Es sobria."
+        },
+        {
+          "text": "una dirección exagerada",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e014",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Ce film m'a laissé sur ma faim» significa…",
+      "options": [
+        {
+          "text": "me supo a poco",
+          "correct": true
+        },
+        {
+          "text": "me dio hambre",
+          "why": "Es figurado."
+        },
+        {
+          "text": "me llenó",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "me aburrió mucho",
+          "why": "Es me supo a poco."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e015",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Une fin ouverte» es…",
+      "options": [
+        {
+          "text": "un final abierto",
+          "correct": true
+        },
+        {
+          "text": "un final feliz",
+          "why": "Es une fin heureuse."
+        },
+        {
+          "text": "un comienzo",
+          "why": "Es le début."
+        },
+        {
+          "text": "una función abierta al público",
+          "why": "Es final abierto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e016",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Le film tient en haleine» significa…",
+      "options": [
+        {
+          "text": "mantiene en vilo",
+          "correct": true
+        },
+        {
+          "text": "se queda sin aliento",
+          "why": "Es mantiene en vilo."
+        },
+        {
+          "text": "aburre",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "es muy largo",
+          "why": "Mantiene en vilo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e017",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Un navet» es…",
+      "options": [
+        {
+          "text": "una película muy mala",
+          "correct": true
+        },
+        {
+          "text": "un éxito",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "un nabo en la cena",
+          "why": "Es figurado."
+        },
+        {
+          "text": "un cortometraje",
+          "why": "Es un court-métrage."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e018",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "Para recomendar con fuerza:",
+      "options": [
+        {
+          "text": "Courez-y !",
+          "correct": true
+        },
+        {
+          "text": "Évitez-le.",
+          "why": "Desaconseja."
+        },
+        {
+          "text": "Bof.",
+          "why": "Es tibio."
+        },
+        {
+          "text": "Sans plus.",
+          "why": "Es tibio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e019",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Sans plus» significa…",
+      "options": [
+        {
+          "text": "sin más, regular",
+          "correct": true
+        },
+        {
+          "text": "sin parar",
+          "why": "Es regular."
+        },
+        {
+          "text": "mucho más",
+          "why": "Es regular."
+        },
+        {
+          "text": "nunca más",
+          "why": "Es regular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.resena.e020",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "choice",
+      "prompt": "«Le casting est réussi» significa…",
+      "options": [
+        {
+          "text": "el reparto está acertado",
+          "correct": true
+        },
+        {
+          "text": "el casting fracasó",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "el castillo es bonito",
+          "why": "Es reparto."
+        },
+        {
+          "text": "la audición fue larga",
+          "why": "Es reparto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e021",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "L'amie avec ___ je voyage est drôle.",
       "answers": [
@@ -975,7 +1935,7 @@
       "explanation": "Persona tras preposición: qui (o laquelle)."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e012",
+      "id": "fr-b2.u08.relativos-preposicion.e022",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "Le stylo avec ___ j'écris.",
@@ -985,7 +1945,7 @@
       "explanation": "Cosa masculina."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e013",
+      "id": "fr-b2.u08.relativos-preposicion.e023",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "La raison pour ___ je pars.",
@@ -995,7 +1955,7 @@
       "explanation": "Cosa femenina."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e014",
+      "id": "fr-b2.u08.relativos-preposicion.e024",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "Le concours ___ (à + lequel) je participe.",
@@ -1005,7 +1965,7 @@
       "explanation": "À + lequel."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e015",
+      "id": "fr-b2.u08.relativos-preposicion.e025",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "Le parc près ___ (de + lequel) j'habite.",
@@ -1015,7 +1975,7 @@
       "explanation": "De + lequel."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e016",
+      "id": "fr-b2.u08.relativos-preposicion.e026",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "Les amis chez ___ je dors.",
@@ -1026,7 +1986,7 @@
       "explanation": "Personas: qui (o lesquels)."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e017",
+      "id": "fr-b2.u08.relativos-preposicion.e027",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "Les idées ___ (à + lesquelles) je pense.",
@@ -1036,7 +1996,7 @@
       "explanation": "À + lesquelles."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e018",
+      "id": "fr-b2.u08.relativos-preposicion.e028",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "La période pendant ___ j'ai voyagé.",
@@ -1046,7 +2006,7 @@
       "explanation": "Cosa femenina."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e019",
+      "id": "fr-b2.u08.relativos-preposicion.e029",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "Le sujet ___ on a parlé.",
@@ -1056,7 +2016,7 @@
       "explanation": "Parler de: dont."
     },
     {
-      "id": "fr-b2.u08.relativos-preposicion.e020",
+      "id": "fr-b2.u08.relativos-preposicion.e030",
       "conceptId": "fr-b2.u08.relativos-preposicion",
       "type": "gap",
       "prompt": "La ville au centre ___ (de + laquelle) il y a un lac.",
@@ -1066,7 +2026,7 @@
       "explanation": "De + laquelle."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e011",
+      "id": "fr-b2.u08.puesta-relieve-b2.e021",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "C'est Marie ___ a gagné.",
@@ -1076,7 +2036,7 @@
       "explanation": "Sujeto: qui."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e012",
+      "id": "fr-b2.u08.puesta-relieve-b2.e022",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "C'est en 1990 ___ il est né.",
@@ -1086,7 +2046,7 @@
       "explanation": "C'est… que (qu' ante vocal)."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e013",
+      "id": "fr-b2.u08.puesta-relieve-b2.e023",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "Ce ___ m'intéresse, c'est l'histoire.",
@@ -1096,7 +2056,7 @@
       "explanation": "Ce qui (sujeto)."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e014",
+      "id": "fr-b2.u08.puesta-relieve-b2.e024",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "Ce ___ j'aime, c'est la musique.",
@@ -1106,7 +2066,7 @@
       "explanation": "Ce que (complemento)."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e015",
+      "id": "fr-b2.u08.puesta-relieve-b2.e025",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "Ce ___ j'ai besoin, c'est de calme.",
@@ -1116,7 +2076,7 @@
       "explanation": "Ce dont."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e016",
+      "id": "fr-b2.u08.puesta-relieve-b2.e026",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "Ce à ___ je rêve, c'est de partir.",
@@ -1126,7 +2086,7 @@
       "explanation": "Ce à quoi."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e017",
+      "id": "fr-b2.u08.puesta-relieve-b2.e027",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "Ce film, je l'___ vu trois fois.",
@@ -1136,7 +2096,7 @@
       "explanation": "Dislocación: retoma con l'."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e018",
+      "id": "fr-b2.u08.puesta-relieve-b2.e028",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "C'est pour ça ___ je l'aime.",
@@ -1146,7 +2106,7 @@
       "explanation": "C'est pour ça que."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e019",
+      "id": "fr-b2.u08.puesta-relieve-b2.e029",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "C'est toi ___ as raison.",
@@ -1156,7 +2116,7 @@
       "explanation": "C'est toi qui."
     },
     {
-      "id": "fr-b2.u08.puesta-relieve-b2.e020",
+      "id": "fr-b2.u08.puesta-relieve-b2.e030",
       "conceptId": "fr-b2.u08.puesta-relieve-b2",
       "type": "gap",
       "prompt": "Les musées, j'___ vais souvent.",
@@ -1166,7 +2126,7 @@
       "explanation": "Dislocación de lugar: y."
     },
     {
-      "id": "fr-b2.u08.artes.e011",
+      "id": "fr-b2.u08.artes.e021",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Inauguración de exposición: un ___.",
@@ -1176,7 +2136,7 @@
       "explanation": "Un vernissage."
     },
     {
-      "id": "fr-b2.u08.artes.e012",
+      "id": "fr-b2.u08.artes.e022",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Director de escena: le metteur en ___.",
@@ -1186,7 +2146,7 @@
       "explanation": "Le metteur en scène."
     },
     {
-      "id": "fr-b2.u08.artes.e013",
+      "id": "fr-b2.u08.artes.e023",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Banda sonora: la bande ___.",
@@ -1196,7 +2156,7 @@
       "explanation": "La bande originale."
     },
     {
-      "id": "fr-b2.u08.artes.e014",
+      "id": "fr-b2.u08.artes.e024",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Cuadro: un ___.",
@@ -1206,7 +2166,7 @@
       "explanation": "Un tableau."
     },
     {
-      "id": "fr-b2.u08.artes.e015",
+      "id": "fr-b2.u08.artes.e025",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Obra: une ___.",
@@ -1216,7 +2176,7 @@
       "explanation": "Une œuvre."
     },
     {
-      "id": "fr-b2.u08.artes.e016",
+      "id": "fr-b2.u08.artes.e026",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Guion: le ___.",
@@ -1226,7 +2186,7 @@
       "explanation": "Le scénario."
     },
     {
-      "id": "fr-b2.u08.artes.e017",
+      "id": "fr-b2.u08.artes.e027",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Bastidores: les ___.",
@@ -1236,7 +2196,7 @@
       "explanation": "Les coulisses."
     },
     {
-      "id": "fr-b2.u08.artes.e018",
+      "id": "fr-b2.u08.artes.e028",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Escultura: une ___.",
@@ -1246,7 +2206,7 @@
       "explanation": "Une sculpture."
     },
     {
-      "id": "fr-b2.u08.artes.e019",
+      "id": "fr-b2.u08.artes.e029",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Pintor: un ___.",
@@ -1256,7 +2216,7 @@
       "explanation": "Un peintre."
     },
     {
-      "id": "fr-b2.u08.artes.e020",
+      "id": "fr-b2.u08.artes.e030",
       "conceptId": "fr-b2.u08.artes",
       "type": "gap",
       "prompt": "Exposición: une ___.",
@@ -1266,7 +2226,7 @@
       "explanation": "Une exposition."
     },
     {
-      "id": "fr-b2.u08.resena.e011",
+      "id": "fr-b2.u08.resena.e021",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "Il s'___ d'un roman policier.",
@@ -1276,7 +2236,7 @@
       "explanation": "Il s'agit de."
     },
     {
-      "id": "fr-b2.u08.resena.e012",
+      "id": "fr-b2.u08.resena.e022",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "L'histoire se ___ à Lyon.",
@@ -1286,7 +2246,7 @@
       "explanation": "Se dérouler."
     },
     {
-      "id": "fr-b2.u08.resena.e013",
+      "id": "fr-b2.u08.resena.e023",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "Je le conseille ___ (vivamente).",
@@ -1296,7 +2256,7 @@
       "explanation": "Vivement."
     },
     {
-      "id": "fr-b2.u08.resena.e014",
+      "id": "fr-b2.u08.resena.e024",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "Le point ___ (débil), c'est la fin.",
@@ -1306,7 +2266,7 @@
       "explanation": "Le point faible."
     },
     {
-      "id": "fr-b2.u08.resena.e015",
+      "id": "fr-b2.u08.resena.e025",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "Le point ___ (fuerte), ce sont les acteurs.",
@@ -1316,7 +2276,7 @@
       "explanation": "Le point fort."
     },
     {
-      "id": "fr-b2.u08.resena.e016",
+      "id": "fr-b2.u08.resena.e026",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "C'est un chef-d'___.",
@@ -1326,7 +2286,7 @@
       "explanation": "Un chef-d'œuvre."
     },
     {
-      "id": "fr-b2.u08.resena.e017",
+      "id": "fr-b2.u08.resena.e027",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "À ne pas ___ (perderse).",
@@ -1336,7 +2296,7 @@
       "explanation": "À ne pas manquer."
     },
     {
-      "id": "fr-b2.u08.resena.e018",
+      "id": "fr-b2.u08.resena.e028",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "Ce qui m'a ___ (impactado), c'est la lumière.",
@@ -1346,7 +2306,7 @@
       "explanation": "Frapper."
     },
     {
-      "id": "fr-b2.u08.resena.e019",
+      "id": "fr-b2.u08.resena.e029",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "On en ___ (sale) bouleversé.",
@@ -1356,7 +2316,7 @@
       "explanation": "Ressortir."
     },
     {
-      "id": "fr-b2.u08.resena.e020",
+      "id": "fr-b2.u08.resena.e030",
       "conceptId": "fr-b2.u08.resena",
       "type": "gap",
       "prompt": "Le rythme est ___ (desigual).",
@@ -1364,6 +2324,407 @@
         "inégal"
       ],
       "explanation": "Inégal."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e031",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Le musée devant ___ nous attendions.",
+      "answers": [
+        "lequel"
+      ],
+      "explanation": "Lequel."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e032",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "La peintre pour ___ j'ai posé.",
+      "answers": [
+        "qui",
+        "laquelle"
+      ],
+      "explanation": "Qui."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e033",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Les tableaux parmi ___ il a choisi.",
+      "answers": [
+        "lesquels"
+      ],
+      "explanation": "Lesquels."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e034",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Une chose à ___ je n'avais pas pensé.",
+      "answers": [
+        "laquelle"
+      ],
+      "explanation": "Laquelle."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e035",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Il n'y a rien à ___ je tienne plus. (escríbelo)",
+      "answers": [
+        "quoi"
+      ],
+      "explanation": "Quoi."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e036",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "L'exposition ___ je t'ai parlé.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Dont."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e037",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Le théâtre en face ___ j'habite. (escríbelo)",
+      "answers": [
+        "duquel"
+      ],
+      "explanation": "Duquel."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e038",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "L'époque à ___ il a vécu. (escríbelo)",
+      "answers": [
+        "laquelle"
+      ],
+      "explanation": "Laquelle."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e039",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Ce à ___ je m'attendais.",
+      "answers": [
+        "quoi"
+      ],
+      "explanation": "Ce à quoi."
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.e040",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "type": "gap",
+      "prompt": "Les spectateurs, parmi ___ des enfants…",
+      "answers": [
+        "lesquels"
+      ],
+      "explanation": "Lesquels."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e031",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "Ce qui me plaît, ce ___ les couleurs.",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "Ce sont."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e032",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "C'est moi ___ ai peint ce tableau. (escríbelo)",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Qui."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e033",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "C'est de ce livre ___ je parle. (escríbelo)",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Que."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e034",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "La mise en scène, je l'ai ___ (trouver) audacieuse.",
+      "answers": [
+        "trouvée"
+      ],
+      "explanation": "Trouvée."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e035",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "C'est en voyant ce film ___ j'ai voulu jouer.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Que."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e036",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "Des expositions, j'___ ai vu trois.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e037",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "Ce dont je suis fier, c'est ___ mon travail. (escríbelo)",
+      "answers": [
+        "de"
+      ],
+      "explanation": "De."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e038",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "Ce qui compte, c'est ___ tu sois heureux. (escríbelo)",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Que."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e039",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "L'opéra, j'___ suis allé hier.",
+      "answers": [
+        "y"
+      ],
+      "explanation": "Y."
+    },
+    {
+      "id": "fr-b2.u08.puesta-relieve-b2.e040",
+      "conceptId": "fr-b2.u08.puesta-relieve-b2",
+      "type": "gap",
+      "prompt": "C'est lui ___ a raison.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Qui."
+    },
+    {
+      "id": "fr-b2.u08.artes.e031",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Un ___ (rodaje).",
+      "answers": [
+        "tournage"
+      ],
+      "explanation": "Un tournage."
+    },
+    {
+      "id": "fr-b2.u08.artes.e032",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Le ___ (decorado).",
+      "answers": [
+        "décor"
+      ],
+      "explanation": "Le décor."
+    },
+    {
+      "id": "fr-b2.u08.artes.e033",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Les ___ (vestuario).",
+      "answers": [
+        "costumes"
+      ],
+      "explanation": "Les costumes."
+    },
+    {
+      "id": "fr-b2.u08.artes.e034",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Une ___ (lienzo).",
+      "answers": [
+        "toile"
+      ],
+      "explanation": "Une toile."
+    },
+    {
+      "id": "fr-b2.u08.artes.e035",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Un auteur-___ (cantautor).",
+      "answers": [
+        "compositeur"
+      ],
+      "explanation": "Auteur-compositeur."
+    },
+    {
+      "id": "fr-b2.u08.artes.e036",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Le spectacle ___ (en directo).",
+      "answers": [
+        "vivant"
+      ],
+      "explanation": "Spectacle vivant."
+    },
+    {
+      "id": "fr-b2.u08.artes.e037",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Un ___ (mecenas).",
+      "answers": [
+        "mécène"
+      ],
+      "explanation": "Un mécène."
+    },
+    {
+      "id": "fr-b2.u08.artes.e038",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "La ___ (directora de cine).",
+      "answers": [
+        "réalisatrice"
+      ],
+      "explanation": "La réalisatrice."
+    },
+    {
+      "id": "fr-b2.u08.artes.e039",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Une ___ (función de teatro).",
+      "answers": [
+        "représentation"
+      ],
+      "explanation": "Une représentation."
+    },
+    {
+      "id": "fr-b2.u08.artes.e040",
+      "conceptId": "fr-b2.u08.artes",
+      "type": "gap",
+      "prompt": "Une ___ (ensayo de teatro).",
+      "answers": [
+        "répétition"
+      ],
+      "explanation": "Une répétition."
+    },
+    {
+      "id": "fr-b2.u08.resena.e031",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Le scénario manque de ___ (coherencia).",
+      "answers": [
+        "cohérence"
+      ],
+      "explanation": "Cohérence."
+    },
+    {
+      "id": "fr-b2.u08.resena.e032",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Les acteurs crèvent l'___ (pantalla).",
+      "answers": [
+        "écran"
+      ],
+      "explanation": "L'écran."
+    },
+    {
+      "id": "fr-b2.u08.resena.e033",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Une mise en scène ___ (sobria).",
+      "answers": [
+        "sobre"
+      ],
+      "explanation": "Sobre."
+    },
+    {
+      "id": "fr-b2.u08.resena.e034",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Ce film m'a laissé sur ma ___.",
+      "answers": [
+        "faim"
+      ],
+      "explanation": "Sur ma faim."
+    },
+    {
+      "id": "fr-b2.u08.resena.e035",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Une fin ___ (abierta).",
+      "answers": [
+        "ouverte"
+      ],
+      "explanation": "Ouverte."
+    },
+    {
+      "id": "fr-b2.u08.resena.e036",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Le film tient en ___ (vilo).",
+      "answers": [
+        "haleine"
+      ],
+      "explanation": "En haleine."
+    },
+    {
+      "id": "fr-b2.u08.resena.e037",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "___ -y ! (corred)",
+      "answers": [
+        "Courez"
+      ],
+      "explanation": "Courez-y."
+    },
+    {
+      "id": "fr-b2.u08.resena.e038",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Sans ___ (sin más).",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "Sans plus."
+    },
+    {
+      "id": "fr-b2.u08.resena.e039",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Le ___ est réussi (reparto).",
+      "answers": [
+        "casting"
+      ],
+      "explanation": "Le casting."
+    },
+    {
+      "id": "fr-b2.u08.resena.e040",
+      "conceptId": "fr-b2.u08.resena",
+      "type": "gap",
+      "prompt": "Un ___ (película malísima).",
+      "answers": [
+        "navet"
+      ],
+      "explanation": "Un navet."
     }
   ],
   "comprehension": [
