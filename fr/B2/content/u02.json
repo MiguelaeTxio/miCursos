@@ -1,7 +1,1680 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u02",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e001",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "J'___ dû t'écouter.",
+      "options": [
+        {
+          "text": "aurais",
+          "correct": true
+        },
+        {
+          "text": "aurai",
+          "why": "Es futuro: aquí arrepentimiento."
+        },
+        {
+          "text": "avais",
+          "why": "Es plus-que-parfait."
+        },
+        {
+          "text": "serais",
+          "why": "Devoir va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e002",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "Tu ___ pu me prévenir !",
+      "options": [
+        {
+          "text": "aurais",
+          "correct": true
+        },
+        {
+          "text": "aurai",
+          "why": "Reproche: conditionnel passé."
+        },
+        {
+          "text": "avais",
+          "why": "Es plus-que-parfait."
+        },
+        {
+          "text": "as",
+          "why": "Sin matiz de reproche."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e003",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "Nous ___ venus si nous avions su.",
+      "options": [
+        {
+          "text": "serions",
+          "correct": true
+        },
+        {
+          "text": "aurions",
+          "why": "Venir va con être."
+        },
+        {
+          "text": "serons",
+          "why": "Es futuro."
+        },
+        {
+          "text": "étions",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e004",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "Conditionnel passé de partir con elle:",
+      "options": [
+        {
+          "text": "elle serait partie",
+          "correct": true
+        },
+        {
+          "text": "elle aurait parti",
+          "why": "Partir: être."
+        },
+        {
+          "text": "elle sera partie",
+          "why": "Es futur antérieur."
+        },
+        {
+          "text": "elle était partie",
+          "why": "Es plus-que-parfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e005",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "Conditionnel passé de faire con vous:",
+      "options": [
+        {
+          "text": "vous auriez fait",
+          "correct": true
+        },
+        {
+          "text": "vous aurez fait",
+          "why": "Es futur antérieur."
+        },
+        {
+          "text": "vous feriez",
+          "why": "Es conditionnel présent."
+        },
+        {
+          "text": "vous avez fait",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e006",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "¿Qué expresa «Il aurait fallu réserver»?",
+      "options": [
+        {
+          "text": "Lo que habría sido necesario hacer",
+          "correct": true
+        },
+        {
+          "text": "Una orden presente",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Un hecho real",
+          "why": "Es irreal."
+        },
+        {
+          "text": "Un plan futuro",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e007",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "J'___ aimé te voir.",
+      "options": [
+        {
+          "text": "aurais",
+          "correct": true
+        },
+        {
+          "text": "aurai",
+          "why": "Deseo no cumplido: conditionnel passé."
+        },
+        {
+          "text": "avais",
+          "why": "Es plus-que-parfait."
+        },
+        {
+          "text": "serais",
+          "why": "Aimer: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e008",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "À ta place, je ___ accepté.",
+      "options": [
+        {
+          "text": "n'aurais pas",
+          "correct": true
+        },
+        {
+          "text": "n'aurai pas",
+          "why": "À ta place: conditionnel."
+        },
+        {
+          "text": "n'avais pas",
+          "why": "Es plus-que-parfait."
+        },
+        {
+          "text": "ne serais pas",
+          "why": "Accepter: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e009",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "Ils ___ dû partir plus tôt.",
+      "options": [
+        {
+          "text": "auraient",
+          "correct": true
+        },
+        {
+          "text": "auront",
+          "why": "Es futuro."
+        },
+        {
+          "text": "avaient",
+          "why": "Es plus-que-parfait."
+        },
+        {
+          "text": "seraient",
+          "why": "Devoir: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e010",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "choice",
+      "prompt": "Sans toi, je me ___ perdu.",
+      "options": [
+        {
+          "text": "serais",
+          "correct": true
+        },
+        {
+          "text": "aurais",
+          "why": "Pronominal: être."
+        },
+        {
+          "text": "serai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "suis",
+          "why": "Es irreal: conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e001",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si j'avais su, je ___ venu.",
+      "options": [
+        {
+          "text": "serais",
+          "correct": true
+        },
+        {
+          "text": "serai",
+          "why": "Si + plus-que-parfait: conditionnel passé."
+        },
+        {
+          "text": "suis",
+          "why": "Es irreal."
+        },
+        {
+          "text": "étais",
+          "why": "Es plus-que-parfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e002",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si tu ___ plus tôt, tu aurais vu le début.",
+      "options": [
+        {
+          "text": "étais arrivé",
+          "correct": true
+        },
+        {
+          "text": "serais arrivé",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "arrivais",
+          "why": "Hipótesis pasada: plus-que-parfait."
+        },
+        {
+          "text": "es arrivé",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e003",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "S'il avait plu, le match ___ annulé.",
+      "options": [
+        {
+          "text": "aurait été",
+          "correct": true
+        },
+        {
+          "text": "avait été",
+          "why": "Consecuencia: conditionnel passé."
+        },
+        {
+          "text": "serait",
+          "why": "Es conditionnel présent."
+        },
+        {
+          "text": "a été",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e004",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si vous ___ mon conseil, vous n'auriez pas ce problème.",
+      "options": [
+        {
+          "text": "aviez suivi",
+          "correct": true
+        },
+        {
+          "text": "auriez suivi",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "suiviez",
+          "why": "Plus-que-parfait."
+        },
+        {
+          "text": "avez suivi",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e005",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si je n'avais pas raté le train, je ___ là maintenant.",
+      "options": [
+        {
+          "text": "serais",
+          "correct": true
+        },
+        {
+          "text": "serai",
+          "why": "Consecuencia presente: conditionnel présent."
+        },
+        {
+          "text": "suis",
+          "why": "Es irreal."
+        },
+        {
+          "text": "aurais été",
+          "why": "Maintenant: présent."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e006",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si on ___ le bus, on serait arrivés à l'heure.",
+      "options": [
+        {
+          "text": "avait pris",
+          "correct": true
+        },
+        {
+          "text": "aurait pris",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "prenait",
+          "why": "Plus-que-parfait."
+        },
+        {
+          "text": "a pris",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e007",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si tu m'avais prévenu, je t'___ attendu.",
+      "options": [
+        {
+          "text": "aurais",
+          "correct": true
+        },
+        {
+          "text": "aurai",
+          "why": "Conditionnel passé."
+        },
+        {
+          "text": "avais",
+          "why": "Es plus-que-parfait."
+        },
+        {
+          "text": "serais",
+          "why": "Attendre: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e008",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "S'ils ___ partis à l'heure, ils ne seraient pas en retard.",
+      "options": [
+        {
+          "text": "étaient",
+          "correct": true
+        },
+        {
+          "text": "seraient",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "avaient",
+          "why": "Partir: être."
+        },
+        {
+          "text": "sont",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e009",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "¿Qué expresa «Si j'avais su»?",
+      "options": [
+        {
+          "text": "Algo que no ocurrió",
+          "correct": true
+        },
+        {
+          "text": "Algo probable",
+          "why": "Es irreal en el pasado."
+        },
+        {
+          "text": "Un hábito",
+          "why": "Es irreal."
+        },
+        {
+          "text": "Un plan",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e010",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "choice",
+      "prompt": "Si elle avait accepté, elle ___ maintenant à Lyon.",
+      "options": [
+        {
+          "text": "vivrait",
+          "correct": true
+        },
+        {
+          "text": "aurait vécu",
+          "why": "Maintenant: conditionnel présent."
+        },
+        {
+          "text": "vivra",
+          "why": "Es futuro."
+        },
+        {
+          "text": "vivait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e001",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Après ___, nous sommes sortis.",
+      "options": [
+        {
+          "text": "avoir mangé",
+          "correct": true
+        },
+        {
+          "text": "manger",
+          "why": "Après + infinitivo pasado."
+        },
+        {
+          "text": "mangé",
+          "why": "Hace falta avoir."
+        },
+        {
+          "text": "être mangé",
+          "why": "Manger: avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e002",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Je regrette d'___ parti si tôt.",
+      "options": [
+        {
+          "text": "être",
+          "correct": true
+        },
+        {
+          "text": "avoir",
+          "why": "Partir: être."
+        },
+        {
+          "text": "être allé",
+          "why": "Se dice être parti."
+        },
+        {
+          "text": "—",
+          "why": "Hace falta el auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e003",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Après ___ au revoir, il est parti.",
+      "options": [
+        {
+          "text": "avoir dit",
+          "correct": true
+        },
+        {
+          "text": "dire",
+          "why": "Après + infinitivo pasado."
+        },
+        {
+          "text": "être dit",
+          "why": "Dire: avoir."
+        },
+        {
+          "text": "dit",
+          "why": "Hace falta avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e004",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Après s'___ levée, elle a pris un café.",
+      "options": [
+        {
+          "text": "être",
+          "correct": true
+        },
+        {
+          "text": "avoir",
+          "why": "Pronominal: être."
+        },
+        {
+          "text": "est",
+          "why": "Infinitivo: être."
+        },
+        {
+          "text": "était",
+          "why": "Infinitivo: être."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e005",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Merci de m'___ aidé.",
+      "options": [
+        {
+          "text": "avoir",
+          "correct": true
+        },
+        {
+          "text": "être",
+          "why": "Aider: avoir."
+        },
+        {
+          "text": "avais",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "ai",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e006",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Infinitivo pasado de arriver:",
+      "options": [
+        {
+          "text": "être arrivé",
+          "correct": true
+        },
+        {
+          "text": "avoir arrivé",
+          "why": "Arriver: être."
+        },
+        {
+          "text": "arrivé",
+          "why": "Falta el auxiliar."
+        },
+        {
+          "text": "avoir été arrivé",
+          "why": "Es incorrecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e007",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Je suis content d'___ réussi.",
+      "options": [
+        {
+          "text": "avoir",
+          "correct": true
+        },
+        {
+          "text": "être",
+          "why": "Réussir: avoir."
+        },
+        {
+          "text": "ai",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "aie",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e008",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Après ___ les résultats, il a appelé.",
+      "options": [
+        {
+          "text": "avoir reçu",
+          "correct": true
+        },
+        {
+          "text": "recevoir",
+          "why": "Anterioridad: infinitivo pasado."
+        },
+        {
+          "text": "être reçu",
+          "why": "Recevoir: avoir."
+        },
+        {
+          "text": "reçu",
+          "why": "Falta avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e009",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Elle est fière d'___ terminé.",
+      "options": [
+        {
+          "text": "avoir",
+          "correct": true
+        },
+        {
+          "text": "être",
+          "why": "Terminer: avoir."
+        },
+        {
+          "text": "avait",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "a",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e010",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "choice",
+      "prompt": "Après être ___, ils se sont reposés.",
+      "options": [
+        {
+          "text": "rentrés",
+          "correct": true
+        },
+        {
+          "text": "rentré",
+          "why": "Concuerda con ils."
+        },
+        {
+          "text": "rentrer",
+          "why": "Participio."
+        },
+        {
+          "text": "rentrées",
+          "why": "Masculino plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e011",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "J'___ (devoir) partir plus tôt.",
+      "answers": [
+        "aurais dû"
+      ],
+      "explanation": "Arrepentimiento: conditionnel passé."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e012",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Tu ___ (pouvoir) appeler !",
+      "answers": [
+        "aurais pu"
+      ],
+      "explanation": "Reproche."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e013",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Nous ___ (venir) avec plaisir.",
+      "answers": [
+        "serions venus",
+        "serions venues"
+      ],
+      "explanation": "Venir: être."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e014",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Il ___ (falloir) réserver.",
+      "answers": [
+        "aurait fallu"
+      ],
+      "explanation": "Il aurait fallu."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e015",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Elle ___ (aimer) voyager.",
+      "answers": [
+        "aurait aimé"
+      ],
+      "explanation": "Deseo no cumplido."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e016",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Vous ___ (faire) mieux de vous taire.",
+      "answers": [
+        "auriez fait"
+      ],
+      "explanation": "Vous auriez mieux fait."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e017",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Ils ___ (partir) sans nous.",
+      "answers": [
+        "seraient partis"
+      ],
+      "explanation": "Partir: être."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e018",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Sans ce GPS, je me ___ (perdre).",
+      "answers": [
+        "serais perdu",
+        "serais perdue"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e019",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "J'___ (vouloir) te dire au revoir.",
+      "answers": [
+        "aurais voulu"
+      ],
+      "explanation": "Conditionnel passé."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.e020",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "type": "gap",
+      "prompt": "Tu ___ (devoir) me le dire.",
+      "answers": [
+        "aurais dû"
+      ],
+      "explanation": "Reproche."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e011",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si j'___ (savoir), je serais venu.",
+      "answers": [
+        "avais su"
+      ],
+      "explanation": "Si + plus-que-parfait."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e012",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si tu avais travaillé, tu ___ (réussir).",
+      "answers": [
+        "aurais réussi"
+      ],
+      "explanation": "Conditionnel passé."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e013",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "S'il ___ (faire) beau, on serait sortis.",
+      "answers": [
+        "avait fait"
+      ],
+      "explanation": "Si + plus-que-parfait."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e014",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si nous étions partis tôt, nous ___ (arriver) à l'heure.",
+      "answers": [
+        "serions arrivés",
+        "serions arrivées"
+      ],
+      "explanation": "Arriver: être."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e015",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si vous ___ (venir), vous auriez vu.",
+      "answers": [
+        "étiez venus",
+        "étiez venu",
+        "étiez venue",
+        "étiez venues"
+      ],
+      "explanation": "Venir: être."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e016",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si elle m'avait appelé, je l'___ (aider).",
+      "answers": [
+        "aurais aidée"
+      ],
+      "explanation": "COD delante (l' = elle): aidée."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e017",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si j'avais accepté, je ___ (être) riche aujourd'hui.",
+      "answers": [
+        "serais"
+      ],
+      "explanation": "Consecuencia presente."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e018",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "S'ils ___ (prendre) le train, ils seraient là.",
+      "answers": [
+        "avaient pris"
+      ],
+      "explanation": "Si + plus-que-parfait."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e019",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si tu ___ (écouter), tu aurais compris.",
+      "answers": [
+        "avais écouté"
+      ],
+      "explanation": "Si + plus-que-parfait."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.e020",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "type": "gap",
+      "prompt": "Si on avait gagné, on ___ (faire) la fête.",
+      "answers": [
+        "aurait fait"
+      ],
+      "explanation": "Conditionnel passé."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e011",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Après ___ (finir), il est parti.",
+      "answers": [
+        "avoir fini"
+      ],
+      "explanation": "Après + infinitivo pasado."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e012",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Je regrette de ne pas ___ (venir).",
+      "answers": [
+        "être venu",
+        "être venue"
+      ],
+      "explanation": "Venir: être."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e013",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Merci de m'___ (écouter).",
+      "answers": [
+        "avoir écouté"
+      ],
+      "explanation": "Infinitivo pasado."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e014",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Après s'___ (se doucher), il s'habille.",
+      "answers": [
+        "être douché"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e015",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Il est parti sans ___ (payer).",
+      "answers": [
+        "avoir payé"
+      ],
+      "explanation": "Sans + infinitivo pasado."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e016",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Après ___ (lire) le livre, j'ai vu le film.",
+      "answers": [
+        "avoir lu"
+      ],
+      "explanation": "Infinitivo pasado."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e017",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Elle est contente d'___ (obtenir) le poste.",
+      "answers": [
+        "avoir obtenu"
+      ],
+      "explanation": "Infinitivo pasado."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e018",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Après ___ (arriver), nous avons dîné.",
+      "answers": [
+        "être arrivés",
+        "être arrivées"
+      ],
+      "explanation": "Arriver: être."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e019",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Je suis désolé d'___ (oublier).",
+      "answers": [
+        "avoir oublié"
+      ],
+      "explanation": "Infinitivo pasado."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.e020",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "type": "gap",
+      "prompt": "Après ___ (sortir), elle a fermé la porte.",
+      "answers": [
+        "être sortie"
+      ],
+      "explanation": "Sortir: être, concuerda."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u02.l01",
+      "kind": "listening",
+      "title": "Des regrets",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Si j'avais su que le concert était complet, j'aurais acheté les billets plus tôt."
+        },
+        {
+          "speaker": "B",
+          "text": "Tu aurais dû t'inscrire à la newsletter, ils l'avaient annoncé."
+        },
+        {
+          "speaker": "A",
+          "text": "Je sais… Après avoir attendu une heure au téléphone, j'ai abandonné."
+        },
+        {
+          "speaker": "B",
+          "text": "Si tu m'avais demandé, je t'en aurais trouvé un."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u02.l01.q1",
+          "conceptId": "fr-b2.u02.hipotesis-irreal",
+          "prompt": "Qu'aurait fait A s'il avait su ?",
+          "options": [
+            {
+              "text": "Il aurait acheté les billets plus tôt",
+              "correct": true
+            },
+            {
+              "text": "Il serait resté chez lui",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il aurait appelé B",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il aurait vendu ses billets",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.l01.q2",
+          "conceptId": "fr-b2.u02.conditionnel-passe",
+          "prompt": "Que conseille B ?",
+          "options": [
+            {
+              "text": "S'inscrire à la newsletter",
+              "correct": true
+            },
+            {
+              "text": "Appeler plus tôt",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aller au guichet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Acheter sur internet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.l01.q3",
+          "conceptId": "fr-b2.u02.infinitivo-pasado",
+          "prompt": "Qu'a fait A après avoir attendu ?",
+          "options": [
+            {
+              "text": "Il a abandonné",
+              "correct": true
+            },
+            {
+              "text": "Il a acheté un billet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a rappelé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il s'est fâché",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.l01.q4",
+          "conceptId": "fr-b2.u02.hipotesis-irreal",
+          "prompt": "Que dit B à la fin ?",
+          "options": [
+            {
+              "text": "Il lui en aurait trouvé un",
+              "correct": true
+            },
+            {
+              "text": "Il n'y en avait plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il en a deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne pouvait pas l'aider",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.l02",
+      "kind": "listening",
+      "title": "Le choix d'une vie",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu regrettes de ne pas être partie au Canada ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Parfois. Si j'avais accepté ce poste, je vivrais à Montréal aujourd'hui."
+        },
+        {
+          "speaker": "A",
+          "text": "Et tu serais plus heureuse ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je ne sais pas. Je n'aurais pas rencontré mon mari, et ça, je ne le regrette pas !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u02.l02.q1",
+          "conceptId": "fr-b2.u02.infinitivo-pasado",
+          "prompt": "Qu'est-ce que B regrette parfois ?",
+          "options": [
+            {
+              "text": "De ne pas être partie au Canada",
+              "correct": true
+            },
+            {
+              "text": "D'être partie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'avoir travaillé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De s'être mariée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.l02.q2",
+          "conceptId": "fr-b2.u02.hipotesis-irreal",
+          "prompt": "Où vivrait-elle ?",
+          "options": [
+            {
+              "text": "À Montréal",
+              "correct": true
+            },
+            {
+              "text": "À Québec",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Toronto",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.l02.q3",
+          "conceptId": "fr-b2.u02.conditionnel-passe",
+          "prompt": "Qu'est-ce qu'elle n'aurait pas fait ?",
+          "options": [
+            {
+              "text": "Rencontrer son mari",
+              "correct": true
+            },
+            {
+              "text": "Apprendre l'anglais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trouver un travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Voyager",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.l02.q4",
+          "conceptId": "fr-b2.u02.conditionnel-passe",
+          "prompt": "Regrette-t-elle son choix finalement ?",
+          "options": [
+            {
+              "text": "Non, pas vraiment",
+              "correct": true
+            },
+            {
+              "text": "Oui, beaucoup",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle ne sait pas du tout",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle va partir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.r01",
+      "kind": "reading",
+      "title": "Et si…?",
+      "text": "Et si Napoléon avait gagné à Waterloo ? Et si Internet n'avait jamais été inventé ? Les historiens aiment imaginer ce qui se serait passé. Selon certains, si l'imprimerie n'avait pas existé, la Renaissance n'aurait pas eu lieu. D'autres répondent qu'il aurait fallu plus de temps, mais que les idées auraient circulé quand même. Après avoir lu ces hypothèses, chacun peut se demander : qu'est-ce que j'aurais fait, moi ?",
+      "questions": [
+        {
+          "id": "fr-b2.u02.r01.q1",
+          "conceptId": "fr-b2.u02.hipotesis-irreal",
+          "prompt": "Qu'aiment faire les historiens ?",
+          "options": [
+            {
+              "text": "Imaginer ce qui se serait passé",
+              "correct": true
+            },
+            {
+              "text": "Juger le passé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prédire l'avenir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Écrire des romans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.r01.q2",
+          "conceptId": "fr-b2.u02.hipotesis-irreal",
+          "prompt": "Sans l'imprimerie, selon certains…",
+          "options": [
+            {
+              "text": "la Renaissance n'aurait pas eu lieu",
+              "correct": true
+            },
+            {
+              "text": "Internet n'existerait pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Napoléon aurait gagné",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "rien n'aurait changé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.r01.q3",
+          "conceptId": "fr-b2.u02.conditionnel-passe",
+          "prompt": "Que répondent les autres ?",
+          "options": [
+            {
+              "text": "Il aurait fallu plus de temps",
+              "correct": true
+            },
+            {
+              "text": "Rien ne se serait passé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ce serait arrivé plus vite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est impossible à savoir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.r01.q4",
+          "conceptId": "fr-b2.u02.infinitivo-pasado",
+          "prompt": "Que peut-on faire après avoir lu ces hypothèses ?",
+          "options": [
+            {
+              "text": "Se demander ce qu'on aurait fait",
+              "correct": true
+            },
+            {
+              "text": "Les oublier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les vérifier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les publier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02.r02",
+      "kind": "reading",
+      "title": "Courrier : j'aurais dû dire non",
+      "text": "J'ai accepté d'organiser le mariage de ma sœur. Après avoir passé six mois à tout préparer, je suis épuisée. Si j'avais su, j'aurais demandé de l'aide. Ma mère aurait pu s'occuper des fleurs, mon frère de la musique. — Réponse : vous auriez dû partager les tâches dès le début, mais il n'est jamais trop tard pour demander de l'aide.",
+      "questions": [
+        {
+          "id": "fr-b2.u02.r02.q1",
+          "conceptId": "fr-b2.u02.infinitivo-pasado",
+          "prompt": "Combien de temps a-t-elle passé à préparer ?",
+          "options": [
+            {
+              "text": "Six mois",
+              "correct": true
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Six semaines",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.r02.q2",
+          "conceptId": "fr-b2.u02.hipotesis-irreal",
+          "prompt": "Qu'aurait-elle fait si elle avait su ?",
+          "options": [
+            {
+              "text": "Elle aurait demandé de l'aide",
+              "correct": true
+            },
+            {
+              "text": "Elle aurait refusé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle aurait payé quelqu'un",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle serait partie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.r02.q3",
+          "conceptId": "fr-b2.u02.conditionnel-passe",
+          "prompt": "Qui aurait pu s'occuper des fleurs ?",
+          "options": [
+            {
+              "text": "Sa mère",
+              "correct": true
+            },
+            {
+              "text": "Son frère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa sœur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une amie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u02.r02.q4",
+          "conceptId": "fr-b2.u02.conditionnel-passe",
+          "prompt": "Que conseille la réponse ?",
+          "options": [
+            {
+              "text": "Partager les tâches",
+              "correct": true
+            },
+            {
+              "text": "Annuler le mariage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tout faire seule",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Se reposer après",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el arrepentimiento",
+        "le regret"
+      ],
+      [
+        "lamentar",
+        "regretter"
+      ],
+      [
+        "el reproche",
+        "le reproche"
+      ],
+      [
+        "la hipótesis",
+        "l'hypothèse"
+      ],
+      [
+        "si lo hubiera sabido",
+        "si j'avais su"
+      ],
+      [
+        "habría hecho falta",
+        "il aurait fallu"
+      ],
+      [
+        "debería haber",
+        "j'aurais dû"
+      ],
+      [
+        "a tu lugar",
+        "à ta place"
+      ],
+      [
+        "la oportunidad",
+        "l'occasion"
+      ],
+      [
+        "la elección",
+        "le choix"
+      ],
+      [
+        "equivocarse",
+        "se tromper"
+      ],
+      [
+        "la culpa",
+        "la faute"
+      ],
+      [
+        "perdonar",
+        "pardonner"
+      ],
+      [
+        "el error",
+        "l'erreur"
+      ],
+      [
+        "la suerte",
+        "la chance"
+      ],
+      [
+        "el destino",
+        "le destin"
+      ],
+      [
+        "después de haber",
+        "après avoir"
+      ],
+      [
+        "sin haber",
+        "sans avoir"
+      ],
+      [
+        "agotado",
+        "épuisé"
+      ],
+      [
+        "la tarea",
+        "la tâche"
+      ]
+    ],
+    "related": [
+      [
+        "regretter",
+        "le regret"
+      ],
+      [
+        "reprocher",
+        "le reproche"
+      ],
+      [
+        "supposer",
+        "la supposition"
+      ],
+      [
+        "imaginer",
+        "l'imagination"
+      ],
+      [
+        "choisir",
+        "le choix"
+      ],
+      [
+        "se tromper",
+        "l'erreur"
+      ],
+      [
+        "pardonner",
+        "le pardon"
+      ],
+      [
+        "hésiter",
+        "l'hésitation"
+      ],
+      [
+        "décider",
+        "la décision"
+      ],
+      [
+        "échouer",
+        "l'échec"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u02.encadenamiento-discurso.p001",
+      "conceptId": "fr-b2.u02.encadenamiento-discurso",
+      "sentence": "Il a eu un accident."
+    },
+    {
+      "id": "fr-b2.u02.encadenamiento-discurso.p002",
+      "conceptId": "fr-b2.u02.encadenamiento-discurso",
+      "sentence": "Elles ont attendu une heure."
+    },
+    {
+      "id": "fr-b2.u02.encadenamiento-discurso.p003",
+      "conceptId": "fr-b2.u02.encadenamiento-discurso",
+      "sentence": "Si on avait su, on aurait appelé."
+    },
+    {
+      "id": "fr-b2.u02.encadenamiento-discurso.p004",
+      "conceptId": "fr-b2.u02.encadenamiento-discurso",
+      "sentence": "Ils sont arrivés avec un ami."
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.p001",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "sentence": "J'aurais dû t'écouter."
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.p001",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "sentence": "Si j'avais su, je serais venu."
+    },
+    {
+      "id": "fr-b2.u02.infinitivo-pasado.p001",
+      "conceptId": "fr-b2.u02.infinitivo-pasado",
+      "sentence": "Après avoir mangé, nous sommes sortis."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u02.w01",
+      "prompt": "Cuenta una decisión de la que te arrepientes y qué habría pasado si hubieras actuado de otro modo.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u02.hipotesis-irreal",
+        "fr-b2.u02.conditionnel-passe"
+      ]
+    },
+    {
+      "id": "fr-b2.u02.w02",
+      "prompt": "Escribe a un amigo para reprocharle con tacto algo que hizo.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u02.conditionnel-passe",
+        "fr-b2.u02.infinitivo-pasado"
+      ]
+    },
+    {
+      "id": "fr-b2.u02.w03",
+      "prompt": "Imagina cómo sería el mundo si no se hubiera inventado el teléfono móvil.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u02.hipotesis-irreal",
+        "fr-b2.u02.conditionnel-passe"
+      ]
+    },
+    {
+      "id": "fr-b2.u02.w04",
+      "prompt": "Examen: en un foro sobre segundas oportunidades, cuenta un giro de tu vida, lo que habría pasado sin él y lo que aprendiste después de vivirlo.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u02.hipotesis-irreal",
+        "fr-b2.u02.conditionnel-passe",
+        "fr-b2.u02.infinitivo-pasado"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u02.conditionnel-passe.g-conjugue-001",
