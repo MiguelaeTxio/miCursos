@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u04",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c1.u04.hipotesis-c1.e001",
@@ -724,6 +724,246 @@
       ]
     },
     {
+      "id": "fr-c1.u04.ne-expletivo.e011",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Il est moins difficile que je ne le ___.",
+      "options": [
+        {
+          "text": "croyais",
+          "correct": true
+        },
+        {
+          "text": "croie",
+          "why": "Comparación: indicativo."
+        },
+        {
+          "text": "croirais",
+          "why": "Indicativo."
+        },
+        {
+          "text": "crusse",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e012",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Partez avant qu'il ne ___ trop tard.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Avant que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e013",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Je crains qu'elle ne ___ malade.",
+      "options": [
+        {
+          "text": "tombe",
+          "correct": true
+        },
+        {
+          "text": "tombera",
+          "why": "Craindre que + subjuntivo."
+        },
+        {
+          "text": "tombe-t-elle",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "tombait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e014",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "El ne expletivo aparece tras…",
+      "options": [
+        {
+          "text": "verbos de temor",
+          "correct": true
+        },
+        {
+          "text": "verbos de opinión afirmada",
+          "why": "No lleva ne."
+        },
+        {
+          "text": "bien que",
+          "why": "No lleva ne."
+        },
+        {
+          "text": "pour que",
+          "why": "No lleva ne."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e015",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "«Il viendra à moins qu'il ne pleuve» significa…",
+      "options": [
+        {
+          "text": "vendrá a menos que llueva",
+          "correct": true
+        },
+        {
+          "text": "vendrá a menos que no llueva",
+          "why": "El ne no niega."
+        },
+        {
+          "text": "no vendrá aunque llueva",
+          "why": "El ne no niega."
+        },
+        {
+          "text": "vendrá si llueve",
+          "why": "Es a menos que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e016",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Évitez qu'on ne vous ___.",
+      "options": [
+        {
+          "text": "voie",
+          "correct": true
+        },
+        {
+          "text": "voit",
+          "why": "Éviter que + subjuntivo."
+        },
+        {
+          "text": "verra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "voyait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e017",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Il travaille plus qu'il ne le ___ paraître.",
+      "options": [
+        {
+          "text": "laisse",
+          "correct": true
+        },
+        {
+          "text": "laisserait",
+          "why": "Comparación: indicativo."
+        },
+        {
+          "text": "laisse-t-il",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "laissât",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e018",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "«De peur que…ne» y «de crainte que…ne» son…",
+      "options": [
+        {
+          "text": "equivalentes",
+          "correct": true
+        },
+        {
+          "text": "opuestos",
+          "why": "Equivalen."
+        },
+        {
+          "text": "uno negativo",
+          "why": "Ninguno niega."
+        },
+        {
+          "text": "familiares",
+          "why": "Son cuidados."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e019",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Tras «sans que», el ne expletivo…",
+      "options": [
+        {
+          "text": "se discute y suele evitarse",
+          "correct": true
+        },
+        {
+          "text": "es obligatorio",
+          "why": "Se evita."
+        },
+        {
+          "text": "es negativo",
+          "why": "Se evita."
+        },
+        {
+          "text": "va con pas",
+          "why": "Se evita."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e020",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "C'est pire qu'on ne l'___ imaginé.",
+      "options": [
+        {
+          "text": "avait",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Comparación: indicativo."
+        },
+        {
+          "text": "aurait eu",
+          "why": "No existe así."
+        },
+        {
+          "text": "eût",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
       "id": "fr-c1.u04.hipotesis-c1.e021",
       "conceptId": "fr-c1.u04.hipotesis-c1",
       "type": "gap",
@@ -925,7 +1165,7 @@
       "explanation": "Le regret."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e011",
+      "id": "fr-c1.u04.ne-expletivo.e021",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Avant qu'il ne ___ (partir)…",
@@ -935,7 +1175,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e012",
+      "id": "fr-c1.u04.ne-expletivo.e022",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "À moins qu'il ne ___ (être) malade…",
@@ -945,7 +1185,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e013",
+      "id": "fr-c1.u04.ne-expletivo.e023",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Je crains qu'elle ne ___ (savoir).",
@@ -955,7 +1195,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e014",
+      "id": "fr-c1.u04.ne-expletivo.e024",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "De peur qu'on ne le ___ (voir)…",
@@ -965,7 +1205,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e015",
+      "id": "fr-c1.u04.ne-expletivo.e025",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "C'est plus cher que je ne le ___ (croire, imparfait).",
@@ -975,7 +1215,7 @@
       "explanation": "Croyais."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e016",
+      "id": "fr-c1.u04.ne-expletivo.e026",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Il est moins tard qu'on ne le ___ (penser).",
@@ -985,7 +1225,7 @@
       "explanation": "Pense."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e017",
+      "id": "fr-c1.u04.ne-expletivo.e027",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Évitez qu'il ne ___ (tomber).",
@@ -995,7 +1235,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e018",
+      "id": "fr-c1.u04.ne-expletivo.e028",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Avant que la nuit ne ___ (tomber)…",
@@ -1005,7 +1245,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e019",
+      "id": "fr-c1.u04.ne-expletivo.e029",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Elle a peur que tu ne ___ (partir).",
@@ -1015,7 +1255,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e020",
+      "id": "fr-c1.u04.ne-expletivo.e030",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Il travaille mieux qu'il ne le ___ (dire).",
@@ -1025,7 +1265,7 @@
       "explanation": "Dit."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e021",
+      "id": "fr-c1.u04.ne-expletivo.e031",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "À moins que vous ne ___ (préférer) attendre…",
@@ -1035,7 +1275,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e022",
+      "id": "fr-c1.u04.ne-expletivo.e032",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Je doute fort qu'il ___ (venir).",
@@ -1045,7 +1285,7 @@
       "explanation": "Sin ne tras douter en afirmativa."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e023",
+      "id": "fr-c1.u04.ne-expletivo.e033",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Partez avant qu'on ne vous ___ (voir).",
@@ -1055,7 +1295,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e024",
+      "id": "fr-c1.u04.ne-expletivo.e034",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Il est plus malin qu'il n'en a ___ (aire).",
@@ -1065,7 +1305,7 @@
       "explanation": "Qu'il n'en a l'air."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e025",
+      "id": "fr-c1.u04.ne-expletivo.e035",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Je crains qu'il ne ___ (faire) trop chaud.",
@@ -1075,7 +1315,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e026",
+      "id": "fr-c1.u04.ne-expletivo.e036",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "C'est pire que je ne l'___ (imaginer, imparfait).",
@@ -1085,7 +1325,7 @@
       "explanation": "Imaginais."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e027",
+      "id": "fr-c1.u04.ne-expletivo.e037",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Il viendra, à moins qu'il n'___ (avoir) un empêchement.",
@@ -1095,7 +1335,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e028",
+      "id": "fr-c1.u04.ne-expletivo.e038",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "On craint que la situation ne s'___ (aggraver).",
@@ -1105,7 +1345,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e029",
+      "id": "fr-c1.u04.ne-expletivo.e039",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Il réussira mieux que tu ne le ___ (croire).",
@@ -1115,7 +1355,7 @@
       "explanation": "Crois."
     },
     {
-      "id": "fr-c1.u04.ne-expletivo.e030",
+      "id": "fr-c1.u04.ne-expletivo.e040",
       "conceptId": "fr-c1.u04.ne-expletivo",
       "type": "gap",
       "prompt": "Rentrons avant que l'orage n'___ (éclater).",
