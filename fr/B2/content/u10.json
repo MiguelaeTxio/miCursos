@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u10",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-b2.u10.concordancia-excepciones.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b2.u10.concordancia-excepciones.e011",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Ils se sont ___ (mentirse).",
+      "options": [
+        {
+          "text": "menti",
+          "correct": true
+        },
+        {
+          "text": "mentis",
+          "why": "Mentir à: se es indirecto, no concuerda."
+        },
+        {
+          "text": "mentie",
+          "why": "No concuerda."
+        },
+        {
+          "text": "menties",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e012",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ (levantarse) tôt.",
+      "options": [
+        {
+          "text": "levées",
+          "correct": true
+        },
+        {
+          "text": "levé",
+          "why": "Se es COD: concuerda."
+        },
+        {
+          "text": "levés",
+          "why": "Es femenino."
+        },
+        {
+          "text": "levée",
+          "why": "Es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e013",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elle s'est ___ la jambe.",
+      "options": [
+        {
+          "text": "cassé",
+          "correct": true
+        },
+        {
+          "text": "cassée",
+          "why": "La jambe va detrás: no concuerda."
+        },
+        {
+          "text": "cassés",
+          "why": "No concuerda."
+        },
+        {
+          "text": "casser",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e014",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "La jambe qu'elle s'est ___ …",
+      "options": [
+        {
+          "text": "cassée",
+          "correct": true
+        },
+        {
+          "text": "cassé",
+          "why": "Que (la jambe) va delante: concuerda."
+        },
+        {
+          "text": "cassés",
+          "why": "Es femenino singular."
+        },
+        {
+          "text": "casser",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e015",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Ils se sont ___ (succéder) au pouvoir.",
+      "options": [
+        {
+          "text": "succédé",
+          "correct": true
+        },
+        {
+          "text": "succédés",
+          "why": "Succéder à: no concuerda."
+        },
+        {
+          "text": "succédées",
+          "why": "No concuerda."
+        },
+        {
+          "text": "succéder",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e016",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ (ressembler).",
+      "options": [
+        {
+          "text": "ressemblé",
+          "correct": true
+        },
+        {
+          "text": "ressemblées",
+          "why": "Ressembler à: no concuerda."
+        },
+        {
+          "text": "ressemblés",
+          "why": "No concuerda."
+        },
+        {
+          "text": "ressembler",
+          "why": "Participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e017",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elle s'est ___ (enfuir).",
+      "options": [
+        {
+          "text": "enfuie",
+          "correct": true
+        },
+        {
+          "text": "enfui",
+          "why": "Verbo solo pronominal: concuerda con el sujeto."
+        },
+        {
+          "text": "enfuis",
+          "why": "Es singular."
+        },
+        {
+          "text": "enfuies",
+          "why": "Es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e018",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ (moquer) de lui.",
+      "options": [
+        {
+          "text": "moquées",
+          "correct": true
+        },
+        {
+          "text": "moqué",
+          "why": "Verbo esencialmente pronominal: concuerda."
+        },
+        {
+          "text": "moqués",
+          "why": "Es femenino."
+        },
+        {
+          "text": "moquée",
+          "why": "Es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e019",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Regla del pronominal con COD detrás:",
+      "options": [
+        {
+          "text": "el participio no concuerda",
+          "correct": true
+        },
+        {
+          "text": "concuerda con el sujeto",
+          "why": "Con COD detrás, no."
+        },
+        {
+          "text": "concuerda con el COD",
+          "why": "Solo si va delante."
+        },
+        {
+          "text": "siempre concuerda",
+          "why": "No."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e020",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Ils se sont ___ (nuire).",
+      "options": [
+        {
+          "text": "nui",
+          "correct": true
+        },
+        {
+          "text": "nuis",
+          "why": "Nuire à: no concuerda."
+        },
+        {
+          "text": "nuits",
+          "why": "No existe."
+        },
+        {
+          "text": "nuies",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e011",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Une élection présidentielle» es…",
+      "options": [
+        {
+          "text": "una elección presidencial",
+          "correct": true
+        },
+        {
+          "text": "una presidencia",
+          "why": "Es la présidence."
+        },
+        {
+          "text": "un presidente",
+          "why": "Es un président."
+        },
+        {
+          "text": "una elección municipal",
+          "why": "Es municipale."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e012",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un parti politique» es…",
+      "options": [
+        {
+          "text": "un partido político",
+          "correct": true
+        },
+        {
+          "text": "una parte política",
+          "why": "Es partido."
+        },
+        {
+          "text": "una partida",
+          "why": "Es une partie."
+        },
+        {
+          "text": "un partidario",
+          "why": "Es un partisan."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e013",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«L'Assemblée nationale» es…",
+      "options": [
+        {
+          "text": "la cámara baja francesa",
+          "correct": true
+        },
+        {
+          "text": "el Senado",
+          "why": "Es le Sénat."
+        },
+        {
+          "text": "el Gobierno",
+          "why": "Es le gouvernement."
+        },
+        {
+          "text": "una asamblea de vecinos",
+          "why": "Es la cámara."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e014",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Le maire» es…",
+      "options": [
+        {
+          "text": "el alcalde",
+          "correct": true
+        },
+        {
+          "text": "el mar",
+          "why": "Es la mer."
+        },
+        {
+          "text": "la madre",
+          "why": "Es la mère."
+        },
+        {
+          "text": "el ministro",
+          "why": "Es le ministre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e015",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Une réforme» es…",
+      "options": [
+        {
+          "text": "una reforma",
+          "correct": true
+        },
+        {
+          "text": "una forma nueva",
+          "why": "Es reforma."
+        },
+        {
+          "text": "un uniforme",
+          "why": "Es un uniforme."
+        },
+        {
+          "text": "un formulario",
+          "why": "Es un formulaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e016",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un électeur» es…",
+      "options": [
+        {
+          "text": "un elector, votante",
+          "correct": true
+        },
+        {
+          "text": "un electricista",
+          "why": "Es un électricien."
+        },
+        {
+          "text": "un elegido",
+          "why": "Es un élu."
+        },
+        {
+          "text": "un lector",
+          "why": "Es un lecteur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e017",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un élu» es…",
+      "options": [
+        {
+          "text": "un cargo electo",
+          "correct": true
+        },
+        {
+          "text": "un elegido por sorteo",
+          "why": "Es electo."
+        },
+        {
+          "text": "un votante",
+          "why": "Es un électeur."
+        },
+        {
+          "text": "un alumno",
+          "why": "Es un élève."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e018",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«La démocratie» es…",
+      "options": [
+        {
+          "text": "la democracia",
+          "correct": true
+        },
+        {
+          "text": "la demografía",
+          "why": "Es la démographie."
+        },
+        {
+          "text": "la demora",
+          "why": "Es le retard."
+        },
+        {
+          "text": "la dictadura",
+          "why": "Es la dictature."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e019",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un référendum» es…",
+      "options": [
+        {
+          "text": "un referéndum",
+          "correct": true
+        },
+        {
+          "text": "una referencia",
+          "why": "Es une référence."
+        },
+        {
+          "text": "un recuerdo",
+          "why": "Es un souvenir."
+        },
+        {
+          "text": "un reglamento",
+          "why": "Es un règlement."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e020",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Le droit de vote» es…",
+      "options": [
+        {
+          "text": "el derecho a voto",
+          "correct": true
+        },
+        {
+          "text": "el derecho de veto",
+          "why": "Es le droit de veto."
+        },
+        {
+          "text": "el voto nulo",
+          "why": "Es le vote nul."
+        },
+        {
+          "text": "la ley electoral",
+          "why": "Es la loi électorale."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e011",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il minimise» significa…",
+      "options": [
+        {
+          "text": "quita importancia",
+          "correct": true
+        },
+        {
+          "text": "exagera",
+          "why": "Es exagérer."
+        },
+        {
+          "text": "miniaturiza",
+          "why": "Quita importancia."
+        },
+        {
+          "text": "calcula",
+          "why": "Quita importancia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e012",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il caricature» significa…",
+      "options": [
+        {
+          "text": "caricaturiza, simplifica en exceso",
+          "correct": true
+        },
+        {
+          "text": "dibuja bien",
+          "why": "Simplifica en exceso."
+        },
+        {
+          "text": "analiza con matiz",
+          "why": "Lo contrario."
+        },
+        {
+          "text": "cita",
+          "why": "Simplifica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e013",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Un argument d'autorité» se basa en…",
+      "options": [
+        {
+          "text": "el prestigio de alguien",
+          "correct": true
+        },
+        {
+          "text": "datos verificados",
+          "why": "En el prestigio."
+        },
+        {
+          "text": "la lógica",
+          "why": "En el prestigio."
+        },
+        {
+          "text": "un ejemplo",
+          "why": "En el prestigio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e014",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il instrumentalise» significa…",
+      "options": [
+        {
+          "text": "utiliza algo para sus fines",
+          "correct": true
+        },
+        {
+          "text": "toca un instrumento",
+          "why": "Es figurado."
+        },
+        {
+          "text": "ayuda",
+          "why": "Utiliza."
+        },
+        {
+          "text": "explica",
+          "why": "Utiliza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e015",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«L'auteur nuance son propos» significa…",
+      "options": [
+        {
+          "text": "matiza su postura",
+          "correct": true
+        },
+        {
+          "text": "cambia de tema",
+          "why": "Matiza."
+        },
+        {
+          "text": "exagera",
+          "why": "Matiza."
+        },
+        {
+          "text": "se calla",
+          "why": "Matiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e016",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Un raccourci» (en un discurso) es…",
+      "options": [
+        {
+          "text": "una simplificación abusiva",
+          "correct": true
+        },
+        {
+          "text": "un atajo de carretera",
+          "why": "Aquí es figurado."
+        },
+        {
+          "text": "un resumen fiel",
+          "why": "Es abusiva."
+        },
+        {
+          "text": "una cita",
+          "why": "Es simplificación."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e017",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il interpelle le lecteur» significa…",
+      "options": [
+        {
+          "text": "se dirige al lector",
+          "correct": true
+        },
+        {
+          "text": "interrumpe al lector",
+          "why": "Se dirige."
+        },
+        {
+          "text": "ignora al lector",
+          "why": "Se dirige."
+        },
+        {
+          "text": "interpreta al lector",
+          "why": "Se dirige."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e018",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«La thèse défendue» es…",
+      "options": [
+        {
+          "text": "la idea que se defiende",
+          "correct": true
+        },
+        {
+          "text": "una tesis doctoral",
+          "why": "Es la idea."
+        },
+        {
+          "text": "la conclusión del lector",
+          "why": "Es del autor."
+        },
+        {
+          "text": "un dato",
+          "why": "Es la idea."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e019",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il réfute» significa…",
+      "options": [
+        {
+          "text": "refuta",
+          "correct": true
+        },
+        {
+          "text": "refuerza",
+          "why": "Es renforcer."
+        },
+        {
+          "text": "repite",
+          "why": "Es répéter."
+        },
+        {
+          "text": "acepta",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e020",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Un procès d'intention» es…",
+      "options": [
+        {
+          "text": "atribuir malas intenciones sin pruebas",
+          "correct": true
+        },
+        {
+          "text": "un juicio real",
+          "why": "Es figurado."
+        },
+        {
+          "text": "una buena intención",
+          "why": "Es acusación."
+        },
+        {
+          "text": "un proceso de selección",
+          "why": "Es acusación."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e021",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Elles se sont ___ (laver) les cheveux.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "COD detrás: no concuerda."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e012",
+      "id": "fr-b2.u10.concordancia-excepciones.e022",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Elles se sont ___ (laver).",
@@ -744,7 +1464,7 @@
       "explanation": "Se es COD: concuerda."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e013",
+      "id": "fr-b2.u10.concordancia-excepciones.e023",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Ils se sont ___ (parler) longtemps.",
@@ -754,7 +1474,7 @@
       "explanation": "Parler à: COI, invariable."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e014",
+      "id": "fr-b2.u10.concordancia-excepciones.e024",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Elle s'est ___ (couper) le doigt.",
@@ -764,7 +1484,7 @@
       "explanation": "COD detrás."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e015",
+      "id": "fr-b2.u10.concordancia-excepciones.e025",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Elle s'est ___ (couper).",
@@ -774,7 +1494,7 @@
       "explanation": "Se es COD."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e016",
+      "id": "fr-b2.u10.concordancia-excepciones.e026",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Ils se sont ___ (dire) au revoir.",
@@ -784,7 +1504,7 @@
       "explanation": "Dire à: COI."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e017",
+      "id": "fr-b2.u10.concordancia-excepciones.e027",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Les photos qu'ils se sont ___ (envoyer).",
@@ -794,7 +1514,7 @@
       "explanation": "COD delante."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e018",
+      "id": "fr-b2.u10.concordancia-excepciones.e028",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Elles se sont ___ (souvenir) de tout.",
@@ -804,7 +1524,7 @@
       "explanation": "Pronominal esencial: concuerda."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e019",
+      "id": "fr-b2.u10.concordancia-excepciones.e029",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Nous nous sommes ___ (plaire) tout de suite.",
@@ -814,7 +1534,7 @@
       "explanation": "Plaire à: invariable."
     },
     {
-      "id": "fr-b2.u10.concordancia-excepciones.e020",
+      "id": "fr-b2.u10.concordancia-excepciones.e030",
       "conceptId": "fr-b2.u10.concordancia-excepciones",
       "type": "gap",
       "prompt": "Elles se sont ___ (rencontrer) à Paris.",
@@ -824,7 +1544,7 @@
       "explanation": "Se es COD."
     },
     {
-      "id": "fr-b2.u10.politica.e011",
+      "id": "fr-b2.u10.politica.e021",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Diputado: un ___.",
@@ -834,7 +1554,7 @@
       "explanation": "Un député."
     },
     {
-      "id": "fr-b2.u10.politica.e012",
+      "id": "fr-b2.u10.politica.e022",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Proyecto de ley: un projet de ___.",
@@ -844,7 +1564,7 @@
       "explanation": "Un projet de loi."
     },
     {
-      "id": "fr-b2.u10.politica.e013",
+      "id": "fr-b2.u10.politica.e023",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Manifestación: une ___.",
@@ -854,7 +1574,7 @@
       "explanation": "Une manifestation."
     },
     {
-      "id": "fr-b2.u10.politica.e014",
+      "id": "fr-b2.u10.politica.e024",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Laicidad: la ___.",
@@ -864,7 +1584,7 @@
       "explanation": "La laïcité."
     },
     {
-      "id": "fr-b2.u10.politica.e015",
+      "id": "fr-b2.u10.politica.e025",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Ciudadanía: la ___.",
@@ -874,7 +1594,7 @@
       "explanation": "La citoyenneté."
     },
     {
-      "id": "fr-b2.u10.politica.e016",
+      "id": "fr-b2.u10.politica.e026",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Gobierno: le ___.",
@@ -884,7 +1604,7 @@
       "explanation": "Le gouvernement."
     },
     {
-      "id": "fr-b2.u10.politica.e017",
+      "id": "fr-b2.u10.politica.e027",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Sondeo: un ___.",
@@ -894,7 +1614,7 @@
       "explanation": "Un sondage."
     },
     {
-      "id": "fr-b2.u10.politica.e018",
+      "id": "fr-b2.u10.politica.e028",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Abstención: l'___.",
@@ -904,7 +1624,7 @@
       "explanation": "L'abstention."
     },
     {
-      "id": "fr-b2.u10.politica.e019",
+      "id": "fr-b2.u10.politica.e029",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Elecciones: les ___.",
@@ -914,7 +1634,7 @@
       "explanation": "Les élections."
     },
     {
-      "id": "fr-b2.u10.politica.e020",
+      "id": "fr-b2.u10.politica.e030",
       "conceptId": "fr-b2.u10.politica",
       "type": "gap",
       "prompt": "Alcalde: le ___.",
@@ -924,7 +1644,7 @@
       "explanation": "Le maire."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e011",
+      "id": "fr-b2.u10.analizar-discurso.e021",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "L'auteur ___ que… (sostiene)",
@@ -934,7 +1654,7 @@
       "explanation": "Soutenir."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e012",
+      "id": "fr-b2.u10.analizar-discurso.e022",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Il ___ (denuncia) les inégalités.",
@@ -944,7 +1664,7 @@
       "explanation": "Dénoncer."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e013",
+      "id": "fr-b2.u10.analizar-discurso.e023",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Il met en ___ (destaca) un problème.",
@@ -954,7 +1674,7 @@
       "explanation": "Mettre en avant."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e014",
+      "id": "fr-b2.u10.analizar-discurso.e024",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Il s'___ (se basa) sur des chiffres.",
@@ -964,7 +1684,7 @@
       "explanation": "S'appuyer sur."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e015",
+      "id": "fr-b2.u10.analizar-discurso.e025",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "On peut lui ___ (reprochar) de généraliser.",
@@ -974,7 +1694,7 @@
       "explanation": "Reprocher."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e016",
+      "id": "fr-b2.u10.analizar-discurso.e026",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Il ___ (preconiza) une réforme.",
@@ -984,7 +1704,7 @@
       "explanation": "Prôner."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e017",
+      "id": "fr-b2.u10.analizar-discurso.e027",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Le ton est ___ (polémico).",
@@ -994,7 +1714,7 @@
       "explanation": "Polémique."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e018",
+      "id": "fr-b2.u10.analizar-discurso.e028",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Un argument ___ (engañoso).",
@@ -1004,7 +1724,7 @@
       "explanation": "Fallacieux."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e019",
+      "id": "fr-b2.u10.analizar-discurso.e029",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "Un discours ___ (demagógico).",
@@ -1014,7 +1734,7 @@
       "explanation": "Démagogique."
     },
     {
-      "id": "fr-b2.u10.analizar-discurso.e020",
+      "id": "fr-b2.u10.analizar-discurso.e030",
       "conceptId": "fr-b2.u10.analizar-discurso",
       "type": "gap",
       "prompt": "L'auteur ___ (concede) que…",
@@ -1024,6 +1744,306 @@
         "concède"
       ],
       "explanation": "Admettre / reconnaître / concéder."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e031",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Ils se sont ___ (mentir).",
+      "answers": [
+        "menti"
+      ],
+      "explanation": "Menti."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e032",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (lever) tôt.",
+      "answers": [
+        "levées"
+      ],
+      "explanation": "Levées."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e033",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elle s'est ___ (casser) la jambe.",
+      "answers": [
+        "cassé"
+      ],
+      "explanation": "Cassé."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e034",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "La jambe qu'elle s'est ___ (casser).",
+      "answers": [
+        "cassée"
+      ],
+      "explanation": "Cassée."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e035",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Ils se sont ___ (succéder).",
+      "answers": [
+        "succédé"
+      ],
+      "explanation": "Succédé."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e036",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (ressembler). (escríbelo)",
+      "answers": [
+        "ressemblé"
+      ],
+      "explanation": "Ressemblé."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e037",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elle s'est ___ (enfuir). (escríbelo)",
+      "answers": [
+        "enfuie"
+      ],
+      "explanation": "Enfuie."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e038",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (moquer) de lui. (escríbelo)",
+      "answers": [
+        "moquées"
+      ],
+      "explanation": "Moquées."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e039",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Ils se sont ___ (nuire). (escríbelo)",
+      "answers": [
+        "nui"
+      ],
+      "explanation": "Nui."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e040",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (promettre) de revenir.",
+      "answers": [
+        "promis"
+      ],
+      "explanation": "Promis."
+    },
+    {
+      "id": "fr-b2.u10.politica.e031",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Une élection ___ (presidencial).",
+      "answers": [
+        "présidentielle"
+      ],
+      "explanation": "Présidentielle."
+    },
+    {
+      "id": "fr-b2.u10.politica.e032",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Un ___ politique (partido).",
+      "answers": [
+        "parti"
+      ],
+      "explanation": "Un parti."
+    },
+    {
+      "id": "fr-b2.u10.politica.e033",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "L'Assemblée ___.",
+      "answers": [
+        "nationale"
+      ],
+      "explanation": "L'Assemblée nationale."
+    },
+    {
+      "id": "fr-b2.u10.politica.e034",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Le ___ (alcalde).",
+      "answers": [
+        "maire"
+      ],
+      "explanation": "Le maire."
+    },
+    {
+      "id": "fr-b2.u10.politica.e035",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Une ___ (reforma).",
+      "answers": [
+        "réforme"
+      ],
+      "explanation": "Une réforme."
+    },
+    {
+      "id": "fr-b2.u10.politica.e036",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Un ___ (votante).",
+      "answers": [
+        "électeur"
+      ],
+      "explanation": "Un électeur."
+    },
+    {
+      "id": "fr-b2.u10.politica.e037",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Un ___ (cargo electo).",
+      "answers": [
+        "élu"
+      ],
+      "explanation": "Un élu."
+    },
+    {
+      "id": "fr-b2.u10.politica.e038",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "La ___ (democracia).",
+      "answers": [
+        "démocratie"
+      ],
+      "explanation": "La démocratie."
+    },
+    {
+      "id": "fr-b2.u10.politica.e039",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Un ___ (referéndum).",
+      "answers": [
+        "référendum"
+      ],
+      "explanation": "Un référendum."
+    },
+    {
+      "id": "fr-b2.u10.politica.e040",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Le droit de ___.",
+      "answers": [
+        "vote"
+      ],
+      "explanation": "Le droit de vote."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e031",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (quita importancia) le problème.",
+      "answers": [
+        "minimise"
+      ],
+      "explanation": "Minimise."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e032",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (caricaturiza) ses adversaires.",
+      "answers": [
+        "caricature"
+      ],
+      "explanation": "Caricature."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e033",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Un argument d'___.",
+      "answers": [
+        "autorité"
+      ],
+      "explanation": "Argument d'autorité."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e034",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (instrumentaliza) la peur.",
+      "answers": [
+        "instrumentalise"
+      ],
+      "explanation": "Instrumentalise."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e035",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "L'auteur ___ (matiza) son propos.",
+      "answers": [
+        "nuance"
+      ],
+      "explanation": "Nuance."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e036",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "C'est un ___ (simplificación abusiva).",
+      "answers": [
+        "raccourci"
+      ],
+      "explanation": "Un raccourci."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e037",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (interpela) le lecteur.",
+      "answers": [
+        "interpelle"
+      ],
+      "explanation": "Interpelle."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e038",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "La thèse ___ (defendida).",
+      "answers": [
+        "défendue"
+      ],
+      "explanation": "Défendue."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e039",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (refuta) cette idée.",
+      "answers": [
+        "réfute"
+      ],
+      "explanation": "Réfute."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e040",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Un procès d'___.",
+      "answers": [
+        "intention"
+      ],
+      "explanation": "Procès d'intention."
     }
   ],
   "comprehension": [
