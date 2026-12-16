@@ -1,0 +1,2008 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u10",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e001",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "C'est Marie ___ a choisi le film.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Marie es el sujeto de a choisi: qui."
+        },
+        {
+          "text": "dont",
+          "why": "No hay de."
+        },
+        {
+          "text": "ce qui",
+          "why": "Tras c'est + nombre: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e002",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "C'est ce film ___ je préfère.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Film es complemento de préfère: que."
+        },
+        {
+          "text": "dont",
+          "why": "Préférer no rige de."
+        },
+        {
+          "text": "où",
+          "why": "No es lugar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e003",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "___ j'aime, c'est la fin.",
+      "options": [
+        {
+          "text": "Ce que",
+          "correct": true
+        },
+        {
+          "text": "Ce qui",
+          "why": "Es complemento de aime: ce que."
+        },
+        {
+          "text": "Ce dont",
+          "why": "Aimer no rige de."
+        },
+        {
+          "text": "Qui",
+          "why": "Hace falta ce."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e004",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "___ me plaît, c'est la musique.",
+      "options": [
+        {
+          "text": "Ce qui",
+          "correct": true
+        },
+        {
+          "text": "Ce que",
+          "why": "Es sujeto de plaît: ce qui."
+        },
+        {
+          "text": "Ce dont",
+          "why": "Plaire no rige de."
+        },
+        {
+          "text": "Que",
+          "why": "Hace falta ce."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e005",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "___ j'ai besoin, c'est de repos.",
+      "options": [
+        {
+          "text": "Ce dont",
+          "correct": true
+        },
+        {
+          "text": "Ce que",
+          "why": "Avoir besoin de: ce dont."
+        },
+        {
+          "text": "Ce qui",
+          "why": "Es complemento con de."
+        },
+        {
+          "text": "Dont",
+          "why": "Hace falta ce."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e006",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "C'est à Paris ___ nous nous sommes rencontrés.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "où",
+          "why": "Con c'est… que se pone de relieve: que."
+        },
+        {
+          "text": "qui",
+          "why": "No es sujeto."
+        },
+        {
+          "text": "dont",
+          "why": "No hay de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e007",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "C'est moi ___ ai raison.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Sujeto: qui."
+        },
+        {
+          "text": "qui a",
+          "why": "El verbo concuerda con moi: ai."
+        },
+        {
+          "text": "ce qui",
+          "why": "Tras c'est moi: qui."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e008",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "___ m'intéresse, c'est l'histoire.",
+      "options": [
+        {
+          "text": "Ce qui",
+          "correct": true
+        },
+        {
+          "text": "Ce que",
+          "why": "Sujeto de intéresse."
+        },
+        {
+          "text": "Ce dont",
+          "why": "No rige de."
+        },
+        {
+          "text": "Qu'",
+          "why": "Hace falta ce."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e009",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "C'est pour ça ___ je suis venu.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Se destaca la causa: que."
+        },
+        {
+          "text": "dont",
+          "why": "No hay de."
+        },
+        {
+          "text": "pourquoi",
+          "why": "C'est pour ça que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e010",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "choice",
+      "prompt": "___ je parle, c'est de ce livre.",
+      "options": [
+        {
+          "text": "Ce dont",
+          "correct": true
+        },
+        {
+          "text": "Ce que",
+          "why": "Parler de: ce dont."
+        },
+        {
+          "text": "Ce qui",
+          "why": "Rige de."
+        },
+        {
+          "text": "De quoi",
+          "why": "Se dice ce dont."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e001",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "___ a donné son avis (cada uno).",
+      "options": [
+        {
+          "text": "Chacun",
+          "correct": true
+        },
+        {
+          "text": "Chaque",
+          "why": "Chaque va con un sustantivo."
+        },
+        {
+          "text": "Quelque",
+          "why": "Es determinante."
+        },
+        {
+          "text": "Aucun",
+          "why": "Aucun es ninguno."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e002",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "Il y a ___ à la porte (alguien).",
+      "options": [
+        {
+          "text": "quelqu'un",
+          "correct": true
+        },
+        {
+          "text": "quelque chose",
+          "why": "Es algo."
+        },
+        {
+          "text": "personne",
+          "why": "Es nadie."
+        },
+        {
+          "text": "chacun",
+          "why": "Es cada uno."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e003",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "Je n'ai vu ___ (nadie).",
+      "options": [
+        {
+          "text": "personne",
+          "correct": true
+        },
+        {
+          "text": "quelqu'un",
+          "why": "Es alguien."
+        },
+        {
+          "text": "rien",
+          "why": "Rien es nada."
+        },
+        {
+          "text": "aucun",
+          "why": "Aucun va con un sustantivo o sustituye."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e004",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "Tu peux choisir ___ (cualquier cosa).",
+      "options": [
+        {
+          "text": "n'importe quoi",
+          "correct": true
+        },
+        {
+          "text": "n'importe qui",
+          "why": "Es cualquier persona."
+        },
+        {
+          "text": "quelque chose",
+          "why": "Es algo."
+        },
+        {
+          "text": "rien",
+          "why": "Es nada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e005",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "___ de mes amis sont venus (algunos).",
+      "options": [
+        {
+          "text": "Certains",
+          "correct": true
+        },
+        {
+          "text": "Chacun",
+          "why": "Es cada uno."
+        },
+        {
+          "text": "Quelqu'un",
+          "why": "Es singular."
+        },
+        {
+          "text": "Chaque",
+          "why": "Es determinante."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e006",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "J'ai ___ à te dire (algo).",
+      "options": [
+        {
+          "text": "quelque chose",
+          "correct": true
+        },
+        {
+          "text": "quelqu'un",
+          "why": "Es alguien."
+        },
+        {
+          "text": "rien",
+          "why": "Es nada."
+        },
+        {
+          "text": "n'importe qui",
+          "why": "Es cualquiera."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e007",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "Il n'y a ___ dans le frigo (nada).",
+      "options": [
+        {
+          "text": "rien",
+          "correct": true
+        },
+        {
+          "text": "personne",
+          "why": "Es nadie."
+        },
+        {
+          "text": "quelque chose",
+          "why": "Es algo."
+        },
+        {
+          "text": "aucun",
+          "why": "Rien para cosas en general."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e008",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "J'ai lu ___ de ses romans (varios).",
+      "options": [
+        {
+          "text": "plusieurs",
+          "correct": true
+        },
+        {
+          "text": "chacun",
+          "why": "Es cada uno."
+        },
+        {
+          "text": "quelqu'un",
+          "why": "Es alguien."
+        },
+        {
+          "text": "rien",
+          "why": "Es nada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e009",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "Ne parle pas à ___ (cualquiera).",
+      "options": [
+        {
+          "text": "n'importe qui",
+          "correct": true
+        },
+        {
+          "text": "n'importe quoi",
+          "why": "Es cualquier cosa."
+        },
+        {
+          "text": "personne",
+          "why": "Es nadie."
+        },
+        {
+          "text": "chacun",
+          "why": "Es cada uno."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e010",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "choice",
+      "prompt": "___ des acteurs n'est venu (ninguno).",
+      "options": [
+        {
+          "text": "Aucun",
+          "correct": true
+        },
+        {
+          "text": "Chacun",
+          "why": "Es cada uno."
+        },
+        {
+          "text": "Certains",
+          "why": "Es algunos."
+        },
+        {
+          "text": "Personne",
+          "why": "Personne no lleva des."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e001",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Le réalisateur» es…",
+      "options": [
+        {
+          "text": "el director de cine",
+          "correct": true
+        },
+        {
+          "text": "el realizador de televisión solamente",
+          "why": "Es director de cine."
+        },
+        {
+          "text": "el productor",
+          "why": "Es le producteur."
+        },
+        {
+          "text": "el actor",
+          "why": "Es l'acteur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e002",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«L'intrigue» de una novela es…",
+      "options": [
+        {
+          "text": "la trama",
+          "correct": true
+        },
+        {
+          "text": "la intriga política",
+          "why": "Es la trama."
+        },
+        {
+          "text": "el final",
+          "why": "Es le dénouement."
+        },
+        {
+          "text": "el personaje",
+          "why": "Es le personnage."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e003",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Le dénouement» es…",
+      "options": [
+        {
+          "text": "el desenlace",
+          "correct": true
+        },
+        {
+          "text": "el comienzo",
+          "why": "Es el desenlace."
+        },
+        {
+          "text": "el nudo",
+          "why": "Es el desenlace."
+        },
+        {
+          "text": "la portada",
+          "why": "Es el desenlace."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e004",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Émouvant» significa…",
+      "options": [
+        {
+          "text": "conmovedor",
+          "correct": true
+        },
+        {
+          "text": "emocionante (de acción)",
+          "why": "Émouvant: conmovedor."
+        },
+        {
+          "text": "móvil",
+          "why": "Es conmovedor."
+        },
+        {
+          "text": "aburrido",
+          "why": "Es ennuyeux."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e005",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Décevant» significa…",
+      "options": [
+        {
+          "text": "decepcionante",
+          "correct": true
+        },
+        {
+          "text": "engañoso",
+          "why": "Es decepcionante."
+        },
+        {
+          "text": "divertido",
+          "why": "Es drôle."
+        },
+        {
+          "text": "bonito",
+          "why": "Es joli."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e006",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Une pièce de théâtre» es…",
+      "options": [
+        {
+          "text": "una obra de teatro",
+          "correct": true
+        },
+        {
+          "text": "una pieza del teatro",
+          "why": "Es una obra."
+        },
+        {
+          "text": "una sala",
+          "why": "Es une salle."
+        },
+        {
+          "text": "un decorado",
+          "why": "Es un décor."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e007",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Un roman» es…",
+      "options": [
+        {
+          "text": "una novela",
+          "correct": true
+        },
+        {
+          "text": "un romance",
+          "why": "Es una novela."
+        },
+        {
+          "text": "un romano",
+          "why": "Es una novela."
+        },
+        {
+          "text": "un poema",
+          "why": "Es un poème."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e008",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«La mise en scène» es…",
+      "options": [
+        {
+          "text": "la puesta en escena",
+          "correct": true
+        },
+        {
+          "text": "la escena final",
+          "why": "Es la puesta en escena."
+        },
+        {
+          "text": "el escenario",
+          "why": "Es la scène."
+        },
+        {
+          "text": "la mesa",
+          "why": "Es la puesta en escena."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e009",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Une critique» es…",
+      "options": [
+        {
+          "text": "una crítica (reseña)",
+          "correct": true
+        },
+        {
+          "text": "una crisis",
+          "why": "Es une crise."
+        },
+        {
+          "text": "un crítico",
+          "why": "Es un critique."
+        },
+        {
+          "text": "una queja",
+          "why": "Es une plainte."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.cultura.e010",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "choice",
+      "prompt": "«Les sous-titres» son…",
+      "options": [
+        {
+          "text": "los subtítulos",
+          "correct": true
+        },
+        {
+          "text": "los títulos",
+          "why": "Sous-titres: subtítulos."
+        },
+        {
+          "text": "los créditos",
+          "why": "Es le générique."
+        },
+        {
+          "text": "los capítulos",
+          "why": "Es les chapitres."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e001",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "«Ça m'a beaucoup plu» significa…",
+      "options": [
+        {
+          "text": "me gustó mucho",
+          "correct": true
+        },
+        {
+          "text": "me llovió mucho",
+          "why": "Es plaire, no pleuvoir."
+        },
+        {
+          "text": "me pesó mucho",
+          "why": "Es me gustó."
+        },
+        {
+          "text": "me aburrió",
+          "why": "Es al revés."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e002",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "«Ça vaut le coup» significa…",
+      "options": [
+        {
+          "text": "merece la pena",
+          "correct": true
+        },
+        {
+          "text": "vale el golpe",
+          "why": "Es una expresión."
+        },
+        {
+          "text": "es caro",
+          "why": "Es merece la pena."
+        },
+        {
+          "text": "no vale nada",
+          "why": "Es al revés."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e003",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "Valoración negativa:",
+      "options": [
+        {
+          "text": "Ça ne m'a pas convaincu.",
+          "correct": true
+        },
+        {
+          "text": "Je le recommande vivement.",
+          "why": "Es positiva."
+        },
+        {
+          "text": "C'est un chef-d'œuvre.",
+          "why": "Es positiva."
+        },
+        {
+          "text": "J'ai adoré.",
+          "why": "Es positiva."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e004",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "Completa: J'ai ___ ça génial.",
+      "options": [
+        {
+          "text": "trouvé",
+          "correct": true
+        },
+        {
+          "text": "pensé",
+          "why": "Trouver para valorar."
+        },
+        {
+          "text": "cru",
+          "why": "Trouver."
+        },
+        {
+          "text": "vu",
+          "why": "Trouver."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e005",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "«Je le recommande» significa…",
+      "options": [
+        {
+          "text": "lo recomiendo",
+          "correct": true
+        },
+        {
+          "text": "lo vuelvo a pedir",
+          "why": "Es recomendar."
+        },
+        {
+          "text": "lo empiezo de nuevo",
+          "why": "Es recomendar."
+        },
+        {
+          "text": "lo encargo",
+          "why": "Es recomendar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e006",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "«C'est nul !» expresa…",
+      "options": [
+        {
+          "text": "una opinión muy negativa",
+          "correct": true
+        },
+        {
+          "text": "indiferencia",
+          "why": "Es muy negativa."
+        },
+        {
+          "text": "sorpresa",
+          "why": "Es negativa."
+        },
+        {
+          "text": "entusiasmo",
+          "why": "Es negativa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e007",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "Completa: Ça ne vaut pas la ___.",
+      "options": [
+        {
+          "text": "peine",
+          "correct": true
+        },
+        {
+          "text": "pénible",
+          "why": "Ça ne vaut pas la peine."
+        },
+        {
+          "text": "pena",
+          "why": "No es francés."
+        },
+        {
+          "text": "prix",
+          "why": "Se dice la peine."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e008",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "Para matizar:",
+      "options": [
+        {
+          "text": "Ce n'est pas mal, mais un peu long.",
+          "correct": true
+        },
+        {
+          "text": "C'est parfait.",
+          "why": "No matiza."
+        },
+        {
+          "text": "C'est horrible.",
+          "why": "No matiza."
+        },
+        {
+          "text": "Je déteste.",
+          "why": "No matiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e009",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "«Je n'ai pas accroché» significa…",
+      "options": [
+        {
+          "text": "no me enganchó",
+          "correct": true
+        },
+        {
+          "text": "no lo colgué",
+          "why": "Es no me enganchó."
+        },
+        {
+          "text": "no lo encontré",
+          "why": "Es no me enganchó."
+        },
+        {
+          "text": "no lo entendí",
+          "why": "Es no me enganchó."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e010",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "choice",
+      "prompt": "«J'ai été déçu» significa…",
+      "options": [
+        {
+          "text": "me decepcionó",
+          "correct": true
+        },
+        {
+          "text": "me engañaron",
+          "why": "Es decepción."
+        },
+        {
+          "text": "me gustó",
+          "why": "Es al revés."
+        },
+        {
+          "text": "me sorprendió para bien",
+          "why": "Es decepción."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e011",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "C'est Paul ___ a gagné.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e012",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "C'est ce livre ___ je veux.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Complemento: que."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e013",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "Ce ___ me fait rire, c'est son humour.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Ce qui: sujeto."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e014",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "Ce ___ je déteste, c'est le mensonge.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Ce que: complemento."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e015",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "Ce ___ j'ai peur, c'est du noir.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Avoir peur de: ce dont."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e016",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "C'est ici ___ j'habite.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "C'est… que."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e017",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "C'est toi ___ as raison.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "C'est toi qui."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e018",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "C'est hier ___ il est arrivé.",
+      "answers": [
+        "qu'"
+      ],
+      "explanation": "C'est… que (qu' ante vocal)."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e019",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "Ce ___ je rêve, c'est de voyager.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Rêver de: ce dont."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.e020",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "type": "gap",
+      "prompt": "Ce ___ compte, c'est la santé.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Ce qui: sujeto."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e011",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "___ (cada uno) a son style.",
+      "answers": [
+        "Chacun"
+      ],
+      "explanation": "Chacun."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e012",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "Il n'y a ___ (nadie) ici.",
+      "answers": [
+        "personne"
+      ],
+      "explanation": "Personne."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e013",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "J'ai entendu quelque ___ (algo).",
+      "answers": [
+        "chose"
+      ],
+      "explanation": "Quelque chose."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e014",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "Quelqu'___ (alguien) a appelé.",
+      "answers": [
+        "un"
+      ],
+      "explanation": "Quelqu'un."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e015",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "Je ne sais ___ (nada).",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Rien."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e016",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "N'importe ___ (cualquier cosa) !",
+      "answers": [
+        "quoi"
+      ],
+      "explanation": "N'importe quoi."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e017",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "___ (algunos) pensent que c'est faux.",
+      "answers": [
+        "Certains"
+      ],
+      "explanation": "Certains."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e018",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "J'ai ___ (varios) amis à Paris.",
+      "answers": [
+        "plusieurs"
+      ],
+      "explanation": "Plusieurs."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e019",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "___ (cada) jour, il lit.",
+      "answers": [
+        "Chaque"
+      ],
+      "explanation": "Chaque + nombre."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.e020",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "type": "gap",
+      "prompt": "Je n'ai ___ (ningún) problème.",
+      "answers": [
+        "aucun"
+      ],
+      "explanation": "Aucun."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e011",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "El director (de cine): le ___.",
+      "answers": [
+        "réalisateur"
+      ],
+      "explanation": "Le réalisateur."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e012",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "La novela: le ___.",
+      "answers": [
+        "roman"
+      ],
+      "explanation": "Le roman."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e013",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "El personaje: le ___.",
+      "answers": [
+        "personnage"
+      ],
+      "explanation": "Le personnage."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e014",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "La trama: l'___.",
+      "answers": [
+        "intrigue"
+      ],
+      "explanation": "L'intrigue."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e015",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "El desenlace: le ___.",
+      "answers": [
+        "dénouement"
+      ],
+      "explanation": "Le dénouement."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e016",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "Conmovedor: ___.",
+      "answers": [
+        "émouvant"
+      ],
+      "explanation": "Émouvant."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e017",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "Aburrido: ___.",
+      "answers": [
+        "ennuyeux"
+      ],
+      "explanation": "Ennuyeux."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e018",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "Decepcionante: ___.",
+      "answers": [
+        "décevant"
+      ],
+      "explanation": "Décevant."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e019",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "La exposición: l'___.",
+      "answers": [
+        "exposition"
+      ],
+      "explanation": "L'exposition."
+    },
+    {
+      "id": "fr-b1.u10.cultura.e020",
+      "conceptId": "fr-b1.u10.cultura",
+      "type": "gap",
+      "prompt": "El cuadro: le ___.",
+      "answers": [
+        "tableau"
+      ],
+      "explanation": "Le tableau."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e011",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "Ça m'a beaucoup ___ (gustado).",
+      "answers": [
+        "plu"
+      ],
+      "explanation": "Plaire: plu."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e012",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "Ça vaut le ___.",
+      "answers": [
+        "coup"
+      ],
+      "explanation": "Ça vaut le coup."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e013",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "Je le ___ (recomiendo).",
+      "answers": [
+        "recommande"
+      ],
+      "explanation": "Recommander."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e014",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "J'ai ___ (encontrado) ça génial.",
+      "answers": [
+        "trouvé"
+      ],
+      "explanation": "Trouver."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e015",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "Ça ne m'a pas ___ (convencido).",
+      "answers": [
+        "convaincu"
+      ],
+      "explanation": "Convaincre: convaincu."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e016",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "J'ai été ___ (decepcionado).",
+      "answers": [
+        "déçu",
+        "déçue"
+      ],
+      "explanation": "Décevoir: déçu."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e017",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "C'est un chef-d'___ (obra maestra).",
+      "answers": [
+        "œuvre"
+      ],
+      "explanation": "Un chef-d'œuvre."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e018",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "Je n'ai pas ___ (enganchado).",
+      "answers": [
+        "accroché"
+      ],
+      "explanation": "Accrocher."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e019",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "Ça ne vaut pas la ___.",
+      "answers": [
+        "peine"
+      ],
+      "explanation": "La peine."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.e020",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "type": "gap",
+      "prompt": "J'ai ___ (encantado) !",
+      "answers": [
+        "adoré"
+      ],
+      "explanation": "Adorer."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u10.l01",
+      "kind": "listening",
+      "title": "En sortant du cinéma",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Alors, tu as aimé le film ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Franchement, ça ne m'a pas convaincu. L'intrigue est intéressante, mais la fin est décevante."
+        },
+        {
+          "speaker": "A",
+          "text": "Moi, ce qui m'a plu, c'est la musique. Et les acteurs sont excellents."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est vrai. C'est la mise en scène que je n'ai pas aimée, elle est trop lente."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u10.l01.q1",
+          "conceptId": "fr-b1.u10.valorar-obra",
+          "prompt": "B a-t-il aimé le film ?",
+          "options": [
+            {
+              "text": "Pas vraiment",
+              "correct": true
+            },
+            {
+              "text": "Beaucoup",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a adoré",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne l'a pas vu",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.l01.q2",
+          "conceptId": "fr-b1.u10.cultura",
+          "prompt": "Qu'est-ce qui est décevant ?",
+          "options": [
+            {
+              "text": "La fin",
+              "correct": true
+            },
+            {
+              "text": "Le début",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La musique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les acteurs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.l01.q3",
+          "conceptId": "fr-b1.u10.puesta-de-relieve",
+          "prompt": "Qu'est-ce qui a plu à A ?",
+          "options": [
+            {
+              "text": "La musique",
+              "correct": true
+            },
+            {
+              "text": "La fin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La mise en scène",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.l01.q4",
+          "conceptId": "fr-b1.u10.puesta-de-relieve",
+          "prompt": "Qu'est-ce que B n'a pas aimé ?",
+          "options": [
+            {
+              "text": "La mise en scène",
+              "correct": true
+            },
+            {
+              "text": "Les acteurs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'intrigue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La musique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.l02",
+      "kind": "listening",
+      "title": "Un club de lecture",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ce mois-ci, chacun a lu le roman de Claire Dumas ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, je l'ai trouvé émouvant. Je le recommande."
+        },
+        {
+          "speaker": "C",
+          "text": "Moi, je n'ai pas accroché. Il y a trop de personnages."
+        },
+        {
+          "speaker": "A",
+          "text": "Bon, la prochaine fois, quelqu'un propose un livre plus court ?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u10.l02.q1",
+          "conceptId": "fr-b1.u10.indefinidos",
+          "prompt": "Qui a lu le roman ?",
+          "options": [
+            {
+              "text": "Chacun",
+              "correct": true
+            },
+            {
+              "text": "Personne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seulement A",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quelques-uns",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.l02.q2",
+          "conceptId": "fr-b1.u10.valorar-obra",
+          "prompt": "Comment B a-t-il trouvé le livre ?",
+          "options": [
+            {
+              "text": "Émouvant",
+              "correct": true
+            },
+            {
+              "text": "Ennuyeux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Drôle",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trop court",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.l02.q3",
+          "conceptId": "fr-b1.u10.valorar-obra",
+          "prompt": "Pourquoi C n'a pas accroché ?",
+          "options": [
+            {
+              "text": "Trop de personnages",
+              "correct": true
+            },
+            {
+              "text": "Trop long",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Mal écrit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trop triste",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.l02.q4",
+          "conceptId": "fr-b1.u10.indefinidos",
+          "prompt": "Que demande A pour la prochaine fois ?",
+          "options": [
+            {
+              "text": "Un livre plus court",
+              "correct": true
+            },
+            {
+              "text": "Un film",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un livre plus long",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une pièce de théâtre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.r01",
+      "kind": "reading",
+      "title": "Critique : « Le Dernier Été »",
+      "text": "« Le Dernier Été » est le nouveau film de la réalisatrice Anne Morel. L'intrigue se déroule dans un petit village de Provence. Ce qui frappe d'abord, c'est la beauté des images. Les acteurs, surtout la jeune Lina Roux, sont émouvants. Pourtant, le dénouement est un peu décevant : tout se termine trop vite. Malgré ce défaut, c'est un film qui vaut le coup.",
+      "questions": [
+        {
+          "id": "fr-b1.u10.r01.q1",
+          "conceptId": "fr-b1.u10.cultura",
+          "prompt": "Qui a réalisé le film ?",
+          "options": [
+            {
+              "text": "Anne Morel",
+              "correct": true
+            },
+            {
+              "text": "Lina Roux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un réalisateur inconnu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un acteur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.r01.q2",
+          "conceptId": "fr-b1.u10.cultura",
+          "prompt": "Où se déroule l'histoire ?",
+          "options": [
+            {
+              "text": "En Provence",
+              "correct": true
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En Bretagne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la montagne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.r01.q3",
+          "conceptId": "fr-b1.u10.puesta-de-relieve",
+          "prompt": "Qu'est-ce qui frappe d'abord ?",
+          "options": [
+            {
+              "text": "La beauté des images",
+              "correct": true
+            },
+            {
+              "text": "La musique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La fin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les dialogues",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.r01.q4",
+          "conceptId": "fr-b1.u10.valorar-obra",
+          "prompt": "Que pense le critique en conclusion ?",
+          "options": [
+            {
+              "text": "Le film vaut le coup",
+              "correct": true
+            },
+            {
+              "text": "Le film est nul",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne faut pas le voir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est trop long",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10.r02",
+      "kind": "reading",
+      "title": "Les loisirs des Français",
+      "text": "Selon une enquête, chaque Français consacre environ trois heures par jour à ses loisirs. Certains préfèrent la télévision, d'autres la lecture ou le sport. Ce qui progresse le plus, ce sont les séries regardées en ligne. Par contre, peu de personnes vont au théâtre : à peine dix pour cent y sont allées l'an dernier.",
+      "questions": [
+        {
+          "id": "fr-b1.u10.r02.q1",
+          "conceptId": "fr-b1.u10.indefinidos",
+          "prompt": "Combien de temps consacrent-ils aux loisirs ?",
+          "options": [
+            {
+              "text": "Trois heures par jour",
+              "correct": true
+            },
+            {
+              "text": "Une heure par jour",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois heures par semaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dix heures par jour",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.r02.q2",
+          "conceptId": "fr-b1.u10.puesta-de-relieve",
+          "prompt": "Qu'est-ce qui progresse le plus ?",
+          "options": [
+            {
+              "text": "Les séries en ligne",
+              "correct": true
+            },
+            {
+              "text": "Le théâtre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La lecture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le sport",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.r02.q3",
+          "conceptId": "fr-b1.u10.cultura",
+          "prompt": "Quelle activité est peu pratiquée ?",
+          "options": [
+            {
+              "text": "Le théâtre",
+              "correct": true
+            },
+            {
+              "text": "La télévision",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les séries",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La lecture",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u10.r02.q4",
+          "conceptId": "fr-b1.u10.indefinidos",
+          "prompt": "Combien sont allés au théâtre ?",
+          "options": [
+            {
+              "text": "Dix pour cent",
+              "correct": true
+            },
+            {
+              "text": "La moitié",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trente pour cent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el director (cine)",
+        "le réalisateur"
+      ],
+      [
+        "la novela",
+        "le roman"
+      ],
+      [
+        "el personaje",
+        "le personnage"
+      ],
+      [
+        "la trama",
+        "l'intrigue"
+      ],
+      [
+        "el desenlace",
+        "le dénouement"
+      ],
+      [
+        "la obra maestra",
+        "le chef-d'œuvre"
+      ],
+      [
+        "conmovedor",
+        "émouvant"
+      ],
+      [
+        "aburrido",
+        "ennuyeux"
+      ],
+      [
+        "decepcionante",
+        "décevant"
+      ],
+      [
+        "los subtítulos",
+        "les sous-titres"
+      ],
+      [
+        "la exposición",
+        "l'exposition"
+      ],
+      [
+        "el cuadro",
+        "le tableau"
+      ],
+      [
+        "la obra de teatro",
+        "la pièce de théâtre"
+      ],
+      [
+        "la puesta en escena",
+        "la mise en scène"
+      ],
+      [
+        "el escritor",
+        "l'écrivain"
+      ],
+      [
+        "el espectáculo",
+        "le spectacle"
+      ],
+      [
+        "la reseña",
+        "la critique"
+      ],
+      [
+        "el ocio",
+        "les loisirs"
+      ],
+      [
+        "la serie",
+        "la série"
+      ],
+      [
+        "alguien",
+        "quelqu'un"
+      ]
+    ],
+    "related": [
+      [
+        "réaliser",
+        "le réalisateur"
+      ],
+      [
+        "écrire",
+        "l'écrivain"
+      ],
+      [
+        "peindre",
+        "le peintre"
+      ],
+      [
+        "exposer",
+        "l'exposition"
+      ],
+      [
+        "jouer",
+        "le joueur"
+      ],
+      [
+        "chanter",
+        "le chanteur"
+      ],
+      [
+        "critiquer",
+        "la critique"
+      ],
+      [
+        "décevoir",
+        "la déception"
+      ],
+      [
+        "émouvoir",
+        "l'émotion"
+      ],
+      [
+        "s'ennuyer",
+        "l'ennui"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.p001",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "sentence": "C'est Marie qui a choisi le film."
+    },
+    {
+      "id": "fr-b1.u10.puesta-de-relieve.p002",
+      "conceptId": "fr-b1.u10.puesta-de-relieve",
+      "sentence": "Ce que j'aime, c'est la fin."
+    },
+    {
+      "id": "fr-b1.u10.indefinidos.p001",
+      "conceptId": "fr-b1.u10.indefinidos",
+      "sentence": "Chacun a donné son avis."
+    },
+    {
+      "id": "fr-b1.u10.cultura.p001",
+      "conceptId": "fr-b1.u10.cultura",
+      "sentence": "L'intrigue est passionnante mais la fin est décevante."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.p001",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "sentence": "Ce film m'a beaucoup plu, je le recommande."
+    },
+    {
+      "id": "fr-b1.u10.valorar-obra.p002",
+      "conceptId": "fr-b1.u10.valorar-obra",
+      "sentence": "Franchement, ça ne vaut pas la peine."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u10.w01",
+      "prompt": "Escribe la crítica de una película o serie que hayas visto hace poco.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u10.cultura",
+        "fr-b1.u10.valorar-obra"
+      ]
+    },
+    {
+      "id": "fr-b1.u10.w02",
+      "prompt": "Describe tus aficiones y lo que más te gusta de ellas, poniendo de relieve lo importante.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u10.puesta-de-relieve",
+        "fr-b1.u10.indefinidos"
+      ]
+    },
+    {
+      "id": "fr-b1.u10.w03",
+      "prompt": "Recomienda un libro a un amigo: de qué trata y por qué merece la pena.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u10.cultura",
+        "fr-b1.u10.valorar-obra",
+        "fr-b1.u10.puesta-de-relieve"
+      ]
+    },
+    {
+      "id": "fr-b1.u10.w04",
+      "prompt": "Examen: escribe para una revista la reseña de un espectáculo o una exposición, con lo que te gustó, lo que no y tu recomendación.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u10.cultura",
+        "fr-b1.u10.valorar-obra",
+        "fr-b1.u10.puesta-de-relieve",
+        "fr-b1.u10.indefinidos"
+      ],
+      "exam": true
+    }
+  ]
+}
