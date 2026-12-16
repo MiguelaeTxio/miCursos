@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u08",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-c2.u08.ciencia-etica.e001",
@@ -534,6 +534,438 @@
     {
       "id": "fr-c2.u08.ciencia-etica.e013",
       "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«L'éthique de la recherche» es…",
+      "options": [
+        {
+          "text": "la ética de la investigación",
+          "correct": true
+        },
+        {
+          "text": "la búsqueda de ética",
+          "why": "Es investigación."
+        },
+        {
+          "text": "la etiqueta",
+          "why": "Es l'étiquette."
+        },
+        {
+          "text": "la estética",
+          "why": "Es l'esthétique."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e014",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Un îlot de chaleur urbain» es…",
+      "options": [
+        {
+          "text": "una isla de calor urbana",
+          "correct": true
+        },
+        {
+          "text": "una isla tropical",
+          "why": "Es urbana."
+        },
+        {
+          "text": "un barrio caro",
+          "why": "Es calor."
+        },
+        {
+          "text": "una calefacción",
+          "why": "Es calor urbano."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e015",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La végétalisation des villes» es…",
+      "options": [
+        {
+          "text": "llenar las ciudades de vegetación",
+          "correct": true
+        },
+        {
+          "text": "el veganismo",
+          "why": "Es vegetación."
+        },
+        {
+          "text": "la vigilancia",
+          "why": "Es vegetación."
+        },
+        {
+          "text": "la vejez",
+          "why": "Es vegetación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e016",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Le consentement éclairé» es…",
+      "options": [
+        {
+          "text": "el consentimiento informado",
+          "correct": true
+        },
+        {
+          "text": "el consentimiento iluminado",
+          "why": "Es informado."
+        },
+        {
+          "text": "la negativa",
+          "why": "Es consentimiento."
+        },
+        {
+          "text": "la luz natural",
+          "why": "Es consentimiento."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e017",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Le génome» es…",
+      "options": [
+        {
+          "text": "el genoma",
+          "correct": true
+        },
+        {
+          "text": "el genio",
+          "why": "Es le génie."
+        },
+        {
+          "text": "el género",
+          "why": "Es le genre."
+        },
+        {
+          "text": "el gnomo",
+          "why": "Es le gnome."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e018",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«L'épuisement professionnel» es…",
+      "options": [
+        {
+          "text": "el agotamiento laboral",
+          "correct": true
+        },
+        {
+          "text": "el ejercicio profesional",
+          "why": "Es agotamiento."
+        },
+        {
+          "text": "la profesión",
+          "why": "Es agotamiento."
+        },
+        {
+          "text": "el éxito laboral",
+          "why": "Es agotamiento."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e019",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Une ville intelligente» es…",
+      "options": [
+        {
+          "text": "una ciudad inteligente (conectada)",
+          "correct": true
+        },
+        {
+          "text": "una ciudad universitaria",
+          "why": "Es conectada."
+        },
+        {
+          "text": "una ciudad lista",
+          "why": "Es conectada."
+        },
+        {
+          "text": "una capital",
+          "why": "Es conectada."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e020",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La neutralité carbone» es…",
+      "options": [
+        {
+          "text": "la neutralidad de carbono",
+          "correct": true
+        },
+        {
+          "text": "el carbón neutro",
+          "why": "Es emisiones netas cero."
+        },
+        {
+          "text": "la neutralidad política",
+          "why": "Es carbono."
+        },
+        {
+          "text": "el carbón vegetal",
+          "why": "Es carbono."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e011",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente soutenu de «T'inquiète»:",
+      "options": [
+        {
+          "text": "Ne vous inquiétez pas",
+          "correct": true
+        },
+        {
+          "text": "T'en fais pas",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Pas de souci",
+          "why": "Es corriente."
+        },
+        {
+          "text": "Tranquille",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e012",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente familiar de «Je suis très surpris»:",
+      "options": [
+        {
+          "text": "J'hallucine",
+          "correct": true
+        },
+        {
+          "text": "Je suis stupéfait",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "Je suis étonné",
+          "why": "Es corriente."
+        },
+        {
+          "text": "Je demeure interdit",
+          "why": "Es literario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e013",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "En un correo a un cliente se escribe…",
+      "options": [
+        {
+          "text": "Je reste à votre disposition",
+          "correct": true
+        },
+        {
+          "text": "Je suis là, hein",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Bisous",
+          "why": "Es familiar."
+        },
+        {
+          "text": "À plus",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e014",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente corriente de «se barrer»:",
+      "options": [
+        {
+          "text": "partir",
+          "correct": true
+        },
+        {
+          "text": "se retirer",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "se casser",
+          "why": "Es familiar."
+        },
+        {
+          "text": "s'esquiver",
+          "why": "Es otro matiz."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e015",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente soutenu de «Ça marche»:",
+      "options": [
+        {
+          "text": "Entendu",
+          "correct": true
+        },
+        {
+          "text": "Ok",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Ça roule",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Vas-y",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e016",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente corriente de «un pote»:",
+      "options": [
+        {
+          "text": "un ami",
+          "correct": true
+        },
+        {
+          "text": "un compagnon d'armes",
+          "why": "Es otro."
+        },
+        {
+          "text": "un mec",
+          "why": "Es familiar."
+        },
+        {
+          "text": "un acolyte",
+          "why": "Es otro matiz."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e017",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "«Je vous prie de m'excuser» y «Désolé» difieren en…",
+      "options": [
+        {
+          "text": "el registro",
+          "correct": true
+        },
+        {
+          "text": "el sentido",
+          "why": "Mismo sentido."
+        },
+        {
+          "text": "el tiempo",
+          "why": "Es registro."
+        },
+        {
+          "text": "la persona",
+          "why": "Es registro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e018",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente soutenu de «C'est nul»:",
+      "options": [
+        {
+          "text": "C'est fort décevant",
+          "correct": true
+        },
+        {
+          "text": "C'est pourri",
+          "why": "Es familiar."
+        },
+        {
+          "text": "C'est naze",
+          "why": "Es familiar."
+        },
+        {
+          "text": "C'est pas top",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e019",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Al hablar con un niño se tiende a…",
+      "options": [
+        {
+          "text": "simplificar el léxico y la sintaxis",
+          "correct": true
+        },
+        {
+          "text": "usar el subjuntivo imperfecto",
+          "why": "Se simplifica."
+        },
+        {
+          "text": "usar jerga técnica",
+          "why": "Se simplifica."
+        },
+        {
+          "text": "escribir más",
+          "why": "Se simplifica."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e020",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente corriente de «bouquin»:",
+      "options": [
+        {
+          "text": "livre",
+          "correct": true
+        },
+        {
+          "text": "ouvrage",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "bouquiniste",
+          "why": "Es el librero."
+        },
+        {
+          "text": "tome",
+          "why": "Es otro matiz."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e021",
+      "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "La ___ (bioética).",
       "answers": [
@@ -542,7 +974,7 @@
       "explanation": "La bioéthique."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e014",
+      "id": "fr-c2.u08.ciencia-etica.e022",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Le principe de ___.",
@@ -552,7 +984,7 @@
       "explanation": "Le principe de précaution."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e015",
+      "id": "fr-c2.u08.ciencia-etica.e023",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "La transition ___.",
@@ -562,7 +994,7 @@
       "explanation": "La transition énergétique."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e016",
+      "id": "fr-c2.u08.ciencia-etica.e024",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "La santé ___.",
@@ -572,7 +1004,7 @@
       "explanation": "La santé mentale."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e017",
+      "id": "fr-c2.u08.ciencia-etica.e025",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Un urbanisme ___ (sostenible).",
@@ -582,7 +1014,7 @@
       "explanation": "Durable."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e018",
+      "id": "fr-c2.u08.ciencia-etica.e026",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Les énergies ___.",
@@ -592,7 +1024,7 @@
       "explanation": "Renouvelables."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e019",
+      "id": "fr-c2.u08.ciencia-etica.e027",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Un essai ___.",
@@ -602,7 +1034,7 @@
       "explanation": "Un essai clinique."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e020",
+      "id": "fr-c2.u08.ciencia-etica.e028",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Le ___ climatique.",
@@ -612,7 +1044,7 @@
       "explanation": "Le réchauffement."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e021",
+      "id": "fr-c2.u08.ciencia-etica.e029",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "La recherche ___ (básica).",
@@ -622,7 +1054,7 @@
       "explanation": "Fondamentale."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e022",
+      "id": "fr-c2.u08.ciencia-etica.e030",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "La ___ énergétique (sobriedad).",
@@ -632,7 +1064,7 @@
       "explanation": "La sobriété."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e023",
+      "id": "fr-c2.u08.ciencia-etica.e031",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Les mobilités ___.",
@@ -642,7 +1074,7 @@
       "explanation": "Douces."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e024",
+      "id": "fr-c2.u08.ciencia-etica.e032",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Les émissions de ___ (CO2).",
@@ -653,7 +1085,7 @@
       "explanation": "Les émissions de CO2."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e025",
+      "id": "fr-c2.u08.ciencia-etica.e033",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "La ___ (biodiversidad).",
@@ -663,7 +1095,7 @@
       "explanation": "La biodiversité."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e026",
+      "id": "fr-c2.u08.ciencia-etica.e034",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Les espaces ___ (verdes).",
@@ -673,7 +1105,7 @@
       "explanation": "Les espaces verts."
     },
     {
-      "id": "fr-c2.u08.ciencia-etica.e027",
+      "id": "fr-c2.u08.ciencia-etica.e035",
       "conceptId": "fr-c2.u08.ciencia-etica",
       "type": "gap",
       "prompt": "Un ___ (laboratorio).",
@@ -683,7 +1115,7 @@
       "explanation": "Un laboratoire."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e011",
+      "id": "fr-c2.u08.adaptacion-registro.e021",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Je vous saurais ___ de me répondre.",
@@ -693,7 +1125,7 @@
       "explanation": "Gré."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e012",
+      "id": "fr-c2.u08.adaptacion-registro.e022",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Veuillez ___ (esperar).",
@@ -703,7 +1135,7 @@
       "explanation": "Patienter."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e013",
+      "id": "fr-c2.u08.adaptacion-registro.e023",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Je suis ___ (molido, familiar).",
@@ -713,7 +1145,7 @@
       "explanation": "Crevé."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e014",
+      "id": "fr-c2.u08.adaptacion-registro.e024",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Il a commis une ___ (error).",
@@ -723,7 +1155,7 @@
       "explanation": "Erreur."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e015",
+      "id": "fr-c2.u08.adaptacion-registro.e025",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Il s'est ___ (equivocado, familiar).",
@@ -734,7 +1166,7 @@
       "explanation": "Planté / gouré."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e016",
+      "id": "fr-c2.u08.adaptacion-registro.e026",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "C'est ___ bien (muy, familiar).",
@@ -744,7 +1176,7 @@
       "explanation": "Vachement."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e017",
+      "id": "fr-c2.u08.adaptacion-registro.e027",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Un ___ (cosa, familiar).",
@@ -755,7 +1187,7 @@
       "explanation": "Un truc."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e018",
+      "id": "fr-c2.u08.adaptacion-registro.e028",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "___ (comer, familiar).",
@@ -765,7 +1197,7 @@
       "explanation": "Bouffer."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e019",
+      "id": "fr-c2.u08.adaptacion-registro.e029",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Le ___ (registro).",
@@ -775,7 +1207,7 @@
       "explanation": "Le registre."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e020",
+      "id": "fr-c2.u08.adaptacion-registro.e030",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "L'___ (interlocutor).",
@@ -785,7 +1217,7 @@
       "explanation": "L'interlocuteur."
     },
     {
-      "id": "fr-c2.u08.adaptacion-registro.e021",
+      "id": "fr-c2.u08.adaptacion-registro.e031",
       "conceptId": "fr-c2.u08.adaptacion-registro",
       "type": "gap",
       "prompt": "Le ___ (canal) de communication.",
@@ -793,6 +1225,147 @@
         "canal"
       ],
       "explanation": "Le canal."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e036",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "L'éthique de la ___.",
+      "answers": [
+        "recherche"
+      ],
+      "explanation": "La recherche."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e037",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Un îlot de ___ urbain.",
+      "answers": [
+        "chaleur"
+      ],
+      "explanation": "De chaleur."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e038",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Le consentement ___ (informado).",
+      "answers": [
+        "éclairé"
+      ],
+      "explanation": "Éclairé."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e039",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Le ___ (genoma) humain.",
+      "answers": [
+        "génome"
+      ],
+      "explanation": "Génome."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e040",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La neutralité ___ (de carbono).",
+      "answers": [
+        "carbone"
+      ],
+      "explanation": "Carbone."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e032",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Ne vous ___ pas (no se preocupe).",
+      "answers": [
+        "inquiétez"
+      ],
+      "explanation": "Inquiétez."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e033",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "J'___ ! (familiar: no me lo creo)",
+      "answers": [
+        "hallucine"
+      ],
+      "explanation": "J'hallucine."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e034",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Je reste à votre ___.",
+      "answers": [
+        "disposition"
+      ],
+      "explanation": "À votre disposition."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e035",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "___ (de acuerdo, soutenu).",
+      "answers": [
+        "Entendu"
+      ],
+      "explanation": "Entendu."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e036",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Je vous prie de m'___ (disculpar).",
+      "answers": [
+        "excuser"
+      ],
+      "explanation": "Excuser."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e037",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "C'est fort ___ (decepcionante).",
+      "answers": [
+        "décevant"
+      ],
+      "explanation": "Décevant."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e038",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Un ___ (amigo, corriente).",
+      "answers": [
+        "ami"
+      ],
+      "explanation": "Un ami."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e039",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Un ___ (libro, familiar).",
+      "answers": [
+        "bouquin"
+      ],
+      "explanation": "Un bouquin."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e040",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Pas de ___ (sin problema, corriente).",
+      "answers": [
+        "souci",
+        "problème"
+      ],
+      "explanation": "Pas de souci."
     }
   ],
   "comprehension": [
