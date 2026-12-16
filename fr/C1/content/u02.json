@@ -1,7 +1,2010 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u02",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c1.u02.finalidad-c1.e001",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Parle plus fort de sorte qu'on t'___.",
+      "options": [
+        {
+          "text": "entende",
+          "correct": true
+        },
+        {
+          "text": "entend",
+          "why": "De sorte que (finalidad) + subjuntivo."
+        },
+        {
+          "text": "entendra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "entendrait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e002",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Il s'est tu de peur qu'on ne se ___ de lui.",
+      "options": [
+        {
+          "text": "moque",
+          "correct": true
+        },
+        {
+          "text": "moquait",
+          "why": "De peur que + subjuntivo."
+        },
+        {
+          "text": "moquera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "moquerait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e003",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Le «ne» de «de peur qu'on ne se moque» es…",
+      "options": [
+        {
+          "text": "expletivo, sin valor negativo",
+          "correct": true
+        },
+        {
+          "text": "una negación",
+          "why": "No niega nada."
+        },
+        {
+          "text": "obligatorio",
+          "why": "Es opcional y culto."
+        },
+        {
+          "text": "un error",
+          "why": "Es registro cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e004",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Ils économisent ___ acheter une maison.",
+      "options": [
+        {
+          "text": "en vue d'",
+          "correct": true
+        },
+        {
+          "text": "de sorte qu'",
+          "why": "Va con oración."
+        },
+        {
+          "text": "de peur d'",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "faute d'",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e005",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "J'ai tout noté ___ ne rien oublier.",
+      "options": [
+        {
+          "text": "de façon à",
+          "correct": true
+        },
+        {
+          "text": "de façon que",
+          "why": "Con infinitivo: de façon à."
+        },
+        {
+          "text": "de sorte que",
+          "why": "Va con oración."
+        },
+        {
+          "text": "pour que",
+          "why": "Va con oración."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e006",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Range tes affaires de manière à ce que tout ___ en ordre.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "De manière à ce que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e007",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "«De crainte que» equivale a…",
+      "options": [
+        {
+          "text": "de peur que",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Expresa temor, no fin positivo."
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "parce que",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e008",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Il est parti tôt de crainte de ___ le train.",
+      "options": [
+        {
+          "text": "rater",
+          "correct": true
+        },
+        {
+          "text": "rate",
+          "why": "De crainte de + infinitivo."
+        },
+        {
+          "text": "rater qu'",
+          "why": "No va así."
+        },
+        {
+          "text": "ratant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e009",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "Il travaille ___ obtenir une promotion.",
+      "options": [
+        {
+          "text": "en vue d'",
+          "correct": true
+        },
+        {
+          "text": "faute d'",
+          "why": "Es causa."
+        },
+        {
+          "text": "d'autant plus d'",
+          "why": "No existe así."
+        },
+        {
+          "text": "à force que",
+          "why": "No existe así."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e010",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "choice",
+      "prompt": "«De sorte que» + indicativo expresa…",
+      "options": [
+        {
+          "text": "consecuencia",
+          "correct": true
+        },
+        {
+          "text": "finalidad",
+          "why": "Finalidad lleva subjuntivo."
+        },
+        {
+          "text": "causa",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "concesión",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e001",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "Je ne sors pas, ___ il pleut.",
+      "options": [
+        {
+          "text": "d'autant plus qu'",
+          "correct": true
+        },
+        {
+          "text": "faute d'",
+          "why": "Va con sustantivo o infinitivo."
+        },
+        {
+          "text": "de sorte qu'",
+          "why": "Es fin o consecuencia."
+        },
+        {
+          "text": "pour qu'",
+          "why": "Es finalidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e002",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "___ temps, nous avons renoncé.",
+      "options": [
+        {
+          "text": "Faute de",
+          "correct": true
+        },
+        {
+          "text": "Grâce à",
+          "why": "La falta: faute de."
+        },
+        {
+          "text": "En vue de",
+          "why": "Es fin."
+        },
+        {
+          "text": "De peur de",
+          "why": "Es temor."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e003",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "«Faute de» significa…",
+      "options": [
+        {
+          "text": "por falta de",
+          "correct": true
+        },
+        {
+          "text": "por culpa de alguien",
+          "why": "Es por falta de."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "gracias a",
+          "why": "Es grâce à."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e004",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "___ que la réunion est annulée, je rentre.",
+      "options": [
+        {
+          "text": "Étant donné",
+          "correct": true
+        },
+        {
+          "text": "Faute",
+          "why": "Va con de."
+        },
+        {
+          "text": "Bien",
+          "why": "Bien que es concesión."
+        },
+        {
+          "text": "Afin",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e005",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "«D'autant plus que» sirve para…",
+      "options": [
+        {
+          "text": "añadir una causa que refuerza",
+          "correct": true
+        },
+        {
+          "text": "contradecir",
+          "why": "Refuerza."
+        },
+        {
+          "text": "concluir",
+          "why": "Refuerza."
+        },
+        {
+          "text": "expresar fin",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e006",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "Il est fatigué, ___ qu'il a mal dormi (familiar).",
+      "options": [
+        {
+          "text": "surtout",
+          "correct": true
+        },
+        {
+          "text": "faute",
+          "why": "Va con de."
+        },
+        {
+          "text": "considérant",
+          "why": "Es formal."
+        },
+        {
+          "text": "en vue",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e007",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "___ que les preuves manquent, l'affaire est classée (jurídico).",
+      "options": [
+        {
+          "text": "Considérant",
+          "correct": true
+        },
+        {
+          "text": "Surtout",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Faute",
+          "why": "Va con de."
+        },
+        {
+          "text": "Pour",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e008",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "Faute d'___, il a échoué.",
+      "options": [
+        {
+          "text": "avoir travaillé",
+          "correct": true
+        },
+        {
+          "text": "a travaillé",
+          "why": "Faute de + infinitivo."
+        },
+        {
+          "text": "travaillait",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "travaille",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e009",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "«D'autant que» equivale a…",
+      "options": [
+        {
+          "text": "d'autant plus que",
+          "correct": true
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "afin que",
+          "why": "Es fin."
+        },
+        {
+          "text": "de sorte que",
+          "why": "Es fin o consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e010",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "choice",
+      "prompt": "«Étant donné que» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "participio solo",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e001",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "«Force est de constater que…» significa…",
+      "options": [
+        {
+          "text": "hay que reconocer que…",
+          "correct": true
+        },
+        {
+          "text": "es obligatorio decir que…",
+          "why": "Es hay que reconocer."
+        },
+        {
+          "text": "con fuerza se dice que…",
+          "why": "Es reconocer."
+        },
+        {
+          "text": "se duda de que…",
+          "why": "Afirma."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e002",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "«Dans une certaine mesure» significa…",
+      "options": [
+        {
+          "text": "en cierta medida",
+          "correct": true
+        },
+        {
+          "text": "con medidas",
+          "why": "Es en cierta medida."
+        },
+        {
+          "text": "totalmente",
+          "why": "Matiza."
+        },
+        {
+          "text": "en ningún caso",
+          "why": "Matiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e003",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "«À proprement parler» significa…",
+      "options": [
+        {
+          "text": "hablando con propiedad",
+          "correct": true
+        },
+        {
+          "text": "hablando limpiamente",
+          "why": "Es con propiedad."
+        },
+        {
+          "text": "para hablar bien",
+          "why": "Es con propiedad."
+        },
+        {
+          "text": "en voz alta",
+          "why": "Es con propiedad."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e004",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "«Il convient de souligner que…» sirve para…",
+      "options": [
+        {
+          "text": "resaltar",
+          "correct": true
+        },
+        {
+          "text": "negar",
+          "why": "Resalta."
+        },
+        {
+          "text": "resumir",
+          "why": "Resalta."
+        },
+        {
+          "text": "preguntar",
+          "why": "Resalta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e005",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "«Sans pour autant» significa…",
+      "options": [
+        {
+          "text": "sin que por ello",
+          "correct": true
+        },
+        {
+          "text": "sin autor",
+          "why": "Es sin que por ello."
+        },
+        {
+          "text": "por lo tanto",
+          "why": "Es donc."
+        },
+        {
+          "text": "sin embargo",
+          "why": "Es pourtant."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e006",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "Il a raison, ___, mais il exagère.",
+      "options": [
+        {
+          "text": "dans une certaine mesure",
+          "correct": true
+        },
+        {
+          "text": "force est de constater",
+          "why": "Va con que."
+        },
+        {
+          "text": "soit dit en passant",
+          "why": "Es digresión."
+        },
+        {
+          "text": "faute de",
+          "why": "Va con sustantivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e007",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "Il critique la réforme ___ la rejeter.",
+      "options": [
+        {
+          "text": "sans pour autant",
+          "correct": true
+        },
+        {
+          "text": "à proprement parler",
+          "why": "No conecta así."
+        },
+        {
+          "text": "d'autant plus",
+          "why": "No va así."
+        },
+        {
+          "text": "de peur de",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e008",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "Para matizar una afirmación:",
+      "options": [
+        {
+          "text": "Il serait exagéré de dire que tout est perdu.",
+          "correct": true
+        },
+        {
+          "text": "Tout est perdu, point.",
+          "why": "No matiza."
+        },
+        {
+          "text": "C'est fini.",
+          "why": "No matiza."
+        },
+        {
+          "text": "Évidemment, tout est perdu.",
+          "why": "No matiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e009",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "«Il n'en demeure pas moins que…» significa…",
+      "options": [
+        {
+          "text": "no es menos cierto que…",
+          "correct": true
+        },
+        {
+          "text": "queda menos…",
+          "why": "Es no es menos cierto."
+        },
+        {
+          "text": "ya no queda…",
+          "why": "Es no es menos cierto."
+        },
+        {
+          "text": "hay menos…",
+          "why": "Es no es menos cierto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.matizar.e010",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "choice",
+      "prompt": "Para resaltar un hecho innegable:",
+      "options": [
+        {
+          "text": "Force est de constater que les chiffres baissent.",
+          "correct": true
+        },
+        {
+          "text": "Peut-être que les chiffres baissent.",
+          "why": "Duda."
+        },
+        {
+          "text": "On dirait que…",
+          "why": "Duda."
+        },
+        {
+          "text": "Il paraît que…",
+          "why": "Es rumor."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e001",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«Soit dit en passant» significa…",
+      "options": [
+        {
+          "text": "dicho sea de paso",
+          "correct": true
+        },
+        {
+          "text": "sea dicho al pasar la página",
+          "why": "Es dicho sea de paso."
+        },
+        {
+          "text": "sea como sea",
+          "why": "Es quoi qu'il en soit."
+        },
+        {
+          "text": "dicho esto",
+          "why": "Es cela dit."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e002",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«Pour en revenir à…» sirve para…",
+      "options": [
+        {
+          "text": "volver al tema",
+          "correct": true
+        },
+        {
+          "text": "abrir un tema nuevo",
+          "why": "Vuelve al tema."
+        },
+        {
+          "text": "concluir",
+          "why": "Vuelve al tema."
+        },
+        {
+          "text": "poner un ejemplo",
+          "why": "Vuelve al tema."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e003",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«Cela dit» significa…",
+      "options": [
+        {
+          "text": "dicho esto",
+          "correct": true
+        },
+        {
+          "text": "eso es",
+          "why": "Es dicho esto."
+        },
+        {
+          "text": "se dice",
+          "why": "Es dicho esto."
+        },
+        {
+          "text": "por eso",
+          "why": "Es c'est pourquoi."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e004",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«Quant à» significa…",
+      "options": [
+        {
+          "text": "en cuanto a",
+          "correct": true
+        },
+        {
+          "text": "cuánto",
+          "why": "Es en cuanto a."
+        },
+        {
+          "text": "cuando",
+          "why": "Es quand."
+        },
+        {
+          "text": "aunque",
+          "why": "Es bien que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e005",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«À ce propos» sirve para…",
+      "options": [
+        {
+          "text": "enlazar con algo relacionado",
+          "correct": true
+        },
+        {
+          "text": "cerrar",
+          "why": "Enlaza."
+        },
+        {
+          "text": "contradecir",
+          "why": "Enlaza."
+        },
+        {
+          "text": "dar una orden",
+          "why": "Enlaza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e006",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "___ Pierre, il n'a rien dit.",
+      "options": [
+        {
+          "text": "Quant à",
+          "correct": true
+        },
+        {
+          "text": "Cela dit",
+          "why": "No va ante nombre así."
+        },
+        {
+          "text": "Soit dit en passant",
+          "why": "Es digresión."
+        },
+        {
+          "text": "Force est de",
+          "why": "Va con infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e007",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "Para abrir un paréntesis:",
+      "options": [
+        {
+          "text": "Soit dit en passant, il était en retard.",
+          "correct": true
+        },
+        {
+          "text": "Pour conclure, …",
+          "why": "Cierra."
+        },
+        {
+          "text": "En premier lieu, …",
+          "why": "Ordena."
+        },
+        {
+          "text": "Par conséquent, …",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e008",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«Par ailleurs» significa…",
+      "options": [
+        {
+          "text": "por otra parte",
+          "correct": true
+        },
+        {
+          "text": "por allí",
+          "why": "Es por otra parte."
+        },
+        {
+          "text": "en otro lugar",
+          "why": "Es ailleurs solo."
+        },
+        {
+          "text": "por eso",
+          "why": "Es c'est pourquoi."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e009",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "Tras una digresión, para retomar:",
+      "options": [
+        {
+          "text": "Mais revenons à nos moutons.",
+          "correct": true
+        },
+        {
+          "text": "Mais passons à autre chose.",
+          "why": "Cambia de tema."
+        },
+        {
+          "text": "Soit dit en passant…",
+          "why": "Abre digresión."
+        },
+        {
+          "text": "À ce propos…",
+          "why": "Enlaza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e010",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "choice",
+      "prompt": "«Revenons à nos moutons» significa…",
+      "options": [
+        {
+          "text": "volvamos a lo que importa",
+          "correct": true
+        },
+        {
+          "text": "volvamos al campo",
+          "why": "Es una expresión."
+        },
+        {
+          "text": "contemos ovejas",
+          "why": "Es una expresión."
+        },
+        {
+          "text": "vayamos a comer",
+          "why": "Es una expresión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e011",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "Parle fort de sorte qu'on t'___ (entendre).",
+      "answers": [
+        "entende"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e012",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De peur qu'il ne ___ (pleuvoir)…",
+      "answers": [
+        "pleuve"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e013",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "En ___ de (con vistas a) la réunion…",
+      "answers": [
+        "vue"
+      ],
+      "explanation": "En vue de."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e014",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De façon ___ comprendre.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "De façon à."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e015",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De manière à ce qu'il ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e016",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De ___ que (por miedo a que)…",
+      "answers": [
+        "crainte",
+        "peur"
+      ],
+      "explanation": "De crainte / peur que."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e017",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De sorte qu'elle ___ (pouvoir) partir.",
+      "answers": [
+        "puisse"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e018",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De peur de ___ (déranger)…",
+      "answers": [
+        "déranger"
+      ],
+      "explanation": "De peur de + infinitivo."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e019",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "Afin qu'ils ___ (savoir)…",
+      "answers": [
+        "sachent"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.e020",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "type": "gap",
+      "prompt": "De manière à ce que tout ___ (être) prêt.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e011",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "___ de temps (por falta de)…",
+      "answers": [
+        "Faute"
+      ],
+      "explanation": "Faute de."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e012",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "D'autant ___ qu'il pleut.",
+      "answers": [
+        "plus"
+      ],
+      "explanation": "D'autant plus."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e013",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "Étant ___ que…",
+      "answers": [
+        "donné"
+      ],
+      "explanation": "Étant donné que."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e014",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "___ que (considerando)…",
+      "answers": [
+        "Considérant"
+      ],
+      "explanation": "Considérant que."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e015",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "Faute d'___ (avoir) prévenu…",
+      "answers": [
+        "avoir"
+      ],
+      "explanation": "Faute d'avoir."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e016",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "Il est triste, ___ qu'il est seul (familiar).",
+      "answers": [
+        "surtout"
+      ],
+      "explanation": "Surtout que."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e017",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "D'autant ___ tu es là (sin «plus»).",
+      "answers": [
+        "que"
+      ],
+      "explanation": "D'autant que."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e018",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "Faute de ___ (dinero)…",
+      "answers": [
+        "moyens",
+        "argent"
+      ],
+      "explanation": "Faute de moyens."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e019",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "Vu ___ c'est tard, je rentre.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Vu que."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.e020",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "type": "gap",
+      "prompt": "Du ___ que (por el hecho de que)…",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Du fait que."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e011",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Force est de ___ que…",
+      "answers": [
+        "constater"
+      ],
+      "explanation": "Force est de constater."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e012",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Dans une certaine ___…",
+      "answers": [
+        "mesure"
+      ],
+      "explanation": "Dans une certaine mesure."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e013",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "À proprement ___…",
+      "answers": [
+        "parler"
+      ],
+      "explanation": "À proprement parler."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e014",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Il convient de ___ (subrayar) que…",
+      "answers": [
+        "souligner"
+      ],
+      "explanation": "Souligner."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e015",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Sans pour ___…",
+      "answers": [
+        "autant"
+      ],
+      "explanation": "Sans pour autant."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e016",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Il n'en demeure pas ___ que…",
+      "answers": [
+        "moins"
+      ],
+      "explanation": "Il n'en demeure pas moins."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e017",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Il serait ___ (exagerado) de dire…",
+      "answers": [
+        "exagéré"
+      ],
+      "explanation": "Exagéré."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e018",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Il faut ___ (matizar) ce propos.",
+      "answers": [
+        "nuancer"
+      ],
+      "explanation": "Nuancer."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e019",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Dans une ___ (amplia) mesure…",
+      "answers": [
+        "large"
+      ],
+      "explanation": "Dans une large mesure."
+    },
+    {
+      "id": "fr-c1.u02.matizar.e020",
+      "conceptId": "fr-c1.u02.matizar",
+      "type": "gap",
+      "prompt": "Il importe de ___ (recordar) que…",
+      "answers": [
+        "rappeler"
+      ],
+      "explanation": "Rappeler."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e011",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Soit dit en ___…",
+      "answers": [
+        "passant"
+      ],
+      "explanation": "Soit dit en passant."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e012",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Pour en ___ à…",
+      "answers": [
+        "revenir"
+      ],
+      "explanation": "Pour en revenir à."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e013",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Cela ___…",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Cela dit."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e014",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "___ à moi (en cuanto a mí)…",
+      "answers": [
+        "Quant"
+      ],
+      "explanation": "Quant à."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e015",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "À ce ___…",
+      "answers": [
+        "propos"
+      ],
+      "explanation": "À ce propos."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e016",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Par ___ (por otra parte)…",
+      "answers": [
+        "ailleurs"
+      ],
+      "explanation": "Par ailleurs."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e017",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Revenons à nos ___.",
+      "answers": [
+        "moutons"
+      ],
+      "explanation": "Revenons à nos moutons."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e018",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Je ferme la ___ (paréntesis).",
+      "answers": [
+        "parenthèse"
+      ],
+      "explanation": "La parenthèse."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e019",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "Entre ___ (entre paréntesis)…",
+      "answers": [
+        "parenthèses"
+      ],
+      "explanation": "Entre parenthèses."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.e020",
+      "conceptId": "fr-c1.u02.digresiones",
+      "type": "gap",
+      "prompt": "À ce ___-là (a ese respecto)…",
+      "answers": [
+        "sujet"
+      ],
+      "explanation": "À ce sujet."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c1.u02.l01",
+      "kind": "listening",
+      "title": "Débat sur le télétravail",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Force est de constater que le télétravail a changé nos vies, d'autant plus que les transports sont saturés."
+        },
+        {
+          "speaker": "B",
+          "text": "Dans une certaine mesure, oui. Cela dit, beaucoup de salariés se sentent isolés."
+        },
+        {
+          "speaker": "A",
+          "text": "Soit dit en passant, mon entreprise a créé des journées communes de sorte que les équipes se voient."
+        },
+        {
+          "speaker": "B",
+          "text": "Pour en revenir au sujet, il faudrait un cadre légal, faute de quoi les abus vont se multiplier."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u02.l01.q1",
+          "conceptId": "fr-c1.u02.causa-c1",
+          "prompt": "Quel argument A ajoute-t-il ?",
+          "options": [
+            {
+              "text": "Les transports sont saturés",
+              "correct": true
+            },
+            {
+              "text": "Les bureaux sont chers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le travail est ennuyeux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salaires baissent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.l01.q2",
+          "conceptId": "fr-c1.u02.matizar",
+          "prompt": "Comment B nuance-t-il ?",
+          "options": [
+            {
+              "text": "Beaucoup de salariés se sentent isolés",
+              "correct": true
+            },
+            {
+              "text": "Le télétravail est parfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il refuse de répondre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il change de sujet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.l01.q3",
+          "conceptId": "fr-c1.u02.finalidad-c1",
+          "prompt": "Pourquoi l'entreprise de A a-t-elle créé des journées communes ?",
+          "options": [
+            {
+              "text": "Pour que les équipes se voient",
+              "correct": true
+            },
+            {
+              "text": "Pour économiser",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour fermer les bureaux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour punir les salariés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.l01.q4",
+          "conceptId": "fr-c1.u02.causa-c1",
+          "prompt": "Que se passera-t-il faute de cadre légal ?",
+          "options": [
+            {
+              "text": "Les abus vont se multiplier",
+              "correct": true
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le télétravail disparaîtra",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salaires monteront",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.l02",
+      "kind": "listening",
+      "title": "Préparer une conférence",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je vais tout répéter ce soir de façon à être prêt demain."
+        },
+        {
+          "speaker": "B",
+          "text": "Bonne idée, surtout que le public sera nombreux."
+        },
+        {
+          "speaker": "A",
+          "text": "J'ai aussi raccourci l'introduction, de peur que les gens ne s'ennuient."
+        },
+        {
+          "speaker": "B",
+          "text": "Quant aux diapositives, envoie-les-moi en vue d'une dernière relecture."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u02.l02.q1",
+          "conceptId": "fr-c1.u02.finalidad-c1",
+          "prompt": "Pourquoi A va-t-il répéter ce soir ?",
+          "options": [
+            {
+              "text": "Pour être prêt demain",
+              "correct": true
+            },
+            {
+              "text": "Parce qu'il s'ennuie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour B",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour changer de sujet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.l02.q2",
+          "conceptId": "fr-c1.u02.causa-c1",
+          "prompt": "Pourquoi B trouve-t-il l'idée bonne ?",
+          "options": [
+            {
+              "text": "Le public sera nombreux",
+              "correct": true
+            },
+            {
+              "text": "La salle est petite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il pleut",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La conférence est annulée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.l02.q3",
+          "conceptId": "fr-c1.u02.finalidad-c1",
+          "prompt": "Pourquoi A a-t-il raccourci l'introduction ?",
+          "options": [
+            {
+              "text": "De peur que les gens s'ennuient",
+              "correct": true
+            },
+            {
+              "text": "Faute de temps",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Parce qu'elle était fausse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour B",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.l02.q4",
+          "conceptId": "fr-c1.u02.digresiones",
+          "prompt": "Que demande B pour les diapositives ?",
+          "options": [
+            {
+              "text": "De les lui envoyer pour une relecture",
+              "correct": true
+            },
+            {
+              "text": "De les supprimer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De les imprimer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De les traduire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.r01",
+      "kind": "reading",
+      "title": "Faut-il interdire les voitures en ville ?",
+      "text": "Force est de constater que la pollution urbaine atteint des niveaux préoccupants, d'autant plus que les vagues de chaleur se multiplient. Plusieurs villes ont donc réduit la circulation de sorte que l'air soit plus respirable. Il serait exagéré de dire que la voiture doit disparaître ; elle reste indispensable dans les zones rurales, faute de transports publics. Il n'en demeure pas moins que, dans les centres-villes, d'autres solutions existent.",
+      "questions": [
+        {
+          "id": "fr-c1.u02.r01.q1",
+          "conceptId": "fr-c1.u02.matizar",
+          "prompt": "Que faut-il constater selon le texte ?",
+          "options": [
+            {
+              "text": "La pollution urbaine est préoccupante",
+              "correct": true
+            },
+            {
+              "text": "L'air est pur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les voitures sont rares",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les villes grandissent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.r01.q2",
+          "conceptId": "fr-c1.u02.causa-c1",
+          "prompt": "Quel facteur aggrave la situation ?",
+          "options": [
+            {
+              "text": "Les vagues de chaleur",
+              "correct": true
+            },
+            {
+              "text": "Le froid",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les vacances",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les élections",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.r01.q3",
+          "conceptId": "fr-c1.u02.finalidad-c1",
+          "prompt": "Pourquoi certaines villes ont-elles réduit la circulation ?",
+          "options": [
+            {
+              "text": "Pour que l'air soit plus respirable",
+              "correct": true
+            },
+            {
+              "text": "Pour gagner de l'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour les touristes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par erreur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.r01.q4",
+          "conceptId": "fr-c1.u02.causa-c1",
+          "prompt": "Pourquoi la voiture reste-t-elle indispensable à la campagne ?",
+          "options": [
+            {
+              "text": "Faute de transports publics",
+              "correct": true
+            },
+            {
+              "text": "Grâce aux routes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À cause du prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par habitude",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02.r02",
+      "kind": "reading",
+      "title": "Une digression célèbre",
+      "text": "Les grands orateurs savent s'écarter du sujet sans perdre leur public. Une anecdote, introduite par « soit dit en passant », détend l'auditoire ; une formule comme « pour en revenir à notre propos » le ramène à l'essentiel. Encore faut-il doser : trop de digressions, et le fil se perd. À proprement parler, la digression n'est pas un défaut, mais un art.",
+      "questions": [
+        {
+          "id": "fr-c1.u02.r02.q1",
+          "conceptId": "fr-c1.u02.digresiones",
+          "prompt": "À quoi sert l'anecdote ?",
+          "options": [
+            {
+              "text": "À détendre l'auditoire",
+              "correct": true
+            },
+            {
+              "text": "À conclure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À contredire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À ennuyer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.r02.q2",
+          "conceptId": "fr-c1.u02.digresiones",
+          "prompt": "Quelle formule ramène à l'essentiel ?",
+          "options": [
+            {
+              "text": "Pour en revenir à notre propos",
+              "correct": true
+            },
+            {
+              "text": "Soit dit en passant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Faute de quoi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De peur que",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.r02.q3",
+          "conceptId": "fr-c1.u02.matizar",
+          "prompt": "Quel est le risque de trop de digressions ?",
+          "options": [
+            {
+              "text": "Le fil se perd",
+              "correct": true
+            },
+            {
+              "text": "Le public rit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'orateur gagne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u02.r02.q4",
+          "conceptId": "fr-c1.u02.matizar",
+          "prompt": "Comment l'auteur voit-il la digression ?",
+          "options": [
+            {
+              "text": "Comme un art",
+              "correct": true
+            },
+            {
+              "text": "Comme un défaut",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme une erreur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme une perte de temps",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "de modo que",
+        "de sorte que"
+      ],
+      [
+        "por miedo a que",
+        "de peur que"
+      ],
+      [
+        "con vistas a",
+        "en vue de"
+      ],
+      [
+        "de manera que",
+        "de manière à ce que"
+      ],
+      [
+        "tanto más cuanto que",
+        "d'autant plus que"
+      ],
+      [
+        "por falta de",
+        "faute de"
+      ],
+      [
+        "dado que",
+        "étant donné que"
+      ],
+      [
+        "considerando que",
+        "considérant que"
+      ],
+      [
+        "hay que reconocer",
+        "force est de constater"
+      ],
+      [
+        "en cierta medida",
+        "dans une certaine mesure"
+      ],
+      [
+        "hablando con propiedad",
+        "à proprement parler"
+      ],
+      [
+        "sin que por ello",
+        "sans pour autant"
+      ],
+      [
+        "no es menos cierto",
+        "il n'en demeure pas moins"
+      ],
+      [
+        "dicho sea de paso",
+        "soit dit en passant"
+      ],
+      [
+        "volviendo a",
+        "pour en revenir à"
+      ],
+      [
+        "dicho esto",
+        "cela dit"
+      ],
+      [
+        "en cuanto a",
+        "quant à"
+      ],
+      [
+        "a este respecto",
+        "à ce propos"
+      ],
+      [
+        "por otra parte",
+        "par ailleurs"
+      ],
+      [
+        "matizar",
+        "nuancer"
+      ]
+    ],
+    "related": [
+      [
+        "constater",
+        "le constat"
+      ],
+      [
+        "nuancer",
+        "la nuance"
+      ],
+      [
+        "souligner",
+        "le soulignement"
+      ],
+      [
+        "digresser",
+        "la digression"
+      ],
+      [
+        "argumenter",
+        "l'argument"
+      ],
+      [
+        "causer",
+        "la cause"
+      ],
+      [
+        "viser",
+        "le but"
+      ],
+      [
+        "craindre",
+        "la crainte"
+      ],
+      [
+        "mesurer",
+        "la mesure"
+      ],
+      [
+        "préciser",
+        "la précision"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c1.u02.finalidad-c1.p001",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "sentence": "Parle plus fort de sorte qu'on t'entende."
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.p002",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "sentence": "Il s'est tu de peur qu'on ne se moque de lui."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.p001",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "sentence": "Je ne sors pas, d'autant plus qu'il pleut."
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.p002",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "sentence": "Faute de temps, nous avons renoncé."
+    },
+    {
+      "id": "fr-c1.u02.matizar.p001",
+      "conceptId": "fr-c1.u02.matizar",
+      "sentence": "Force est de constater que le projet a échoué."
+    },
+    {
+      "id": "fr-c1.u02.digresiones.p001",
+      "conceptId": "fr-c1.u02.digresiones",
+      "sentence": "Soit dit en passant, il était en retard."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c1.u02.w01",
+      "prompt": "Defiende una medida para tu ciudad explicando su finalidad y sus causas con conectores de nivel C1.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u02.finalidad-c1",
+        "fr-c1.u02.causa-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u02.w02",
+      "prompt": "Matiza una opinión muy extendida sin rechazarla del todo.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u02.matizar",
+        "fr-c1.u02.digresiones"
+      ]
+    },
+    {
+      "id": "fr-c1.u02.w03",
+      "prompt": "Escribe un discurso breve con una digresión y la vuelta al tema.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u02.digresiones",
+        "fr-c1.u02.matizar"
+      ]
+    },
+    {
+      "id": "fr-c1.u02.w04",
+      "prompt": "Examen: ensayo argumentado sobre el teletrabajo, con causas, fines, matices y transiciones.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c1.u02.finalidad-c1",
+        "fr-c1.u02.causa-c1",
+        "fr-c1.u02.matizar",
+        "fr-c1.u02.digresiones"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c1.u02.causa-c1.g-concesion-001",
