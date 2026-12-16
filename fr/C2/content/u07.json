@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u07",
-  "version": 2,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-c2.u07.figuras-estilo.e001",
@@ -630,6 +630,342 @@
     {
       "id": "fr-c2.u07.figuras-estilo.e013",
       "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Il est mort de rire» es…",
+      "options": [
+        {
+          "text": "una hipérbole",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Exagera."
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Exagera."
+        },
+        {
+          "text": "una metonimia",
+          "why": "Exagera."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e014",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Lire un Zola» (un libro de Zola) es…",
+      "options": [
+        {
+          "text": "una metonimia",
+          "correct": true
+        },
+        {
+          "text": "una metáfora",
+          "why": "Autor por obra: metonimia."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Es metonimia."
+        },
+        {
+          "text": "una antítesis",
+          "why": "Es metonimia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e015",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«La douce violence» es…",
+      "options": [
+        {
+          "text": "un oxímoron",
+          "correct": true
+        },
+        {
+          "text": "una antítesis",
+          "why": "Une contrarios en un grupo."
+        },
+        {
+          "text": "una litote",
+          "why": "Es oxímoron."
+        },
+        {
+          "text": "una comparación",
+          "why": "Es oxímoron."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e016",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Ce n'est pas une mauvaise idée» por «es muy buena idea» es…",
+      "options": [
+        {
+          "text": "una litote",
+          "correct": true
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Elogia diciendo menos."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Es litote."
+        },
+        {
+          "text": "una ironía",
+          "why": "Es litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e017",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Le soleil se lève sur la ville endormie» contiene…",
+      "options": [
+        {
+          "text": "una personificación",
+          "correct": true
+        },
+        {
+          "text": "una hipérbole",
+          "why": "La ciudad duerme."
+        },
+        {
+          "text": "una litote",
+          "why": "Personifica."
+        },
+        {
+          "text": "un oxímoron",
+          "why": "Personifica."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e018",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "La sinécdoque nombra…",
+      "options": [
+        {
+          "text": "la parte por el todo",
+          "correct": true
+        },
+        {
+          "text": "el contrario",
+          "why": "Es la parte por el todo."
+        },
+        {
+          "text": "la causa por el efecto solo",
+          "why": "Es la parte."
+        },
+        {
+          "text": "una exageración",
+          "why": "Es la parte."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e019",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Une voile à l'horizon» (por un barco) es…",
+      "options": [
+        {
+          "text": "una sinécdoque",
+          "correct": true
+        },
+        {
+          "text": "una metáfora",
+          "why": "Parte por el todo."
+        },
+        {
+          "text": "un oxímoron",
+          "why": "Parte por el todo."
+        },
+        {
+          "text": "una litote",
+          "why": "Parte por el todo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e020",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Il fait un froid de canard» es…",
+      "options": [
+        {
+          "text": "una expresión hiperbólica",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Exagera."
+        },
+        {
+          "text": "una antítesis",
+          "why": "Exagera."
+        },
+        {
+          "text": "una sinécdoque",
+          "why": "Exagera."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e015",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Une blonde» (Quebec, familiar) es…",
+      "options": [
+        {
+          "text": "una novia",
+          "correct": true
+        },
+        {
+          "text": "una cerveza rubia solo",
+          "why": "En Quebec: novia."
+        },
+        {
+          "text": "una rubia cualquiera",
+          "why": "Es novia."
+        },
+        {
+          "text": "una hermana",
+          "why": "Es novia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e016",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un chum» (Quebec) es…",
+      "options": [
+        {
+          "text": "un amigo o novio",
+          "correct": true
+        },
+        {
+          "text": "un chicle",
+          "why": "Es amigo."
+        },
+        {
+          "text": "un vecino",
+          "why": "Es amigo."
+        },
+        {
+          "text": "un jefe",
+          "why": "Es amigo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e017",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un kot» (Bélgica) es…",
+      "options": [
+        {
+          "text": "una habitación de estudiante",
+          "correct": true
+        },
+        {
+          "text": "un coche",
+          "why": "Es habitación."
+        },
+        {
+          "text": "una cuna",
+          "why": "Es habitación."
+        },
+        {
+          "text": "un abrigo",
+          "why": "Es habitación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e018",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Une panosse» (Suiza) es…",
+      "options": [
+        {
+          "text": "una fregona",
+          "correct": true
+        },
+        {
+          "text": "una panera",
+          "why": "Es fregona."
+        },
+        {
+          "text": "una sartén",
+          "why": "Es fregona."
+        },
+        {
+          "text": "un pañuelo",
+          "why": "Es fregona."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e019",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Souper» en Bélgica, Suiza y Quebec es…",
+      "options": [
+        {
+          "text": "cenar",
+          "correct": true
+        },
+        {
+          "text": "merendar",
+          "why": "Es cenar."
+        },
+        {
+          "text": "comer a mediodía",
+          "why": "Es dîner."
+        },
+        {
+          "text": "desayunar",
+          "why": "Es déjeuner."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e020",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Une poutine» (Quebec) es…",
+      "options": [
+        {
+          "text": "un plato de patatas fritas con queso y salsa",
+          "correct": true
+        },
+        {
+          "text": "una sopa",
+          "why": "Es patatas con queso y salsa."
+        },
+        {
+          "text": "un pudin",
+          "why": "Es un plato."
+        },
+        {
+          "text": "un postre",
+          "why": "Es un plato."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e021",
+      "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "L'___ (oxímoron).",
       "answers": [
@@ -638,7 +974,7 @@
       "explanation": "L'oxymore."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e014",
+      "id": "fr-c2.u07.figuras-estilo.e022",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "L'___ (hipérbole).",
@@ -648,7 +984,7 @@
       "explanation": "L'hyperbole."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e015",
+      "id": "fr-c2.u07.figuras-estilo.e023",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "La ___ (litote).",
@@ -658,7 +994,7 @@
       "explanation": "La litote."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e016",
+      "id": "fr-c2.u07.figuras-estilo.e024",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "L'___ (antítesis).",
@@ -668,7 +1004,7 @@
       "explanation": "L'antithèse."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e017",
+      "id": "fr-c2.u07.figuras-estilo.e025",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "La ___ (metáfora).",
@@ -678,7 +1014,7 @@
       "explanation": "La métaphore."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e018",
+      "id": "fr-c2.u07.figuras-estilo.e026",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "La ___ (comparación).",
@@ -688,7 +1024,7 @@
       "explanation": "La comparaison."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e019",
+      "id": "fr-c2.u07.figuras-estilo.e027",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "La ___ (personificación).",
@@ -698,7 +1034,7 @@
       "explanation": "La personnification."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e020",
+      "id": "fr-c2.u07.figuras-estilo.e028",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "L'___ (anáfora).",
@@ -708,7 +1044,7 @@
       "explanation": "L'anaphore."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e021",
+      "id": "fr-c2.u07.figuras-estilo.e029",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "La ___ (metonimia).",
@@ -718,7 +1054,7 @@
       "explanation": "La métonymie."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e022",
+      "id": "fr-c2.u07.figuras-estilo.e030",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "Cette obscure ___ qui tombe des étoiles.",
@@ -728,7 +1064,7 @@
       "explanation": "Clarté."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e023",
+      "id": "fr-c2.u07.figuras-estilo.e031",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "Je ___ de soif (hipérbole).",
@@ -738,7 +1074,7 @@
       "explanation": "Je meurs."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e024",
+      "id": "fr-c2.u07.figuras-estilo.e032",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "Un silence ___ (ensordecedor).",
@@ -748,7 +1084,7 @@
       "explanation": "Assourdissant."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e025",
+      "id": "fr-c2.u07.figuras-estilo.e033",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "Beau ___ un dieu.",
@@ -758,7 +1094,7 @@
       "explanation": "Comme."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e026",
+      "id": "fr-c2.u07.figuras-estilo.e034",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "Le vent ___ (aullaba).",
@@ -768,7 +1104,7 @@
       "explanation": "Hurlait."
     },
     {
-      "id": "fr-c2.u07.figuras-estilo.e027",
+      "id": "fr-c2.u07.figuras-estilo.e035",
       "conceptId": "fr-c2.u07.figuras-estilo",
       "type": "gap",
       "prompt": "Une figure de ___ (estilo).",
@@ -778,7 +1114,7 @@
       "explanation": "Une figure de style."
     },
     {
-      "id": "fr-c2.u07.francofonia.e015",
+      "id": "fr-c2.u07.francofonia.e021",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "70 en Belgique: ___.",
@@ -788,7 +1124,7 @@
       "explanation": "Septante."
     },
     {
-      "id": "fr-c2.u07.francofonia.e016",
+      "id": "fr-c2.u07.francofonia.e022",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "90 en Belgique: ___.",
@@ -798,7 +1134,7 @@
       "explanation": "Nonante."
     },
     {
-      "id": "fr-c2.u07.francofonia.e017",
+      "id": "fr-c2.u07.francofonia.e023",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "80 dans certains cantons suisses: ___.",
@@ -808,7 +1144,7 @@
       "explanation": "Huitante."
     },
     {
-      "id": "fr-c2.u07.francofonia.e018",
+      "id": "fr-c2.u07.francofonia.e024",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Ir de compras (Quebec): ___.",
@@ -818,7 +1154,7 @@
       "explanation": "Magasiner."
     },
     {
-      "id": "fr-c2.u07.francofonia.e019",
+      "id": "fr-c2.u07.francofonia.e025",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Coche (Quebec): un ___.",
@@ -828,7 +1164,7 @@
       "explanation": "Un char."
     },
     {
-      "id": "fr-c2.u07.francofonia.e020",
+      "id": "fr-c2.u07.francofonia.e026",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Correo electrónico (Quebec): un ___.",
@@ -838,7 +1174,7 @@
       "explanation": "Un courriel."
     },
     {
-      "id": "fr-c2.u07.francofonia.e021",
+      "id": "fr-c2.u07.francofonia.e027",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Gasolinera (África occidental): une ___.",
@@ -848,7 +1184,7 @@
       "explanation": "Une essencerie."
     },
     {
-      "id": "fr-c2.u07.francofonia.e022",
+      "id": "fr-c2.u07.francofonia.e028",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Móvil (Suiza): un ___.",
@@ -858,7 +1194,7 @@
       "explanation": "Un natel."
     },
     {
-      "id": "fr-c2.u07.francofonia.e023",
+      "id": "fr-c2.u07.francofonia.e029",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Móvil (Bélgica): un ___.",
@@ -868,7 +1204,7 @@
       "explanation": "Un GSM."
     },
     {
-      "id": "fr-c2.u07.francofonia.e024",
+      "id": "fr-c2.u07.francofonia.e030",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Tienda de barrio (Quebec): un ___.",
@@ -878,7 +1214,7 @@
       "explanation": "Un dépanneur."
     },
     {
-      "id": "fr-c2.u07.francofonia.e025",
+      "id": "fr-c2.u07.francofonia.e031",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Llueve a cántaros (Bélgica): il ___.",
@@ -888,7 +1224,7 @@
       "explanation": "Il drache."
     },
     {
-      "id": "fr-c2.u07.francofonia.e026",
+      "id": "fr-c2.u07.francofonia.e032",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Fin de semana (Quebec): la ___ de semaine.",
@@ -898,7 +1234,7 @@
       "explanation": "La fin de semaine."
     },
     {
-      "id": "fr-c2.u07.francofonia.e027",
+      "id": "fr-c2.u07.francofonia.e033",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "La ___ (francofonía).",
@@ -908,7 +1244,7 @@
       "explanation": "La francophonie."
     },
     {
-      "id": "fr-c2.u07.francofonia.e028",
+      "id": "fr-c2.u07.francofonia.e034",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Un ___ (belgicismo).",
@@ -918,7 +1254,7 @@
       "explanation": "Un belgicisme."
     },
     {
-      "id": "fr-c2.u07.francofonia.e029",
+      "id": "fr-c2.u07.francofonia.e035",
       "conceptId": "fr-c2.u07.francofonia",
       "type": "gap",
       "prompt": "Un ___ (quebequismo).",
@@ -926,6 +1262,106 @@
         "québécisme"
       ],
       "explanation": "Un québécisme."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e036",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Il est ___ de rire (hipérbole).",
+      "answers": [
+        "mort"
+      ],
+      "explanation": "Mort."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e037",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Lire un ___ (metonimia: un libro de Zola).",
+      "answers": [
+        "Zola"
+      ],
+      "explanation": "Un Zola."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e038",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "La ___ (sinécdoque).",
+      "answers": [
+        "synecdoque"
+      ],
+      "explanation": "Synecdoque."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e039",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Une ___ à l'horizon (un barco).",
+      "answers": [
+        "voile"
+      ],
+      "explanation": "Une voile."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e040",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Un froid de ___.",
+      "answers": [
+        "canard"
+      ],
+      "explanation": "Un froid de canard."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e036",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Ma ___ (novia, Quebec).",
+      "answers": [
+        "blonde"
+      ],
+      "explanation": "Ma blonde."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e037",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Mon ___ (amigo, Quebec).",
+      "answers": [
+        "chum"
+      ],
+      "explanation": "Mon chum."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e038",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Un ___ (habitación de estudiante, Bélgica).",
+      "answers": [
+        "kot"
+      ],
+      "explanation": "Un kot."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e039",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Une ___ (fregona, Suiza).",
+      "answers": [
+        "panosse"
+      ],
+      "explanation": "Panosse."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e040",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Cenar (Bélgica, Quebec): ___.",
+      "answers": [
+        "souper"
+      ],
+      "explanation": "Souper."
     }
   ],
   "comprehension": [
