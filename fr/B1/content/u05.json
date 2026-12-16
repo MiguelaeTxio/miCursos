@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u05",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b1.u05.subjuntivo-formacion.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b1.u05.subjuntivo-formacion.e011",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de vouloir: que nous ___",
+      "options": [
+        {
+          "text": "voulions",
+          "correct": true
+        },
+        {
+          "text": "voulons",
+          "why": "Es presente."
+        },
+        {
+          "text": "veuillons",
+          "why": "No existe."
+        },
+        {
+          "text": "voudrions",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e012",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de dire: qu'ils ___",
+      "options": [
+        {
+          "text": "disent",
+          "correct": true
+        },
+        {
+          "text": "dient",
+          "why": "No existe."
+        },
+        {
+          "text": "diront",
+          "why": "Es futuro."
+        },
+        {
+          "text": "disaient",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e013",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de lire: que je ___",
+      "options": [
+        {
+          "text": "lise",
+          "correct": true
+        },
+        {
+          "text": "lis",
+          "why": "Es presente."
+        },
+        {
+          "text": "lirai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "lie",
+          "why": "Es de lier."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e014",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de écrire: que tu ___",
+      "options": [
+        {
+          "text": "écrives",
+          "correct": true
+        },
+        {
+          "text": "écris",
+          "why": "Es presente."
+        },
+        {
+          "text": "écrires",
+          "why": "No existe."
+        },
+        {
+          "text": "écriras",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e015",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de mettre: qu'il ___",
+      "options": [
+        {
+          "text": "mette",
+          "correct": true
+        },
+        {
+          "text": "met",
+          "why": "Es presente."
+        },
+        {
+          "text": "mettra",
+          "why": "Es futuro."
+        },
+        {
+          "text": "mît",
+          "why": "Es subjuntivo imperfecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e016",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de boire: qu'elles ___",
+      "options": [
+        {
+          "text": "boivent",
+          "correct": true
+        },
+        {
+          "text": "buvent",
+          "why": "Ils: boiv-."
+        },
+        {
+          "text": "boient",
+          "why": "No existe."
+        },
+        {
+          "text": "boiront",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e017",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de voir: que vous ___",
+      "options": [
+        {
+          "text": "voyiez",
+          "correct": true
+        },
+        {
+          "text": "voyez",
+          "why": "Es presente: falta la i."
+        },
+        {
+          "text": "verriez",
+          "why": "Es condicional."
+        },
+        {
+          "text": "voiez",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e018",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "La raíz del subjuntivo regular sale de…",
+      "options": [
+        {
+          "text": "ils en presente",
+          "correct": true
+        },
+        {
+          "text": "el infinitivo",
+          "why": "De ils: ils finissent → que je finisse."
+        },
+        {
+          "text": "el futuro",
+          "why": "De ils en presente."
+        },
+        {
+          "text": "el participio",
+          "why": "De ils en presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e019",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de valoir: qu'il ___",
+      "options": [
+        {
+          "text": "vaille",
+          "correct": true
+        },
+        {
+          "text": "vaut",
+          "why": "Es presente."
+        },
+        {
+          "text": "valle",
+          "why": "No existe."
+        },
+        {
+          "text": "vaudra",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e020",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de falloir:",
+      "options": [
+        {
+          "text": "qu'il faille",
+          "correct": true
+        },
+        {
+          "text": "qu'il faut",
+          "why": "Es presente."
+        },
+        {
+          "text": "qu'il falle",
+          "why": "No existe."
+        },
+        {
+          "text": "qu'il faudra",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e011",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Il vaut mieux que tu ___ tôt.",
+      "options": [
+        {
+          "text": "partes",
+          "correct": true
+        },
+        {
+          "text": "pars",
+          "why": "Il vaut mieux que + subjuntivo."
+        },
+        {
+          "text": "partiras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "partirais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e012",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Je regrette que vous ___ malades.",
+      "options": [
+        {
+          "text": "soyez",
+          "correct": true
+        },
+        {
+          "text": "êtes",
+          "why": "Regretter que + subjuntivo."
+        },
+        {
+          "text": "serez",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "seriez",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e013",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Il faut ___ du sport.",
+      "options": [
+        {
+          "text": "faire",
+          "correct": true
+        },
+        {
+          "text": "que faire",
+          "why": "Il faut + infinitivo (general)."
+        },
+        {
+          "text": "fasse",
+          "why": "Sin sujeto: infinitivo."
+        },
+        {
+          "text": "fait",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e014",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Je voudrais ___ plus de temps.",
+      "options": [
+        {
+          "text": "avoir",
+          "correct": true
+        },
+        {
+          "text": "que j'aie",
+          "why": "Mismo sujeto: infinitivo."
+        },
+        {
+          "text": "aie",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "ai",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e015",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Elle exige que tu ___ des excuses.",
+      "options": [
+        {
+          "text": "fasses",
+          "correct": true
+        },
+        {
+          "text": "fais",
+          "why": "Exiger que + subjuntivo."
+        },
+        {
+          "text": "feras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "ferais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e016",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Je suis désolé que tu ___ attendre.",
+      "options": [
+        {
+          "text": "aies dû",
+          "correct": true
+        },
+        {
+          "text": "as dû",
+          "why": "Être désolé que + subjuntivo."
+        },
+        {
+          "text": "auras dû",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "aurais dû",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e017",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Il est temps que nous ___.",
+      "options": [
+        {
+          "text": "partions",
+          "correct": true
+        },
+        {
+          "text": "partons",
+          "why": "Es presente."
+        },
+        {
+          "text": "partirons",
+          "why": "Es futuro."
+        },
+        {
+          "text": "partirions",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e018",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Ça m'étonne qu'il ne ___ pas.",
+      "options": [
+        {
+          "text": "réponde",
+          "correct": true
+        },
+        {
+          "text": "répond",
+          "why": "Étonner que + subjuntivo."
+        },
+        {
+          "text": "répondra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "répondrait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e019",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Mismo sujeto: «Je suis content ___».",
+      "options": [
+        {
+          "text": "de venir",
+          "correct": true
+        },
+        {
+          "text": "que je vienne",
+          "why": "Mismo sujeto: de + infinitivo."
+        },
+        {
+          "text": "que je viens",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "venir",
+          "why": "Lleva de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e020",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "J'ordonne que vous ___ silence.",
+      "options": [
+        {
+          "text": "fassiez",
+          "correct": true
+        },
+        {
+          "text": "faites",
+          "why": "Ordonner que + subjuntivo."
+        },
+        {
+          "text": "ferez",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "feriez",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e011",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il est probable qu'il ___.",
+      "options": [
+        {
+          "text": "viendra",
+          "correct": true
+        },
+        {
+          "text": "vienne",
+          "why": "Probable que + indicativo."
+        },
+        {
+          "text": "venir",
+          "why": "Conjugado."
+        },
+        {
+          "text": "vînt",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e012",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il est possible qu'il ___.",
+      "options": [
+        {
+          "text": "vienne",
+          "correct": true
+        },
+        {
+          "text": "viendra",
+          "why": "Possible que + subjuntivo."
+        },
+        {
+          "text": "vient",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "venait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e013",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Penses-tu qu'il ___ raison ? (registro cuidado)",
+      "options": [
+        {
+          "text": "ait",
+          "correct": true
+        },
+        {
+          "text": "aura",
+          "why": "En la pregunta con inversión: subjuntivo."
+        },
+        {
+          "text": "avoir",
+          "why": "Conjugado."
+        },
+        {
+          "text": "eu",
+          "why": "Conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e014",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je suis certain qu'elle ___ là.",
+      "options": [
+        {
+          "text": "est",
+          "correct": true
+        },
+        {
+          "text": "soit",
+          "why": "Certeza: indicativo."
+        },
+        {
+          "text": "être",
+          "why": "Conjugado."
+        },
+        {
+          "text": "fût",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e015",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je ne suis pas certain qu'elle ___ là.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Duda: subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e016",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "J'espère que tu ___ bien.",
+      "options": [
+        {
+          "text": "vas",
+          "correct": true
+        },
+        {
+          "text": "ailles",
+          "why": "Espérer que + indicativo."
+        },
+        {
+          "text": "aller",
+          "why": "Conjugado."
+        },
+        {
+          "text": "allasses",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e017",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je souhaite que tu ___ bien.",
+      "options": [
+        {
+          "text": "ailles",
+          "correct": true
+        },
+        {
+          "text": "vas",
+          "why": "Souhaiter que + subjuntivo."
+        },
+        {
+          "text": "iras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "allais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e018",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il paraît qu'il ___ déménagé.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Il paraît que + indicativo."
+        },
+        {
+          "text": "aie",
+          "why": "Indicativo."
+        },
+        {
+          "text": "avoir",
+          "why": "Conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e019",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il semble qu'il y ___ un problème.",
+      "options": [
+        {
+          "text": "ait",
+          "correct": true
+        },
+        {
+          "text": "avoir",
+          "why": "Conjugado."
+        },
+        {
+          "text": "aura",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "avait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e020",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Regla general:",
+      "options": [
+        {
+          "text": "opinión afirmativa con indicativo, negada con subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "siempre subjuntivo tras que",
+          "why": "Depende del verbo."
+        },
+        {
+          "text": "siempre indicativo",
+          "why": "Depende."
+        },
+        {
+          "text": "al revés",
+          "why": "Afirmativa: indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e021",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de parler: que je ___.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "Raíz de ils parlent + e."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e012",
+      "id": "fr-b1.u05.subjuntivo-formacion.e022",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de être: que nous ___.",
@@ -744,7 +1464,7 @@
       "explanation": "Être: que nous soyons."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e013",
+      "id": "fr-b1.u05.subjuntivo-formacion.e023",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de avoir: que vous ___.",
@@ -754,7 +1474,7 @@
       "explanation": "Avoir: que vous ayez."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e014",
+      "id": "fr-b1.u05.subjuntivo-formacion.e024",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de faire: qu'ils ___.",
@@ -764,7 +1484,7 @@
       "explanation": "Faire: qu'ils fassent."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e015",
+      "id": "fr-b1.u05.subjuntivo-formacion.e025",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de aller: que j'___.",
@@ -774,7 +1494,7 @@
       "explanation": "Aller: que j'aille."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e016",
+      "id": "fr-b1.u05.subjuntivo-formacion.e026",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de vouloir: qu'il ___.",
@@ -784,7 +1504,7 @@
       "explanation": "Vouloir: qu'il veuille."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e017",
+      "id": "fr-b1.u05.subjuntivo-formacion.e027",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de dire: que tu ___.",
@@ -794,7 +1514,7 @@
       "explanation": "Ils disent → que tu dises."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e018",
+      "id": "fr-b1.u05.subjuntivo-formacion.e028",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de lire: qu'elle ___.",
@@ -804,7 +1524,7 @@
       "explanation": "Ils lisent → qu'elle lise."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e019",
+      "id": "fr-b1.u05.subjuntivo-formacion.e029",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de boire: que nous ___.",
@@ -814,7 +1534,7 @@
       "explanation": "Nous buvons → que nous buvions."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-formacion.e020",
+      "id": "fr-b1.u05.subjuntivo-formacion.e030",
       "conceptId": "fr-b1.u05.subjuntivo-formacion",
       "type": "gap",
       "prompt": "Subjonctif de attendre: que j'___.",
@@ -824,7 +1544,7 @@
       "explanation": "Ils attendent → que j'attende."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e011",
+      "id": "fr-b1.u05.subjuntivo-usos.e021",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Il faut que vous ___ (partir).",
@@ -834,7 +1554,7 @@
       "explanation": "Il faut que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e012",
+      "id": "fr-b1.u05.subjuntivo-usos.e022",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Je veux que tu ___ (venir).",
@@ -844,7 +1564,7 @@
       "explanation": "Vouloir que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e013",
+      "id": "fr-b1.u05.subjuntivo-usos.e023",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Je suis surpris qu'il ___ (être) là.",
@@ -854,7 +1574,7 @@
       "explanation": "Sentimiento + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e014",
+      "id": "fr-b1.u05.subjuntivo-usos.e024",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Elle a peur que nous ___ (avoir) un accident.",
@@ -864,7 +1584,7 @@
       "explanation": "Avoir peur que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e015",
+      "id": "fr-b1.u05.subjuntivo-usos.e025",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Il faut que je ___ (finir) ce rapport.",
@@ -874,7 +1594,7 @@
       "explanation": "Il faut que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e016",
+      "id": "fr-b1.u05.subjuntivo-usos.e026",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Je suis heureux que vous ___ (pouvoir) venir.",
@@ -884,7 +1604,7 @@
       "explanation": "Sentimiento + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e017",
+      "id": "fr-b1.u05.subjuntivo-usos.e027",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Il est important que tu ___ (savoir) la vérité.",
@@ -894,7 +1614,7 @@
       "explanation": "Il est important que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e018",
+      "id": "fr-b1.u05.subjuntivo-usos.e028",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "J'aimerais que nous ___ (aller) au cinéma.",
@@ -904,7 +1624,7 @@
       "explanation": "Aimer que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e019",
+      "id": "fr-b1.u05.subjuntivo-usos.e029",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "C'est dommage qu'elle ___ (partir).",
@@ -914,7 +1634,7 @@
       "explanation": "C'est dommage que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-usos.e020",
+      "id": "fr-b1.u05.subjuntivo-usos.e030",
       "conceptId": "fr-b1.u05.subjuntivo-usos",
       "type": "gap",
       "prompt": "Je préfère que tu ___ (faire) attention.",
@@ -924,7 +1644,7 @@
       "explanation": "Préférer que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e011",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e021",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Je pense qu'il ___ (pleuvoir) demain.",
@@ -934,7 +1654,7 @@
       "explanation": "Penser que (afirmativo) + indicativo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e012",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e022",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Je ne pense pas qu'il ___ (pleuvoir) demain.",
@@ -944,7 +1664,7 @@
       "explanation": "Negativo: subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e013",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e023",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Je crois que tu ___ (avoir) raison.",
@@ -954,7 +1674,7 @@
       "explanation": "Croire que + indicativo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e014",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e024",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Je doute que tu ___ (avoir) raison.",
@@ -964,7 +1684,7 @@
       "explanation": "Douter que + subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e015",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e025",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Il est clair qu'il ___ (être) content.",
@@ -974,7 +1694,7 @@
       "explanation": "Certeza: indicativo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e016",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e026",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Il n'est pas sûr qu'il ___ (venir).",
@@ -984,7 +1704,7 @@
       "explanation": "Duda: subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e017",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e027",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "J'espère qu'elle ___ (aller) mieux.",
@@ -994,7 +1714,7 @@
       "explanation": "Espérer que + indicativo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e018",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e028",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Je ne crois pas que ce ___ (être) vrai.",
@@ -1004,7 +1724,7 @@
       "explanation": "Negativo: subjuntivo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e019",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e029",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Il me semble que tu ___ (avoir) maigri.",
@@ -1014,7 +1734,7 @@
       "explanation": "Il me semble que + indicativo."
     },
     {
-      "id": "fr-b1.u05.subjuntivo-indicativo.e020",
+      "id": "fr-b1.u05.subjuntivo-indicativo.e030",
       "conceptId": "fr-b1.u05.subjuntivo-indicativo",
       "type": "gap",
       "prompt": "Il est possible qu'il ___ (être) malade.",
@@ -1022,6 +1742,307 @@
         "soit"
       ],
       "explanation": "Posibilidad: subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e031",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de vouloir: que nous ___.",
+      "answers": [
+        "voulions"
+      ],
+      "explanation": "Voulions."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e032",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de dire: qu'ils ___.",
+      "answers": [
+        "disent"
+      ],
+      "explanation": "Disent."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e033",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de écrire: que tu ___.",
+      "answers": [
+        "écrives"
+      ],
+      "explanation": "Écrives."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e034",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de mettre: qu'il ___.",
+      "answers": [
+        "mette"
+      ],
+      "explanation": "Mette."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e035",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de boire: qu'elles ___.",
+      "answers": [
+        "boivent"
+      ],
+      "explanation": "Boivent."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e036",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de voir: que vous ___.",
+      "answers": [
+        "voyiez"
+      ],
+      "explanation": "Voyiez."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e037",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de falloir: qu'il ___.",
+      "answers": [
+        "faille"
+      ],
+      "explanation": "Faille."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e038",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de recevoir: que je ___.",
+      "answers": [
+        "reçoive"
+      ],
+      "explanation": "Reçoive."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e039",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de devoir: qu'ils ___.",
+      "answers": [
+        "doivent"
+      ],
+      "explanation": "Doivent."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e040",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de prendre: qu'ils ___.",
+      "answers": [
+        "prennent"
+      ],
+      "explanation": "Prennent."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e031",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il vaut mieux que tu ___ (partir) tôt.",
+      "answers": [
+        "partes"
+      ],
+      "explanation": "Partes."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e032",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je regrette que vous ___ (être) malades.",
+      "answers": [
+        "soyez"
+      ],
+      "explanation": "Soyez."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e033",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Elle exige que tu ___ (faire) des excuses.",
+      "answers": [
+        "fasses"
+      ],
+      "explanation": "Fasses."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e034",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il est temps que nous ___ (partir).",
+      "answers": [
+        "partions"
+      ],
+      "explanation": "Partions."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e035",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Ça m'étonne qu'il ne ___ (répondre) pas.",
+      "answers": [
+        "réponde"
+      ],
+      "explanation": "Réponde."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e036",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "J'ordonne que vous ___ (faire) silence.",
+      "answers": [
+        "fassiez"
+      ],
+      "explanation": "Fassiez."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e037",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je suis content de ___ (venir).",
+      "answers": [
+        "venir"
+      ],
+      "explanation": "Mismo sujeto: infinitivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e038",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il faut que tu ___ (prendre) le bus.",
+      "answers": [
+        "prennes"
+      ],
+      "explanation": "Prennes."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e039",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je suis ravi que tu ___ (réussir).",
+      "answers": [
+        "réussisses"
+      ],
+      "explanation": "Réussisses."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e040",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il est essentiel que vous ___ (comprendre).",
+      "answers": [
+        "compreniez"
+      ],
+      "explanation": "Compreniez."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e031",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il est probable qu'il ___ (venir) demain.",
+      "answers": [
+        "viendra"
+      ],
+      "explanation": "Indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e032",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il est possible qu'il ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e033",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je suis certain qu'elle ___ (être) là.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e034",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je ne suis pas certain qu'elle ___ (être) là.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e035",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "J'espère que tu ___ (aller) bien.",
+      "answers": [
+        "vas"
+      ],
+      "explanation": "Indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e036",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je souhaite que tu ___ (aller) bien.",
+      "answers": [
+        "ailles"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e037",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il paraît qu'il ___ (avoir) déménagé.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e038",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il semble qu'il y ___ (avoir) un problème.",
+      "answers": [
+        "ait",
+        "a"
+      ],
+      "explanation": "Subjuntivo (más frecuente) o indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e039",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je sais que tu ___ (pouvoir) le faire.",
+      "answers": [
+        "peux"
+      ],
+      "explanation": "Indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e040",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je ne pense pas que tu ___ (pouvoir) le faire.",
+      "answers": [
+        "puisses"
+      ],
+      "explanation": "Subjuntivo."
     }
   ],
   "comprehension": [
