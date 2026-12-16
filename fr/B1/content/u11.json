@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u11",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-b1.u11.negaciones-b1.e001",
@@ -966,6 +966,966 @@
     {
       "id": "fr-b1.u11.negaciones-b1.e011",
       "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "No he visto a nadie:",
+      "options": [
+        {
+          "text": "Je n'ai vu personne.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai personne vu.",
+          "why": "Personne va tras el participio."
+        },
+        {
+          "text": "Je n'ai pas vu personne.",
+          "why": "Sobra pas."
+        },
+        {
+          "text": "Je n'ai rien vu.",
+          "why": "Es nada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e012",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "No he hecho nada:",
+      "options": [
+        {
+          "text": "Je n'ai rien fait.",
+          "correct": true
+        },
+        {
+          "text": "Je n'ai fait rien.",
+          "why": "Rien va antes del participio."
+        },
+        {
+          "text": "Je n'ai pas rien fait.",
+          "why": "Sobra pas."
+        },
+        {
+          "text": "Je n'ai personne fait.",
+          "why": "Es nadie."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e013",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Nunca he ido a Japón:",
+      "options": [
+        {
+          "text": "Je ne suis jamais allé au Japon.",
+          "correct": true
+        },
+        {
+          "text": "Je ne suis allé jamais au Japon.",
+          "why": "Jamais antes del participio."
+        },
+        {
+          "text": "Je suis jamais pas allé.",
+          "why": "Orden incorrecto."
+        },
+        {
+          "text": "Je ne suis plus allé.",
+          "why": "Es ya no."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e014",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "«Personne ne m'a aidé» significa…",
+      "options": [
+        {
+          "text": "nadie me ha ayudado",
+          "correct": true
+        },
+        {
+          "text": "una persona me ayudó",
+          "why": "Es nadie."
+        },
+        {
+          "text": "nadie me ayuda nunca",
+          "why": "Es nadie me ayudó."
+        },
+        {
+          "text": "todos me ayudaron",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e015",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "«Rien ne marche» significa…",
+      "options": [
+        {
+          "text": "nada funciona",
+          "correct": true
+        },
+        {
+          "text": "algo funciona",
+          "why": "Es nada."
+        },
+        {
+          "text": "nadie camina",
+          "why": "Es nada funciona."
+        },
+        {
+          "text": "todo va bien",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e016",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "«Ne… guère» (culto) significa…",
+      "options": [
+        {
+          "text": "apenas",
+          "correct": true
+        },
+        {
+          "text": "nunca",
+          "why": "Es jamais."
+        },
+        {
+          "text": "nada",
+          "why": "Es rien."
+        },
+        {
+          "text": "ya no",
+          "why": "Es plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e017",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Il n'a ___ de patience (ninguna).",
+      "options": [
+        {
+          "text": "aucune",
+          "correct": true
+        },
+        {
+          "text": "aucun",
+          "why": "Patience es femenino."
+        },
+        {
+          "text": "pas aucune",
+          "why": "Sobra pas."
+        },
+        {
+          "text": "rien",
+          "why": "Es nada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e018",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "Ni Paul ni Marie ne ___ venus.",
+      "options": [
+        {
+          "text": "sont",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Dos sujetos: plural."
+        },
+        {
+          "text": "sera",
+          "why": "Pasado."
+        },
+        {
+          "text": "ont",
+          "why": "Venir va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e019",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "En el oral familiar, «je sais pas» omite…",
+      "options": [
+        {
+          "text": "ne",
+          "correct": true
+        },
+        {
+          "text": "pas",
+          "why": "Omite ne."
+        },
+        {
+          "text": "je",
+          "why": "Omite ne."
+        },
+        {
+          "text": "sais",
+          "why": "Omite ne."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e020",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "choice",
+      "prompt": "«Pas du tout» significa…",
+      "options": [
+        {
+          "text": "en absoluto",
+          "correct": true
+        },
+        {
+          "text": "de todo",
+          "why": "Es en absoluto."
+        },
+        {
+          "text": "no del todo",
+          "why": "Es pas tout à fait."
+        },
+        {
+          "text": "todo no",
+          "why": "Es en absoluto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e011",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Il m'a aidé ___ porter les cartons.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Aider à."
+        },
+        {
+          "text": "pour",
+          "why": "Aider à."
+        },
+        {
+          "text": "—",
+          "why": "Lleva à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e012",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "J'ai décidé ___ vendre la maison.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Décider de."
+        },
+        {
+          "text": "—",
+          "why": "Lleva de."
+        },
+        {
+          "text": "pour",
+          "why": "Décider de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e013",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Je compte ___ toi.",
+      "options": [
+        {
+          "text": "sur",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Compter sur."
+        },
+        {
+          "text": "de",
+          "why": "Compter sur."
+        },
+        {
+          "text": "avec",
+          "why": "Compter sur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e014",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Il a continué ___ travailler.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "en",
+          "why": "Continuer à."
+        },
+        {
+          "text": "pour",
+          "why": "Continuer à."
+        },
+        {
+          "text": "—",
+          "why": "Lleva preposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e015",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Je me suis habitué ___ ce quartier.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "S'habituer à."
+        },
+        {
+          "text": "avec",
+          "why": "S'habituer à."
+        },
+        {
+          "text": "en",
+          "why": "S'habituer à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e016",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Elle rêve ___ une grande maison.",
+      "options": [
+        {
+          "text": "d'",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Rêver de."
+        },
+        {
+          "text": "en",
+          "why": "Rêver de."
+        },
+        {
+          "text": "sur",
+          "why": "Rêver de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e017",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Il s'est mis ___ crier.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Se mettre à."
+        },
+        {
+          "text": "pour",
+          "why": "Se mettre à."
+        },
+        {
+          "text": "—",
+          "why": "Lleva à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e018",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Je t'empêche ___ sortir ?",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Empêcher de."
+        },
+        {
+          "text": "pour",
+          "why": "Empêcher de."
+        },
+        {
+          "text": "—",
+          "why": "Lleva de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e019",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Il hésite ___ acheter.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Hésiter à."
+        },
+        {
+          "text": "pour",
+          "why": "Hésiter à."
+        },
+        {
+          "text": "—",
+          "why": "Lleva à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e020",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "choice",
+      "prompt": "Je m'intéresse ___ la décoration.",
+      "options": [
+        {
+          "text": "à",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "S'intéresser à."
+        },
+        {
+          "text": "pour",
+          "why": "S'intéresser à."
+        },
+        {
+          "text": "en",
+          "why": "S'intéresser à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e011",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Un bail» es…",
+      "options": [
+        {
+          "text": "un contrato de alquiler",
+          "correct": true
+        },
+        {
+          "text": "un baile",
+          "why": "Es un bal."
+        },
+        {
+          "text": "un balcón",
+          "why": "Es un balcon."
+        },
+        {
+          "text": "una factura",
+          "why": "Es une facture."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e012",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«La caution» es…",
+      "options": [
+        {
+          "text": "la fianza",
+          "correct": true
+        },
+        {
+          "text": "la precaución",
+          "why": "Es la précaution."
+        },
+        {
+          "text": "la causa",
+          "why": "Es la cause."
+        },
+        {
+          "text": "la cuota",
+          "why": "Es la cotisation."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e013",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Un studio» es…",
+      "options": [
+        {
+          "text": "un estudio (piso de una pieza)",
+          "correct": true
+        },
+        {
+          "text": "un despacho",
+          "why": "Es un bureau."
+        },
+        {
+          "text": "un estudiante",
+          "why": "Es un étudiant."
+        },
+        {
+          "text": "una academia",
+          "why": "Es une école."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e014",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Le chauffe-eau» es…",
+      "options": [
+        {
+          "text": "el calentador de agua",
+          "correct": true
+        },
+        {
+          "text": "el chófer",
+          "why": "Es le chauffeur."
+        },
+        {
+          "text": "la caldera de calefacción",
+          "why": "Es la chaudière."
+        },
+        {
+          "text": "la ducha",
+          "why": "Es la douche."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e015",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Une fuite d'eau» es…",
+      "options": [
+        {
+          "text": "una fuga de agua",
+          "correct": true
+        },
+        {
+          "text": "una fuente",
+          "why": "Es une fontaine."
+        },
+        {
+          "text": "un grifo",
+          "why": "Es un robinet."
+        },
+        {
+          "text": "un vaso de agua",
+          "why": "Es un verre d'eau."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e016",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Un plombier» es…",
+      "options": [
+        {
+          "text": "un fontanero",
+          "correct": true
+        },
+        {
+          "text": "un plomo",
+          "why": "Es du plomb."
+        },
+        {
+          "text": "un electricista",
+          "why": "Es un électricien."
+        },
+        {
+          "text": "un pintor",
+          "why": "Es un peintre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e017",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Le service après-vente» es…",
+      "options": [
+        {
+          "text": "el servicio posventa",
+          "correct": true
+        },
+        {
+          "text": "las rebajas",
+          "why": "Son les soldes."
+        },
+        {
+          "text": "la caja",
+          "why": "Es la caisse."
+        },
+        {
+          "text": "el almacén",
+          "why": "Es l'entrepôt."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e018",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Un colocataire» es…",
+      "options": [
+        {
+          "text": "un compañero de piso",
+          "correct": true
+        },
+        {
+          "text": "un colono",
+          "why": "Es un colon."
+        },
+        {
+          "text": "el casero",
+          "why": "Es le propriétaire."
+        },
+        {
+          "text": "un vecino",
+          "why": "Es un voisin."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e019",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Le voisin du dessus» vive…",
+      "options": [
+        {
+          "text": "en el piso de arriba",
+          "correct": true
+        },
+        {
+          "text": "en el de abajo",
+          "why": "Es du dessous."
+        },
+        {
+          "text": "enfrente",
+          "why": "Es d'en face."
+        },
+        {
+          "text": "al lado",
+          "why": "Es d'à côté."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e020",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "choice",
+      "prompt": "«Un devis» es…",
+      "options": [
+        {
+          "text": "un presupuesto",
+          "correct": true
+        },
+        {
+          "text": "una divisa",
+          "why": "Es une devise."
+        },
+        {
+          "text": "un aviso",
+          "why": "Es un avis."
+        },
+        {
+          "text": "un recibo",
+          "why": "Es un reçu."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e011",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Le hic» (familiar) es…",
+      "options": [
+        {
+          "text": "el problema, la pega",
+          "correct": true
+        },
+        {
+          "text": "el hipo",
+          "why": "Es le hoquet."
+        },
+        {
+          "text": "el truco",
+          "why": "Es l'astuce."
+        },
+        {
+          "text": "la solución",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e012",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«On pourrait essayer de…» sirve para…",
+      "options": [
+        {
+          "text": "proponer una solución",
+          "correct": true
+        },
+        {
+          "text": "quejarse",
+          "why": "Propone."
+        },
+        {
+          "text": "negarse",
+          "why": "Propone."
+        },
+        {
+          "text": "despedirse",
+          "why": "Propone."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e013",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Ça ne marche toujours pas» significa…",
+      "options": [
+        {
+          "text": "sigue sin funcionar",
+          "correct": true
+        },
+        {
+          "text": "siempre funciona",
+          "why": "Es sigue sin funcionar."
+        },
+        {
+          "text": "ya funciona",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "no camina nunca",
+          "why": "Es sigue sin funcionar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e014",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Il suffit de…» significa…",
+      "options": [
+        {
+          "text": "basta con…",
+          "correct": true
+        },
+        {
+          "text": "sufre de…",
+          "why": "Es souffrir."
+        },
+        {
+          "text": "hace falta mucho",
+          "why": "Es basta."
+        },
+        {
+          "text": "no hay que",
+          "why": "Es basta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e015",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Il suffit ___ appuyer sur le bouton.",
+      "options": [
+        {
+          "text": "d'",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Il suffit de."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        },
+        {
+          "text": "—",
+          "why": "Lleva de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e016",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Je n'arrive pas à…» significa…",
+      "options": [
+        {
+          "text": "no consigo…",
+          "correct": true
+        },
+        {
+          "text": "no llego a…",
+          "why": "Es no consigo."
+        },
+        {
+          "text": "no vengo a…",
+          "why": "Es no consigo."
+        },
+        {
+          "text": "no quiero…",
+          "why": "Es je ne veux pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e017",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Ça vaut la peine d'essayer» significa…",
+      "options": [
+        {
+          "text": "merece la pena intentarlo",
+          "correct": true
+        },
+        {
+          "text": "da pena intentarlo",
+          "why": "Es merece la pena."
+        },
+        {
+          "text": "no vale la pena",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "cuesta intentarlo",
+          "why": "Es merece la pena."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e018",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«En attendant» significa…",
+      "options": [
+        {
+          "text": "mientras tanto",
+          "correct": true
+        },
+        {
+          "text": "esperando a alguien",
+          "why": "Aquí es mientras tanto."
+        },
+        {
+          "text": "al final",
+          "why": "Es enfin."
+        },
+        {
+          "text": "de repente",
+          "why": "Es soudain."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e019",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "«Faire réparer» significa…",
+      "options": [
+        {
+          "text": "mandar reparar",
+          "correct": true
+        },
+        {
+          "text": "reparar uno mismo",
+          "why": "Faire + infinitivo: mandar hacer."
+        },
+        {
+          "text": "romper",
+          "why": "Es casser."
+        },
+        {
+          "text": "comprar otro",
+          "why": "Es mandar reparar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e020",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "choice",
+      "prompt": "Para tranquilizar:",
+      "options": [
+        {
+          "text": "Ne t'en fais pas, on va trouver une solution.",
+          "correct": true
+        },
+        {
+          "text": "C'est fichu.",
+          "why": "Es pesimista."
+        },
+        {
+          "text": "Tant pis pour toi.",
+          "why": "Es duro."
+        },
+        {
+          "text": "Débrouille-toi.",
+          "why": "Es desentenderse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e021",
+      "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Je n'ai ___ dix euros (solo).",
       "answers": [
@@ -974,7 +1934,7 @@
       "explanation": "Ne… que."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e012",
+      "id": "fr-b1.u11.negaciones-b1.e022",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Il ne boit ___ vin ni bière.",
@@ -984,7 +1944,7 @@
       "explanation": "Ne… ni… ni."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e013",
+      "id": "fr-b1.u11.negaciones-b1.e023",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Je ne vais nulle ___.",
@@ -994,7 +1954,7 @@
       "explanation": "Nulle part."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e014",
+      "id": "fr-b1.u11.negaciones-b1.e024",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Il n'y a ___ problème (ningún).",
@@ -1004,7 +1964,7 @@
       "explanation": "Aucun."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e015",
+      "id": "fr-b1.u11.negaciones-b1.e025",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Elle n'est pas ___ prête (todavía).",
@@ -1014,7 +1974,7 @@
       "explanation": "Pas encore."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e016",
+      "id": "fr-b1.u11.negaciones-b1.e026",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Je ne fume ___ (ya no).",
@@ -1024,7 +1984,7 @@
       "explanation": "Ne… plus."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e017",
+      "id": "fr-b1.u11.negaciones-b1.e027",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Il ne voit ___ (nunca) ses amis.",
@@ -1034,7 +1994,7 @@
       "explanation": "Ne… jamais."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e018",
+      "id": "fr-b1.u11.negaciones-b1.e028",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Je n'ai ___ (ninguna) envie.",
@@ -1044,7 +2004,7 @@
       "explanation": "Aucune (envie es femenino)."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e019",
+      "id": "fr-b1.u11.negaciones-b1.e029",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Il ne dit ___ (nada).",
@@ -1054,7 +2014,7 @@
       "explanation": "Ne… rien."
     },
     {
-      "id": "fr-b1.u11.negaciones-b1.e020",
+      "id": "fr-b1.u11.negaciones-b1.e030",
       "conceptId": "fr-b1.u11.negaciones-b1",
       "type": "gap",
       "prompt": "Je ne connais ___ (nadie).",
@@ -1064,7 +2024,7 @@
       "explanation": "Ne… personne."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e011",
+      "id": "fr-b1.u11.verbos-preposicion.e021",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "J'ai arrêté ___ travailler.",
@@ -1074,7 +2034,7 @@
       "explanation": "Arrêter de."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e012",
+      "id": "fr-b1.u11.verbos-preposicion.e022",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Je pense ___ mes vacances.",
@@ -1084,7 +2044,7 @@
       "explanation": "Penser à."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e013",
+      "id": "fr-b1.u11.verbos-preposicion.e023",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Il s'occupe ___ enfants.",
@@ -1094,7 +2054,7 @@
       "explanation": "S'occuper de + les."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e014",
+      "id": "fr-b1.u11.verbos-preposicion.e024",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Je me souviens ___ ce jour.",
@@ -1104,7 +2064,7 @@
       "explanation": "Se souvenir de."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e015",
+      "id": "fr-b1.u11.verbos-preposicion.e025",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Elle a réussi ___ son examen.",
@@ -1114,7 +2074,7 @@
       "explanation": "Réussir à."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e016",
+      "id": "fr-b1.u11.verbos-preposicion.e026",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Il commence ___ faire froid.",
@@ -1124,7 +2084,7 @@
       "explanation": "Commencer à."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e017",
+      "id": "fr-b1.u11.verbos-preposicion.e027",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Essaie ___ dormir.",
@@ -1134,7 +2094,7 @@
       "explanation": "Essayer de."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e018",
+      "id": "fr-b1.u11.verbos-preposicion.e028",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "J'ai envie ___ partir.",
@@ -1144,7 +2104,7 @@
       "explanation": "Avoir envie de."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e019",
+      "id": "fr-b1.u11.verbos-preposicion.e029",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Il apprend ___ nager.",
@@ -1154,7 +2114,7 @@
       "explanation": "Apprendre à."
     },
     {
-      "id": "fr-b1.u11.verbos-preposicion.e020",
+      "id": "fr-b1.u11.verbos-preposicion.e030",
       "conceptId": "fr-b1.u11.verbos-preposicion",
       "type": "gap",
       "prompt": "Je refuse ___ payer.",
@@ -1164,7 +2124,7 @@
       "explanation": "Refuser de."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e011",
+      "id": "fr-b1.u11.vivienda-consumo.e021",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "El alquiler: le ___.",
@@ -1174,7 +2134,7 @@
       "explanation": "Le loyer."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e012",
+      "id": "fr-b1.u11.vivienda-consumo.e022",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "El inquilino: le ___.",
@@ -1184,7 +2144,7 @@
       "explanation": "Le locataire."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e013",
+      "id": "fr-b1.u11.vivienda-consumo.e023",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "El propietario: le ___.",
@@ -1194,7 +2154,7 @@
       "explanation": "Le propriétaire."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e014",
+      "id": "fr-b1.u11.vivienda-consumo.e024",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "Mudarse: ___.",
@@ -1204,7 +2164,7 @@
       "explanation": "Déménager."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e015",
+      "id": "fr-b1.u11.vivienda-consumo.e025",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "Una avería: une ___.",
@@ -1214,7 +2174,7 @@
       "explanation": "Une panne."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e016",
+      "id": "fr-b1.u11.vivienda-consumo.e026",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "Reparar: ___.",
@@ -1224,7 +2184,7 @@
       "explanation": "Réparer."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e017",
+      "id": "fr-b1.u11.vivienda-consumo.e027",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "La garantía: la ___.",
@@ -1234,7 +2194,7 @@
       "explanation": "La garantie."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e018",
+      "id": "fr-b1.u11.vivienda-consumo.e028",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "La lavadora: le lave-___.",
@@ -1244,7 +2204,7 @@
       "explanation": "Le lave-linge."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e019",
+      "id": "fr-b1.u11.vivienda-consumo.e029",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "La calefacción: le ___.",
@@ -1254,7 +2214,7 @@
       "explanation": "Le chauffage."
     },
     {
-      "id": "fr-b1.u11.vivienda-consumo.e020",
+      "id": "fr-b1.u11.vivienda-consumo.e030",
       "conceptId": "fr-b1.u11.vivienda-consumo",
       "type": "gap",
       "prompt": "Los gastos de comunidad: les ___.",
@@ -1264,7 +2224,7 @@
       "explanation": "Les charges."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e011",
+      "id": "fr-b1.u11.problema-soluciones.e021",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Le ___, c'est que la porte ne ferme pas.",
@@ -1274,7 +2234,7 @@
       "explanation": "Le problème, c'est que."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e012",
+      "id": "fr-b1.u11.problema-soluciones.e022",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "On ___ (podría) changer la serrure.",
@@ -1284,7 +2244,7 @@
       "explanation": "Conditionnel."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e013",
+      "id": "fr-b1.u11.problema-soluciones.e023",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Il ___ (haría falta) appeler un électricien.",
@@ -1294,7 +2254,7 @@
       "explanation": "Il faudrait."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e014",
+      "id": "fr-b1.u11.problema-soluciones.e024",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Je propose que tu ___ (faire) un devis.",
@@ -1304,7 +2264,7 @@
       "explanation": "Proposer que + subjuntivo."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e015",
+      "id": "fr-b1.u11.problema-soluciones.e025",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "La meilleure solution ___ (sería) de déménager.",
@@ -1314,7 +2274,7 @@
       "explanation": "Conditionnel."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e016",
+      "id": "fr-b1.u11.problema-soluciones.e026",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Il faut ___ (resolver) ce problème.",
@@ -1324,7 +2284,7 @@
       "explanation": "Résoudre."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e017",
+      "id": "fr-b1.u11.problema-soluciones.e027",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "C'est ___ (urgente) !",
@@ -1334,7 +2294,7 @@
       "explanation": "Urgent."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e018",
+      "id": "fr-b1.u11.problema-soluciones.e028",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Et ___ on demandait au propriétaire ?",
@@ -1344,7 +2304,7 @@
       "explanation": "Et si + imparfait."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e019",
+      "id": "fr-b1.u11.problema-soluciones.e029",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Le ___ (la pega), c'est le prix.",
@@ -1355,7 +2315,7 @@
       "explanation": "Le souci / le problème."
     },
     {
-      "id": "fr-b1.u11.problema-soluciones.e020",
+      "id": "fr-b1.u11.problema-soluciones.e030",
       "conceptId": "fr-b1.u11.problema-soluciones",
       "type": "gap",
       "prompt": "Vous ___ (podría) m'aider ?",
@@ -1363,6 +2323,408 @@
         "pourriez"
       ],
       "explanation": "Conditionnel de cortesía."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e031",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je n'ai vu ___ (nadie).",
+      "answers": [
+        "personne"
+      ],
+      "explanation": "Personne."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e032",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je n'ai ___ fait (nada).",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Rien."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e033",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je ne suis ___ allé au Japon (nunca).",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Jamais."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e034",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "___ ne m'a aidé (nadie).",
+      "answers": [
+        "Personne"
+      ],
+      "explanation": "Personne."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e035",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "___ ne marche (nada).",
+      "answers": [
+        "Rien"
+      ],
+      "explanation": "Rien."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e036",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Il n'a ___ de patience (ninguna). (escríbelo)",
+      "answers": [
+        "aucune"
+      ],
+      "explanation": "Aucune."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e037",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Ni Paul ni Marie ne ___ (être) venus.",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "Sont."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e038",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Pas du ___ (en absoluto).",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Pas du tout."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e039",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Il n'a ___ (apenas) dormi.",
+      "answers": [
+        "guère"
+      ],
+      "explanation": "Guère."
+    },
+    {
+      "id": "fr-b1.u11.negaciones-b1.e040",
+      "conceptId": "fr-b1.u11.negaciones-b1",
+      "type": "gap",
+      "prompt": "Je n'ai ___ (nunca) rien vu de tel.",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Jamais rien."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e031",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il m'a aidé ___ porter les cartons. (escríbelo)",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Aider à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e032",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "J'ai décidé ___ vendre.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Décider de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e033",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je compte ___ toi. (escríbelo)",
+      "answers": [
+        "sur"
+      ],
+      "explanation": "Compter sur."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e034",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je me suis habitué ___ ce quartier. (escríbelo)",
+      "answers": [
+        "à"
+      ],
+      "explanation": "S'habituer à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e035",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il s'est mis ___ crier. (escríbelo)",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Se mettre à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e036",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je t'empêche ___ sortir ? (escríbelo)",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Empêcher de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e037",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il hésite ___ acheter. (escríbelo)",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Hésiter à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e038",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Je m'intéresse ___ la déco.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "S'intéresser à."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e039",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Elle rêve ___ voyager.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Rêver de."
+    },
+    {
+      "id": "fr-b1.u11.verbos-preposicion.e040",
+      "conceptId": "fr-b1.u11.verbos-preposicion",
+      "type": "gap",
+      "prompt": "Il a continué ___ travailler. (escríbelo)",
+      "answers": [
+        "à",
+        "de"
+      ],
+      "explanation": "Continuer à."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e031",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Un ___ (contrato de alquiler).",
+      "answers": [
+        "bail"
+      ],
+      "explanation": "Un bail."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e032",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "La ___ (fianza).",
+      "answers": [
+        "caution"
+      ],
+      "explanation": "La caution."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e033",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Un ___ (estudio, piso).",
+      "answers": [
+        "studio"
+      ],
+      "explanation": "Un studio."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e034",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Une ___ d'eau (fuga).",
+      "answers": [
+        "fuite"
+      ],
+      "explanation": "Une fuite."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e035",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Un ___ (fontanero).",
+      "answers": [
+        "plombier"
+      ],
+      "explanation": "Un plombier."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e036",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Le service ___ (posventa).",
+      "answers": [
+        "après-vente"
+      ],
+      "explanation": "Après-vente."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e037",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Un ___ (compañero de piso).",
+      "answers": [
+        "colocataire",
+        "coloc"
+      ],
+      "explanation": "Un colocataire."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e038",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Le voisin du ___ (de arriba).",
+      "answers": [
+        "dessus"
+      ],
+      "explanation": "Du dessus."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e039",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Un ___ (presupuesto).",
+      "answers": [
+        "devis"
+      ],
+      "explanation": "Un devis."
+    },
+    {
+      "id": "fr-b1.u11.vivienda-consumo.e040",
+      "conceptId": "fr-b1.u11.vivienda-consumo",
+      "type": "gap",
+      "prompt": "Le ___ (grifo) fuit.",
+      "answers": [
+        "robinet"
+      ],
+      "explanation": "Le robinet."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e031",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Le ___ (la pega, familiar), c'est le bruit.",
+      "answers": [
+        "hic"
+      ],
+      "explanation": "Le hic."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e032",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "On pourrait ___ (intentar) de réparer.",
+      "answers": [
+        "essayer"
+      ],
+      "explanation": "Essayer."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e033",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Ça ne marche ___ pas (todavía).",
+      "answers": [
+        "toujours"
+      ],
+      "explanation": "Toujours pas."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e034",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Il ___ (basta) d'appuyer ici.",
+      "answers": [
+        "suffit"
+      ],
+      "explanation": "Suffit."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e035",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Je n'___ pas à ouvrir (consigo).",
+      "answers": [
+        "arrive"
+      ],
+      "explanation": "Je n'arrive pas."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e036",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Ça vaut la ___ d'essayer.",
+      "answers": [
+        "peine"
+      ],
+      "explanation": "La peine."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e037",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "En ___ (mientras tanto), on attend.",
+      "answers": [
+        "attendant"
+      ],
+      "explanation": "En attendant."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e038",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Je vais faire ___ (reparar) la machine.",
+      "answers": [
+        "réparer"
+      ],
+      "explanation": "Faire réparer."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e039",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "Ne t'en ___ pas (no te preocupes).",
+      "answers": [
+        "fais"
+      ],
+      "explanation": "Ne t'en fais pas."
+    },
+    {
+      "id": "fr-b1.u11.problema-soluciones.e040",
+      "conceptId": "fr-b1.u11.problema-soluciones",
+      "type": "gap",
+      "prompt": "On va trouver une ___ (solución).",
+      "answers": [
+        "solution"
+      ],
+      "explanation": "Une solution."
     }
   ],
   "comprehension": [
