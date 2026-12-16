@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u11",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u11.invitar.e001",
@@ -4791,6 +4791,641 @@
         "fr-a2.u11.relativos"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-001",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu connais Paul ? Oui, je ___ connais.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "le",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-002",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu regardes le film ? Oui, je ___ regarde.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "le",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-003",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu aimes les croissants ? Oui, je ___ aime.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "les",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-004",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Vous invitez Sophie ? Oui, nous ___ invitons.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "l'",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-005",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu achètes la robe ? Oui, je ___ achète.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "l'",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-006",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu prends le bus ? Oui, je ___ prends.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "le",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-007",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu fais les courses ? Oui, je ___ fais.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "les",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-008",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu appelles tes parents ? Oui, je ___ appelle.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "les",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-009",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Il lit le journal ? Oui, il ___ lit.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "le",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-010",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Vous voyez la mer ? Oui, nous ___ voyons.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "la",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-011",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu connais Marie ? Oui, je ___ connais.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "la",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-012",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu cherches tes clés ? Oui, je ___ cherche.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "les",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-013",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Il attend le train ? Oui, il ___ attend.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "l'",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-014",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu manges la pomme ? Oui, je ___ mange.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "la",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-015",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Elle écoute la radio ? Oui, elle ___ écoute.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "l'",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-cod.g-pronombres-016",
+      "conceptId": "fr-a2.u11.pronombres-cod",
+      "prompt": "Tu as ton billet ? Oui, je ___ ai.",
+      "options": [
+        "le",
+        "la",
+        "l'",
+        "les"
+      ],
+      "answer": "l'",
+      "why": "Complemento directo: le (masculino), la (femenino), les (plural); l' delante de vocal o h muda.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-001",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Tu m'appelles ce soir ? Oui, je ___ appelle.",
+      "options": [
+        "m'",
+        "t'",
+        "nous",
+        "vous"
+      ],
+      "answer": "t'",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-002",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Paul, je ___ téléphone demain.",
+      "hint": "a ti",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "te",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-003",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Vous nous écrivez ? Oui, je ___ écris.",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "vous",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-004",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Tu me parles ? Oui, je ___ parle.",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "te",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-005",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Madame, je ___ remercie.",
+      "hint": "a usted",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "vous",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-006",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Tu nous invites ? Oui, je ___ invite.",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "vous",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-007",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Maman, tu ___ donnes le sel ?",
+      "hint": "a mí",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "me",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-008",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Les enfants, je ___ attends !",
+      "hint": "a vosotros",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "vous",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-009",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Tu m'écoutes ? Oui, je ___ écoute.",
+      "options": [
+        "m'",
+        "t'",
+        "nous",
+        "vous"
+      ],
+      "answer": "t'",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-010",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Il ___ dit bonjour tous les matins.",
+      "hint": "a nosotros",
+      "options": [
+        "me",
+        "te",
+        "nous",
+        "vous"
+      ],
+      "answer": "nous",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-011",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Tu ___ envoies un message ?",
+      "hint": "a mí",
+      "options": [
+        "m'",
+        "t'",
+        "nous",
+        "vous"
+      ],
+      "answer": "m'",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.pronombres-coi.g-pronombres-012",
+      "conceptId": "fr-a2.u11.pronombres-coi",
+      "prompt": "Je ___ aime, ma chérie.",
+      "hint": "a ti",
+      "options": [
+        "m'",
+        "t'",
+        "nous",
+        "vous"
+      ],
+      "answer": "t'",
+      "why": "Delante del verbo: me, te, nous, vous (m', t' delante de vocal). Contesta desde la otra persona: tú → je te…, vosotros → je vous…",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-001",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "C'est le livre ___ je lis.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "why": "que es el complemento: el verbo que sigue ya tiene sujeto.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-002",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "C'est la ville ___ j'habite.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "où",
+      "why": "où indica un lugar o un momento.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-003",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "J'ai un ami ___ habite à Lyon.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "qui es el sujeto del verbo que sigue.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-004",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "La fille ___ chante est ma sœur.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "qui es el sujeto del verbo que sigue.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-005",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "Le film ___ nous avons vu était super.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "why": "que es el complemento: el verbo que sigue ya tiene sujeto.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-006",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "Le restaurant ___ nous dînons est italien.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "où",
+      "why": "où indica un lugar o un momento.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-007",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "Le jour ___ je suis arrivé, il pleuvait.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "où",
+      "why": "où indica un lugar o un momento.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-008",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "La robe ___ tu portes est jolie.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "why": "que es el complemento: el verbo que sigue ya tiene sujeto.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-009",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "C'est le train ___ part à huit heures.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "qui es el sujeto del verbo que sigue.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-010",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "Ce sont les gens ___ je préfère.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "why": "que es el complemento: el verbo que sigue ya tiene sujeto.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-011",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "C'est le bureau ___ je travaille.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "où",
+      "why": "où indica un lugar o un momento.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-012",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "Le professeur ___ parle est français.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "qui es el sujeto del verbo que sigue.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-013",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "La maison ___ mes parents ont achetée est grande.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "why": "que es el complemento: el verbo que sigue ya tiene sujeto.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-014",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "J'ai un collègue ___ vient de Paris.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "qui es el sujeto del verbo que sigue.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-015",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "C'est le café ___ on se retrouve.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "où",
+      "why": "où indica un lugar o un momento.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-016",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "C'est une chanson ___ j'adore.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "why": "que es el complemento: el verbo que sigue ya tiene sujeto.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-017",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "Le bus ___ va à la gare est le 12.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "qui es el sujeto del verbo que sigue.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-a2.u11.relativos.g-pronombres-018",
+      "conceptId": "fr-a2.u11.relativos",
+      "prompt": "La plage ___ nous allons est loin.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "où",
+      "why": "où indica un lugar o un momento.",
+      "game": "pronombres"
     }
   ]
 }
