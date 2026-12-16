@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u05",
-  "version": 4,
+  "version": 5,
   "exercises": [
     {
       "id": "fr-a2.u05.futur-proche.e001",
@@ -3914,6 +3914,24 @@
       [
         "la suerte",
         "la chance"
+      ]
+    ],
+    "opposites": [
+      [
+        "hier",
+        "demain"
+      ],
+      [
+        "prochain",
+        "dernier"
+      ],
+      [
+        "avant",
+        "après"
+      ],
+      [
+        "oublier",
+        "se souvenir"
       ]
     ]
   },

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u01",
-  "version": 3,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-a2.u01.presente-etre-avoir.e001",
@@ -5421,6 +5421,134 @@
       [
         "peindre",
         "peint"
+      ]
+    ],
+    "feminine": [
+      [
+        "français",
+        "française"
+      ],
+      [
+        "espagnol",
+        "espagnole"
+      ],
+      [
+        "italien",
+        "italienne"
+      ],
+      [
+        "allemand",
+        "allemande"
+      ],
+      [
+        "anglais",
+        "anglaise"
+      ],
+      [
+        "chinois",
+        "chinoise"
+      ],
+      [
+        "japonais",
+        "japonaise"
+      ],
+      [
+        "américain",
+        "américaine"
+      ],
+      [
+        "portugais",
+        "portugaise"
+      ],
+      [
+        "canadien",
+        "canadienne"
+      ],
+      [
+        "mexicain",
+        "mexicaine"
+      ],
+      [
+        "marocain",
+        "marocaine"
+      ],
+      [
+        "étudiant",
+        "étudiante"
+      ],
+      [
+        "ami",
+        "amie"
+      ],
+      [
+        "cousin",
+        "cousine"
+      ],
+      [
+        "oncle",
+        "tante"
+      ],
+      [
+        "père",
+        "mère"
+      ],
+      [
+        "frère",
+        "sœur"
+      ],
+      [
+        "grand-père",
+        "grand-mère"
+      ],
+      [
+        "fils",
+        "fille"
+      ],
+      [
+        "mari",
+        "femme"
+      ],
+      [
+        "neveu",
+        "nièce"
+      ],
+      [
+        "voisin",
+        "voisine"
+      ],
+      [
+        "brésilien",
+        "brésilienne"
+      ]
+    ],
+    "opposites": [
+      [
+        "grand",
+        "petit"
+      ],
+      [
+        "jeune",
+        "vieux"
+      ],
+      [
+        "gentil",
+        "méchant"
+      ],
+      [
+        "content",
+        "triste"
+      ],
+      [
+        "blond",
+        "brun"
+      ],
+      [
+        "marié",
+        "célibataire"
+      ],
+      [
+        "sympathique",
+        "désagréable"
       ]
     ]
   },

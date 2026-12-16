@@ -32,7 +32,8 @@ GAP_MARK = "___"
 COMPREHENSION_KINDS = ("listening", "reading")
 SPEAKERS = ("A", "B")
 MIN_QUESTIONS = 3
-PAIR_GAMES = ("related", "bilingual", "participles")
+PAIR_GAMES = ("related", "bilingual", "participles", "feminine",
+              "opposites")
 QUICK_PACES = ("quick", "read", "listen")
 QUICK_MIN_OPTIONS = 2
 QUICK_MAX_OPTIONS = 4

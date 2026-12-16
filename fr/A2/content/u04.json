@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u04",
-  "version": 3,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-a2.u04.imperfecto-etre-avoir.e001",
@@ -3229,6 +3229,24 @@
       [
         "la bufanda",
         "l'écharpe"
+      ]
+    ],
+    "opposites": [
+      [
+        "chaud",
+        "froid"
+      ],
+      [
+        "il fait beau",
+        "il fait mauvais"
+      ],
+      [
+        "ensoleillé",
+        "nuageux"
+      ],
+      [
+        "humide",
+        "sec"
       ]
     ]
   },

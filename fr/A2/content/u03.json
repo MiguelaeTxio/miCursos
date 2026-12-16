@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u03",
-  "version": 3,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-a2.u03.passe-compose-avoir.e001",
@@ -6771,6 +6771,32 @@
       [
         "rire",
         "ri"
+      ]
+    ],
+    "opposites": [
+      [
+        "partir",
+        "arriver"
+      ],
+      [
+        "entrer",
+        "sortir"
+      ],
+      [
+        "monter",
+        "descendre"
+      ],
+      [
+        "naître",
+        "mourir"
+      ],
+      [
+        "aller",
+        "venir"
+      ],
+      [
+        "d'abord",
+        "enfin"
       ]
     ]
   },

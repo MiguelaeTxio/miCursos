@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u12",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u12.profesiones-lugares.e001",
@@ -3249,6 +3249,110 @@
       [
         "cada",
         "chaque"
+      ]
+    ],
+    "feminine": [
+      [
+        "acteur",
+        "actrice"
+      ],
+      [
+        "vendeur",
+        "vendeuse"
+      ],
+      [
+        "serveur",
+        "serveuse"
+      ],
+      [
+        "coiffeur",
+        "coiffeuse"
+      ],
+      [
+        "directeur",
+        "directrice"
+      ],
+      [
+        "infirmier",
+        "infirmière"
+      ],
+      [
+        "boulanger",
+        "boulangère"
+      ],
+      [
+        "cuisinier",
+        "cuisinière"
+      ],
+      [
+        "pharmacien",
+        "pharmacienne"
+      ],
+      [
+        "musicien",
+        "musicienne"
+      ],
+      [
+        "avocat",
+        "avocate"
+      ],
+      [
+        "employé",
+        "employée"
+      ],
+      [
+        "ouvrier",
+        "ouvrière"
+      ],
+      [
+        "chanteur",
+        "chanteuse"
+      ],
+      [
+        "danseur",
+        "danseuse"
+      ],
+      [
+        "informaticien",
+        "informaticienne"
+      ],
+      [
+        "agriculteur",
+        "agricultrice"
+      ],
+      [
+        "caissier",
+        "caissière"
+      ],
+      [
+        "boucher",
+        "bouchère"
+      ],
+      [
+        "fermier",
+        "fermière"
+      ]
+    ],
+    "opposites": [
+      [
+        "trouver",
+        "perdre"
+      ],
+      [
+        "commencer",
+        "terminer"
+      ],
+      [
+        "embaucher",
+        "licencier"
+      ],
+      [
+        "gagner",
+        "dépenser"
+      ],
+      [
+        "à temps plein",
+        "à temps partiel"
       ]
     ]
   },

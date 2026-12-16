@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u11",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u11.invitar.e001",
@@ -4587,6 +4587,24 @@
       [
         "el paquete",
         "le colis"
+      ]
+    ],
+    "opposites": [
+      [
+        "accepter",
+        "refuser"
+      ],
+      [
+        "oui",
+        "non"
+      ],
+      [
+        "libre",
+        "occupé"
+      ],
+      [
+        "envoyer",
+        "recevoir"
       ]
     ]
   },

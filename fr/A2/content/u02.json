@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u02",
-  "version": 4,
+  "version": 5,
   "exercises": [
     {
       "id": "fr-a2.u02.verbos-irregulares.e001",
@@ -4618,6 +4618,36 @@
       [
         "el despertador",
         "le réveil"
+      ]
+    ],
+    "opposites": [
+      [
+        "tôt",
+        "tard"
+      ],
+      [
+        "toujours",
+        "jamais"
+      ],
+      [
+        "se lever",
+        "se coucher"
+      ],
+      [
+        "commencer",
+        "finir"
+      ],
+      [
+        "souvent",
+        "rarement"
+      ],
+      [
+        "le matin",
+        "le soir"
+      ],
+      [
+        "travailler",
+        "se reposer"
       ]
     ]
   },

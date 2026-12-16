@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u09",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u09.avoir-mal.e001",
@@ -3913,6 +3913,24 @@
       [
         "deberías",
         "tu devrais"
+      ]
+    ],
+    "opposites": [
+      [
+        "malade",
+        "en bonne santé"
+      ],
+      [
+        "fort",
+        "faible"
+      ],
+      [
+        "fatigué",
+        "reposé"
+      ],
+      [
+        "meilleur",
+        "pire"
       ]
     ]
   },
