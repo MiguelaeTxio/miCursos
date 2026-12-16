@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u09",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-c1.u09.tendencias.e001",
@@ -486,6 +486,486 @@
     {
       "id": "fr-c1.u09.tendencias.e011",
       "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«Le vivre-ensemble» es…",
+      "options": [
+        {
+          "text": "la convivencia",
+          "correct": true
+        },
+        {
+          "text": "vivir juntos en pareja solo",
+          "why": "Es convivencia social."
+        },
+        {
+          "text": "la vivienda",
+          "why": "Es le logement."
+        },
+        {
+          "text": "la supervivencia",
+          "why": "Es la survie."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e012",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«L'économie circulaire» es…",
+      "options": [
+        {
+          "text": "la economía circular",
+          "correct": true
+        },
+        {
+          "text": "la economía en círculos",
+          "why": "Es reciclaje."
+        },
+        {
+          "text": "el comercio ambulante",
+          "why": "Es circular."
+        },
+        {
+          "text": "la economía de circo",
+          "why": "Es circular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e013",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«Le surendettement» es…",
+      "options": [
+        {
+          "text": "el sobreendeudamiento",
+          "correct": true
+        },
+        {
+          "text": "el sobrepeso",
+          "why": "Es le surpoids."
+        },
+        {
+          "text": "el superávit",
+          "why": "Es l'excédent."
+        },
+        {
+          "text": "la sobreprotección",
+          "why": "Es la surprotection."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e014",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«La gentrification» es…",
+      "options": [
+        {
+          "text": "la gentrificación",
+          "correct": true
+        },
+        {
+          "text": "la amabilidad",
+          "why": "Es la gentillesse."
+        },
+        {
+          "text": "la generalización",
+          "why": "Es la généralisation."
+        },
+        {
+          "text": "la gente",
+          "why": "Son les gens."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e015",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«Le burn-out» es…",
+      "options": [
+        {
+          "text": "el agotamiento profesional",
+          "correct": true
+        },
+        {
+          "text": "un incendio",
+          "why": "Es un incendie."
+        },
+        {
+          "text": "las quemaduras",
+          "why": "Son les brûlures."
+        },
+        {
+          "text": "el aburrimiento",
+          "why": "Es l'ennui."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e016",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«Le zéro déchet» es…",
+      "options": [
+        {
+          "text": "el residuo cero",
+          "correct": true
+        },
+        {
+          "text": "la nota cero",
+          "why": "Es residuo cero."
+        },
+        {
+          "text": "la basura llena",
+          "why": "Es residuo cero."
+        },
+        {
+          "text": "el déficit cero",
+          "why": "Es residuo cero."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e017",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«La parentalité» es…",
+      "options": [
+        {
+          "text": "la crianza, el ejercicio de ser padres",
+          "correct": true
+        },
+        {
+          "text": "el parentesco",
+          "why": "Es la parenté."
+        },
+        {
+          "text": "la paternidad solo",
+          "why": "Es crianza."
+        },
+        {
+          "text": "la paridad",
+          "why": "Es la parité."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e018",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«L'exode urbain» es…",
+      "options": [
+        {
+          "text": "la salida de la ciudad al campo",
+          "correct": true
+        },
+        {
+          "text": "el éxodo rural",
+          "why": "Es al revés."
+        },
+        {
+          "text": "el urbanismo",
+          "why": "Es l'urbanisme."
+        },
+        {
+          "text": "el atasco",
+          "why": "Es l'embouteillage."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e019",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«Le lien social» es…",
+      "options": [
+        {
+          "text": "el vínculo social",
+          "correct": true
+        },
+        {
+          "text": "el enlace web",
+          "why": "Es figurado."
+        },
+        {
+          "text": "la red social",
+          "why": "Es le réseau social."
+        },
+        {
+          "text": "el contrato social",
+          "why": "Es le contrat social."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e020",
+      "conceptId": "fr-c1.u09.tendencias",
+      "type": "choice",
+      "prompt": "«Une société vieillissante» es…",
+      "options": [
+        {
+          "text": "una sociedad que envejece",
+          "correct": true
+        },
+        {
+          "text": "una sociedad antigua",
+          "why": "Es que envejece."
+        },
+        {
+          "text": "una asociación de mayores",
+          "why": "Es que envejece."
+        },
+        {
+          "text": "una sociedad rica",
+          "why": "Es que envejece."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e011",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il affirme» frente a «il prétend»:",
+      "options": [
+        {
+          "text": "neutro / con duda",
+          "correct": true
+        },
+        {
+          "text": "con duda / neutro",
+          "why": "Al revés."
+        },
+        {
+          "text": "iguales",
+          "why": "Prétendre duda."
+        },
+        {
+          "text": "los dos negativos",
+          "why": "Affirmer es neutro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e012",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il concède que…» significa…",
+      "options": [
+        {
+          "text": "admite (a su pesar) que…",
+          "correct": true
+        },
+        {
+          "text": "concede un premio",
+          "why": "Es admitir."
+        },
+        {
+          "text": "niega",
+          "why": "Es nier."
+        },
+        {
+          "text": "exige",
+          "why": "Es exiger."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e013",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il s'insurge contre…» significa…",
+      "options": [
+        {
+          "text": "se rebela contra…",
+          "correct": true
+        },
+        {
+          "text": "se asegura contra",
+          "why": "Es s'assurer."
+        },
+        {
+          "text": "se inserta",
+          "why": "Es s'insérer."
+        },
+        {
+          "text": "se informa sobre",
+          "why": "Es s'informer."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e014",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il martèle que…» significa…",
+      "options": [
+        {
+          "text": "repite con insistencia que…",
+          "correct": true
+        },
+        {
+          "text": "golpea con un martillo",
+          "why": "Es figurado."
+        },
+        {
+          "text": "susurra",
+          "why": "Es chuchoter."
+        },
+        {
+          "text": "duda",
+          "why": "Es douter."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e015",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "Selon le témoin, le suspect ___ par la fenêtre.",
+      "options": [
+        {
+          "text": "se serait enfui",
+          "correct": true
+        },
+        {
+          "text": "s'est enfui",
+          "why": "No confirmado: conditionnel passé."
+        },
+        {
+          "text": "s'enfuira",
+          "why": "Es futuro."
+        },
+        {
+          "text": "s'enfuyait",
+          "why": "Rumor: conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e016",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«À en croire le ministre» significa…",
+      "options": [
+        {
+          "text": "si hay que creer al ministro",
+          "correct": true
+        },
+        {
+          "text": "según creen todos",
+          "why": "Es duda."
+        },
+        {
+          "text": "el ministro cree",
+          "why": "Es si hay que creerle."
+        },
+        {
+          "text": "contra el ministro",
+          "why": "Es duda."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e017",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il laisse entendre que…» significa…",
+      "options": [
+        {
+          "text": "da a entender que…",
+          "correct": true
+        },
+        {
+          "text": "deja oír",
+          "why": "Es da a entender."
+        },
+        {
+          "text": "se calla",
+          "why": "Es da a entender."
+        },
+        {
+          "text": "pregunta si",
+          "why": "Es da a entender."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e018",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il se défend d'avoir menti» significa…",
+      "options": [
+        {
+          "text": "niega haber mentido",
+          "correct": true
+        },
+        {
+          "text": "se defiende mintiendo",
+          "why": "Es niega."
+        },
+        {
+          "text": "admite haber mentido",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "acusa a otro",
+          "why": "Es niega."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e019",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«De source sûre» significa…",
+      "options": [
+        {
+          "text": "de fuente fiable",
+          "correct": true
+        },
+        {
+          "text": "de fuente segura de agua",
+          "why": "Es fiable."
+        },
+        {
+          "text": "sin fuentes",
+          "why": "Es fiable."
+        },
+        {
+          "text": "según rumores",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.discurso-referido-c1.e020",
+      "conceptId": "fr-c1.u09.discurso-referido-c1",
+      "type": "choice",
+      "prompt": "«Il rétorque que…» significa…",
+      "options": [
+        {
+          "text": "replica que…",
+          "correct": true
+        },
+        {
+          "text": "retuerce",
+          "why": "Es tordre."
+        },
+        {
+          "text": "se retira",
+          "why": "Es se retirer."
+        },
+        {
+          "text": "retrasa",
+          "why": "Es retarder."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09.tendencias.e021",
+      "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La ___ (precarización).",
       "answers": [
@@ -494,7 +974,7 @@
       "explanation": "La précarisation."
     },
     {
-      "id": "fr-c1.u09.tendencias.e012",
+      "id": "fr-c1.u09.tendencias.e022",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "L'___ (uberización).",
@@ -504,7 +984,7 @@
       "explanation": "L'ubérisation."
     },
     {
-      "id": "fr-c1.u09.tendencias.e013",
+      "id": "fr-c1.u09.tendencias.e023",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La fracture ___ (digital).",
@@ -514,7 +994,7 @@
       "explanation": "La fracture numérique."
     },
     {
-      "id": "fr-c1.u09.tendencias.e014",
+      "id": "fr-c1.u09.tendencias.e024",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Le ___ (teletrabajo).",
@@ -524,7 +1004,7 @@
       "explanation": "Le télétravail."
     },
     {
-      "id": "fr-c1.u09.tendencias.e015",
+      "id": "fr-c1.u09.tendencias.e025",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "L'engagement ___ (asociativo).",
@@ -534,7 +1014,7 @@
       "explanation": "Associatif."
     },
     {
-      "id": "fr-c1.u09.tendencias.e016",
+      "id": "fr-c1.u09.tendencias.e026",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Le ___ (comunitarismo).",
@@ -544,7 +1024,7 @@
       "explanation": "Le communautarisme."
     },
     {
-      "id": "fr-c1.u09.tendencias.e017",
+      "id": "fr-c1.u09.tendencias.e027",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Les réseaux ___.",
@@ -554,7 +1034,7 @@
       "explanation": "Les réseaux sociaux."
     },
     {
-      "id": "fr-c1.u09.tendencias.e018",
+      "id": "fr-c1.u09.tendencias.e028",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La ___ (desinformación).",
@@ -564,7 +1044,7 @@
       "explanation": "La désinformation."
     },
     {
-      "id": "fr-c1.u09.tendencias.e019",
+      "id": "fr-c1.u09.tendencias.e029",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Le ___ de la population (envejecimiento).",
@@ -574,7 +1054,7 @@
       "explanation": "Le vieillissement."
     },
     {
-      "id": "fr-c1.u09.tendencias.e020",
+      "id": "fr-c1.u09.tendencias.e030",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Les inégalités se ___ (aumentan).",
@@ -584,7 +1064,7 @@
       "explanation": "Se creuser."
     },
     {
-      "id": "fr-c1.u09.tendencias.e021",
+      "id": "fr-c1.u09.tendencias.e031",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Le ___ d'achat.",
@@ -594,7 +1074,7 @@
       "explanation": "Le pouvoir d'achat."
     },
     {
-      "id": "fr-c1.u09.tendencias.e022",
+      "id": "fr-c1.u09.tendencias.e032",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La ___ (natalidad).",
@@ -604,7 +1084,7 @@
       "explanation": "La natalité."
     },
     {
-      "id": "fr-c1.u09.tendencias.e023",
+      "id": "fr-c1.u09.tendencias.e033",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "L'___ (individualismo).",
@@ -614,7 +1094,7 @@
       "explanation": "L'individualisme."
     },
     {
-      "id": "fr-c1.u09.tendencias.e024",
+      "id": "fr-c1.u09.tendencias.e034",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Une ___ (tendencia).",
@@ -624,7 +1104,7 @@
       "explanation": "Une tendance."
     },
     {
-      "id": "fr-c1.u09.tendencias.e025",
+      "id": "fr-c1.u09.tendencias.e035",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La ___ (transición) écologique.",
@@ -634,7 +1114,7 @@
       "explanation": "La transition."
     },
     {
-      "id": "fr-c1.u09.tendencias.e026",
+      "id": "fr-c1.u09.tendencias.e036",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Le ___ (consumismo).",
@@ -644,7 +1124,7 @@
       "explanation": "Le consumérisme."
     },
     {
-      "id": "fr-c1.u09.tendencias.e027",
+      "id": "fr-c1.u09.tendencias.e037",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Les ___ (infox, bulos).",
@@ -655,7 +1135,7 @@
       "explanation": "Les infox."
     },
     {
-      "id": "fr-c1.u09.tendencias.e028",
+      "id": "fr-c1.u09.tendencias.e038",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La ___ (movilidad) sociale.",
@@ -665,7 +1145,7 @@
       "explanation": "La mobilité."
     },
     {
-      "id": "fr-c1.u09.tendencias.e029",
+      "id": "fr-c1.u09.tendencias.e039",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "La ___ (soledad) des personnes âgées.",
@@ -675,7 +1155,7 @@
       "explanation": "La solitude."
     },
     {
-      "id": "fr-c1.u09.tendencias.e030",
+      "id": "fr-c1.u09.tendencias.e040",
       "conceptId": "fr-c1.u09.tendencias",
       "type": "gap",
       "prompt": "Le ___ (voluntariado).",
@@ -685,7 +1165,7 @@
       "explanation": "Le bénévolat."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e011",
+      "id": "fr-c1.u09.discurso-referido-c1.e021",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Le ministre ___ (avoir) démissionné (rumor).",
@@ -695,7 +1175,7 @@
       "explanation": "Aurait."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e012",
+      "id": "fr-c1.u09.discurso-referido-c1.e022",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "L'accord ___ (être) signé demain (rumor).",
@@ -705,7 +1185,7 @@
       "explanation": "Serait."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e013",
+      "id": "fr-c1.u09.discurso-referido-c1.e023",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (pretende) qu'il était absent.",
@@ -715,7 +1195,7 @@
       "explanation": "Prétendre."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e014",
+      "id": "fr-c1.u09.discurso-referido-c1.e024",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (admite) son erreur.",
@@ -726,7 +1206,7 @@
       "explanation": "Reconnaître / admettre."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e015",
+      "id": "fr-c1.u09.discurso-referido-c1.e025",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (insinúa) que…",
@@ -736,7 +1216,7 @@
       "explanation": "Insinuer."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e016",
+      "id": "fr-c1.u09.discurso-referido-c1.e026",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (niega) avoir menti.",
@@ -746,7 +1226,7 @@
       "explanation": "Nier."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e017",
+      "id": "fr-c1.u09.discurso-referido-c1.e027",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il a dit qu'il ___ (venir) le lendemain.",
@@ -756,7 +1236,7 @@
       "explanation": "Conditionnel."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e018",
+      "id": "fr-c1.u09.discurso-referido-c1.e028",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Elle a dit qu'elle ___ (être) fatiguée.",
@@ -766,7 +1246,7 @@
       "explanation": "Imparfait."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e019",
+      "id": "fr-c1.u09.discurso-referido-c1.e029",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il a dit qu'il ___ (finir) la veille.",
@@ -776,7 +1256,7 @@
       "explanation": "Plus-que-parfait."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e020",
+      "id": "fr-c1.u09.discurso-referido-c1.e030",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Selon nos ___ (informaciones)…",
@@ -786,7 +1266,7 @@
       "explanation": "Selon nos informations."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e021",
+      "id": "fr-c1.u09.discurso-referido-c1.e031",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il se ___ (congratula) du résultat.",
@@ -796,7 +1276,7 @@
       "explanation": "Se féliciter."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e022",
+      "id": "fr-c1.u09.discurso-referido-c1.e032",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (asegura) que tout va bien.",
@@ -806,7 +1286,7 @@
       "explanation": "Assurer."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e023",
+      "id": "fr-c1.u09.discurso-referido-c1.e033",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Elle ___ (lamenta) la décision.",
@@ -816,7 +1296,7 @@
       "explanation": "Déplorer."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e024",
+      "id": "fr-c1.u09.discurso-referido-c1.e034",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (desmiente) la rumeur.",
@@ -826,7 +1306,7 @@
       "explanation": "Démentir."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e025",
+      "id": "fr-c1.u09.discurso-referido-c1.e035",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (confiesa) avoir eu peur.",
@@ -836,7 +1316,7 @@
       "explanation": "Avouer."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e026",
+      "id": "fr-c1.u09.discurso-referido-c1.e036",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (sostiene) que…",
@@ -846,7 +1326,7 @@
       "explanation": "Soutenir."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e027",
+      "id": "fr-c1.u09.discurso-referido-c1.e037",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "El día anterior, en estilo indirecto: la ___.",
@@ -856,7 +1336,7 @@
       "explanation": "La veille."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e028",
+      "id": "fr-c1.u09.discurso-referido-c1.e038",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "El día siguiente, en estilo indirecto: le ___.",
@@ -866,7 +1346,7 @@
       "explanation": "Le lendemain."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e029",
+      "id": "fr-c1.u09.discurso-referido-c1.e039",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "D'après ses ___ (declaraciones)…",
@@ -876,7 +1356,7 @@
       "explanation": "Déclarations."
     },
     {
-      "id": "fr-c1.u09.discurso-referido-c1.e030",
+      "id": "fr-c1.u09.discurso-referido-c1.e040",
       "conceptId": "fr-c1.u09.discurso-referido-c1",
       "type": "gap",
       "prompt": "Il ___ (promete) de revenir.",
