@@ -1,0 +1,1433 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u08",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-c2.u08.ciencia-etica.e001",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La bioéthique» estudia…",
+      "options": [
+        {
+          "text": "los problemas morales de la medicina y la biología",
+          "correct": true
+        },
+        {
+          "text": "solo la ecología",
+          "why": "Es ética de la vida."
+        },
+        {
+          "text": "la química de los alimentos",
+          "why": "Es ética."
+        },
+        {
+          "text": "la historia de la ciencia",
+          "why": "Es ética."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e002",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Le principe de précaution» pide…",
+      "options": [
+        {
+          "text": "actuar ante un riesgo aunque no esté probado del todo",
+          "correct": true
+        },
+        {
+          "text": "esperar pruebas totales",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "prohibir toda ciencia",
+          "why": "Es prudencia."
+        },
+        {
+          "text": "ignorar los riesgos",
+          "why": "Es prudencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e003",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La transition énergétique» es…",
+      "options": [
+        {
+          "text": "el paso a energías menos contaminantes",
+          "correct": true
+        },
+        {
+          "text": "una subida de precios",
+          "why": "Es cambio de modelo."
+        },
+        {
+          "text": "un corte de luz",
+          "why": "Es cambio de modelo."
+        },
+        {
+          "text": "la energía nuclear solo",
+          "why": "Es cambio de modelo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e004",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La santé mentale» es…",
+      "options": [
+        {
+          "text": "la salud mental",
+          "correct": true
+        },
+        {
+          "text": "la mentalidad sana",
+          "why": "Es salud mental."
+        },
+        {
+          "text": "la inteligencia",
+          "why": "Es salud mental."
+        },
+        {
+          "text": "la memoria",
+          "why": "Es salud mental."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e005",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Un urbanisme durable» es…",
+      "options": [
+        {
+          "text": "un urbanismo sostenible",
+          "correct": true
+        },
+        {
+          "text": "un urbanismo duradero de piedra",
+          "why": "Es sostenible."
+        },
+        {
+          "text": "una ciudad antigua",
+          "why": "Es sostenible."
+        },
+        {
+          "text": "un barrio de lujo",
+          "why": "Es sostenible."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e006",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Les énergies renouvelables» son…",
+      "options": [
+        {
+          "text": "las energías renovables",
+          "correct": true
+        },
+        {
+          "text": "las energías fósiles",
+          "why": "Son les énergies fossiles."
+        },
+        {
+          "text": "las energías caras",
+          "why": "Son renovables."
+        },
+        {
+          "text": "la energía nuclear",
+          "why": "Es nucléaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e007",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Un essai clinique» es…",
+      "options": [
+        {
+          "text": "un ensayo clínico",
+          "correct": true
+        },
+        {
+          "text": "un ensayo literario sobre clínicas",
+          "why": "Es médico."
+        },
+        {
+          "text": "una consulta",
+          "why": "Es une consultation."
+        },
+        {
+          "text": "un hospital",
+          "why": "Es un hôpital."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e008",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Le réchauffement climatique» es…",
+      "options": [
+        {
+          "text": "el calentamiento global",
+          "correct": true
+        },
+        {
+          "text": "el recalentón de un motor",
+          "why": "Es climático."
+        },
+        {
+          "text": "el verano",
+          "why": "Es l'été."
+        },
+        {
+          "text": "la calefacción",
+          "why": "Es le chauffage."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e009",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Les OGM» son…",
+      "options": [
+        {
+          "text": "los organismos modificados genéticamente",
+          "correct": true
+        },
+        {
+          "text": "las ONG",
+          "why": "Son les ONG."
+        },
+        {
+          "text": "los oligoelementos",
+          "why": "Son OGM."
+        },
+        {
+          "text": "los medicamentos genéricos",
+          "why": "Son les génériques."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e010",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La recherche fondamentale» es…",
+      "options": [
+        {
+          "text": "la investigación básica",
+          "correct": true
+        },
+        {
+          "text": "la búsqueda de fondos",
+          "why": "Es investigación."
+        },
+        {
+          "text": "la investigación aplicada",
+          "why": "Es la recherche appliquée."
+        },
+        {
+          "text": "la investigación policial",
+          "why": "Es l'enquête."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e011",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«La sobriété énergétique» es…",
+      "options": [
+        {
+          "text": "consumir menos energía",
+          "correct": true
+        },
+        {
+          "text": "dejar de beber",
+          "why": "Es energía."
+        },
+        {
+          "text": "producir más",
+          "why": "Es consumir menos."
+        },
+        {
+          "text": "la energía solar",
+          "why": "Es consumir menos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e012",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "choice",
+      "prompt": "«Les mobilités douces» son…",
+      "options": [
+        {
+          "text": "los desplazamientos a pie, en bici…",
+          "correct": true
+        },
+        {
+          "text": "los coches eléctricos de lujo",
+          "why": "Son a pie o bici."
+        },
+        {
+          "text": "los aviones",
+          "why": "Son a pie o bici."
+        },
+        {
+          "text": "las mudanzas",
+          "why": "Son a pie o bici."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e001",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente soutenu de «Tu me dis, hein ?»:",
+      "options": [
+        {
+          "text": "Je vous saurais gré de me répondre.",
+          "correct": true
+        },
+        {
+          "text": "Réponds-moi vite.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Tu me réponds ?",
+          "why": "Es corriente."
+        },
+        {
+          "text": "Dis-moi, quoi.",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e002",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Para un correo a un superior desconocido se usa…",
+      "options": [
+        {
+          "text": "el registro formal",
+          "correct": true
+        },
+        {
+          "text": "el familiar",
+          "why": "Es formal."
+        },
+        {
+          "text": "el verlan",
+          "why": "Es formal."
+        },
+        {
+          "text": "el argot",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e003",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente familiar de «Je suis exténué»:",
+      "options": [
+        {
+          "text": "Je suis crevé",
+          "correct": true
+        },
+        {
+          "text": "Je suis las",
+          "why": "Es literario."
+        },
+        {
+          "text": "Je suis fourbu",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "Je suis épuisé",
+          "why": "Es corriente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e004",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "«Veuillez patienter» corresponde al registro…",
+      "options": [
+        {
+          "text": "formal",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Es formal."
+        },
+        {
+          "text": "vulgar",
+          "why": "Es formal."
+        },
+        {
+          "text": "infantil",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e005",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente corriente de «C'est vachement bien»:",
+      "options": [
+        {
+          "text": "C'est très bien",
+          "correct": true
+        },
+        {
+          "text": "C'est remarquable",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "C'est trop top",
+          "why": "Es familiar."
+        },
+        {
+          "text": "C'est de la balle",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e006",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Adaptar el registro depende de…",
+      "options": [
+        {
+          "text": "el interlocutor, el canal y la intención",
+          "correct": true
+        },
+        {
+          "text": "solo del humor",
+          "why": "Depende de tres factores."
+        },
+        {
+          "text": "solo de la edad",
+          "why": "Depende de tres factores."
+        },
+        {
+          "text": "de nada",
+          "why": "Depende."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e007",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente soutenu de «Il s'est planté»:",
+      "options": [
+        {
+          "text": "Il a commis une erreur",
+          "correct": true
+        },
+        {
+          "text": "Il a merdé",
+          "why": "Es vulgar."
+        },
+        {
+          "text": "Il s'est gouré",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Il s'est trompé",
+          "why": "Es corriente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e008",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "En un SMS a un amigo, «Je vous prie d'agréer…» resulta…",
+      "options": [
+        {
+          "text": "fuera de lugar",
+          "correct": true
+        },
+        {
+          "text": "perfecto",
+          "why": "Es demasiado formal."
+        },
+        {
+          "text": "obligatorio",
+          "why": "Es demasiado formal."
+        },
+        {
+          "text": "familiar",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e009",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente corriente de «bouffer»:",
+      "options": [
+        {
+          "text": "manger",
+          "correct": true
+        },
+        {
+          "text": "dîner en ville",
+          "why": "Es comer en general."
+        },
+        {
+          "text": "se sustenter",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "grignoter",
+          "why": "Es picar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e010",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "choice",
+      "prompt": "Equivalente cuidado de «un truc»:",
+      "options": [
+        {
+          "text": "un objet / une chose",
+          "correct": true
+        },
+        {
+          "text": "un machin",
+          "why": "Es familiar."
+        },
+        {
+          "text": "un bidule",
+          "why": "Es familiar."
+        },
+        {
+          "text": "un trucmuche",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e013",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La ___ (bioética).",
+      "answers": [
+        "bioéthique"
+      ],
+      "explanation": "La bioéthique."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e014",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Le principe de ___.",
+      "answers": [
+        "précaution"
+      ],
+      "explanation": "Le principe de précaution."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e015",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La transition ___.",
+      "answers": [
+        "énergétique"
+      ],
+      "explanation": "La transition énergétique."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e016",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La santé ___.",
+      "answers": [
+        "mentale"
+      ],
+      "explanation": "La santé mentale."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e017",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Un urbanisme ___ (sostenible).",
+      "answers": [
+        "durable"
+      ],
+      "explanation": "Durable."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e018",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Les énergies ___.",
+      "answers": [
+        "renouvelables"
+      ],
+      "explanation": "Renouvelables."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e019",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Un essai ___.",
+      "answers": [
+        "clinique"
+      ],
+      "explanation": "Un essai clinique."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e020",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Le ___ climatique.",
+      "answers": [
+        "réchauffement"
+      ],
+      "explanation": "Le réchauffement."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e021",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La recherche ___ (básica).",
+      "answers": [
+        "fondamentale"
+      ],
+      "explanation": "Fondamentale."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e022",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La ___ énergétique (sobriedad).",
+      "answers": [
+        "sobriété"
+      ],
+      "explanation": "La sobriété."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e023",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Les mobilités ___.",
+      "answers": [
+        "douces"
+      ],
+      "explanation": "Douces."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e024",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Les émissions de ___ (CO2).",
+      "answers": [
+        "CO2",
+        "carbone"
+      ],
+      "explanation": "Les émissions de CO2."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e025",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "La ___ (biodiversidad).",
+      "answers": [
+        "biodiversité"
+      ],
+      "explanation": "La biodiversité."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e026",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Les espaces ___ (verdes).",
+      "answers": [
+        "verts"
+      ],
+      "explanation": "Les espaces verts."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.e027",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "type": "gap",
+      "prompt": "Un ___ (laboratorio).",
+      "answers": [
+        "laboratoire"
+      ],
+      "explanation": "Un laboratoire."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e011",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Je vous saurais ___ de me répondre.",
+      "answers": [
+        "gré"
+      ],
+      "explanation": "Gré."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e012",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Veuillez ___ (esperar).",
+      "answers": [
+        "patienter"
+      ],
+      "explanation": "Patienter."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e013",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Je suis ___ (molido, familiar).",
+      "answers": [
+        "crevé"
+      ],
+      "explanation": "Crevé."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e014",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Il a commis une ___ (error).",
+      "answers": [
+        "erreur"
+      ],
+      "explanation": "Erreur."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e015",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Il s'est ___ (equivocado, familiar).",
+      "answers": [
+        "planté",
+        "gouré"
+      ],
+      "explanation": "Planté / gouré."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e016",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "C'est ___ bien (muy, familiar).",
+      "answers": [
+        "vachement"
+      ],
+      "explanation": "Vachement."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e017",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Un ___ (cosa, familiar).",
+      "answers": [
+        "truc",
+        "machin"
+      ],
+      "explanation": "Un truc."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e018",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "___ (comer, familiar).",
+      "answers": [
+        "Bouffer"
+      ],
+      "explanation": "Bouffer."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e019",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Le ___ (registro).",
+      "answers": [
+        "registre"
+      ],
+      "explanation": "Le registre."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e020",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "L'___ (interlocutor).",
+      "answers": [
+        "interlocuteur"
+      ],
+      "explanation": "L'interlocuteur."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.e021",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "type": "gap",
+      "prompt": "Le ___ (canal) de communication.",
+      "answers": [
+        "canal"
+      ],
+      "explanation": "Le canal."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u08.l01",
+      "kind": "listening",
+      "title": "Débat sur la ville de demain",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Un urbanisme durable passe par les mobilités douces : pistes cyclables, rues piétonnes."
+        },
+        {
+          "speaker": "B",
+          "text": "Et par la sobriété énergétique des bâtiments."
+        },
+        {
+          "speaker": "A",
+          "text": "Sans oublier la santé mentale : les espaces verts réduisent le stress."
+        },
+        {
+          "speaker": "B",
+          "text": "Au nom du principe de précaution, certaines villes limitent déjà la circulation lors des pics de pollution."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u08.l01.q1",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Par quoi passe un urbanisme durable selon A ?",
+          "options": [
+            {
+              "text": "Les mobilités douces",
+              "correct": true
+            },
+            {
+              "text": "Plus de voitures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus de tours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les autoroutes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.l01.q2",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Qu'ajoute B ?",
+          "options": [
+            {
+              "text": "La sobriété énergétique des bâtiments",
+              "correct": true
+            },
+            {
+              "text": "Les centres commerciaux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les parkings",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les aéroports",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.l01.q3",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Qu'apportent les espaces verts ?",
+          "options": [
+            {
+              "text": "Moins de stress",
+              "correct": true
+            },
+            {
+              "text": "Plus de bruit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus d'impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus de voitures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.l01.q4",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Que font certaines villes lors des pics de pollution ?",
+          "options": [
+            {
+              "text": "Elles limitent la circulation",
+              "correct": true
+            },
+            {
+              "text": "Elles ferment les écoles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles baissent les prix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.l02",
+      "kind": "listening",
+      "title": "Deux messages",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Écoute ce message à mon chef : « Je vous saurais gré de me faire parvenir le rapport avant vendredi. »"
+        },
+        {
+          "speaker": "B",
+          "text": "Parfait. Et à ton frère ?"
+        },
+        {
+          "speaker": "A",
+          "text": "« Tu m'envoies le truc avant vendredi, hein ? »"
+        },
+        {
+          "speaker": "B",
+          "text": "Même demande, deux registres. C'est ça, s'adapter."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u08.l02.q1",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "À qui est destiné le premier message ?",
+          "options": [
+            {
+              "text": "Au chef",
+              "correct": true
+            },
+            {
+              "text": "Au frère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À un ami",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À un client",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.l02.q2",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Quel registre emploie-t-il avec le chef ?",
+          "options": [
+            {
+              "text": "Soutenu",
+              "correct": true
+            },
+            {
+              "text": "Familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Argotique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Verlan",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.l02.q3",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Que demande-t-il dans les deux messages ?",
+          "options": [
+            {
+              "text": "Le même document avant vendredi",
+              "correct": true
+            },
+            {
+              "text": "De l'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un rendez-vous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des excuses",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.l02.q4",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Quelle est la leçon de B ?",
+          "options": [
+            {
+              "text": "S'adapter au destinataire",
+              "correct": true
+            },
+            {
+              "text": "Toujours être formel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toujours être familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne pas écrire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.r01",
+      "kind": "reading",
+      "title": "Le principe de précaution",
+      "text": "Inscrit dans la Constitution française depuis 2005, le principe de précaution impose d'agir face à un risque grave, même en l'absence de certitude scientifique. Ses défenseurs y voient une protection indispensable ; ses détracteurs l'accusent de freiner l'innovation. Entre prudence et paralysie, la frontière est mince, et chaque débat sur les OGM ou les ondes la redessine.",
+      "questions": [
+        {
+          "id": "fr-c2.u08.r01.q1",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Depuis quand le principe est-il dans la Constitution ?",
+          "options": [
+            {
+              "text": "Depuis 2005",
+              "correct": true
+            },
+            {
+              "text": "Depuis 1958",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis 1789",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Depuis 2020",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.r01.q2",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Qu'impose-t-il ?",
+          "options": [
+            {
+              "text": "D'agir face à un risque grave sans certitude",
+              "correct": true
+            },
+            {
+              "text": "D'attendre des preuves",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'interdire la science",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De consulter les citoyens",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.r01.q3",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Que lui reprochent ses détracteurs ?",
+          "options": [
+            {
+              "text": "De freiner l'innovation",
+              "correct": true
+            },
+            {
+              "text": "De coûter cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'être trop récent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'être inconnu",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.r01.q4",
+          "conceptId": "fr-c2.u08.ciencia-etica",
+          "prompt": "Quels débats redessinent la frontière ?",
+          "options": [
+            {
+              "text": "Les OGM et les ondes",
+              "correct": true
+            },
+            {
+              "text": "Les impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le sport",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La mode",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08.r02",
+      "kind": "reading",
+      "title": "Savoir changer de registre",
+      "text": "Un locuteur compétent ne parle pas comme il écrit, ni à son patron comme à ses enfants. Changer de registre n'est pas trahir sa langue, c'est la maîtriser. Le danger n'est pas le familier, mais le familier mal placé : un « salut » dans une lettre de motivation ferme des portes, un « veuillez agréer » dans un SMS fait sourire.",
+      "questions": [
+        {
+          "id": "fr-c2.u08.r02.q1",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Comment parle un locuteur compétent ?",
+          "options": [
+            {
+              "text": "Différemment selon la situation",
+              "correct": true
+            },
+            {
+              "text": "Toujours de la même façon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toujours formellement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toujours familièrement",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.r02.q2",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Que signifie changer de registre ?",
+          "options": [
+            {
+              "text": "Maîtriser sa langue",
+              "correct": true
+            },
+            {
+              "text": "Trahir sa langue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Faire des fautes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Imiter les autres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.r02.q3",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Quel est le vrai danger ?",
+          "options": [
+            {
+              "text": "Le familier mal placé",
+              "correct": true
+            },
+            {
+              "text": "Le familier en général",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le soutenu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les SMS",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u08.r02.q4",
+          "conceptId": "fr-c2.u08.adaptacion-registro",
+          "prompt": "Que produit « veuillez agréer » dans un SMS ?",
+          "options": [
+            {
+              "text": "Un sourire",
+              "correct": true
+            },
+            {
+              "text": "Une colère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un emploi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "la bioética",
+        "la bioéthique"
+      ],
+      [
+        "el principio de precaución",
+        "le principe de précaution"
+      ],
+      [
+        "la transición energética",
+        "la transition énergétique"
+      ],
+      [
+        "la salud mental",
+        "la santé mentale"
+      ],
+      [
+        "el urbanismo sostenible",
+        "l'urbanisme durable"
+      ],
+      [
+        "las energías renovables",
+        "les énergies renouvelables"
+      ],
+      [
+        "el ensayo clínico",
+        "l'essai clinique"
+      ],
+      [
+        "el calentamiento global",
+        "le réchauffement climatique"
+      ],
+      [
+        "la investigación básica",
+        "la recherche fondamentale"
+      ],
+      [
+        "la sobriedad energética",
+        "la sobriété énergétique"
+      ],
+      [
+        "la movilidad sostenible",
+        "les mobilités douces"
+      ],
+      [
+        "la biodiversidad",
+        "la biodiversité"
+      ],
+      [
+        "el carril bici",
+        "la piste cyclable"
+      ],
+      [
+        "el registro",
+        "le registre"
+      ],
+      [
+        "el interlocutor",
+        "l'interlocuteur"
+      ],
+      [
+        "molido (fam.)",
+        "crevé"
+      ],
+      [
+        "equivocarse (fam.)",
+        "se planter"
+      ],
+      [
+        "muy (fam.)",
+        "vachement"
+      ],
+      [
+        "la cosa (fam.)",
+        "le truc"
+      ],
+      [
+        "espere, por favor",
+        "veuillez patienter"
+      ]
+    ],
+    "related": [
+      [
+        "crevé",
+        "épuisé"
+      ],
+      [
+        "bouffer",
+        "manger"
+      ],
+      [
+        "le boulot",
+        "le travail"
+      ],
+      [
+        "le fric",
+        "l'argent"
+      ],
+      [
+        "la bagnole",
+        "la voiture"
+      ],
+      [
+        "le flic",
+        "le policier"
+      ],
+      [
+        "se planter",
+        "se tromper"
+      ],
+      [
+        "un truc",
+        "une chose"
+      ],
+      [
+        "vachement",
+        "très"
+      ],
+      [
+        "bosser",
+        "travailler"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u08.ciencia-etica.p001",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "sentence": "Le principe de précaution s'applique ici."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.p002",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "sentence": "La santé mentale des étudiants inquiète."
+    },
+    {
+      "id": "fr-c2.u08.ciencia-etica.p003",
+      "conceptId": "fr-c2.u08.ciencia-etica",
+      "sentence": "La transition énergétique exige des efforts."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.p001",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "sentence": "Je vous saurais gré de me répondre."
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.p002",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "sentence": "Tu me dis, hein ?"
+    },
+    {
+      "id": "fr-c2.u08.adaptacion-registro.p003",
+      "conceptId": "fr-c2.u08.adaptacion-registro",
+      "sentence": "Veuillez patienter quelques instants."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u08.w01",
+      "prompt": "Propón medidas para una ciudad más sostenible y saludable.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u08.ciencia-etica"
+      ]
+    },
+    {
+      "id": "fr-c2.u08.w02",
+      "prompt": "Escribe el mismo mensaje en tres registros: a un amigo, a un colega y a una institución.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u08.adaptacion-registro"
+      ]
+    },
+    {
+      "id": "fr-c2.u08.w03",
+      "prompt": "Explica un dilema de bioética y las posturas enfrentadas.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u08.ciencia-etica",
+        "fr-c2.u08.adaptacion-registro"
+      ]
+    },
+    {
+      "id": "fr-c2.u08.w04",
+      "prompt": "Examen (DALF C2): ensayo sobre el principio de precaución: ¿protección o freno al progreso?",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u08.ciencia-etica",
+        "fr-c2.u08.adaptacion-registro"
+      ],
+      "exam": true
+    }
+  ]
+}
