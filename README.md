@@ -28,6 +28,22 @@ curso indica de qué fuente sale lo que enseña.
 Si una unidad necesita una fuente distinta, se añade a esta tabla
 antes de usarla.
 
+### Fuentes de francés B1, B2, C1 y C2 (S7 de miA2F)
+
+Los referenciales oficiales del Consejo de Europa para estos niveles
+(Beacco y otros, *Niveau B1 pour le français*, Didier, 2011; *Niveau
+B2 pour le français*, Didier, 2004; Riba, *Niveaux C1/C2 pour le
+français*, Didier, 2016) no están accesibles en línea. Se usan estas
+fuentes, que sí lo están y se basan en ellos:
+
+| # | Fuente | Para qué se usa |
+|---|---|---|
+| 5 | Eaquals y CIEP (hoy France Éducation international), *Inventaire linguistique des contenus clés des niveaux du CECRL*, 2015, anexo E (contenidos clave por nivel, B1 a C1), citado por el Consejo de Europa entre sus documentos del MCER. PDF: <https://www.eaquals.org/wp-content/uploads/Inventaire_ONLINE_full.pdf> (`eaquals-ciep-2015`) | Gramática, discurso, funciones y temas de vocabulario de B1, B2 y C1. |
+| 6 | EOI Talavera de la Reina (Castilla-La Mancha), *Programación del departamento de francés 2025-2026*, nivel Avanzado C2, que desarrolla el currículo oficial de las Escuelas Oficiales de Idiomas. PDF: <https://eoi-talavera.centros.castillalamancha.es/sites/eoi-talavera.centros.castillalamancha.es/files/documentos/programacion_frances_25_26.pdf> (`eoi-talavera-2025`) | Contenidos sintácticos, léxicos y fonéticos del C2 (el inventario de la fuente 5 llega hasta C1). |
+| 7 | Teresa Tomatti, *Écrire comme on parle. Précis d'initiation à la transcription phonétique*, Universidad Nacional de La Plata (Libros de Cátedra). PDF: <https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2796/7889/12401-1> (`tomatti-unlp`) | Puntos de pronunciación de B1 en adelante (e caduca, liaison, semiconsonantes, consonantes). |
+
+Los objetivos «soy capaz de…» siguen saliendo de la fuente 1.
+
 ---
 
 ## Formato de los archivos (versión 1)

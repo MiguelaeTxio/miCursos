@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u04",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-001",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "aimer · conditionnel",
+      "options": [
+        "aimerions",
+        "aimeriez",
+        "aimerais"
+      ],
+      "answer": "aimerais",
+      "why": "conditionnel de aimer: j'aimerais, tu aimerais, il aimerait, nous aimerions, vous aimeriez, ils aimeraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-002",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Elle ___",
+      "hint": "aimer · conditionnel",
+      "options": [
+        "aimerais",
+        "aimerait",
+        "aimerions"
+      ],
+      "answer": "aimerait",
+      "why": "conditionnel de aimer: j'aimerais, tu aimerais, il aimerait, nous aimerions, vous aimeriez, ils aimeraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-003",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "aimer · conditionnel",
+      "options": [
+        "aimeraient",
+        "aimerait",
+        "aimerions"
+      ],
+      "answer": "aimerions",
+      "why": "conditionnel de aimer: j'aimerais, tu aimerais, il aimerait, nous aimerions, vous aimeriez, ils aimeraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-004",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Ils ___",
+      "hint": "aimer · conditionnel",
+      "options": [
+        "aimerions",
+        "aimeriez",
+        "aimeraient"
+      ],
+      "answer": "aimeraient",
+      "why": "conditionnel de aimer: j'aimerais, tu aimerais, il aimerait, nous aimerions, vous aimeriez, ils aimeraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-005",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Je ___",
+      "hint": "vouloir · conditionnel",
+      "options": [
+        "voudraient",
+        "voudrais",
+        "voudriez"
+      ],
+      "answer": "voudrais",
+      "why": "conditionnel de vouloir: je voudrais, tu voudrais, il voudrait, nous voudrions, vous voudriez, ils voudraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-006",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "vouloir · conditionnel",
+      "options": [
+        "voudrions",
+        "voudraient",
+        "voudrais"
+      ],
+      "answer": "voudrais",
+      "why": "conditionnel de vouloir: je voudrais, tu voudrais, il voudrait, nous voudrions, vous voudriez, ils voudraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-007",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "vouloir · conditionnel",
+      "options": [
+        "voudrais",
+        "voudrions",
+        "voudraient"
+      ],
+      "answer": "voudrions",
+      "why": "conditionnel de vouloir: je voudrais, tu voudrais, il voudrait, nous voudrions, vous voudriez, ils voudraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-008",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Ils ___",
+      "hint": "vouloir · conditionnel",
+      "options": [
+        "voudrait",
+        "voudrais",
+        "voudraient"
+      ],
+      "answer": "voudraient",
+      "why": "conditionnel de vouloir: je voudrais, tu voudrais, il voudrait, nous voudrions, vous voudriez, ils voudraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-009",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "pouvoir · conditionnel",
+      "options": [
+        "pourrions",
+        "pourrait",
+        "pourrais"
+      ],
+      "answer": "pourrais",
+      "why": "conditionnel de pouvoir: je pourrais, tu pourrais, il pourrait, nous pourrions, vous pourriez, ils pourraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-010",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Elle ___",
+      "hint": "pouvoir · conditionnel",
+      "options": [
+        "pourrait",
+        "pourrions",
+        "pourriez"
+      ],
+      "answer": "pourrait",
+      "why": "conditionnel de pouvoir: je pourrais, tu pourrais, il pourrait, nous pourrions, vous pourriez, ils pourraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-011",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "pouvoir · conditionnel",
+      "options": [
+        "pourraient",
+        "pourriez",
+        "pourrions"
+      ],
+      "answer": "pourrions",
+      "why": "conditionnel de pouvoir: je pourrais, tu pourrais, il pourrait, nous pourrions, vous pourriez, ils pourraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-012",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Vous ___",
+      "hint": "pouvoir · conditionnel",
+      "options": [
+        "pourriez",
+        "pourrait",
+        "pourrais"
+      ],
+      "answer": "pourriez",
+      "why": "conditionnel de pouvoir: je pourrais, tu pourrais, il pourrait, nous pourrions, vous pourriez, ils pourraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-013",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Je ___",
+      "hint": "devoir · conditionnel",
+      "options": [
+        "devrions",
+        "devrais",
+        "devraient"
+      ],
+      "answer": "devrais",
+      "why": "conditionnel de devoir: je devrais, tu devrais, il devrait, nous devrions, vous devriez, ils devraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-014",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "devoir · conditionnel",
+      "options": [
+        "devrait",
+        "devraient",
+        "devrais"
+      ],
+      "answer": "devrais",
+      "why": "conditionnel de devoir: je devrais, tu devrais, il devrait, nous devrions, vous devriez, ils devraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-015",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Vous ___",
+      "hint": "devoir · conditionnel",
+      "options": [
+        "devrions",
+        "devrais",
+        "devriez"
+      ],
+      "answer": "devriez",
+      "why": "conditionnel de devoir: je devrais, tu devrais, il devrait, nous devrions, vous devriez, ils devraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-016",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Elles ___",
+      "hint": "devoir · conditionnel",
+      "options": [
+        "devrais",
+        "devraient",
+        "devrions"
+      ],
+      "answer": "devraient",
+      "why": "conditionnel de devoir: je devrais, tu devrais, il devrait, nous devrions, vous devriez, ils devraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-017",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Je ___",
+      "hint": "être · conditionnel",
+      "options": [
+        "serais",
+        "serions",
+        "serait"
+      ],
+      "answer": "serais",
+      "why": "conditionnel de être: je serais, tu serais, il serait, nous serions, vous seriez, ils seraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-018",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "être · conditionnel",
+      "options": [
+        "seraient",
+        "serais",
+        "serions"
+      ],
+      "answer": "serais",
+      "why": "conditionnel de être: je serais, tu serais, il serait, nous serions, vous seriez, ils seraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-019",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "On ___",
+      "hint": "être · conditionnel",
+      "options": [
+        "seriez",
+        "serais",
+        "serait"
+      ],
+      "answer": "serait",
+      "why": "conditionnel de être: je serais, tu serais, il serait, nous serions, vous seriez, ils seraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-020",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "être · conditionnel",
+      "options": [
+        "serions",
+        "seriez",
+        "serais"
+      ],
+      "answer": "serions",
+      "why": "conditionnel de être: je serais, tu serais, il serait, nous serions, vous seriez, ils seraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-021",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "J'___",
+      "hint": "avoir · conditionnel",
+      "options": [
+        "aurais",
+        "auraient",
+        "auriez"
+      ],
+      "answer": "aurais",
+      "why": "conditionnel de avoir: j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-022",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "avoir · conditionnel",
+      "options": [
+        "auriez",
+        "aurions",
+        "aurais"
+      ],
+      "answer": "aurais",
+      "why": "conditionnel de avoir: j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-023",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "On ___",
+      "hint": "avoir · conditionnel",
+      "options": [
+        "auriez",
+        "aurait",
+        "auraient"
+      ],
+      "answer": "aurait",
+      "why": "conditionnel de avoir: j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-024",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "avoir · conditionnel",
+      "options": [
+        "auriez",
+        "aurions",
+        "aurais"
+      ],
+      "answer": "aurions",
+      "why": "conditionnel de avoir: j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-025",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "aller · conditionnel",
+      "options": [
+        "irions",
+        "irait",
+        "irais"
+      ],
+      "answer": "irais",
+      "why": "conditionnel de aller: j'irais, tu irais, il irait, nous irions, vous iriez, ils iraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-026",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "aller · conditionnel",
+      "options": [
+        "iriez",
+        "irais",
+        "irions"
+      ],
+      "answer": "irions",
+      "why": "conditionnel de aller: j'irais, tu irais, il irait, nous irions, vous iriez, ils iraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-027",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Vous ___",
+      "hint": "aller · conditionnel",
+      "options": [
+        "irait",
+        "iriez",
+        "irais"
+      ],
+      "answer": "iriez",
+      "why": "conditionnel de aller: j'irais, tu irais, il irait, nous irions, vous iriez, ils iraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-028",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Elles ___",
+      "hint": "aller · conditionnel",
+      "options": [
+        "iraient",
+        "irais",
+        "irait"
+      ],
+      "answer": "iraient",
+      "why": "conditionnel de aller: j'irais, tu irais, il irait, nous irions, vous iriez, ils iraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-029",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "faire · conditionnel",
+      "options": [
+        "ferais",
+        "ferions",
+        "feraient"
+      ],
+      "answer": "ferais",
+      "why": "conditionnel de faire: je ferais, tu ferais, il ferait, nous ferions, vous feriez, ils feraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-030",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Il ___",
+      "hint": "faire · conditionnel",
+      "options": [
+        "ferais",
+        "feriez",
+        "ferait"
+      ],
+      "answer": "ferait",
+      "why": "conditionnel de faire: je ferais, tu ferais, il ferait, nous ferions, vous feriez, ils feraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-031",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Vous ___",
+      "hint": "faire · conditionnel",
+      "options": [
+        "feriez",
+        "ferions",
+        "ferait"
+      ],
+      "answer": "feriez",
+      "why": "conditionnel de faire: je ferais, tu ferais, il ferait, nous ferions, vous feriez, ils feraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-032",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Ils ___",
+      "hint": "faire · conditionnel",
+      "options": [
+        "feriez",
+        "feraient",
+        "ferait"
+      ],
+      "answer": "feraient",
+      "why": "conditionnel de faire: je ferais, tu ferais, il ferait, nous ferions, vous feriez, ils feraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-033",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "venir · conditionnel",
+      "options": [
+        "viendraient",
+        "viendrais",
+        "viendriez"
+      ],
+      "answer": "viendrais",
+      "why": "conditionnel de venir: je viendrais, tu viendrais, il viendrait, nous viendrions, vous viendriez, ils viendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-034",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Elle ___",
+      "hint": "venir · conditionnel",
+      "options": [
+        "viendraient",
+        "viendrait",
+        "viendrais"
+      ],
+      "answer": "viendrait",
+      "why": "conditionnel de venir: je viendrais, tu viendrais, il viendrait, nous viendrions, vous viendriez, ils viendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-035",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "venir · conditionnel",
+      "options": [
+        "viendriez",
+        "viendrions",
+        "viendraient"
+      ],
+      "answer": "viendrions",
+      "why": "conditionnel de venir: je viendrais, tu viendrais, il viendrait, nous viendrions, vous viendriez, ils viendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-036",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Ils ___",
+      "hint": "venir · conditionnel",
+      "options": [
+        "viendrions",
+        "viendrait",
+        "viendraient"
+      ],
+      "answer": "viendraient",
+      "why": "conditionnel de venir: je viendrais, tu viendrais, il viendrait, nous viendrions, vous viendriez, ils viendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-037",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "savoir · conditionnel",
+      "options": [
+        "sauraient",
+        "sauriez",
+        "saurais"
+      ],
+      "answer": "saurais",
+      "why": "conditionnel de savoir: je saurais, tu saurais, il saurait, nous saurions, vous sauriez, ils sauraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-038",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Il ___",
+      "hint": "savoir · conditionnel",
+      "options": [
+        "saurais",
+        "saurait",
+        "sauraient"
+      ],
+      "answer": "saurait",
+      "why": "conditionnel de savoir: je saurais, tu saurais, il saurait, nous saurions, vous sauriez, ils sauraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-039",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Vous ___",
+      "hint": "savoir · conditionnel",
+      "options": [
+        "sauraient",
+        "sauriez",
+        "saurions"
+      ],
+      "answer": "sauriez",
+      "why": "conditionnel de savoir: je saurais, tu saurais, il saurait, nous saurions, vous sauriez, ils sauraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-040",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Ils ___",
+      "hint": "savoir · conditionnel",
+      "options": [
+        "sauraient",
+        "saurais",
+        "saurait"
+      ],
+      "answer": "sauraient",
+      "why": "conditionnel de savoir: je saurais, tu saurais, il saurait, nous saurions, vous sauriez, ils sauraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-041",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Je ___",
+      "hint": "prendre · conditionnel",
+      "options": [
+        "prendrais",
+        "prendraient",
+        "prendrions"
+      ],
+      "answer": "prendrais",
+      "why": "conditionnel de prendre: je prendrais, tu prendrais, il prendrait, nous prendrions, vous prendriez, ils prendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-042",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Tu ___",
+      "hint": "prendre · conditionnel",
+      "options": [
+        "prendrions",
+        "prendrait",
+        "prendrais"
+      ],
+      "answer": "prendrais",
+      "why": "conditionnel de prendre: je prendrais, tu prendrais, il prendrait, nous prendrions, vous prendriez, ils prendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-043",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "On ___",
+      "hint": "prendre · conditionnel",
+      "options": [
+        "prendrait",
+        "prendrais",
+        "prendriez"
+      ],
+      "answer": "prendrait",
+      "why": "conditionnel de prendre: je prendrais, tu prendrais, il prendrait, nous prendrions, vous prendriez, ils prendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-044",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Vous ___",
+      "hint": "prendre · conditionnel",
+      "options": [
+        "prendriez",
+        "prendrions",
+        "prendraient"
+      ],
+      "answer": "prendriez",
+      "why": "conditionnel de prendre: je prendrais, tu prendrais, il prendrait, nous prendrions, vous prendriez, ils prendraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-045",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Je ___",
+      "hint": "finir · conditionnel",
+      "options": [
+        "finiraient",
+        "finirait",
+        "finirais"
+      ],
+      "answer": "finirais",
+      "why": "conditionnel de finir: je finirais, tu finirais, il finirait, nous finirions, vous finiriez, ils finiraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-046",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "On ___",
+      "hint": "finir · conditionnel",
+      "options": [
+        "finiraient",
+        "finiriez",
+        "finirait"
+      ],
+      "answer": "finirait",
+      "why": "conditionnel de finir: je finirais, tu finirais, il finirait, nous finirions, vous finiriez, ils finiraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-047",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Nous ___",
+      "hint": "finir · conditionnel",
+      "options": [
+        "finirais",
+        "finirait",
+        "finirions"
+      ],
+      "answer": "finirions",
+      "why": "conditionnel de finir: je finirais, tu finirais, il finirait, nous finirions, vous finiriez, ils finiraient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.g-conjugue-048",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "prompt": "Elles ___",
+      "hint": "finir · conditionnel",
+      "options": [
+        "finirais",
+        "finiriez",
+        "finiraient"
+      ],
+      "answer": "finiraient",
+      "why": "conditionnel de finir: je finirais, tu finirais, il finirait, nous finirions, vous finiriez, ils finiraient.",
+      "game": "conjugue"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u02",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-001",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "C'est l'ami ___ je t'ai parlé.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "dont",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-002",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "Voici le livre ___ j'ai besoin.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "dont",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-003",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "C'est une collègue ___ je suis très fier.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "dont",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-004",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "La maison ___ nous habitons est ancienne.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "où",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-005",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "Le film ___ nous avons vu était drôle.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "que",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-006",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "La femme ___ parle avec Paul est ma sœur.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "qui",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-007",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "C'est un projet ___ tout le monde parle.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "dont",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-008",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "Il a un fils ___ le métier est passionnant.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "dont",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-009",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "L'hôtel ___ nous avons dormi était calme.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "où",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.g-pronombres-010",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "prompt": "C'est la personne ___ je cherchais.",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "que",
+      "why": "dont sustituye a un complemento con de; où, a un lugar; qui es sujeto; que, complemento directo.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.g-pronombres-001",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "prompt": "La raison pour ___ je suis venu est simple.",
+      "options": [
+        "lequel",
+        "laquelle",
+        "lesquels"
+      ],
+      "answer": "laquelle",
+      "why": "Tras preposición, el relativo compuesto concuerda con el antecedente; à + lequel = auquel, de + lequel = duquel.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.g-pronombres-002",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "prompt": "Le projet ___ je travaille avance bien.",
+      "options": [
+        "auquel",
+        "à laquelle",
+        "duquel"
+      ],
+      "answer": "auquel",
+      "why": "Tras preposición, el relativo compuesto concuerda con el antecedente; à + lequel = auquel, de + lequel = duquel.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.g-pronombres-003",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "prompt": "Les amis avec ___ je pars sont sympas.",
+      "options": [
+        "lequel",
+        "lesquels",
+        "lesquelles"
+      ],
+      "answer": "lesquels",
+      "why": "Tras preposición, el relativo compuesto concuerda con el antecedente; à + lequel = auquel, de + lequel = duquel.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.g-pronombres-004",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "prompt": "Le parc près ___ j'habite est grand.",
+      "options": [
+        "duquel",
+        "auquel",
+        "lequel"
+      ],
+      "answer": "duquel",
+      "why": "Tras preposición, el relativo compuesto concuerda con el antecedente; à + lequel = auquel, de + lequel = duquel.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.g-pronombres-005",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "prompt": "Les questions ___ tu penses sont difficiles.",
+      "options": [
+        "auxquelles",
+        "auxquels",
+        "desquelles"
+      ],
+      "answer": "auxquelles",
+      "why": "Tras preposición, el relativo compuesto concuerda con el antecedente; à + lequel = auquel, de + lequel = duquel.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.g-pronombres-006",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "prompt": "La table sur ___ j'ai posé mes clés…",
+      "options": [
+        "lequel",
+        "laquelle",
+        "lesquelles"
+      ],
+      "answer": "laquelle",
+      "why": "Tras preposición, el relativo compuesto concuerda con el antecedente; à + lequel = auquel, de + lequel = duquel.",
+      "game": "pronombres"
+    }
+  ]
+}

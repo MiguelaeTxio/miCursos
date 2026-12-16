@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u01",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-001",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "être · imparfait",
+      "options": [
+        "était",
+        "étaient",
+        "étais"
+      ],
+      "answer": "étais",
+      "why": "imparfait de être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-002",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "être · imparfait",
+      "options": [
+        "étions",
+        "étaient",
+        "étais"
+      ],
+      "answer": "étions",
+      "why": "imparfait de être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-003",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "être · imparfait",
+      "options": [
+        "étaient",
+        "étiez",
+        "était"
+      ],
+      "answer": "étiez",
+      "why": "imparfait de être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-004",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "être · imparfait",
+      "options": [
+        "étiez",
+        "étaient",
+        "étais"
+      ],
+      "answer": "étaient",
+      "why": "imparfait de être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-005",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "J'___",
+      "hint": "avoir · imparfait",
+      "options": [
+        "avait",
+        "aviez",
+        "avais"
+      ],
+      "answer": "avais",
+      "why": "imparfait de avoir: j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-006",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "avoir · imparfait",
+      "options": [
+        "avait",
+        "avais",
+        "aviez"
+      ],
+      "answer": "avais",
+      "why": "imparfait de avoir: j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-007",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "avoir · imparfait",
+      "options": [
+        "avais",
+        "avait",
+        "aviez"
+      ],
+      "answer": "aviez",
+      "why": "imparfait de avoir: j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-008",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "avoir · imparfait",
+      "options": [
+        "aviez",
+        "avais",
+        "avaient"
+      ],
+      "answer": "avaient",
+      "why": "imparfait de avoir: j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-009",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Je ___",
+      "hint": "faire · imparfait",
+      "options": [
+        "faisais",
+        "faisaient",
+        "faisait"
+      ],
+      "answer": "faisais",
+      "why": "imparfait de faire: je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-010",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "faire · imparfait",
+      "options": [
+        "faisions",
+        "faisais",
+        "faisaient"
+      ],
+      "answer": "faisais",
+      "why": "imparfait de faire: je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-011",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "faire · imparfait",
+      "options": [
+        "faisions",
+        "faisiez",
+        "faisait"
+      ],
+      "answer": "faisiez",
+      "why": "imparfait de faire: je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-012",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "faire · imparfait",
+      "options": [
+        "faisait",
+        "faisaient",
+        "faisiez"
+      ],
+      "answer": "faisaient",
+      "why": "imparfait de faire: je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-013",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "J'___",
+      "hint": "aller · imparfait",
+      "options": [
+        "allions",
+        "allais",
+        "allaient"
+      ],
+      "answer": "allais",
+      "why": "imparfait de aller: j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-014",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "aller · imparfait",
+      "options": [
+        "allais",
+        "allaient",
+        "allait"
+      ],
+      "answer": "allais",
+      "why": "imparfait de aller: j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-015",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Elle ___",
+      "hint": "aller · imparfait",
+      "options": [
+        "alliez",
+        "allait",
+        "allions"
+      ],
+      "answer": "allait",
+      "why": "imparfait de aller: j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-016",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "aller · imparfait",
+      "options": [
+        "allions",
+        "allaient",
+        "allais"
+      ],
+      "answer": "allaient",
+      "why": "imparfait de aller: j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-017",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Je ___",
+      "hint": "finir · imparfait",
+      "options": [
+        "finissais",
+        "finissait",
+        "finissaient"
+      ],
+      "answer": "finissais",
+      "why": "imparfait de finir: je finissais, tu finissais, il finissait, nous finissions, vous finissiez, ils finissaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-018",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Il ___",
+      "hint": "finir · imparfait",
+      "options": [
+        "finissais",
+        "finissait",
+        "finissaient"
+      ],
+      "answer": "finissait",
+      "why": "imparfait de finir: je finissais, tu finissais, il finissait, nous finissions, vous finissiez, ils finissaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-019",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "finir · imparfait",
+      "options": [
+        "finissiez",
+        "finissait",
+        "finissais"
+      ],
+      "answer": "finissiez",
+      "why": "imparfait de finir: je finissais, tu finissais, il finissait, nous finissions, vous finissiez, ils finissaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-020",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "finir · imparfait",
+      "options": [
+        "finissions",
+        "finissais",
+        "finissaient"
+      ],
+      "answer": "finissaient",
+      "why": "imparfait de finir: je finissais, tu finissais, il finissait, nous finissions, vous finissiez, ils finissaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-021",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "On ___",
+      "hint": "prendre · imparfait",
+      "options": [
+        "prenions",
+        "prenaient",
+        "prenait"
+      ],
+      "answer": "prenait",
+      "why": "imparfait de prendre: je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-022",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "prendre · imparfait",
+      "options": [
+        "preniez",
+        "prenions",
+        "prenais"
+      ],
+      "answer": "prenions",
+      "why": "imparfait de prendre: je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-023",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "prendre · imparfait",
+      "options": [
+        "prenait",
+        "preniez",
+        "prenais"
+      ],
+      "answer": "preniez",
+      "why": "imparfait de prendre: je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-024",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "prendre · imparfait",
+      "options": [
+        "prenait",
+        "prenaient",
+        "preniez"
+      ],
+      "answer": "prenaient",
+      "why": "imparfait de prendre: je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-025",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Je ___",
+      "hint": "boire · imparfait",
+      "options": [
+        "buvais",
+        "buvaient",
+        "buviez"
+      ],
+      "answer": "buvais",
+      "why": "imparfait de boire: je buvais, tu buvais, il buvait, nous buvions, vous buviez, ils buvaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-026",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "boire · imparfait",
+      "options": [
+        "buvait",
+        "buvais",
+        "buvions"
+      ],
+      "answer": "buvions",
+      "why": "imparfait de boire: je buvais, tu buvais, il buvait, nous buvions, vous buviez, ils buvaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-027",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "boire · imparfait",
+      "options": [
+        "buvait",
+        "buviez",
+        "buvais"
+      ],
+      "answer": "buviez",
+      "why": "imparfait de boire: je buvais, tu buvais, il buvait, nous buvions, vous buviez, ils buvaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-028",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Elles ___",
+      "hint": "boire · imparfait",
+      "options": [
+        "buviez",
+        "buvions",
+        "buvaient"
+      ],
+      "answer": "buvaient",
+      "why": "imparfait de boire: je buvais, tu buvais, il buvait, nous buvions, vous buviez, ils buvaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-029",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Je ___",
+      "hint": "voir · imparfait",
+      "options": [
+        "voyais",
+        "voyiez",
+        "voyait"
+      ],
+      "answer": "voyais",
+      "why": "imparfait de voir: je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-030",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "voir · imparfait",
+      "options": [
+        "voyaient",
+        "voyais",
+        "voyions"
+      ],
+      "answer": "voyais",
+      "why": "imparfait de voir: je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-031",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "voir · imparfait",
+      "options": [
+        "voyions",
+        "voyais",
+        "voyaient"
+      ],
+      "answer": "voyions",
+      "why": "imparfait de voir: je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-032",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Elles ___",
+      "hint": "voir · imparfait",
+      "options": [
+        "voyiez",
+        "voyaient",
+        "voyait"
+      ],
+      "answer": "voyaient",
+      "why": "imparfait de voir: je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-033",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Je ___",
+      "hint": "lire · imparfait",
+      "options": [
+        "lisais",
+        "lisait",
+        "lisaient"
+      ],
+      "answer": "lisais",
+      "why": "imparfait de lire: je lisais, tu lisais, il lisait, nous lisions, vous lisiez, ils lisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-034",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "On ___",
+      "hint": "lire · imparfait",
+      "options": [
+        "lisait",
+        "lisaient",
+        "lisais"
+      ],
+      "answer": "lisait",
+      "why": "imparfait de lire: je lisais, tu lisais, il lisait, nous lisions, vous lisiez, ils lisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-035",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "lire · imparfait",
+      "options": [
+        "lisiez",
+        "lisions",
+        "lisait"
+      ],
+      "answer": "lisions",
+      "why": "imparfait de lire: je lisais, tu lisais, il lisait, nous lisions, vous lisiez, ils lisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-036",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "lire · imparfait",
+      "options": [
+        "lisiez",
+        "lisais",
+        "lisaient"
+      ],
+      "answer": "lisaient",
+      "why": "imparfait de lire: je lisais, tu lisais, il lisait, nous lisions, vous lisiez, ils lisaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-037",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "J'___",
+      "hint": "écrire · imparfait",
+      "options": [
+        "écrivaient",
+        "écriviez",
+        "écrivais"
+      ],
+      "answer": "écrivais",
+      "why": "imparfait de écrire: j'écrivais, tu écrivais, il écrivait, nous écrivions, vous écriviez, ils écrivaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-038",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Il ___",
+      "hint": "écrire · imparfait",
+      "options": [
+        "écriviez",
+        "écrivait",
+        "écrivaient"
+      ],
+      "answer": "écrivait",
+      "why": "imparfait de écrire: j'écrivais, tu écrivais, il écrivait, nous écrivions, vous écriviez, ils écrivaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-039",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "écrire · imparfait",
+      "options": [
+        "écrivaient",
+        "écrivions",
+        "écrivais"
+      ],
+      "answer": "écrivions",
+      "why": "imparfait de écrire: j'écrivais, tu écrivais, il écrivait, nous écrivions, vous écriviez, ils écrivaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-040",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Ils ___",
+      "hint": "écrire · imparfait",
+      "options": [
+        "écrivaient",
+        "écrivions",
+        "écrivait"
+      ],
+      "answer": "écrivaient",
+      "why": "imparfait de écrire: j'écrivais, tu écrivais, il écrivait, nous écrivions, vous écriviez, ils écrivaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-041",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Je ___",
+      "hint": "manger · imparfait",
+      "options": [
+        "mangions",
+        "mangeaient",
+        "mangeais"
+      ],
+      "answer": "mangeais",
+      "why": "imparfait de manger: je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-042",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "manger · imparfait",
+      "options": [
+        "mangeais",
+        "mangeait",
+        "mangions"
+      ],
+      "answer": "mangeais",
+      "why": "imparfait de manger: je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-043",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "On ___",
+      "hint": "manger · imparfait",
+      "options": [
+        "mangiez",
+        "mangeais",
+        "mangeait"
+      ],
+      "answer": "mangeait",
+      "why": "imparfait de manger: je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-044",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "manger · imparfait",
+      "options": [
+        "mangeais",
+        "mangions",
+        "mangiez"
+      ],
+      "answer": "mangiez",
+      "why": "imparfait de manger: je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-045",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Tu ___",
+      "hint": "commencer · imparfait",
+      "options": [
+        "commençaient",
+        "commenciez",
+        "commençais"
+      ],
+      "answer": "commençais",
+      "why": "imparfait de commencer: je commençais, tu commençais, il commençait, nous commencions, vous commenciez, ils commençaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-046",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Il ___",
+      "hint": "commencer · imparfait",
+      "options": [
+        "commençait",
+        "commençais",
+        "commencions"
+      ],
+      "answer": "commençait",
+      "why": "imparfait de commencer: je commençais, tu commençais, il commençait, nous commencions, vous commenciez, ils commençaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-047",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Nous ___",
+      "hint": "commencer · imparfait",
+      "options": [
+        "commençaient",
+        "commencions",
+        "commenciez"
+      ],
+      "answer": "commencions",
+      "why": "imparfait de commencer: je commençais, tu commençais, il commençait, nous commencions, vous commenciez, ils commençaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.imparfait.g-conjugue-048",
+      "conceptId": "fr-b1.u01.imparfait",
+      "prompt": "Vous ___",
+      "hint": "commencer · imparfait",
+      "options": [
+        "commençaient",
+        "commenciez",
+        "commencions"
+      ],
+      "answer": "commenciez",
+      "why": "imparfait de commencer: je commençais, tu commençais, il commençait, nous commencions, vous commenciez, ils commençaient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-001",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Quand j'étais petit, je ___ souvent chez ma grand-mère.",
+      "options": [
+        "allais",
+        "suis allé",
+        "étais allé"
+      ],
+      "answer": "allais",
+      "why": "Hábito en el pasado: imparfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-002",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Je lisais quand le téléphone ___.",
+      "options": [
+        "sonnait",
+        "a sonné",
+        "avait sonné"
+      ],
+      "answer": "a sonné",
+      "why": "Acción puntual que interrumpe otra en curso: passé composé.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-003",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Hier, il ___ froid et il neigeait.",
+      "options": [
+        "faisait",
+        "a fait",
+        "avait fait"
+      ],
+      "answer": "faisait",
+      "why": "Descripción del fondo: imparfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-004",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Soudain, quelqu'un ___ à la porte.",
+      "options": [
+        "frappait",
+        "a frappé",
+        "avait frappé"
+      ],
+      "answer": "a frappé",
+      "why": "Acontecimiento que hace avanzar la historia: passé composé.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.g-relato-001",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "prompt": "Quand je suis arrivé, le film ___ déjà commencé.",
+      "options": [
+        "a",
+        "avait",
+        "était"
+      ],
+      "answer": "avait",
+      "why": "Anterior a otra acción pasada: plus-que-parfait (avait commencé).",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.g-relato-002",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "prompt": "Elle était fatiguée parce qu'elle ___ mal dormi.",
+      "options": [
+        "a",
+        "avait",
+        "aura"
+      ],
+      "answer": "avait",
+      "why": "La causa es anterior: plus-que-parfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-005",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Nous ___ à la plage quand l'orage a éclaté.",
+      "options": [
+        "étions",
+        "avons été",
+        "serons"
+      ],
+      "answer": "étions",
+      "why": "Situación en curso cuando ocurre algo: imparfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-006",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "L'année dernière, j'___ trois fois en Italie.",
+      "options": [
+        "allais",
+        "suis allé",
+        "étais allé"
+      ],
+      "answer": "suis allé",
+      "why": "Hechos contados y terminados: passé composé.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.g-relato-003",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "prompt": "Il m'a rendu le livre que je lui ___ prêté.",
+      "options": [
+        "ai",
+        "avais",
+        "aurais"
+      ],
+      "answer": "avais",
+      "why": "El préstamo es anterior a la devolución: plus-que-parfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-007",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Pendant que je cuisinais, les enfants ___.",
+      "options": [
+        "jouaient",
+        "ont joué",
+        "avaient joué"
+      ],
+      "answer": "jouaient",
+      "why": "Dos acciones en curso a la vez: imparfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-008",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Ce jour-là, j'___ ma femme pour la première fois.",
+      "options": [
+        "rencontrais",
+        "ai rencontré",
+        "avais rencontré"
+      ],
+      "answer": "ai rencontré",
+      "why": "Acontecimiento único: passé composé.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-009",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Avant, on ___ sans téléphone portable.",
+      "options": [
+        "vivait",
+        "a vécu",
+        "avait vécu"
+      ],
+      "answer": "vivait",
+      "why": "Costumbre de una época: imparfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.g-relato-004",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "prompt": "Je n'ai pas pu entrer : j'___ mes clés.",
+      "options": [
+        "oubliais",
+        "avais oublié",
+        "oublierai"
+      ],
+      "answer": "avais oublié",
+      "why": "El olvido es anterior: plus-que-parfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-010",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Il ___ minuit quand nous sommes rentrés.",
+      "options": [
+        "était",
+        "a été",
+        "avait été"
+      ],
+      "answer": "était",
+      "why": "La hora es el decorado: imparfait.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-011",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Tout à coup, la lumière ___.",
+      "options": [
+        "s'éteignait",
+        "s'est éteinte",
+        "s'était éteinte"
+      ],
+      "answer": "s'est éteinte",
+      "why": "Tout à coup anuncia un hecho puntual: passé composé.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.g-relato-005",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "prompt": "Ils ___ déjà partis quand je les ai appelés.",
+      "options": [
+        "sont",
+        "étaient",
+        "seront"
+      ],
+      "answer": "étaient",
+      "why": "Anterior a la llamada: plus-que-parfait con être.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-012",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Elle ___ trois ans à Paris, puis elle est rentrée.",
+      "options": [
+        "habitait",
+        "a habité",
+        "avait habité"
+      ],
+      "answer": "a habité",
+      "why": "Periodo cerrado y delimitado: passé composé.",
+      "game": "relato"
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.g-relato-013",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "prompt": "Le ciel était gris et il ___.",
+      "options": [
+        "pleuvait",
+        "a plu",
+        "avait plu"
+      ],
+      "answer": "pleuvait",
+      "why": "Descripción del tiempo como fondo: imparfait.",
+      "game": "relato"
+    }
+  ]
+}

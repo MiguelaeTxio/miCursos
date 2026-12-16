@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u08",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-001",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Tu vas à Lyon ? — Oui, j'___ vais demain.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "y",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-002",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Des billets ? J'___ ai acheté deux.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "en",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-003",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Tu penses à ton voyage ? — Oui, j'___ pense.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "y",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-004",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Tu as besoin d'aide ? — Oui, j'___ ai besoin.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "en",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-005",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Tu reviens de la gare ? — Oui, j'___ reviens.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "en",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-006",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Tu es déjà allé au Canada ? — Non, je n'___ suis jamais allé.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "y",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-007",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Il parle de ses vacances ? — Oui, il ___ parle tout le temps.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "en",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.pronombres-en-y.g-pronombres-008",
+      "conceptId": "fr-b1.u08.pronombres-en-y",
+      "prompt": "Tu t'intéresses au cinéma ? — Oui, je m'___ intéresse.",
+      "options": [
+        "y",
+        "en"
+      ],
+      "answer": "y",
+      "why": "y: lugar o complemento con à; en: complemento con de o cantidad.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.g-pronombres-001",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "prompt": "Tu me prêtes ton vélo ? — Oui, je ___ prête.",
+      "options": [
+        "te le",
+        "le te",
+        "te lui"
+      ],
+      "answer": "te le",
+      "why": "Orden: me / te / se / nous / vous, luego le / la / les, luego lui / leur, y, en.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.g-pronombres-002",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "prompt": "Tu as donné la lettre à Marie ? — Oui, je ___ ai donnée.",
+      "options": [
+        "la lui",
+        "lui la",
+        "la leur"
+      ],
+      "answer": "la lui",
+      "why": "Orden: me / te / se / nous / vous, luego le / la / les, luego lui / leur, y, en.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.g-pronombres-003",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "prompt": "Il t'a rendu les clés ? — Oui, il ___ a rendues.",
+      "options": [
+        "me les",
+        "les me",
+        "me leur"
+      ],
+      "answer": "me les",
+      "why": "Orden: me / te / se / nous / vous, luego le / la / les, luego lui / leur, y, en.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.g-pronombres-004",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "prompt": "Vous avez envoyé les photos aux enfants ? — Oui, nous ___ avons envoyées.",
+      "options": [
+        "les leur",
+        "leur les",
+        "les lui"
+      ],
+      "answer": "les leur",
+      "why": "Orden: me / te / se / nous / vous, luego le / la / les, luego lui / leur, y, en.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.g-pronombres-005",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "prompt": "Il y a du pain ? — Oui, il ___ a.",
+      "options": [
+        "y en",
+        "en y",
+        "y le"
+      ],
+      "answer": "y en",
+      "why": "Orden: me / te / se / nous / vous, luego le / la / les, luego lui / leur, y, en.",
+      "game": "pronombres"
+    },
+    {
+      "id": "fr-b1.u08.doble-pronombre.g-pronombres-006",
+      "conceptId": "fr-b1.u08.doble-pronombre",
+      "prompt": "Tu m'expliques la règle ? — Je ___ explique.",
+      "options": [
+        "te l'",
+        "l'te",
+        "te la"
+      ],
+      "answer": "te l'",
+      "why": "Orden: me / te / se / nous / vous, luego le / la / les, luego lui / leur, y, en.",
+      "game": "pronombres"
+    }
+  ]
+}

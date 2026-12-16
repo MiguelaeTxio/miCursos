@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u07",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-001",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Bien qu'il ___ malade, il travaille.",
+      "options": [
+        "est",
+        "soit"
+      ],
+      "answer": "soit",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-002",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Même s'il ___ malade, il travaille.",
+      "options": [
+        "est",
+        "soit"
+      ],
+      "answer": "est",
+      "why": "Même si lleva indicativo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-003",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Je t'explique pour que tu ___.",
+      "options": [
+        "comprends",
+        "comprennes"
+      ],
+      "answer": "comprennes",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-004",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Je t'appelle parce que je ___ te parler.",
+      "options": [
+        "veux",
+        "veuille"
+      ],
+      "answer": "veux",
+      "why": "Parce que lleva indicativo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-005",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Partons avant qu'il ___ trop tard.",
+      "options": [
+        "est",
+        "soit"
+      ],
+      "answer": "soit",
+      "why": "Avant que lleva subjuntivo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-006",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Nous sortirons après qu'il ___ parti.",
+      "options": [
+        "sera",
+        "soit"
+      ],
+      "answer": "sera",
+      "why": "Après que lleva indicativo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-007",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Il parle fort afin que tout le monde l'___.",
+      "options": [
+        "entend",
+        "entende"
+      ],
+      "answer": "entende",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-modo-008",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Puisque tu ___ là, aide-moi.",
+      "options": [
+        "es",
+        "sois"
+      ],
+      "answer": "es",
+      "why": "Puisque lleva indicativo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-001",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "___ il pleuvait, nous sommes restés à la maison.",
+      "options": [
+        "Comme",
+        "Donc",
+        "Pourtant"
+      ],
+      "answer": "Comme",
+      "why": "Comme introduce la causa al principio de la frase.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-002",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "J'ai réussi ___ ton aide.",
+      "options": [
+        "grâce à",
+        "à cause de",
+        "malgré"
+      ],
+      "answer": "grâce à",
+      "why": "Causa con resultado positivo: grâce à.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-003",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "Le vol est annulé ___ la grève.",
+      "options": [
+        "grâce à",
+        "à cause de",
+        "pour"
+      ],
+      "answer": "à cause de",
+      "why": "Causa con resultado negativo: à cause de.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-004",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "Il était malade, ___ il n'est pas venu.",
+      "options": [
+        "donc",
+        "puisque",
+        "bien que"
+      ],
+      "answer": "donc",
+      "why": "Consecuencia: donc.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-005",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "___ tu es là, tu peux m'aider.",
+      "options": [
+        "Puisque",
+        "Pourtant",
+        "Afin que"
+      ],
+      "answer": "Puisque",
+      "why": "Puisque: causa que los dos ya conocen.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-006",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "Il a beaucoup travaillé, ___ il est fatigué.",
+      "options": [
+        "c'est pourquoi",
+        "parce que",
+        "malgré"
+      ],
+      "answer": "c'est pourquoi",
+      "why": "Consecuencia: c'est pourquoi.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-conectores-001",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Il est riche ___ il n'est pas heureux.",
+      "options": [
+        "mais",
+        "donc",
+        "car"
+      ],
+      "answer": "mais",
+      "why": "Oposición: mais.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-conectores-002",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "___ la pluie, le match a eu lieu.",
+      "options": [
+        "Malgré",
+        "Grâce à",
+        "Bien que"
+      ],
+      "answer": "Malgré",
+      "why": "Malgré + sustantivo.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-conectores-003",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Il a étudié ; ___, il a raté l'examen.",
+      "options": [
+        "pourtant",
+        "donc",
+        "ainsi"
+      ],
+      "answer": "pourtant",
+      "why": "Pourtant: resultado contrario al esperado.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-conectores-004",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "Moi, j'adore la mer, ___ mon mari préfère la montagne.",
+      "options": [
+        "alors que",
+        "parce que",
+        "pour que"
+      ],
+      "answer": "alors que",
+      "why": "Alors que contrapone dos hechos.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-conectores-005",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "___ il soit tard, je continue.",
+      "options": [
+        "Bien qu'",
+        "Même s'",
+        "Puisqu'"
+      ],
+      "answer": "Bien qu'",
+      "why": "Bien que + subjuntivo (soit).",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.g-conectores-006",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "prompt": "___ il fait froid, je sors.",
+      "options": [
+        "Même s'",
+        "Bien qu'",
+        "Malgré"
+      ],
+      "answer": "Même s'",
+      "why": "Même si + indicativo (fait).",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.finalidad.g-conectores-001",
+      "conceptId": "fr-b1.u07.finalidad",
+      "prompt": "Je me lève tôt ___ arriver à l'heure.",
+      "options": [
+        "pour",
+        "pour que",
+        "parce que"
+      ],
+      "answer": "pour",
+      "why": "Mismo sujeto: pour + infinitivo.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.finalidad.g-conectores-002",
+      "conceptId": "fr-b1.u07.finalidad",
+      "prompt": "Je parle lentement ___ tu comprennes.",
+      "options": [
+        "pour",
+        "pour que",
+        "puisque"
+      ],
+      "answer": "pour que",
+      "why": "Sujetos distintos: pour que + subjuntivo.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.finalidad.g-conectores-003",
+      "conceptId": "fr-b1.u07.finalidad",
+      "prompt": "Il économise ___ acheter une voiture.",
+      "options": [
+        "afin d'",
+        "afin qu'",
+        "à cause d'"
+      ],
+      "answer": "afin d'",
+      "why": "Afin de + infinitivo (d' ante vocal).",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.g-conectores-007",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "prompt": "Je ne viens pas ___ je suis malade.",
+      "options": [
+        "parce que",
+        "donc",
+        "malgré"
+      ],
+      "answer": "parce que",
+      "why": "Parce que introduce la causa.",
+      "game": "conectores"
+    }
+  ]
+}

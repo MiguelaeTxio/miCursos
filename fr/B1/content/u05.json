@@ -1,0 +1,859 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u05",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-001",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "être · subjonctif",
+      "options": [
+        "soyons",
+        "sois",
+        "soit"
+      ],
+      "answer": "sois",
+      "why": "subjonctif de être: je sois, tu sois, il soit, nous soyons, vous soyez, ils soient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-002",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'il ___",
+      "hint": "être · subjonctif",
+      "options": [
+        "soit",
+        "soyez",
+        "sois"
+      ],
+      "answer": "soit",
+      "why": "subjonctif de être: je sois, tu sois, il soit, nous soyons, vous soyez, ils soient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-003",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "être · subjonctif",
+      "options": [
+        "soyons",
+        "soit",
+        "soyez"
+      ],
+      "answer": "soyez",
+      "why": "subjonctif de être: je sois, tu sois, il soit, nous soyons, vous soyez, ils soient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-004",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "être · subjonctif",
+      "options": [
+        "soyez",
+        "soient",
+        "soyons"
+      ],
+      "answer": "soient",
+      "why": "subjonctif de être: je sois, tu sois, il soit, nous soyons, vous soyez, ils soient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-005",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "avoir · subjonctif",
+      "options": [
+        "aie",
+        "ayez",
+        "aies"
+      ],
+      "answer": "aies",
+      "why": "subjonctif de avoir: j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-006",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'il ___",
+      "hint": "avoir · subjonctif",
+      "options": [
+        "ayez",
+        "aie",
+        "ait"
+      ],
+      "answer": "ait",
+      "why": "subjonctif de avoir: j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-007",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que nous ___",
+      "hint": "avoir · subjonctif",
+      "options": [
+        "aie",
+        "ayez",
+        "ayons"
+      ],
+      "answer": "ayons",
+      "why": "subjonctif de avoir: j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-008",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "avoir · subjonctif",
+      "options": [
+        "ayons",
+        "ayez",
+        "aient"
+      ],
+      "answer": "aient",
+      "why": "subjonctif de avoir: j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-009",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que j'___",
+      "hint": "aller · subjonctif",
+      "options": [
+        "alliez",
+        "aille",
+        "ailles"
+      ],
+      "answer": "aille",
+      "why": "subjonctif de aller: j'aille, tu ailles, il aille, nous allions, vous alliez, ils aillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-010",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que nous ___",
+      "hint": "aller · subjonctif",
+      "options": [
+        "allions",
+        "aille",
+        "ailles"
+      ],
+      "answer": "allions",
+      "why": "subjonctif de aller: j'aille, tu ailles, il aille, nous allions, vous alliez, ils aillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-011",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "aller · subjonctif",
+      "options": [
+        "allions",
+        "alliez",
+        "aille"
+      ],
+      "answer": "alliez",
+      "why": "subjonctif de aller: j'aille, tu ailles, il aille, nous allions, vous alliez, ils aillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-012",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'elles ___",
+      "hint": "aller · subjonctif",
+      "options": [
+        "alliez",
+        "allions",
+        "aillent"
+      ],
+      "answer": "aillent",
+      "why": "subjonctif de aller: j'aille, tu ailles, il aille, nous allions, vous alliez, ils aillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-013",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'on ___",
+      "hint": "faire · subjonctif",
+      "options": [
+        "fassions",
+        "fasse",
+        "fassiez"
+      ],
+      "answer": "fasse",
+      "why": "subjonctif de faire: je fasse, tu fasses, il fasse, nous fassions, vous fassiez, ils fassent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-014",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que nous ___",
+      "hint": "faire · subjonctif",
+      "options": [
+        "fasses",
+        "fassent",
+        "fassions"
+      ],
+      "answer": "fassions",
+      "why": "subjonctif de faire: je fasse, tu fasses, il fasse, nous fassions, vous fassiez, ils fassent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-015",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "faire · subjonctif",
+      "options": [
+        "fasse",
+        "fassiez",
+        "fasses"
+      ],
+      "answer": "fassiez",
+      "why": "subjonctif de faire: je fasse, tu fasses, il fasse, nous fassions, vous fassiez, ils fassent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-016",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "faire · subjonctif",
+      "options": [
+        "fasses",
+        "fassions",
+        "fassent"
+      ],
+      "answer": "fassent",
+      "why": "subjonctif de faire: je fasse, tu fasses, il fasse, nous fassions, vous fassiez, ils fassent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-017",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que je ___",
+      "hint": "pouvoir · subjonctif",
+      "options": [
+        "puisse",
+        "puissent",
+        "puissiez"
+      ],
+      "answer": "puisse",
+      "why": "subjonctif de pouvoir: je puisse, tu puisses, il puisse, nous puissions, vous puissiez, ils puissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-018",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'on ___",
+      "hint": "pouvoir · subjonctif",
+      "options": [
+        "puissent",
+        "puisse",
+        "puissiez"
+      ],
+      "answer": "puisse",
+      "why": "subjonctif de pouvoir: je puisse, tu puisses, il puisse, nous puissions, vous puissiez, ils puissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-019",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que nous ___",
+      "hint": "pouvoir · subjonctif",
+      "options": [
+        "puisse",
+        "puissions",
+        "puissiez"
+      ],
+      "answer": "puissions",
+      "why": "subjonctif de pouvoir: je puisse, tu puisses, il puisse, nous puissions, vous puissiez, ils puissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-020",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "pouvoir · subjonctif",
+      "options": [
+        "puisses",
+        "puissent",
+        "puissions"
+      ],
+      "answer": "puissent",
+      "why": "subjonctif de pouvoir: je puisse, tu puisses, il puisse, nous puissions, vous puissiez, ils puissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-021",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que je ___",
+      "hint": "savoir · subjonctif",
+      "options": [
+        "sache",
+        "saches",
+        "sachiez"
+      ],
+      "answer": "sache",
+      "why": "subjonctif de savoir: je sache, tu saches, il sache, nous sachions, vous sachiez, ils sachent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-022",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "savoir · subjonctif",
+      "options": [
+        "sachiez",
+        "sachions",
+        "saches"
+      ],
+      "answer": "saches",
+      "why": "subjonctif de savoir: je sache, tu saches, il sache, nous sachions, vous sachiez, ils sachent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-023",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'il ___",
+      "hint": "savoir · subjonctif",
+      "options": [
+        "sachions",
+        "saches",
+        "sache"
+      ],
+      "answer": "sache",
+      "why": "subjonctif de savoir: je sache, tu saches, il sache, nous sachions, vous sachiez, ils sachent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-024",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "savoir · subjonctif",
+      "options": [
+        "sachions",
+        "sache",
+        "sachiez"
+      ],
+      "answer": "sachiez",
+      "why": "subjonctif de savoir: je sache, tu saches, il sache, nous sachions, vous sachiez, ils sachent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-025",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "vouloir · subjonctif",
+      "options": [
+        "veuille",
+        "veuilles",
+        "vouliez"
+      ],
+      "answer": "veuilles",
+      "why": "subjonctif de vouloir: je veuille, tu veuilles, il veuille, nous voulions, vous vouliez, ils veuillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-026",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'elle ___",
+      "hint": "vouloir · subjonctif",
+      "options": [
+        "vouliez",
+        "veuille",
+        "veuillent"
+      ],
+      "answer": "veuille",
+      "why": "subjonctif de vouloir: je veuille, tu veuilles, il veuille, nous voulions, vous vouliez, ils veuillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-027",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "vouloir · subjonctif",
+      "options": [
+        "veuillent",
+        "vouliez",
+        "veuilles"
+      ],
+      "answer": "vouliez",
+      "why": "subjonctif de vouloir: je veuille, tu veuilles, il veuille, nous voulions, vous vouliez, ils veuillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-028",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "vouloir · subjonctif",
+      "options": [
+        "veuillent",
+        "veuilles",
+        "vouliez"
+      ],
+      "answer": "veuillent",
+      "why": "subjonctif de vouloir: je veuille, tu veuilles, il veuille, nous voulions, vous vouliez, ils veuillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-029",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "venir · subjonctif",
+      "options": [
+        "vienne",
+        "viennes",
+        "venions"
+      ],
+      "answer": "viennes",
+      "why": "subjonctif de venir: je vienne, tu viennes, il vienne, nous venions, vous veniez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-030",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'il ___",
+      "hint": "venir · subjonctif",
+      "options": [
+        "vienne",
+        "viennent",
+        "venions"
+      ],
+      "answer": "vienne",
+      "why": "subjonctif de venir: je vienne, tu viennes, il vienne, nous venions, vous veniez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-031",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "venir · subjonctif",
+      "options": [
+        "vienne",
+        "venions",
+        "veniez"
+      ],
+      "answer": "veniez",
+      "why": "subjonctif de venir: je vienne, tu viennes, il vienne, nous venions, vous veniez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-032",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "venir · subjonctif",
+      "options": [
+        "viennes",
+        "viennent",
+        "vienne"
+      ],
+      "answer": "viennent",
+      "why": "subjonctif de venir: je vienne, tu viennes, il vienne, nous venions, vous veniez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-033",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "prendre · subjonctif",
+      "options": [
+        "prenions",
+        "prennent",
+        "prennes"
+      ],
+      "answer": "prennes",
+      "why": "subjonctif de prendre: je prenne, tu prennes, il prenne, nous prenions, vous preniez, ils prennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-034",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'elle ___",
+      "hint": "prendre · subjonctif",
+      "options": [
+        "prenions",
+        "prenne",
+        "prennes"
+      ],
+      "answer": "prenne",
+      "why": "subjonctif de prendre: je prenne, tu prennes, il prenne, nous prenions, vous preniez, ils prennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-035",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "prendre · subjonctif",
+      "options": [
+        "prennes",
+        "preniez",
+        "prennent"
+      ],
+      "answer": "preniez",
+      "why": "subjonctif de prendre: je prenne, tu prennes, il prenne, nous prenions, vous preniez, ils prennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-036",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'elles ___",
+      "hint": "prendre · subjonctif",
+      "options": [
+        "prenions",
+        "prennent",
+        "preniez"
+      ],
+      "answer": "prennent",
+      "why": "subjonctif de prendre: je prenne, tu prennes, il prenne, nous prenions, vous preniez, ils prennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-037",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que je ___",
+      "hint": "finir · subjonctif",
+      "options": [
+        "finisses",
+        "finissions",
+        "finisse"
+      ],
+      "answer": "finisse",
+      "why": "subjonctif de finir: je finisse, tu finisses, il finisse, nous finissions, vous finissiez, ils finissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-038",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'on ___",
+      "hint": "finir · subjonctif",
+      "options": [
+        "finissent",
+        "finisses",
+        "finisse"
+      ],
+      "answer": "finisse",
+      "why": "subjonctif de finir: je finisse, tu finisses, il finisse, nous finissions, vous finissiez, ils finissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-039",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que nous ___",
+      "hint": "finir · subjonctif",
+      "options": [
+        "finisses",
+        "finissent",
+        "finissions"
+      ],
+      "answer": "finissions",
+      "why": "subjonctif de finir: je finisse, tu finisses, il finisse, nous finissions, vous finissiez, ils finissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-040",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que vous ___",
+      "hint": "finir · subjonctif",
+      "options": [
+        "finissiez",
+        "finisses",
+        "finisse"
+      ],
+      "answer": "finissiez",
+      "why": "subjonctif de finir: je finisse, tu finisses, il finisse, nous finissions, vous finissiez, ils finissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-041",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que je ___",
+      "hint": "partir · subjonctif",
+      "options": [
+        "parte",
+        "partions",
+        "partiez"
+      ],
+      "answer": "parte",
+      "why": "subjonctif de partir: je parte, tu partes, il parte, nous partions, vous partiez, ils partent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-042",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que tu ___",
+      "hint": "partir · subjonctif",
+      "options": [
+        "partiez",
+        "partes",
+        "partions"
+      ],
+      "answer": "partes",
+      "why": "subjonctif de partir: je parte, tu partes, il parte, nous partions, vous partiez, ils partent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-043",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'il ___",
+      "hint": "partir · subjonctif",
+      "options": [
+        "parte",
+        "partent",
+        "partes"
+      ],
+      "answer": "parte",
+      "why": "subjonctif de partir: je parte, tu partes, il parte, nous partions, vous partiez, ils partent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-044",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'ils ___",
+      "hint": "partir · subjonctif",
+      "options": [
+        "partent",
+        "partiez",
+        "parte"
+      ],
+      "answer": "partent",
+      "why": "subjonctif de partir: je parte, tu partes, il parte, nous partions, vous partiez, ils partent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-045",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que je ___",
+      "hint": "parler · subjonctif",
+      "options": [
+        "parle",
+        "parlions",
+        "parliez"
+      ],
+      "answer": "parle",
+      "why": "subjonctif de parler: je parle, tu parles, il parle, nous parlions, vous parliez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-046",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'il ___",
+      "hint": "parler · subjonctif",
+      "options": [
+        "parle",
+        "parlions",
+        "parliez"
+      ],
+      "answer": "parle",
+      "why": "subjonctif de parler: je parle, tu parles, il parle, nous parlions, vous parliez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-047",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut que nous ___",
+      "hint": "parler · subjonctif",
+      "options": [
+        "parles",
+        "parle",
+        "parlions"
+      ],
+      "answer": "parlions",
+      "why": "subjonctif de parler: je parle, tu parles, il parle, nous parlions, vous parliez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-048",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "prompt": "Il faut qu'elles ___",
+      "hint": "parler · subjonctif",
+      "options": [
+        "parle",
+        "parlions",
+        "parlent"
+      ],
+      "answer": "parlent",
+      "why": "subjonctif de parler: je parle, tu parles, il parle, nous parlions, vous parliez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-001",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je pense qu'il ___ raison.",
+      "options": [
+        "a",
+        "ait"
+      ],
+      "answer": "a",
+      "why": "Indicativo tras opinión afirmativa, certeza o espérer.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-002",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je ne pense pas qu'il ___ raison.",
+      "options": [
+        "a",
+        "ait"
+      ],
+      "answer": "ait",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-003",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Il faut que tu ___ à l'heure.",
+      "options": [
+        "es",
+        "sois"
+      ],
+      "answer": "sois",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-004",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je suis sûr qu'elle ___ venir.",
+      "options": [
+        "peut",
+        "puisse"
+      ],
+      "answer": "peut",
+      "why": "Indicativo tras opinión afirmativa, certeza o espérer.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-005",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je doute qu'elle ___ venir.",
+      "options": [
+        "peut",
+        "puisse"
+      ],
+      "answer": "puisse",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-006",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je veux que vous ___ attention.",
+      "options": [
+        "faites",
+        "fassiez"
+      ],
+      "answer": "fassiez",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-007",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "J'espère que tu ___ bien.",
+      "options": [
+        "vas",
+        "ailles"
+      ],
+      "answer": "vas",
+      "why": "Indicativo tras opinión afirmativa, certeza o espérer.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-008",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je suis content que tu ___ là.",
+      "options": [
+        "es",
+        "sois"
+      ],
+      "answer": "sois",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-009",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Il est évident qu'il ___ fatigué.",
+      "options": [
+        "est",
+        "soit"
+      ],
+      "answer": "est",
+      "why": "Indicativo tras opinión afirmativa, certeza o espérer.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-010",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "J'ai peur qu'il ne ___ pas le temps.",
+      "options": [
+        "a",
+        "ait"
+      ],
+      "answer": "ait",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-011",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Je crois qu'ils ___ la vérité.",
+      "options": [
+        "savent",
+        "sachent"
+      ],
+      "answer": "savent",
+      "why": "Indicativo tras opinión afirmativa, certeza o espérer.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-012",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Crois-tu qu'ils ___ la vérité ?",
+      "options": [
+        "savent",
+        "sachent"
+      ],
+      "answer": "sachent",
+      "why": "Opinión en pregunta con inversión: subjuntivo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-013",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Il est possible qu'il ___ demain.",
+      "options": [
+        "vient",
+        "vienne"
+      ],
+      "answer": "vienne",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-014",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Il est probable qu'il ___ demain.",
+      "options": [
+        "viendra",
+        "vienne"
+      ],
+      "answer": "viendra",
+      "why": "Il est probable que lleva indicativo.",
+      "game": "modo"
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.g-modo-015",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "prompt": "Ma mère aimerait que je ___ médecin.",
+      "options": [
+        "deviens",
+        "devienne"
+      ],
+      "answer": "devienne",
+      "why": "Subjuntivo tras obligación, voluntad, sentimiento, duda o bien que / pour que.",
+      "game": "modo"
+    }
+  ]
+}

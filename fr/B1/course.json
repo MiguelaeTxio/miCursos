@@ -1,0 +1,988 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-b1",
+  "language": "fr",
+  "instructionLanguage": "es",
+  "level": "B1",
+  "version": 1,
+  "title": "Francés B1 (MCER)",
+  "content": [
+    {
+      "unitId": "fr-b1.u01",
+      "path": "fr/B1/content/u01.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b1.u02",
+      "path": "fr/B1/content/u02.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b1.u04",
+      "path": "fr/B1/content/u04.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b1.u05",
+      "path": "fr/B1/content/u05.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b1.u07",
+      "path": "fr/B1/content/u07.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b1.u08",
+      "path": "fr/B1/content/u08.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b1.u12",
+      "path": "fr/B1/content/u12.json",
+      "version": 1
+    }
+  ],
+  "games": [
+    {
+      "id": "conjugue",
+      "title": "Conjuga al vuelo",
+      "icon": "🔁",
+      "description": "Sale un sujeto con el infinitivo encima y eliges la forma: imparfait, conditionnel, subjonctif, futur",
+      "pace": "quick"
+    },
+    {
+      "id": "relato",
+      "title": "¿Imparfait o passé composé?",
+      "icon": "📖",
+      "description": "Eliges el tiempo que pide el relato",
+      "pace": "read"
+    },
+    {
+      "id": "modo",
+      "title": "¿Indicativo o subjuntivo?",
+      "icon": "🤔",
+      "description": "Eliges la forma del verbo según lo que va delante",
+      "pace": "read"
+    },
+    {
+      "id": "pronombres",
+      "title": "Dont, lequel, en, y…",
+      "icon": "👉",
+      "description": "Eliges el relativo o el pronombre que falta",
+      "pace": "read"
+    },
+    {
+      "id": "conectores",
+      "title": "Conectores",
+      "icon": "🔗",
+      "description": "Eliges el conector que da sentido a la frase",
+      "pace": "read"
+    }
+  ],
+  "teaching": {
+    "languageName": "francés",
+    "voiceLocale": "fr-FR",
+    "examReference": "el DELF B1",
+    "comprehensionQuestionsIn": "target"
+  },
+  "sources": [
+    {
+      "id": "cefr-cv-2020",
+      "title": "Consejo de Europa, Common European Framework of Reference for Languages — Companion volume (2020)",
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "id": "eaquals-ciep-2015",
+      "title": "Eaquals y CIEP, Inventaire linguistique des contenus clés des niveaux du CECRL (2015), anexo E",
+      "url": "https://www.eaquals.org/wp-content/uploads/Inventaire_ONLINE_full.pdf"
+    },
+    {
+      "id": "tomatti-unlp",
+      "title": "Teresa Tomatti, Écrire comme on parle. Précis d'initiation à la transcription phonétique (UNLP, Libros de Cátedra)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2796/7889/12401-1"
+    }
+  ],
+  "units": [
+    {
+      "id": "fr-b1.u01",
+      "number": 1,
+      "title": "Contar recuerdos y anécdotas",
+      "canDo": [
+        {
+          "text": "Puedo narrar con detalle una experiencia, describiendo mis sentimientos y reacciones.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo contar una historia o el argumento de un libro o una película.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u01.imparfait",
+          "type": "grammar",
+          "title": "Formación y usos del imparfait",
+          "explanation": "Raíz de nous en presente + -ais, -ais, -ait, -ions, -iez, -aient (nous finissons → je finissais); solo être es irregular (j'étais). Describe el decorado, los hábitos y lo que estaba en curso.",
+          "examples": [
+            "Quand j'étais petit, nous habitions à la campagne.",
+            "Il pleuvait et les gens attendaient le bus."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u01.passe-compose-imparfait",
+          "type": "grammar",
+          "title": "Passé composé e imparfait en el relato",
+          "explanation": "El passé composé hace avanzar la historia (acciones puntuales, terminadas); el imparfait da el fondo y las circunstancias. Una acción en curso (imparfait) puede ser interrumpida por otra (passé composé).",
+          "examples": [
+            "Je lisais quand le téléphone a sonné.",
+            "Il faisait beau, alors nous sommes sortis."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u01.plus-que-parfait",
+          "type": "grammar",
+          "title": "Plus-que-parfait",
+          "explanation": "Imparfait de avoir o être + participio: una acción anterior a otra pasada.",
+          "examples": [
+            "Quand je suis arrivé, le film avait déjà commencé.",
+            "Elle était partie avant midi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u01.marcadores-relato",
+          "type": "communication",
+          "title": "Organizar un relato",
+          "explanation": "Para situar y encadenar: un jour, ce jour-là, la veille, le lendemain, soudain, tout à coup, au bout de, finalement.",
+          "examples": [
+            "Ce jour-là, il neigeait. Soudain, j'ai entendu un bruit.",
+            "Le lendemain, nous sommes repartis."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u01.liaison-facultativa",
+          "type": "phonetics",
+          "title": "Liaison facultativa",
+          "explanation": "Además de las obligatorias del A2, hay liaisons que se hacen en un registro cuidado y se omiten en la conversación: tras los auxiliares y tras pas (je suis‿allé, pas‿encore). Nunca tras et.",
+          "examples": [
+            "Je suis‿allé au marché.",
+            "Il n'est pas‿encore arrivé."
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02",
+      "number": 2,
+      "title": "Personas, carácter y relaciones",
+      "canDo": [
+        {
+          "text": "Puedo describir a una persona, su carácter y la relación que tengo con ella.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo hablar de los sentimientos que despierta una persona o una situación.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u02.caracter",
+          "type": "vocabulary",
+          "title": "Describir el carácter y el físico",
+          "explanation": "Adjetivos de carácter (généreux, têtu, timide, drôle, jaloux…) con su femenino, y relaciones (s'entendre bien avec, se disputer, tomber amoureux).",
+          "examples": [
+            "Mon frère est têtu mais très généreux.",
+            "Je m'entends bien avec ma belle-sœur."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u02.relativo-dont",
+          "type": "grammar",
+          "title": "El relativo dont",
+          "explanation": "Sustituye a un complemento con de: parler de, avoir besoin de, être fier de, el complemento de un sustantivo.",
+          "examples": [
+            "C'est l'ami dont je t'ai parlé.",
+            "Voici le livre dont j'ai besoin."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u02.relativos-compuestos",
+          "type": "grammar",
+          "title": "Relativos compuestos: lequel, auquel, duquel",
+          "explanation": "Tras preposición, para cosas: avec lequel, pour laquelle, auxquels (à + lesquels), près duquel (de + lequel).",
+          "examples": [
+            "La raison pour laquelle je suis venu…",
+            "Le projet auquel je travaille est passionnant."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u02.concordancia-avoir",
+          "type": "grammar",
+          "title": "Concordancia del participio con avoir",
+          "explanation": "Con avoir el participio no concuerda con el sujeto, pero sí con el complemento directo cuando va delante (pronombre o que).",
+          "examples": [
+            "Ces photos, je les ai prises à Rome.",
+            "La lettre que j'ai écrite est partie."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u02.e-caduca",
+          "type": "phonetics",
+          "title": "La e caduca",
+          "explanation": "La e sin acento de je, le, me, petit… se suele callar cuando solo hay una consonante delante (sam(e)di, je n(e) sais pas) y se pronuncia para no juntar tres consonantes (vendredi).",
+          "examples": [
+            "Je n(e) sais pas.",
+            "Un p(e)tit café, s'il te plaît."
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03",
+      "number": 3,
+      "title": "El trabajo y la vida profesional",
+      "canDo": [
+        {
+          "text": "Puedo hablar de mi experiencia profesional y de mi trabajo.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo escribir una carta o un correo formal sencillo para pedir o dar información.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u03.mundo-laboral",
+          "type": "vocabulary",
+          "title": "El mundo del trabajo",
+          "explanation": "un CV, un entretien d'embauche, un contrat, un salaire, être embauché, démissionner, un stage, les congés, travailler à temps plein / partiel.",
+          "examples": [
+            "J'ai passé un entretien d'embauche hier.",
+            "Elle fait un stage de six mois."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u03.gerondif",
+          "type": "grammar",
+          "title": "El gérondif",
+          "explanation": "en + participio presente (raíz de nous + -ant): expresa simultaneidad o la manera. Tres irregulares: étant, ayant, sachant.",
+          "examples": [
+            "J'ai trouvé ce travail en lisant le journal.",
+            "Il chante en travaillant."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u03.nominalizacion",
+          "type": "grammar",
+          "title": "Nominalización de verbos",
+          "explanation": "Pasar del verbo al sustantivo (-tion, -ment, -age, -ure): recruter → le recrutement, embaucher → l'embauche, signer → la signature. Muy usada en títulos y escritos formales.",
+          "examples": [
+            "La signature du contrat aura lieu lundi.",
+            "Le recrutement commence en mars."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u03.carta-formal",
+          "type": "communication",
+          "title": "La carta formal",
+          "explanation": "Fórmulas de apertura y cierre: Madame, Monsieur, ; Je me permets de vous écrire… ; Dans l'attente de votre réponse, veuillez agréer mes salutations distinguées.",
+          "examples": [
+            "Madame, Monsieur, je me permets de vous écrire au sujet de l'annonce parue le 3 mai."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04",
+      "number": 4,
+      "title": "Deseos, consejos y propuestas",
+      "canDo": [
+        {
+          "text": "Puedo expresar deseos, esperanzas e intenciones.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo dar consejos y hacer propuestas y responder a ellas.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u04.conditionnel-present",
+          "type": "grammar",
+          "title": "Conditionnel présent",
+          "explanation": "Raíz del futuro + terminaciones del imparfait (je voudrais, tu pourrais, il faudrait). Para pedir con cortesía, aconsejar y expresar un deseo.",
+          "examples": [
+            "J'aimerais voyager au Japon.",
+            "Tu devrais te reposer un peu."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u04.hipotesis-imparfait",
+          "type": "grammar",
+          "title": "Si + imparfait, conditionnel",
+          "explanation": "Para una hipótesis poco probable o imaginaria en el presente: si + imparfait, la consecuencia en conditionnel. Nunca conditionnel detrás de si.",
+          "examples": [
+            "Si j'avais le temps, j'apprendrais le piano.",
+            "Si elle habitait ici, on se verrait plus souvent."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u04.propuesta-si",
+          "type": "communication",
+          "title": "Proponer con si + imparfait",
+          "explanation": "Si on allait… ? Et si on faisait… ? para proponer algo; se responde con Bonne idée !, Pourquoi pas ?, Ça me dit / Ça ne me dit rien.",
+          "examples": [
+            "Et si on allait au cinéma ce soir ?",
+            "Si on partait ce week-end ? — Bonne idée !"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u04.deseos-intenciones",
+          "type": "communication",
+          "title": "Expresar deseos e intenciones",
+          "explanation": "J'ai l'intention de, je compte, j'envisage de, je rêve de, j'espère que + indicativo, je souhaite que + subjuntivo.",
+          "examples": [
+            "J'ai l'intention de changer de travail.",
+            "J'espère que tu viendras."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05",
+      "number": 5,
+      "title": "Obligaciones y sentimientos",
+      "canDo": [
+        {
+          "text": "Puedo expresar sentimientos como la sorpresa, la alegría, la tristeza o el interés, y reaccionar a los de los demás.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo explicar qué hay que hacer y qué es obligatorio.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u05.subjuntivo-formacion",
+          "type": "grammar",
+          "title": "Subjonctif présent",
+          "explanation": "Raíz de ils en presente + -e, -es, -e, -ions, -iez, -ent (qu'ils partent → que je parte). Irregulares frecuentes: être (que je sois), avoir (que j'aie), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache), vouloir (que je veuille).",
+          "examples": [
+            "Il faut que tu fasses tes devoirs.",
+            "Je veux que vous soyez à l'heure."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u05.subjuntivo-usos",
+          "type": "grammar",
+          "title": "Subjuntivo tras obligación, voluntad y sentimiento",
+          "explanation": "Tras il faut que, vouloir que, aimer que, être content / triste / surpris que, avoir peur que, cuando los sujetos son distintos; con el mismo sujeto, infinitivo.",
+          "examples": [
+            "Je suis content que tu sois là.",
+            "Je suis content d'être là."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u05.subjuntivo-indicativo",
+          "type": "grammar",
+          "title": "Subjuntivo o indicativo con verbos de opinión",
+          "explanation": "Je pense que, je crois que, il est sûr que + indicativo; en negativo o con duda (je ne pense pas que, je doute que) + subjuntivo.",
+          "examples": [
+            "Je pense qu'il a raison.",
+            "Je ne pense pas qu'il ait raison."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u05.semiconsonantes",
+          "type": "phonetics",
+          "title": "Semiconsonantes [j], [w], [ɥ]",
+          "explanation": "i, ou y u ante vocal forman una sola sílaba con ella: [j] en pied, travailler; [w] en oui, moi; [ɥ] en huit, nuit. [ɥ] (lui) y [w] (Louis) se distinguen como [y] y [u].",
+          "examples": [
+            "Il est huit heures et demie.",
+            "Oui, c'est lui, pas Louis."
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06",
+      "number": 6,
+      "title": "Contar lo que dicen los demás",
+      "canDo": [
+        {
+          "text": "Puedo transmitir mensajes, instrucciones y lo que ha dicho otra persona.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo resumir y dar mi opinión sobre una noticia o una conversación.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u06.estilo-indirecto",
+          "type": "grammar",
+          "title": "Discurso indirecto en presente",
+          "explanation": "Il dit que + afirmación; il demande si + pregunta sin palabra interrogativa; ce que (qu'est-ce que), ce qui (qu'est-ce qui) y la palabra interrogativa en las demás; de + infinitivo para una orden. Cambian las personas y los posesivos.",
+          "examples": [
+            "Il me demande si je viens.",
+            "Elle me dit de fermer la porte."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u06.verbos-introductores",
+          "type": "vocabulary",
+          "title": "Verbos para introducir lo que se dice",
+          "explanation": "affirmer, expliquer, répondre, ajouter, raconter, annoncer, promettre, se plaindre, conseiller de.",
+          "examples": [
+            "Il explique qu'il a raté le train.",
+            "Elle promet qu'elle rappellera."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u06.resumir",
+          "type": "communication",
+          "title": "Reformular y resumir",
+          "explanation": "Autrement dit, c'est-à-dire, en résumé, bref, si je comprends bien, en gros.",
+          "examples": [
+            "Si je comprends bien, tu ne viens pas ?",
+            "Bref, tout s'est bien passé."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07",
+      "number": 7,
+      "title": "Argumentar: causa, consecuencia y oposición",
+      "canDo": [
+        {
+          "text": "Puedo explicar brevemente las razones de mis opiniones y planes.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo dar mi opinión en una discusión informal y mostrar acuerdo o desacuerdo.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u07.causa-consecuencia",
+          "type": "grammar",
+          "title": "Causa y consecuencia",
+          "explanation": "Causa: parce que, puisque (causa conocida), comme (al principio), grâce à (positiva), à cause de (negativa). Consecuencia: donc, alors, c'est pourquoi, si bien que.",
+          "examples": [
+            "Comme il pleuvait, nous sommes restés.",
+            "J'ai réussi grâce à toi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u07.oposicion-concesion",
+          "type": "grammar",
+          "title": "Oposición y concesión",
+          "explanation": "mais, pourtant, cependant, par contre, alors que, même si + indicativo, bien que + subjuntivo, malgré + sustantivo.",
+          "examples": [
+            "Bien qu'il soit fatigué, il continue.",
+            "Malgré la pluie, nous sommes sortis."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u07.finalidad",
+          "type": "grammar",
+          "title": "Finalidad",
+          "explanation": "pour / afin de + infinitivo con el mismo sujeto; pour que / afin que + subjuntivo con sujetos distintos.",
+          "examples": [
+            "Je travaille pour gagner ma vie.",
+            "Je te l'explique pour que tu comprennes."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u07.opinion-matizada",
+          "type": "communication",
+          "title": "Dar la opinión con matices",
+          "explanation": "Il me semble que, j'ai l'impression que, je suis plutôt d'accord, je ne suis pas tout à fait d'accord, c'est vrai, mais…",
+          "examples": [
+            "Il me semble que c'est trop cher.",
+            "Je ne suis pas tout à fait d'accord avec toi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u07.entonacion-expresiva",
+          "type": "phonetics",
+          "title": "Entonación expresiva",
+          "explanation": "La melodía muestra la emoción: sube y se alarga en la sorpresa (Ah bon ?!), baja con fuerza en la indignación o la evidencia (C'est pas vrai !).",
+          "examples": [
+            "Ah bon ? Tu pars demain ?!",
+            "Mais c'est pas possible !"
+          ],
+          "sourceIds": [
+            "cefr-cv-2020"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u08",
+      "number": 8,
+      "title": "Viajes y alojamiento",
+      "canDo": [
+        {
+          "text": "Puedo resolver la mayoría de situaciones de un viaje.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo hacer una reclamación sencilla.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u08.pronombres-en-y",
+          "type": "grammar",
+          "title": "Los pronombres en e y",
+          "explanation": "y sustituye a un lugar o a un complemento con à (penser à qqch); en, a un complemento con de o a una cantidad.",
+          "examples": [
+            "Tu vas à Lyon ? — Oui, j'y vais demain.",
+            "Des billets ? J'en ai acheté deux."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u08.doble-pronombre",
+          "type": "grammar",
+          "title": "Doble pronombre",
+          "explanation": "Orden: me / te / se / nous / vous + le / la / les + lui / leur + y + en.",
+          "examples": [
+            "Je te le prête.",
+            "Je la lui ai donnée.",
+            "Il y en a beaucoup."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u08.viajes-alojamiento",
+          "type": "vocabulary",
+          "title": "Viajes y alojamiento",
+          "explanation": "réserver, annuler, la demi-pension, une chambre double, le départ, l'arrivée, une correspondance, un retard, être remboursé.",
+          "examples": [
+            "J'ai réservé une chambre double en demi-pension.",
+            "Le train a deux heures de retard."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u08.reclamar",
+          "type": "communication",
+          "title": "Reclamar y expresar descontento",
+          "explanation": "Je voudrais me plaindre de…, ce n'est pas normal que + subjuntivo, je souhaiterais être remboursé, je ne suis pas satisfait de…",
+          "examples": [
+            "Je voudrais me plaindre du bruit.",
+            "Ce n'est pas normal que la chambre ne soit pas prête."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09",
+      "number": 9,
+      "title": "Salud y vida sana",
+      "canDo": [
+        {
+          "text": "Puedo explicar un problema de salud y entender consejos.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo advertir de un peligro y dar recomendaciones.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u09.voz-pasiva",
+          "type": "grammar",
+          "title": "La voz pasiva",
+          "explanation": "être en el tiempo que toque + participio que concuerda con el sujeto; el agente con par.",
+          "examples": [
+            "Le patient a été opéré hier.",
+            "Les résultats seront envoyés par courrier."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u09.adverbios-ment",
+          "type": "grammar",
+          "title": "Adverbios en -ment",
+          "explanation": "Femenino del adjetivo + -ment (doucement, heureusement); adjetivos en -ant / -ent: -amment / -emment (couramment, récemment).",
+          "examples": [
+            "Respirez lentement.",
+            "J'ai récemment changé de médecin."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u09.salud",
+          "type": "vocabulary",
+          "title": "La salud",
+          "explanation": "une ordonnance, un rendez-vous, un traitement, se soigner, guérir, avoir de la fièvre, se faire vacciner, être en forme.",
+          "examples": [
+            "Le médecin m'a fait une ordonnance.",
+            "Il faut se soigner pour guérir vite."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u09.advertir",
+          "type": "communication",
+          "title": "Advertir y recomendar",
+          "explanation": "Attention à…, fais attention de ne pas…, je te conseille de…, il vaut mieux + infinitivo, évite de…",
+          "examples": [
+            "Attention à la marche !",
+            "Il vaut mieux consulter un médecin."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u09.b-v",
+          "type": "phonetics",
+          "title": "[b] y [v]",
+          "explanation": "En francés son dos sonidos distintos: [b] con los labios cerrados, [v] con los dientes sobre el labio inferior. Confundirlos cambia la palabra: bain / vin, boire / voir.",
+          "examples": [
+            "Je voudrais boire un verre de vin.",
+            "Il va bien."
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u10",
+      "number": 10,
+      "title": "Cultura, ocio y críticas",
+      "canDo": [
+        {
+          "text": "Puedo dar mi opinión sobre una película, un libro o un espectáculo.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo describir mis aficiones y lo que me interesa.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u10.puesta-de-relieve",
+          "type": "grammar",
+          "title": "Poner de relieve",
+          "explanation": "C'est… qui / c'est… que para destacar un elemento; ce qui… c'est, ce que… c'est, ce dont… c'est para anunciarlo.",
+          "examples": [
+            "C'est Marie qui a choisi le film.",
+            "Ce que j'aime, c'est la fin."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u10.indefinidos",
+          "type": "grammar",
+          "title": "Pronombres indefinidos",
+          "explanation": "quelqu'un, quelque chose, chacun, certains, plusieurs, n'importe qui / quoi, personne, rien.",
+          "examples": [
+            "Chacun a donné son avis.",
+            "Tu peux choisir n'importe quoi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u10.cultura",
+          "type": "vocabulary",
+          "title": "Cultura y espectáculos",
+          "explanation": "un roman, un réalisateur, une mise en scène, les acteurs, l'intrigue, le dénouement, une critique, émouvant, ennuyeux, décevant.",
+          "examples": [
+            "L'intrigue est passionnante mais la fin est décevante.",
+            "Le réalisateur a reçu un prix."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u10.valorar-obra",
+          "type": "communication",
+          "title": "Valorar una obra",
+          "explanation": "J'ai trouvé ça…, ça m'a beaucoup plu, ça ne m'a pas convaincu, je le recommande, ça vaut le coup / la peine.",
+          "examples": [
+            "Ce film m'a beaucoup plu, je le recommande.",
+            "Franchement, ça ne vaut pas la peine."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u11",
+      "number": 11,
+      "title": "Vivienda, consumo y problemas",
+      "canDo": [
+        {
+          "text": "Puedo explicar un problema y proponer soluciones.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo pedir información sobre un producto o un servicio y comparar.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u11.negaciones-b1",
+          "type": "grammar",
+          "title": "Negaciones del B1",
+          "explanation": "ne… que (solo), ne… aucun(e), ne… ni… ni, ne… nulle part, ne… pas encore.",
+          "examples": [
+            "Je n'ai qu'une heure.",
+            "Il n'a ni voiture ni vélo.",
+            "Je ne le trouve nulle part."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u11.verbos-preposicion",
+          "type": "grammar",
+          "title": "Verbos con preposición",
+          "explanation": "Verbos que rigen à o de: penser à, s'occuper de, se souvenir de, réussir à, commencer à, arrêter de, essayer de, avoir besoin de.",
+          "examples": [
+            "J'ai arrêté de fumer.",
+            "Je m'occupe de la réservation."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u11.vivienda-consumo",
+          "type": "vocabulary",
+          "title": "Vivienda y equipamiento",
+          "explanation": "le loyer, les charges, un propriétaire, un locataire, déménager, une panne, réparer, la garantie, un électroménager.",
+          "examples": [
+            "Le loyer augmente chaque année.",
+            "Le lave-linge est en panne, il est encore sous garantie."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u11.problema-soluciones",
+          "type": "communication",
+          "title": "Exponer un problema y proponer soluciones",
+          "explanation": "Le problème, c'est que…, il faudrait…, on pourrait…, je propose que + subjuntivo, la meilleure solution serait de…",
+          "examples": [
+            "Le problème, c'est que le chauffage ne marche pas.",
+            "On pourrait appeler un technicien."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12",
+      "number": 12,
+      "title": "Estudios, formación y proyectos",
+      "canDo": [
+        {
+          "text": "Puedo presentar un proyecto o un tema y responder a preguntas.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo hablar de mis estudios y de mis planes de formación.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b1.u12.futuro-completo",
+          "type": "grammar",
+          "title": "El futuro simple completo",
+          "explanation": "Infinitivo + -ai, -as, -a, -ons, -ez, -ont; raíces irregulares: venir (viendr-), voir (verr-), pouvoir (pourr-), devoir (devr-), savoir (saur-), vouloir (voudr-), falloir (faudr-).",
+          "examples": [
+            "Je pourrai venir demain.",
+            "Il faudra s'inscrire avant juin."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u12.quand-futuro",
+          "type": "grammar",
+          "title": "Quand y dès que con futuro",
+          "explanation": "Tras quand, dès que, lorsque, aussitôt que, si la acción es futura el verbo va en futuro (en castellano, subjuntivo).",
+          "examples": [
+            "Quand j'aurai mon diplôme, je chercherai du travail.",
+            "Dès que tu arriveras, appelle-moi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u12.educacion",
+          "type": "vocabulary",
+          "title": "Educación y formación",
+          "explanation": "s'inscrire, une formation, un diplôme, une licence, un master, passer / réussir un examen, redoubler, une bourse, la formation continue.",
+          "examples": [
+            "Elle a obtenu une bourse pour son master.",
+            "Il a réussi son examen du premier coup."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u12.presentar-proyecto",
+          "type": "communication",
+          "title": "Presentar un tema o un proyecto",
+          "explanation": "Je vais vous présenter…, d'abord… ensuite… enfin, pour conclure, avez-vous des questions ?",
+          "examples": [
+            "Je vais vous présenter notre projet en trois parties.",
+            "Pour conclure, je vous remercie de votre attention."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b1.u12.ritmo-exposicion",
+          "type": "phonetics",
+          "title": "Ritmo y pausas al exponer",
+          "explanation": "En una presentación se corta el discurso en grupos de sentido, con la voz subiendo al final de cada grupo que no termina y bajando al final de la frase.",
+          "examples": [
+            "D'abord ↗, je vais présenter le contexte ↗, puis nos résultats ↘."
+          ],
+          "sourceIds": [
+            "cefr-cv-2020"
+          ]
+        }
+      ]
+    }
+  ]
+}

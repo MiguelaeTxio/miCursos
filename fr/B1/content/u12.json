@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u12",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-001",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "venir · futur",
+      "options": [
+        "viendras",
+        "viendrez",
+        "viendront"
+      ],
+      "answer": "viendras",
+      "why": "futur de venir: je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-002",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Elle ___",
+      "hint": "venir · futur",
+      "options": [
+        "viendrai",
+        "viendrons",
+        "viendra"
+      ],
+      "answer": "viendra",
+      "why": "futur de venir: je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-003",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "venir · futur",
+      "options": [
+        "viendrons",
+        "viendras",
+        "viendra"
+      ],
+      "answer": "viendrons",
+      "why": "futur de venir: je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-004",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "venir · futur",
+      "options": [
+        "viendront",
+        "viendra",
+        "viendrez"
+      ],
+      "answer": "viendrez",
+      "why": "futur de venir: je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-005",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Je ___",
+      "hint": "voir · futur",
+      "options": [
+        "verras",
+        "verront",
+        "verrai"
+      ],
+      "answer": "verrai",
+      "why": "futur de voir: je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-006",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "voir · futur",
+      "options": [
+        "verras",
+        "verrons",
+        "verrai"
+      ],
+      "answer": "verrons",
+      "why": "futur de voir: je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-007",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "voir · futur",
+      "options": [
+        "verras",
+        "verrez",
+        "verra"
+      ],
+      "answer": "verrez",
+      "why": "futur de voir: je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-008",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Elles ___",
+      "hint": "voir · futur",
+      "options": [
+        "verrai",
+        "verront",
+        "verras"
+      ],
+      "answer": "verront",
+      "why": "futur de voir: je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-009",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Je ___",
+      "hint": "pouvoir · futur",
+      "options": [
+        "pourra",
+        "pourrai",
+        "pourrez"
+      ],
+      "answer": "pourrai",
+      "why": "futur de pouvoir: je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-010",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "pouvoir · futur",
+      "options": [
+        "pourrai",
+        "pourront",
+        "pourrons"
+      ],
+      "answer": "pourrons",
+      "why": "futur de pouvoir: je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-011",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "pouvoir · futur",
+      "options": [
+        "pourrons",
+        "pourrez",
+        "pourrai"
+      ],
+      "answer": "pourrez",
+      "why": "futur de pouvoir: je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-012",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Elles ___",
+      "hint": "pouvoir · futur",
+      "options": [
+        "pourras",
+        "pourront",
+        "pourrez"
+      ],
+      "answer": "pourront",
+      "why": "futur de pouvoir: je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-013",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Je ___",
+      "hint": "devoir · futur",
+      "options": [
+        "devrons",
+        "devrai",
+        "devras"
+      ],
+      "answer": "devrai",
+      "why": "futur de devoir: je devrai, tu devras, il devra, nous devrons, vous devrez, ils devront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-014",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "devoir · futur",
+      "options": [
+        "devrez",
+        "devras",
+        "devrons"
+      ],
+      "answer": "devras",
+      "why": "futur de devoir: je devrai, tu devras, il devra, nous devrons, vous devrez, ils devront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-015",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "On ___",
+      "hint": "devoir · futur",
+      "options": [
+        "devra",
+        "devrons",
+        "devrez"
+      ],
+      "answer": "devra",
+      "why": "futur de devoir: je devrai, tu devras, il devra, nous devrons, vous devrez, ils devront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-016",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "devoir · futur",
+      "options": [
+        "devrez",
+        "devrons",
+        "devrai"
+      ],
+      "answer": "devrez",
+      "why": "futur de devoir: je devrai, tu devras, il devra, nous devrons, vous devrez, ils devront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-017",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "savoir · futur",
+      "options": [
+        "saurez",
+        "sauront",
+        "sauras"
+      ],
+      "answer": "sauras",
+      "why": "futur de savoir: je saurai, tu sauras, il saura, nous saurons, vous saurez, ils sauront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-018",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Il ___",
+      "hint": "savoir · futur",
+      "options": [
+        "sauras",
+        "saura",
+        "sauront"
+      ],
+      "answer": "saura",
+      "why": "futur de savoir: je saurai, tu sauras, il saura, nous saurons, vous saurez, ils sauront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-019",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "savoir · futur",
+      "options": [
+        "saurai",
+        "saurez",
+        "saura"
+      ],
+      "answer": "saurez",
+      "why": "futur de savoir: je saurai, tu sauras, il saura, nous saurons, vous saurez, ils sauront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-020",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Ils ___",
+      "hint": "savoir · futur",
+      "options": [
+        "sauront",
+        "saurons",
+        "saurez"
+      ],
+      "answer": "sauront",
+      "why": "futur de savoir: je saurai, tu sauras, il saura, nous saurons, vous saurez, ils sauront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-021",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "vouloir · futur",
+      "options": [
+        "voudrons",
+        "voudras",
+        "voudra"
+      ],
+      "answer": "voudras",
+      "why": "futur de vouloir: je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-022",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Elle ___",
+      "hint": "vouloir · futur",
+      "options": [
+        "voudra",
+        "voudrons",
+        "voudront"
+      ],
+      "answer": "voudra",
+      "why": "futur de vouloir: je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-023",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "vouloir · futur",
+      "options": [
+        "voudrons",
+        "voudrez",
+        "voudras"
+      ],
+      "answer": "voudrons",
+      "why": "futur de vouloir: je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-024",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Ils ___",
+      "hint": "vouloir · futur",
+      "options": [
+        "voudras",
+        "voudront",
+        "voudra"
+      ],
+      "answer": "voudront",
+      "why": "futur de vouloir: je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-025",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "On ___",
+      "hint": "envoyer · futur",
+      "options": [
+        "enverra",
+        "enverrons",
+        "enverrai"
+      ],
+      "answer": "enverra",
+      "why": "futur de envoyer: j'enverrai, tu enverras, il enverra, nous enverrons, vous enverrez, ils enverront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-026",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "envoyer · futur",
+      "options": [
+        "enverrons",
+        "enverrez",
+        "enverrai"
+      ],
+      "answer": "enverrons",
+      "why": "futur de envoyer: j'enverrai, tu enverras, il enverra, nous enverrons, vous enverrez, ils enverront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-027",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "envoyer · futur",
+      "options": [
+        "enverrai",
+        "enverra",
+        "enverrez"
+      ],
+      "answer": "enverrez",
+      "why": "futur de envoyer: j'enverrai, tu enverras, il enverra, nous enverrons, vous enverrez, ils enverront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-028",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Ils ___",
+      "hint": "envoyer · futur",
+      "options": [
+        "enverrez",
+        "enverront",
+        "enverras"
+      ],
+      "answer": "enverront",
+      "why": "futur de envoyer: j'enverrai, tu enverras, il enverra, nous enverrons, vous enverrez, ils enverront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-029",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "tenir · futur",
+      "options": [
+        "tiendra",
+        "tiendras",
+        "tiendrez"
+      ],
+      "answer": "tiendras",
+      "why": "futur de tenir: je tiendrai, tu tiendras, il tiendra, nous tiendrons, vous tiendrez, ils tiendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-030",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Il ___",
+      "hint": "tenir · futur",
+      "options": [
+        "tiendra",
+        "tiendrez",
+        "tiendrons"
+      ],
+      "answer": "tiendra",
+      "why": "futur de tenir: je tiendrai, tu tiendras, il tiendra, nous tiendrons, vous tiendrez, ils tiendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-031",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "tenir · futur",
+      "options": [
+        "tiendra",
+        "tiendrons",
+        "tiendrai"
+      ],
+      "answer": "tiendrons",
+      "why": "futur de tenir: je tiendrai, tu tiendras, il tiendra, nous tiendrons, vous tiendrez, ils tiendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-032",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "tenir · futur",
+      "options": [
+        "tiendrez",
+        "tiendrons",
+        "tiendrai"
+      ],
+      "answer": "tiendrez",
+      "why": "futur de tenir: je tiendrai, tu tiendras, il tiendra, nous tiendrons, vous tiendrez, ils tiendront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-033",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Je ___",
+      "hint": "courir · futur",
+      "options": [
+        "courrai",
+        "courra",
+        "courrons"
+      ],
+      "answer": "courrai",
+      "why": "futur de courir: je courrai, tu courras, il courra, nous courrons, vous courrez, ils courront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-034",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "courir · futur",
+      "options": [
+        "courrai",
+        "courrons",
+        "courras"
+      ],
+      "answer": "courras",
+      "why": "futur de courir: je courrai, tu courras, il courra, nous courrons, vous courrez, ils courront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-035",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Nous ___",
+      "hint": "courir · futur",
+      "options": [
+        "courrez",
+        "courrons",
+        "courront"
+      ],
+      "answer": "courrons",
+      "why": "futur de courir: je courrai, tu courras, il courra, nous courrons, vous courrez, ils courront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-036",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Elles ___",
+      "hint": "courir · futur",
+      "options": [
+        "courras",
+        "courront",
+        "courrez"
+      ],
+      "answer": "courront",
+      "why": "futur de courir: je courrai, tu courras, il courra, nous courrons, vous courrez, ils courront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-037",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Tu ___",
+      "hint": "recevoir · futur",
+      "options": [
+        "recevrons",
+        "recevra",
+        "recevras"
+      ],
+      "answer": "recevras",
+      "why": "futur de recevoir: je recevrai, tu recevras, il recevra, nous recevrons, vous recevrez, ils recevront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-038",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "On ___",
+      "hint": "recevoir · futur",
+      "options": [
+        "recevra",
+        "recevront",
+        "recevrez"
+      ],
+      "answer": "recevra",
+      "why": "futur de recevoir: je recevrai, tu recevras, il recevra, nous recevrons, vous recevrez, ils recevront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-039",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Vous ___",
+      "hint": "recevoir · futur",
+      "options": [
+        "recevrai",
+        "recevras",
+        "recevrez"
+      ],
+      "answer": "recevrez",
+      "why": "futur de recevoir: je recevrai, tu recevras, il recevra, nous recevrons, vous recevrez, ils recevront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.g-conjugue-040",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "prompt": "Ils ___",
+      "hint": "recevoir · futur",
+      "options": [
+        "recevrai",
+        "recevras",
+        "recevront"
+      ],
+      "answer": "recevront",
+      "why": "futur de recevoir: je recevrai, tu recevras, il recevra, nous recevrons, vous recevrez, ils recevront.",
+      "game": "conjugue"
+    }
+  ]
+}
