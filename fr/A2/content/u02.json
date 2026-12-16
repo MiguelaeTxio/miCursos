@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u02",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u02.verbos-irregulares.e001",
@@ -4825,6 +4825,1184 @@
         "fr-a2.u02.hora-frecuencia"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-001",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "aller",
+      "options": [
+        "allez",
+        "va",
+        "vais"
+      ],
+      "answer": "vais",
+      "why": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-002",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "aller",
+      "options": [
+        "vas",
+        "vais",
+        "allons"
+      ],
+      "answer": "vas",
+      "why": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-003",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elle ___",
+      "hint": "aller",
+      "options": [
+        "va",
+        "vais",
+        "vas"
+      ],
+      "answer": "va",
+      "why": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-004",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "aller",
+      "options": [
+        "allez",
+        "vas",
+        "allons"
+      ],
+      "answer": "allons",
+      "why": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-005",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "aller",
+      "options": [
+        "vont",
+        "allez",
+        "va"
+      ],
+      "answer": "allez",
+      "why": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-006",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "aller",
+      "options": [
+        "vais",
+        "vas",
+        "vont"
+      ],
+      "answer": "vont",
+      "why": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-007",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "venir",
+      "options": [
+        "venez",
+        "viennent",
+        "viens"
+      ],
+      "answer": "viens",
+      "why": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-008",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "venir",
+      "options": [
+        "vient",
+        "venez",
+        "viens"
+      ],
+      "answer": "viens",
+      "why": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-009",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Il ___",
+      "hint": "venir",
+      "options": [
+        "viens",
+        "vient",
+        "venons"
+      ],
+      "answer": "vient",
+      "why": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-010",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "venir",
+      "options": [
+        "venons",
+        "viens",
+        "venez"
+      ],
+      "answer": "venons",
+      "why": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-011",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "venir",
+      "options": [
+        "viens",
+        "viennent",
+        "venez"
+      ],
+      "answer": "venez",
+      "why": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-012",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "venir",
+      "options": [
+        "venons",
+        "venez",
+        "viennent"
+      ],
+      "answer": "viennent",
+      "why": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-013",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "faire",
+      "options": [
+        "faites",
+        "fais",
+        "font"
+      ],
+      "answer": "fais",
+      "why": "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-014",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "faire",
+      "options": [
+        "fait",
+        "fais",
+        "faisons"
+      ],
+      "answer": "fais",
+      "why": "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-015",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "On ___",
+      "hint": "faire",
+      "options": [
+        "fait",
+        "fais",
+        "faisons"
+      ],
+      "answer": "fait",
+      "why": "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-016",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "faire",
+      "options": [
+        "faisons",
+        "faites",
+        "fais"
+      ],
+      "answer": "faisons",
+      "why": "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-017",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "faire",
+      "options": [
+        "fais",
+        "font",
+        "faites"
+      ],
+      "answer": "faites",
+      "why": "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-018",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Ils ___",
+      "hint": "faire",
+      "options": [
+        "font",
+        "faisons",
+        "fais"
+      ],
+      "answer": "font",
+      "why": "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-019",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "vouloir",
+      "options": [
+        "voulez",
+        "veux",
+        "voulons"
+      ],
+      "answer": "veux",
+      "why": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-020",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "vouloir",
+      "options": [
+        "veut",
+        "voulons",
+        "veux"
+      ],
+      "answer": "veux",
+      "why": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-021",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "On ___",
+      "hint": "vouloir",
+      "options": [
+        "voulez",
+        "veux",
+        "veut"
+      ],
+      "answer": "veut",
+      "why": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-022",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "vouloir",
+      "options": [
+        "veut",
+        "veux",
+        "voulons"
+      ],
+      "answer": "voulons",
+      "why": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-023",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "vouloir",
+      "options": [
+        "voulez",
+        "voulons",
+        "veut"
+      ],
+      "answer": "voulez",
+      "why": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-024",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Ils ___",
+      "hint": "vouloir",
+      "options": [
+        "veut",
+        "veulent",
+        "veux"
+      ],
+      "answer": "veulent",
+      "why": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-025",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "pouvoir",
+      "options": [
+        "pouvons",
+        "peux",
+        "peuvent"
+      ],
+      "answer": "peux",
+      "why": "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-026",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "pouvoir",
+      "options": [
+        "peux",
+        "peut",
+        "pouvez"
+      ],
+      "answer": "peux",
+      "why": "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-027",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Il ___",
+      "hint": "pouvoir",
+      "options": [
+        "peut",
+        "pouvons",
+        "peux"
+      ],
+      "answer": "peut",
+      "why": "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-028",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "pouvoir",
+      "options": [
+        "pouvons",
+        "peut",
+        "peuvent"
+      ],
+      "answer": "pouvons",
+      "why": "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-029",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "pouvoir",
+      "options": [
+        "peuvent",
+        "peut",
+        "pouvez"
+      ],
+      "answer": "pouvez",
+      "why": "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-030",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "pouvoir",
+      "options": [
+        "peuvent",
+        "pouvons",
+        "peux"
+      ],
+      "answer": "peuvent",
+      "why": "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-031",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "devoir",
+      "options": [
+        "doit",
+        "devez",
+        "dois"
+      ],
+      "answer": "dois",
+      "why": "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-032",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "devoir",
+      "options": [
+        "devez",
+        "devons",
+        "dois"
+      ],
+      "answer": "dois",
+      "why": "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-033",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elle ___",
+      "hint": "devoir",
+      "options": [
+        "doit",
+        "dois",
+        "doivent"
+      ],
+      "answer": "doit",
+      "why": "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-034",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "devoir",
+      "options": [
+        "doivent",
+        "devons",
+        "doit"
+      ],
+      "answer": "devons",
+      "why": "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-035",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "devoir",
+      "options": [
+        "devez",
+        "devons",
+        "dois"
+      ],
+      "answer": "devez",
+      "why": "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-036",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Ils ___",
+      "hint": "devoir",
+      "options": [
+        "doivent",
+        "devez",
+        "dois"
+      ],
+      "answer": "doivent",
+      "why": "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-037",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "savoir",
+      "options": [
+        "savons",
+        "sais",
+        "savez"
+      ],
+      "answer": "sais",
+      "why": "savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-038",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "savoir",
+      "options": [
+        "savent",
+        "savez",
+        "sais"
+      ],
+      "answer": "sais",
+      "why": "savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-039",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "On ___",
+      "hint": "savoir",
+      "options": [
+        "sait",
+        "savez",
+        "sais"
+      ],
+      "answer": "sait",
+      "why": "savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-040",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "savoir",
+      "options": [
+        "savons",
+        "savez",
+        "sait"
+      ],
+      "answer": "savons",
+      "why": "savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-041",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "savoir",
+      "options": [
+        "savez",
+        "savent",
+        "sais"
+      ],
+      "answer": "savez",
+      "why": "savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-042",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "savoir",
+      "options": [
+        "savez",
+        "savent",
+        "sais"
+      ],
+      "answer": "savent",
+      "why": "savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-043",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "dire",
+      "options": [
+        "dis",
+        "disons",
+        "disent"
+      ],
+      "answer": "dis",
+      "why": "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-044",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "dire",
+      "options": [
+        "disons",
+        "dites",
+        "dis"
+      ],
+      "answer": "dis",
+      "why": "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-045",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Il ___",
+      "hint": "dire",
+      "options": [
+        "disons",
+        "dis",
+        "dit"
+      ],
+      "answer": "dit",
+      "why": "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-046",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "dire",
+      "options": [
+        "dites",
+        "disons",
+        "disent"
+      ],
+      "answer": "disons",
+      "why": "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-047",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "dire",
+      "options": [
+        "disent",
+        "dit",
+        "dites"
+      ],
+      "answer": "dites",
+      "why": "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-048",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "dire",
+      "options": [
+        "disent",
+        "disons",
+        "dites"
+      ],
+      "answer": "disent",
+      "why": "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-049",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "comprendre",
+      "options": [
+        "comprends",
+        "comprennent",
+        "comprend"
+      ],
+      "answer": "comprends",
+      "why": "comprendre: je comprends, tu comprends, il comprend, nous comprenons, vous comprenez, ils comprennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-050",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "comprendre",
+      "options": [
+        "comprenons",
+        "comprend",
+        "comprends"
+      ],
+      "answer": "comprends",
+      "why": "comprendre: je comprends, tu comprends, il comprend, nous comprenons, vous comprenez, ils comprennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-051",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "On ___",
+      "hint": "comprendre",
+      "options": [
+        "comprend",
+        "comprenons",
+        "comprends"
+      ],
+      "answer": "comprend",
+      "why": "comprendre: je comprends, tu comprends, il comprend, nous comprenons, vous comprenez, ils comprennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-052",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "comprendre",
+      "options": [
+        "comprennent",
+        "comprenons",
+        "comprenez"
+      ],
+      "answer": "comprenons",
+      "why": "comprendre: je comprends, tu comprends, il comprend, nous comprenons, vous comprenez, ils comprennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-053",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "comprendre",
+      "options": [
+        "comprenons",
+        "comprenez",
+        "comprennent"
+      ],
+      "answer": "comprenez",
+      "why": "comprendre: je comprends, tu comprends, il comprend, nous comprenons, vous comprenez, ils comprennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-054",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "comprendre",
+      "options": [
+        "comprend",
+        "comprenez",
+        "comprennent"
+      ],
+      "answer": "comprennent",
+      "why": "comprendre: je comprends, tu comprends, il comprend, nous comprenons, vous comprenez, ils comprennent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-055",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Je ___",
+      "hint": "connaître",
+      "options": [
+        "connaissent",
+        "connais",
+        "connaissons"
+      ],
+      "answer": "connais",
+      "why": "connaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-056",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Tu ___",
+      "hint": "connaître",
+      "options": [
+        "connaissent",
+        "connaissons",
+        "connais"
+      ],
+      "answer": "connais",
+      "why": "connaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-057",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "On ___",
+      "hint": "connaître",
+      "options": [
+        "connais",
+        "connaît",
+        "connaissons"
+      ],
+      "answer": "connaît",
+      "why": "connaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-058",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Nous ___",
+      "hint": "connaître",
+      "options": [
+        "connaît",
+        "connaissez",
+        "connaissons"
+      ],
+      "answer": "connaissons",
+      "why": "connaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-059",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Vous ___",
+      "hint": "connaître",
+      "options": [
+        "connaissez",
+        "connaissent",
+        "connaissons"
+      ],
+      "answer": "connaissez",
+      "why": "connaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-irregulares.g-conjugue-060",
+      "conceptId": "fr-a2.u02.verbos-irregulares",
+      "prompt": "Elles ___",
+      "hint": "connaître",
+      "options": [
+        "connaissent",
+        "connais",
+        "connaît"
+      ],
+      "answer": "connaissent",
+      "why": "connaître: je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-001",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Je me ___",
+      "hint": "se lever",
+      "options": [
+        "lève",
+        "levez",
+        "lèvent"
+      ],
+      "answer": "lève",
+      "why": "se lever: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-002",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Tu te ___",
+      "hint": "se lever",
+      "options": [
+        "lèvent",
+        "lèves",
+        "levons"
+      ],
+      "answer": "lèves",
+      "why": "se lever: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-003",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Elle se ___",
+      "hint": "se lever",
+      "options": [
+        "lève",
+        "levons",
+        "lèvent"
+      ],
+      "answer": "lève",
+      "why": "se lever: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-004",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Vous vous ___",
+      "hint": "se lever",
+      "options": [
+        "levons",
+        "lève",
+        "levez"
+      ],
+      "answer": "levez",
+      "why": "se lever: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-005",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Je me ___",
+      "hint": "se coucher",
+      "options": [
+        "couche",
+        "couchez",
+        "couchons"
+      ],
+      "answer": "couche",
+      "why": "se coucher: je me couche, tu te couches, il se couche, nous nous couchons, vous vous couchez, ils se couchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-006",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Il se ___",
+      "hint": "se coucher",
+      "options": [
+        "couche",
+        "couchent",
+        "couches"
+      ],
+      "answer": "couche",
+      "why": "se coucher: je me couche, tu te couches, il se couche, nous nous couchons, vous vous couchez, ils se couchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-007",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Nous nous ___",
+      "hint": "se coucher",
+      "options": [
+        "couchent",
+        "couches",
+        "couchons"
+      ],
+      "answer": "couchons",
+      "why": "se coucher: je me couche, tu te couches, il se couche, nous nous couchons, vous vous couchez, ils se couchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-008",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Elles se ___",
+      "hint": "se coucher",
+      "options": [
+        "couchent",
+        "couchez",
+        "couchons"
+      ],
+      "answer": "couchent",
+      "why": "se coucher: je me couche, tu te couches, il se couche, nous nous couchons, vous vous couchez, ils se couchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-009",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Je me ___",
+      "hint": "se réveiller",
+      "options": [
+        "réveillez",
+        "réveillons",
+        "réveille"
+      ],
+      "answer": "réveille",
+      "why": "se réveiller: je me réveille, tu te réveilles, il se réveille, nous nous réveillons, vous vous réveillez, ils se réveillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-010",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Tu te ___",
+      "hint": "se réveiller",
+      "options": [
+        "réveillez",
+        "réveille",
+        "réveilles"
+      ],
+      "answer": "réveilles",
+      "why": "se réveiller: je me réveille, tu te réveilles, il se réveille, nous nous réveillons, vous vous réveillez, ils se réveillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-011",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Vous vous ___",
+      "hint": "se réveiller",
+      "options": [
+        "réveillons",
+        "réveillez",
+        "réveille"
+      ],
+      "answer": "réveillez",
+      "why": "se réveiller: je me réveille, tu te réveilles, il se réveille, nous nous réveillons, vous vous réveillez, ils se réveillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-012",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Ils se ___",
+      "hint": "se réveiller",
+      "options": [
+        "réveillez",
+        "réveillent",
+        "réveille"
+      ],
+      "answer": "réveillent",
+      "why": "se réveiller: je me réveille, tu te réveilles, il se réveille, nous nous réveillons, vous vous réveillez, ils se réveillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-013",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Je m'___",
+      "hint": "s'habiller",
+      "options": [
+        "habille",
+        "habillez",
+        "habillent"
+      ],
+      "answer": "habille",
+      "why": "s'habiller: je m'habille, tu t'habilles, il s'habille, nous nous habillons, vous vous habillez, ils s'habillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-014",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Tu t'___",
+      "hint": "s'habiller",
+      "options": [
+        "habillez",
+        "habille",
+        "habilles"
+      ],
+      "answer": "habilles",
+      "why": "s'habiller: je m'habille, tu t'habilles, il s'habille, nous nous habillons, vous vous habillez, ils s'habillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-015",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Nous nous ___",
+      "hint": "s'habiller",
+      "options": [
+        "habillons",
+        "habillent",
+        "habillez"
+      ],
+      "answer": "habillons",
+      "why": "s'habiller: je m'habille, tu t'habilles, il s'habille, nous nous habillons, vous vous habillez, ils s'habillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-016",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Elles s'___",
+      "hint": "s'habiller",
+      "options": [
+        "habillez",
+        "habillent",
+        "habilles"
+      ],
+      "answer": "habillent",
+      "why": "s'habiller: je m'habille, tu t'habilles, il s'habille, nous nous habillons, vous vous habillez, ils s'habillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-017",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Je me ___",
+      "hint": "se laver",
+      "options": [
+        "lavent",
+        "lavez",
+        "lave"
+      ],
+      "answer": "lave",
+      "why": "se laver: je me lave, tu te laves, il se lave, nous nous lavons, vous vous lavez, ils se lavent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-018",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Tu te ___",
+      "hint": "se laver",
+      "options": [
+        "laves",
+        "lavez",
+        "lave"
+      ],
+      "answer": "laves",
+      "why": "se laver: je me lave, tu te laves, il se lave, nous nous lavons, vous vous lavez, ils se lavent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-019",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Nous nous ___",
+      "hint": "se laver",
+      "options": [
+        "laves",
+        "lavez",
+        "lavons"
+      ],
+      "answer": "lavons",
+      "why": "se laver: je me lave, tu te laves, il se lave, nous nous lavons, vous vous lavez, ils se lavent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-020",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Elles se ___",
+      "hint": "se laver",
+      "options": [
+        "lavent",
+        "laves",
+        "lave"
+      ],
+      "answer": "lavent",
+      "why": "se laver: je me lave, tu te laves, il se lave, nous nous lavons, vous vous lavez, ils se lavent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-021",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Je me ___",
+      "hint": "se doucher",
+      "options": [
+        "douchons",
+        "douches",
+        "douche"
+      ],
+      "answer": "douche",
+      "why": "se doucher: je me douche, tu te douches, il se douche, nous nous douchons, vous vous douchez, ils se douchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-022",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Tu te ___",
+      "hint": "se doucher",
+      "options": [
+        "douches",
+        "douchons",
+        "douchent"
+      ],
+      "answer": "douches",
+      "why": "se doucher: je me douche, tu te douches, il se douche, nous nous douchons, vous vous douchez, ils se douchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-023",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Il se ___",
+      "hint": "se doucher",
+      "options": [
+        "douche",
+        "douchons",
+        "douches"
+      ],
+      "answer": "douche",
+      "why": "se doucher: je me douche, tu te douches, il se douche, nous nous douchons, vous vous douchez, ils se douchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u02.verbos-pronominales.g-conjugue-024",
+      "conceptId": "fr-a2.u02.verbos-pronominales",
+      "prompt": "Elles se ___",
+      "hint": "se doucher",
+      "options": [
+        "douchent",
+        "douches",
+        "douchez"
+      ],
+      "answer": "douchent",
+      "why": "se doucher: je me douche, tu te douches, il se douche, nous nous douchons, vous vous douchez, ils se douchent.",
+      "game": "conjugue"
     }
   ]
 }

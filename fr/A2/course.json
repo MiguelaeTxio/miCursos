@@ -4,14 +4,14 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 15,
+  "version": 16,
   "title": "Francés A2 (MCER)",
   "content": [
-    {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 1},
-    {"unitId": "fr-a2.u02", "path": "fr/A2/content/u02.json", "version": 1},
+    {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 2},
+    {"unitId": "fr-a2.u02", "path": "fr/A2/content/u02.json", "version": 2},
     {"unitId": "fr-a2.u03", "path": "fr/A2/content/u03.json", "version": 1},
     {"unitId": "fr-a2.u04", "path": "fr/A2/content/u04.json", "version": 1},
-    {"unitId": "fr-a2.u05", "path": "fr/A2/content/u05.json", "version": 2},
+    {"unitId": "fr-a2.u05", "path": "fr/A2/content/u05.json", "version": 3},
     {"unitId": "fr-a2.u06", "path": "fr/A2/content/u06.json", "version": 1},
     {"unitId": "fr-a2.u07", "path": "fr/A2/content/u07.json", "version": 1},
     {"unitId": "fr-a2.u08", "path": "fr/A2/content/u08.json", "version": 1},
@@ -19,6 +19,9 @@
     {"unitId": "fr-a2.u10", "path": "fr/A2/content/u10.json", "version": 2},
     {"unitId": "fr-a2.u11", "path": "fr/A2/content/u11.json", "version": 1},
     {"unitId": "fr-a2.u12", "path": "fr/A2/content/u12.json", "version": 1}
+  ],
+  "games": [
+    {"id": "conjugue", "title": "Conjuga al vuelo", "icon": "🔁", "description": "Sale un sujeto con el infinitivo encima y eliges la forma del verbo", "pace": "quick"}
   ],
   "teaching": {
     "languageName": "francés",

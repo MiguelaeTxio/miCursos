@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u05",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u05.futur-proche.e001",
@@ -4117,6 +4117,344 @@
         "fr-a2.u05.futur-proche"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-001",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "J'___",
+      "hint": "avoir · futur",
+      "options": [
+        "auras",
+        "aurai",
+        "aurons"
+      ],
+      "answer": "aurai",
+      "why": "futur de avoir: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-002",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Tu ___",
+      "hint": "avoir · futur",
+      "options": [
+        "auras",
+        "aura",
+        "auront"
+      ],
+      "answer": "auras",
+      "why": "futur de avoir: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-003",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Il ___",
+      "hint": "avoir · futur",
+      "options": [
+        "aurez",
+        "auras",
+        "aura"
+      ],
+      "answer": "aura",
+      "why": "futur de avoir: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-004",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Nous ___",
+      "hint": "avoir · futur",
+      "options": [
+        "auras",
+        "aurons",
+        "aurai"
+      ],
+      "answer": "aurons",
+      "why": "futur de avoir: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-005",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Vous ___",
+      "hint": "avoir · futur",
+      "options": [
+        "aura",
+        "aurez",
+        "aurons"
+      ],
+      "answer": "aurez",
+      "why": "futur de avoir: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-006",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Ils ___",
+      "hint": "avoir · futur",
+      "options": [
+        "aurez",
+        "auront",
+        "aurons"
+      ],
+      "answer": "auront",
+      "why": "futur de avoir: j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-007",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Je ___",
+      "hint": "être · futur",
+      "options": [
+        "serons",
+        "serai",
+        "serez"
+      ],
+      "answer": "serai",
+      "why": "futur de être: je serai, tu seras, il sera, nous serons, vous serez, ils seront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-008",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Tu ___",
+      "hint": "être · futur",
+      "options": [
+        "seras",
+        "serez",
+        "sera"
+      ],
+      "answer": "seras",
+      "why": "futur de être: je serai, tu seras, il sera, nous serons, vous serez, ils seront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-009",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "On ___",
+      "hint": "être · futur",
+      "options": [
+        "serons",
+        "sera",
+        "serez"
+      ],
+      "answer": "sera",
+      "why": "futur de être: je serai, tu seras, il sera, nous serons, vous serez, ils seront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-010",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Nous ___",
+      "hint": "être · futur",
+      "options": [
+        "sera",
+        "serons",
+        "seras"
+      ],
+      "answer": "serons",
+      "why": "futur de être: je serai, tu seras, il sera, nous serons, vous serez, ils seront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-011",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Vous ___",
+      "hint": "être · futur",
+      "options": [
+        "serez",
+        "sera",
+        "serons"
+      ],
+      "answer": "serez",
+      "why": "futur de être: je serai, tu seras, il sera, nous serons, vous serez, ils seront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-012",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Elles ___",
+      "hint": "être · futur",
+      "options": [
+        "seront",
+        "seras",
+        "serez"
+      ],
+      "answer": "seront",
+      "why": "futur de être: je serai, tu seras, il sera, nous serons, vous serez, ils seront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-013",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "J'___",
+      "hint": "aller · futur",
+      "options": [
+        "ira",
+        "iront",
+        "irai"
+      ],
+      "answer": "irai",
+      "why": "futur de aller: j'irai, tu iras, il ira, nous irons, vous irez, ils iront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-014",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Tu ___",
+      "hint": "aller · futur",
+      "options": [
+        "irai",
+        "iras",
+        "iront"
+      ],
+      "answer": "iras",
+      "why": "futur de aller: j'irai, tu iras, il ira, nous irons, vous irez, ils iront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-015",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Elle ___",
+      "hint": "aller · futur",
+      "options": [
+        "ira",
+        "irez",
+        "iront"
+      ],
+      "answer": "ira",
+      "why": "futur de aller: j'irai, tu iras, il ira, nous irons, vous irez, ils iront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-016",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Nous ___",
+      "hint": "aller · futur",
+      "options": [
+        "irez",
+        "ira",
+        "irons"
+      ],
+      "answer": "irons",
+      "why": "futur de aller: j'irai, tu iras, il ira, nous irons, vous irez, ils iront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-017",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Vous ___",
+      "hint": "aller · futur",
+      "options": [
+        "ira",
+        "iront",
+        "irez"
+      ],
+      "answer": "irez",
+      "why": "futur de aller: j'irai, tu iras, il ira, nous irons, vous irez, ils iront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-018",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Elles ___",
+      "hint": "aller · futur",
+      "options": [
+        "irez",
+        "irai",
+        "iront"
+      ],
+      "answer": "iront",
+      "why": "futur de aller: j'irai, tu iras, il ira, nous irons, vous irez, ils iront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-019",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Je ___",
+      "hint": "faire · futur",
+      "options": [
+        "ferai",
+        "feras",
+        "fera"
+      ],
+      "answer": "ferai",
+      "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-020",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Tu ___",
+      "hint": "faire · futur",
+      "options": [
+        "ferons",
+        "feras",
+        "ferez"
+      ],
+      "answer": "feras",
+      "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-021",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Elle ___",
+      "hint": "faire · futur",
+      "options": [
+        "fera",
+        "ferez",
+        "feront"
+      ],
+      "answer": "fera",
+      "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-022",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Nous ___",
+      "hint": "faire · futur",
+      "options": [
+        "feront",
+        "ferons",
+        "ferez"
+      ],
+      "answer": "ferons",
+      "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-023",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Vous ___",
+      "hint": "faire · futur",
+      "options": [
+        "ferez",
+        "fera",
+        "ferai"
+      ],
+      "answer": "ferez",
+      "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-conjugue-024",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Elles ___",
+      "hint": "faire · futur",
+      "options": [
+        "ferons",
+        "feront",
+        "ferai"
+      ],
+      "answer": "feront",
+      "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
+      "game": "conjugue"
     }
   ]
 }

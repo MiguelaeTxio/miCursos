@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u01",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u01.presente-etre-avoir.e001",
@@ -5628,6 +5628,736 @@
         "fr-a2.u01.familia-nacionalidades"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-001",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Je ___",
+      "hint": "être",
+      "options": [
+        "suis",
+        "sommes",
+        "est"
+      ],
+      "answer": "suis",
+      "why": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-002",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Tu ___",
+      "hint": "être",
+      "options": [
+        "es",
+        "est",
+        "êtes"
+      ],
+      "answer": "es",
+      "why": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-003",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Elle ___",
+      "hint": "être",
+      "options": [
+        "sommes",
+        "est",
+        "êtes"
+      ],
+      "answer": "est",
+      "why": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-004",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Nous ___",
+      "hint": "être",
+      "options": [
+        "es",
+        "sommes",
+        "suis"
+      ],
+      "answer": "sommes",
+      "why": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-005",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Vous ___",
+      "hint": "être",
+      "options": [
+        "sont",
+        "êtes",
+        "suis"
+      ],
+      "answer": "êtes",
+      "why": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-006",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Ils ___",
+      "hint": "être",
+      "options": [
+        "est",
+        "es",
+        "sont"
+      ],
+      "answer": "sont",
+      "why": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-007",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "J'___",
+      "hint": "avoir",
+      "options": [
+        "a",
+        "as",
+        "ai"
+      ],
+      "answer": "ai",
+      "why": "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-008",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Tu ___",
+      "hint": "avoir",
+      "options": [
+        "avons",
+        "as",
+        "avez"
+      ],
+      "answer": "as",
+      "why": "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-009",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Il ___",
+      "hint": "avoir",
+      "options": [
+        "avez",
+        "ont",
+        "a"
+      ],
+      "answer": "a",
+      "why": "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-010",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Nous ___",
+      "hint": "avoir",
+      "options": [
+        "avons",
+        "ont",
+        "ai"
+      ],
+      "answer": "avons",
+      "why": "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-011",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Vous ___",
+      "hint": "avoir",
+      "options": [
+        "a",
+        "ont",
+        "avez"
+      ],
+      "answer": "avez",
+      "why": "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-etre-avoir.g-conjugue-012",
+      "conceptId": "fr-a2.u01.presente-etre-avoir",
+      "prompt": "Elles ___",
+      "hint": "avoir",
+      "options": [
+        "avons",
+        "ont",
+        "ai"
+      ],
+      "answer": "ont",
+      "why": "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-001",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "parler",
+      "options": [
+        "parle",
+        "parles",
+        "parlez"
+      ],
+      "answer": "parles",
+      "why": "parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-002",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "parler",
+      "options": [
+        "parle",
+        "parlons",
+        "parles"
+      ],
+      "answer": "parlons",
+      "why": "parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-003",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "parler",
+      "options": [
+        "parles",
+        "parlez",
+        "parlons"
+      ],
+      "answer": "parlez",
+      "why": "parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-004",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Ils ___",
+      "hint": "parler",
+      "options": [
+        "parle",
+        "parlons",
+        "parlent"
+      ],
+      "answer": "parlent",
+      "why": "parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-005",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "habiter",
+      "options": [
+        "habites",
+        "habitez",
+        "habite"
+      ],
+      "answer": "habites",
+      "why": "habiter: j'habite, tu habites, il habite, nous habitons, vous habitez, ils habitent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-006",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "On ___",
+      "hint": "habiter",
+      "options": [
+        "habitez",
+        "habite",
+        "habitons"
+      ],
+      "answer": "habite",
+      "why": "habiter: j'habite, tu habites, il habite, nous habitons, vous habitez, ils habitent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-007",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "habiter",
+      "options": [
+        "habitons",
+        "habite",
+        "habitez"
+      ],
+      "answer": "habitons",
+      "why": "habiter: j'habite, tu habites, il habite, nous habitons, vous habitez, ils habitent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-008",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "habiter",
+      "options": [
+        "habites",
+        "habitons",
+        "habitez"
+      ],
+      "answer": "habitez",
+      "why": "habiter: j'habite, tu habites, il habite, nous habitons, vous habitez, ils habitent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-009",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Je ___",
+      "hint": "travailler",
+      "options": [
+        "travaille",
+        "travaillons",
+        "travaillez"
+      ],
+      "answer": "travaille",
+      "why": "travailler: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-010",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "travailler",
+      "options": [
+        "travaillent",
+        "travailles",
+        "travaillons"
+      ],
+      "answer": "travailles",
+      "why": "travailler: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-011",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Il ___",
+      "hint": "travailler",
+      "options": [
+        "travaille",
+        "travaillent",
+        "travaillons"
+      ],
+      "answer": "travaille",
+      "why": "travailler: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-012",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "travailler",
+      "options": [
+        "travaillent",
+        "travaillons",
+        "travaillez"
+      ],
+      "answer": "travaillons",
+      "why": "travailler: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-013",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "J'___",
+      "hint": "aimer",
+      "options": [
+        "aimez",
+        "aime",
+        "aiment"
+      ],
+      "answer": "aime",
+      "why": "aimer: j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-014",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "aimer",
+      "options": [
+        "aimons",
+        "aiment",
+        "aimes"
+      ],
+      "answer": "aimes",
+      "why": "aimer: j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-015",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "aimer",
+      "options": [
+        "aime",
+        "aimons",
+        "aiment"
+      ],
+      "answer": "aimons",
+      "why": "aimer: j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-016",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "aimer",
+      "options": [
+        "aime",
+        "aiment",
+        "aimez"
+      ],
+      "answer": "aimez",
+      "why": "aimer: j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-017",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Je ___",
+      "hint": "regarder",
+      "options": [
+        "regarde",
+        "regardent",
+        "regardez"
+      ],
+      "answer": "regarde",
+      "why": "regarder: je regarde, tu regardes, il regarde, nous regardons, vous regardez, ils regardent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-018",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "regarder",
+      "options": [
+        "regardez",
+        "regardons",
+        "regardes"
+      ],
+      "answer": "regardes",
+      "why": "regarder: je regarde, tu regardes, il regarde, nous regardons, vous regardez, ils regardent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-019",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "regarder",
+      "options": [
+        "regardes",
+        "regardent",
+        "regardons"
+      ],
+      "answer": "regardons",
+      "why": "regarder: je regarde, tu regardes, il regarde, nous regardons, vous regardez, ils regardent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-020",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "regarder",
+      "options": [
+        "regardons",
+        "regardes",
+        "regardez"
+      ],
+      "answer": "regardez",
+      "why": "regarder: je regarde, tu regardes, il regarde, nous regardons, vous regardez, ils regardent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-021",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "J'___",
+      "hint": "écouter",
+      "options": [
+        "écoute",
+        "écoutons",
+        "écoutez"
+      ],
+      "answer": "écoute",
+      "why": "écouter: j'écoute, tu écoutes, il écoute, nous écoutons, vous écoutez, ils écoutent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-022",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "écouter",
+      "options": [
+        "écoutons",
+        "écoute",
+        "écoutent"
+      ],
+      "answer": "écoutons",
+      "why": "écouter: j'écoute, tu écoutes, il écoute, nous écoutons, vous écoutez, ils écoutent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-023",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "écouter",
+      "options": [
+        "écoutez",
+        "écoutent",
+        "écoute"
+      ],
+      "answer": "écoutez",
+      "why": "écouter: j'écoute, tu écoutes, il écoute, nous écoutons, vous écoutez, ils écoutent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-024",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Ils ___",
+      "hint": "écouter",
+      "options": [
+        "écoutons",
+        "écoute",
+        "écoutent"
+      ],
+      "answer": "écoutent",
+      "why": "écouter: j'écoute, tu écoutes, il écoute, nous écoutons, vous écoutez, ils écoutent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-025",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Je ___",
+      "hint": "jouer",
+      "options": [
+        "joue",
+        "joues",
+        "jouez"
+      ],
+      "answer": "joue",
+      "why": "jouer: je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-026",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Elle ___",
+      "hint": "jouer",
+      "options": [
+        "jouez",
+        "joues",
+        "joue"
+      ],
+      "answer": "joue",
+      "why": "jouer: je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-027",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "jouer",
+      "options": [
+        "joue",
+        "jouons",
+        "jouez"
+      ],
+      "answer": "jouons",
+      "why": "jouer: je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-028",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "jouer",
+      "options": [
+        "jouez",
+        "jouons",
+        "jouent"
+      ],
+      "answer": "jouez",
+      "why": "jouer: je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-029",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Je ___",
+      "hint": "chercher",
+      "options": [
+        "cherches",
+        "cherchez",
+        "cherche"
+      ],
+      "answer": "cherche",
+      "why": "chercher: je cherche, tu cherches, il cherche, nous cherchons, vous cherchez, ils cherchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-030",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "chercher",
+      "options": [
+        "cherche",
+        "cherchons",
+        "cherches"
+      ],
+      "answer": "cherches",
+      "why": "chercher: je cherche, tu cherches, il cherche, nous cherchons, vous cherchez, ils cherchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-031",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "On ___",
+      "hint": "chercher",
+      "options": [
+        "cherchez",
+        "cherches",
+        "cherche"
+      ],
+      "answer": "cherche",
+      "why": "chercher: je cherche, tu cherches, il cherche, nous cherchons, vous cherchez, ils cherchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-032",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "chercher",
+      "options": [
+        "cherchons",
+        "cherchez",
+        "cherches"
+      ],
+      "answer": "cherchons",
+      "why": "chercher: je cherche, tu cherches, il cherche, nous cherchons, vous cherchez, ils cherchent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-033",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Tu ___",
+      "hint": "donner",
+      "options": [
+        "donnent",
+        "donnez",
+        "donnes"
+      ],
+      "answer": "donnes",
+      "why": "donner: je donne, tu donnes, il donne, nous donnons, vous donnez, ils donnent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-034",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Elle ___",
+      "hint": "donner",
+      "options": [
+        "donnez",
+        "donne",
+        "donnes"
+      ],
+      "answer": "donne",
+      "why": "donner: je donne, tu donnes, il donne, nous donnons, vous donnez, ils donnent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-035",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "donner",
+      "options": [
+        "donnent",
+        "donne",
+        "donnons"
+      ],
+      "answer": "donnons",
+      "why": "donner: je donne, tu donnes, il donne, nous donnons, vous donnez, ils donnent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-036",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Vous ___",
+      "hint": "donner",
+      "options": [
+        "donnons",
+        "donnez",
+        "donnes"
+      ],
+      "answer": "donnez",
+      "why": "donner: je donne, tu donnes, il donne, nous donnons, vous donnez, ils donnent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-037",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Je ___",
+      "hint": "manger",
+      "options": [
+        "manges",
+        "mangeons",
+        "mange"
+      ],
+      "answer": "mange",
+      "why": "manger: je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-038",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Il ___",
+      "hint": "manger",
+      "options": [
+        "mangent",
+        "mange",
+        "manges"
+      ],
+      "answer": "mange",
+      "why": "manger: je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-039",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Nous ___",
+      "hint": "manger",
+      "options": [
+        "mangeons",
+        "mangez",
+        "mange"
+      ],
+      "answer": "mangeons",
+      "why": "manger: je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.presente-er.g-conjugue-040",
+      "conceptId": "fr-a2.u01.presente-er",
+      "prompt": "Elles ___",
+      "hint": "manger",
+      "options": [
+        "manges",
+        "mangez",
+        "mangent"
+      ],
+      "answer": "mangent",
+      "why": "manger: je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent.",
+      "game": "conjugue"
     }
   ]
 }
