@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u10",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-001",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Moi, les maths, j'y comprends rien.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-002",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Je ne comprends pas les mathématiques.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-003",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Je n'entends rien aux mathématiques.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-004",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Y a pas d'problème.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-005",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Il n'y a pas de problème.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-006",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Je ne saurais vous dire.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-007",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Je ne peux pas vous dire.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-008",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "T'inquiète.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-009",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Ne t'inquiète pas.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-010",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Soyez sans crainte.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-011",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "C'est quoi, ce truc ?",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-012",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Qu'est-ce que c'est ?",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-013",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "De quoi s'agit-il ?",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.g-registros-014",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "prompt": "Il convient de rappeler les faits.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Familiar: omisión de ne, ça, y a, léxico coloquial; cuidado: inversión, ne solo, il convient de, léxico escogido.",
+      "game": "registros"
+    }
+  ]
+}

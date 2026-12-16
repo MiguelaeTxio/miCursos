@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u03",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c1.u03.consecuencia-c1.g-concesion-001",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "prompt": "Il a insisté à ___ point qu'elle a cédé.",
+      "options": [
+        "tel",
+        "telle",
+        "tant"
+      ],
+      "answer": "tel",
+      "why": "À tel point que.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-001",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "___ que soient tes raisons, c'est non.",
+      "options": [
+        "Quelles",
+        "Quels",
+        "Quoi"
+      ],
+      "answer": "Quelles",
+      "why": "Quel que soit concuerda con el sujeto: quelles (raisons).",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-002",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "___ que soit le prix, je l'achète.",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quoi"
+      ],
+      "answer": "Quel",
+      "why": "Le prix: quel que soit.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-003",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "___ que tu fasses, fais-le bien.",
+      "options": [
+        "Quoi",
+        "Quoique",
+        "Quel"
+      ],
+      "answer": "Quoi",
+      "why": "Quoi que (en dos palabras): sea lo que sea que.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-004",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "___ il soit tard, je continue.",
+      "options": [
+        "Quoiqu'",
+        "Quoi qu'",
+        "Quel qu'"
+      ],
+      "answer": "Quoiqu'",
+      "why": "Quoique (en una palabra) = bien que.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-005",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "Si intelligent qu'il ___, il a tort.",
+      "options": [
+        "soit",
+        "est",
+        "serait"
+      ],
+      "answer": "soit",
+      "why": "Si… que + subjuntivo: concesión.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-006",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "___ que tu ailles, je te suivrai.",
+      "options": [
+        "Où",
+        "Quoi",
+        "Qui"
+      ],
+      "answer": "Où",
+      "why": "Où que + subjuntivo: vayas donde vayas.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.g-concesion-007",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "prompt": "La réforme est utile, ___ qu'elle soit coûteuse.",
+      "options": [
+        "encore",
+        "pourtant",
+        "alors"
+      ],
+      "answer": "encore",
+      "why": "Encore que + subjuntivo: aunque.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.g-concesion-002",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "prompt": "La situation s'est aggravée ___ point que l'usine a fermé.",
+      "options": [
+        "au",
+        "à",
+        "du"
+      ],
+      "answer": "au",
+      "why": "Au point que.",
+      "game": "concesion"
+    }
+  ]
+}

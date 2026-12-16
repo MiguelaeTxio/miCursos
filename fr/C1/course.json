@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-c1",
+  "language": "fr",
+  "instructionLanguage": "es",
+  "level": "C1",
+  "version": 1,
+  "title": "Francés C1 (MCER)",
+  "content": [
+    {
+      "unitId": "fr-c1.u01",
+      "path": "fr/C1/content/u01.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c1.u02",
+      "path": "fr/C1/content/u02.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c1.u03",
+      "path": "fr/C1/content/u03.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c1.u04",
+      "path": "fr/C1/content/u04.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c1.u05",
+      "path": "fr/C1/content/u05.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c1.u10",
+      "path": "fr/C1/content/u10.json",
+      "version": 1
+    }
+  ],
+  "games": [
+    {
+      "id": "passe-simple",
+      "title": "¿De qué verbo es?",
+      "icon": "📜",
+      "description": "Sale una forma del passé simple y eliges su infinitivo",
+      "pace": "quick"
+    },
+    {
+      "id": "concesion",
+      "title": "Quoique, quel que…",
+      "icon": "⚖️",
+      "description": "Eliges la forma de la concesión, la causa o la consecuencia",
+      "pace": "read"
+    },
+    {
+      "id": "modismos",
+      "title": "Expresiones",
+      "icon": "💬",
+      "description": "Sale una expresión idiomática y eliges lo que significa",
+      "pace": "read"
+    },
+    {
+      "id": "registros",
+      "title": "¿Familiar, corriente o cuidado?",
+      "icon": "🎩",
+      "description": "Lees una frase y eliges su registro",
+      "pace": "read"
+    }
+  ],
+  "teaching": {
+    "languageName": "francés",
+    "voiceLocale": "fr-FR",
+    "examReference": "el DALF C1",
+    "comprehensionQuestionsIn": "target"
+  },
+  "sources": [
+    {
+      "id": "cefr-cv-2020",
+      "title": "Consejo de Europa, Common European Framework of Reference for Languages — Companion volume (2020)",
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "id": "eaquals-ciep-2015",
+      "title": "Eaquals y CIEP, Inventaire linguistique des contenus clés des niveaux du CECRL (2015), anexo E",
+      "url": "https://www.eaquals.org/wp-content/uploads/Inventaire_ONLINE_full.pdf"
+    },
+    {
+      "id": "tomatti-unlp",
+      "title": "Teresa Tomatti, Écrire comme on parle. Précis d'initiation à la transcription phonétique (UNLP, Libros de Cátedra)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2796/7889/12401-1"
+    }
+  ],
+  "units": [
+    {
+      "id": "fr-c1.u01",
+      "number": 1,
+      "title": "La narración literaria",
+      "canDo": [
+        {
+          "text": "Puedo entender textos literarios largos y complejos y apreciar las diferencias de estilo.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo contar una historia con detalle, con subtemas y una conclusión adecuada.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u01.passe-simple",
+          "type": "grammar",
+          "title": "Passé simple",
+          "explanation": "Tiempo del relato escrito y literario. Terminaciones -ai, -as, -a, -âmes, -âtes, -èrent (verbos en -er); -is / -us / -ins en los demás (il fit, il fut, il eut, il vint).",
+          "examples": [
+            "Il ouvrit la porte et sortit sans un mot.",
+            "Ils vécurent heureux."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u01.tiempos-narracion",
+          "type": "grammar",
+          "title": "Tiempos y modos de la narración",
+          "explanation": "Passé simple para los hechos, imparfait para el fondo, plus-que-parfait y passé antérieur para la anterioridad; présent de narration para dar viveza.",
+          "examples": [
+            "Quand il eut terminé, il se leva.",
+            "Nous sommes en 1914. La guerre éclate."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u01.estilos",
+          "type": "communication",
+          "title": "Estilos de texto",
+          "explanation": "Narrativo, descriptivo, lírico, burlesco: reconocerlos por el léxico, el ritmo y los tiempos.",
+          "examples": [
+            "« La mer était d'un bleu profond, immobile comme un miroir. »"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u02",
+      "number": 2,
+      "title": "Argumentar con precisión",
+      "canDo": [
+        {
+          "text": "Puedo argumentar una postura con soltura y precisión y responder a contraargumentos.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo resaltar los argumentos importantes y matizar.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u02.finalidad-c1",
+          "type": "grammar",
+          "title": "Finalidad avanzada",
+          "explanation": "de sorte que / de manière à ce que + subjuntivo (finalidad), de crainte que / de peur que (+ ne expletivo) + subjuntivo, en vue de + sustantivo o infinitivo.",
+          "examples": [
+            "Parle plus fort de sorte qu'on t'entende.",
+            "Il s'est tu de peur qu'on ne se moque de lui."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u02.causa-c1",
+          "type": "grammar",
+          "title": "Causa avanzada",
+          "explanation": "d'autant plus que, d'autant que, surtout que, considérant que, étant donné que, faute de + sustantivo o infinitivo.",
+          "examples": [
+            "Je ne sors pas, d'autant plus qu'il pleut.",
+            "Faute de temps, nous avons renoncé."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u02.matizar",
+          "type": "communication",
+          "title": "Matizar y resaltar",
+          "explanation": "dans une certaine mesure, à proprement parler, il convient de souligner que, force est de constater que, sans pour autant.",
+          "examples": [
+            "Force est de constater que le projet a échoué.",
+            "Dans une certaine mesure, il a raison."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u02.digresiones",
+          "type": "communication",
+          "title": "Transiciones y digresiones",
+          "explanation": "à ce propos, soit dit en passant, pour en revenir à, cela dit, quant à.",
+          "examples": [
+            "Soit dit en passant, il était en retard.",
+            "Pour en revenir à notre sujet…"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03",
+      "number": 3,
+      "title": "Consecuencia y concesión",
+      "canDo": [
+        {
+          "text": "Puedo construir un razonamiento lógico encadenando causas, consecuencias y concesiones.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo defender una postura en un debate formal.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u03.consecuencia-c1",
+          "type": "grammar",
+          "title": "Consecuencia intensa",
+          "explanation": "à tel point que, au point que, si bien que, tant et si bien que; de façon à + infinitivo.",
+          "examples": [
+            "Il a insisté à tel point qu'elle a cédé.",
+            "La situation s'est aggravée au point que l'usine a fermé."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u03.concesion-c1",
+          "type": "grammar",
+          "title": "Concesión culta",
+          "explanation": "encore que + subjuntivo, si… que + subjuntivo (si riche qu'il soit), quel que soit, où que, qui que, quoi que + subjuntivo.",
+          "examples": [
+            "Si intelligent qu'il soit, il a tort.",
+            "Quoi que tu fasses, fais-le bien."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u03.debate",
+          "type": "communication",
+          "title": "Convenciones del debate",
+          "explanation": "Je me permets de vous interrompre, vous me permettrez de ne pas partager cet avis, j'entends bien, mais…, sans vouloir vous contredire.",
+          "examples": [
+            "Sans vouloir vous contredire, les chiffres disent autre chose.",
+            "J'entends bien, mais ce n'est pas le sujet."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04",
+      "number": 4,
+      "title": "Arrepentimiento e hipótesis no realizadas",
+      "canDo": [
+        {
+          "text": "Puedo expresar con matices el arrepentimiento, la hipótesis y la especulación sobre el pasado.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u04.hipotesis-c1",
+          "type": "grammar",
+          "title": "Hipótesis y arrepentimiento",
+          "explanation": "Si + plus-que-parfait con consecuencia pasada o presente; inversión con conditionnel (Serait-il malade, il viendrait quand même); j'aurais aimé que + subjuntivo.",
+          "examples": [
+            "Si j'avais accepté ce poste, je vivrais à Lyon.",
+            "J'aurais aimé que tu sois là."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u04.ne-expletivo",
+          "type": "grammar",
+          "title": "El ne expletivo",
+          "explanation": "Un ne sin valor negativo, propio del registro cuidado, tras avant que, à moins que, de peur que, craindre que y en comparaciones de desigualdad.",
+          "examples": [
+            "Partons avant qu'il ne pleuve.",
+            "C'est plus difficile que je ne le pensais."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05",
+      "number": 5,
+      "title": "Implícitos, ironía y humor",
+      "canDo": [
+        {
+          "text": "Puedo reconocer el sentido implícito, la ironía y las actitudes del hablante.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo usar la lengua con flexibilidad, también con humor.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u05.implicitos",
+          "type": "communication",
+          "title": "Lo implícito y las connotaciones",
+          "explanation": "Lo que se dice sin decirlo: litote (ce n'est pas mal = es muy bueno), eufemismo (il nous a quittés), connotaciones de palabras cercanas (maigre / mince).",
+          "examples": [
+            "Ce n'est pas mal du tout !",
+            "Il nous a quittés l'an dernier."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u05.tono",
+          "type": "communication",
+          "title": "El tono: ironía, irritación, cinismo",
+          "explanation": "Marcas de ironía (Bravo, c'est réussi !), de irritación (Ça suffit maintenant !), de satisfacción y de cinismo.",
+          "examples": [
+            "Bravo, c'est vraiment réussi !",
+            "Ça commence à bien faire !"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u05.expresiones-idiomaticas",
+          "type": "vocabulary",
+          "title": "Expresiones idiomáticas",
+          "explanation": "poser un lapin, avoir le cafard, coûter les yeux de la tête, mettre les pieds dans le plat, tomber des nues, avoir du pain sur la planche.",
+          "examples": [
+            "Il m'a posé un lapin hier soir.",
+            "J'ai du pain sur la planche cette semaine."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u05.entonacion-ironia",
+          "type": "phonetics",
+          "title": "Entonación de la ironía",
+          "explanation": "La ironía se marca con una melodía exagerada o plana que contradice el contenido, y con el alargamiento de vocales.",
+          "examples": [
+            "Ah, géniaal… vraiment génial."
+          ],
+          "sourceIds": [
+            "cefr-cv-2020"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06",
+      "number": 6,
+      "title": "Cultura y crítica",
+      "canDo": [
+        {
+          "text": "Puedo hacer una crítica argumentada de una obra o un espectáculo.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo usar citas y referencias en un texto.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u06.critica",
+          "type": "communication",
+          "title": "La crítica argumentada",
+          "explanation": "Situar la obra, analizar los recursos, valorar: l'œuvre s'inscrit dans…, on retiendra…, le parti pris de l'auteur…, une réussite en demi-teinte.",
+          "examples": [
+            "Le film s'inscrit dans la tradition du réalisme poétique.",
+            "Une réussite en demi-teinte."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u06.citas",
+          "type": "communication",
+          "title": "Usar citas",
+          "explanation": "Introducirlas y comentarlas: comme le dit…, selon les mots de…, pour reprendre l'expression de…; comillas francesas « ».",
+          "examples": [
+            "Comme le disait Camus, « il faut imaginer Sisyphe heureux »."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u06.cultura-c1",
+          "type": "vocabulary",
+          "title": "Vocabulario de la crítica",
+          "explanation": "un chef-d'œuvre, la portée, le propos, un ouvrage, la narration, un huis clos, une adaptation, un parti pris.",
+          "examples": [
+            "C'est un huis clos étouffant.",
+            "La portée politique du roman est évidente."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u07",
+      "number": 7,
+      "title": "Economía, sociedad y política",
+      "canDo": [
+        {
+          "text": "Puedo entender discursos y textos especializados sobre economía, sociedad y política.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo resumir textos largos y difíciles.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u07.nominalizacion-c1",
+          "type": "grammar",
+          "title": "Estilo nominal",
+          "explanation": "Sustituir frases verbales por grupos nominales para condensar: la baisse du chômage, la mise en place de…, la prise en compte de…",
+          "examples": [
+            "La mise en place de la réforme a pris deux ans.",
+            "La baisse des ventes inquiète les actionnaires."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u07.economia-politica",
+          "type": "vocabulary",
+          "title": "Economía y política",
+          "explanation": "la croissance, la dette publique, la fiscalité, le pouvoir législatif, un scrutin, la souveraineté, une réforme, la mondialisation.",
+          "examples": [
+            "La dette publique atteint un niveau record.",
+            "Le scrutin aura lieu au printemps."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u07.resumir-c1",
+          "type": "communication",
+          "title": "Resumir textos largos y complejos",
+          "explanation": "Identificar la tesis, jerarquizar las ideas, reformular sin copiar: l'auteur avance que…, il s'attache à montrer que…",
+          "examples": [
+            "L'auteur s'attache à montrer que la croissance a des limites."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u08",
+      "number": 8,
+      "title": "Escritos académicos y profesionales",
+      "canDo": [
+        {
+          "text": "Puedo escribir textos claros y bien estructurados sobre temas complejos, destacando las ideas principales.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u08.tipos-escritos",
+          "type": "communication",
+          "title": "Tipos de escritos académicos y profesionales",
+          "explanation": "Síntesis, ensayo, nota de síntesis, informe, carta formal: plan anunciado, transiciones, conclusión que abre.",
+          "examples": [
+            "Dans un premier temps, nous verrons… ; dans un second temps…"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u08.registro-formal",
+          "type": "communication",
+          "title": "Registro formal escrito",
+          "explanation": "Inversión del sujeto en preguntas (Pourriez-vous… ?), ne sin pas con algunos verbos (je ne saurais dire), fórmulas impersonales (il importe de, il convient de).",
+          "examples": [
+            "Je ne saurais vous dire.",
+            "Il convient de rappeler les faits."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u08.ortografia-c1",
+          "type": "grammar",
+          "title": "Concordancias y ortografía gramatical",
+          "explanation": "Concordancia de participios, de adjetivos de color (des yeux marron, des robes bleu clair) y de tout (tout / toute / tous).",
+          "examples": [
+            "Elle était tout étonnée.",
+            "Des chaussures bleu marine."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u09",
+      "number": 9,
+      "title": "Medios, sociedad y tendencias",
+      "canDo": [
+        {
+          "text": "Puedo seguir debates y programas de radio o televisión sobre temas de actualidad.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u09.tendencias",
+          "type": "vocabulary",
+          "title": "Tendencias sociales",
+          "explanation": "la précarisation, le communautarisme, l'ubérisation, le télétravail, la fracture numérique, l'engagement associatif.",
+          "examples": [
+            "La fracture numérique touche les zones rurales.",
+            "L'ubérisation transforme le travail."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u09.discurso-referido-c1",
+          "type": "grammar",
+          "title": "El discurso referido y sus matices",
+          "explanation": "Verbos introductores que valoran (prétendre, admettre, reconnaître, insinuer, nier) y el conditionnel de rumor (le ministre aurait démissionné).",
+          "examples": [
+            "Le ministre aurait démissionné.",
+            "Il prétend qu'il n'était pas au courant."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10",
+      "number": 10,
+      "title": "Los registros y el humor",
+      "canDo": [
+        {
+          "text": "Puedo adaptar mi registro a la situación y al interlocutor.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo entender bromas y juegos de palabras habituales.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c1.u10.registros-c1",
+          "type": "communication",
+          "title": "Registros y variación",
+          "explanation": "Familiar, corriente, cuidado y literario; marcas de oralidad (dislocación, ça, omisión de ne) frente a las del escrito.",
+          "examples": [
+            "Moi, les maths, j'y comprends rien.",
+            "Je n'y entends rien aux mathématiques."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u10.juegos-palabras",
+          "type": "vocabulary",
+          "title": "Juegos de palabras",
+          "explanation": "Homofonía (verre / vert / vers), dobles sentidos y expresiones tomadas al pie de la letra.",
+          "examples": [
+            "Il a un verre dans le nez.",
+            "Ce n'est pas la mer à boire."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-c1.u10.prosodia-c1",
+          "type": "phonetics",
+          "title": "Prosodia y registro",
+          "explanation": "El ritmo y la caída de la e cambian con el registro: discurso formal pausado, conversación rápida con elisiones (t'sais, y a).",
+          "examples": [
+            "Y a pas d'problème.",
+            "Il n'y a pas de problème."
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    }
+  ]
+}

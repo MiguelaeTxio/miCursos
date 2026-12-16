@@ -24,6 +24,22 @@
       "title": "Francés B2 (MCER)",
       "path": "fr/B2/course.json",
       "version": 1
+    },
+    {
+      "id": "fr-c1",
+      "language": "fr",
+      "level": "C1",
+      "title": "Francés C1 (MCER)",
+      "path": "fr/C1/course.json",
+      "version": 1
+    },
+    {
+      "id": "fr-c2",
+      "language": "fr",
+      "level": "C2",
+      "title": "Francés C2 (MCER)",
+      "path": "fr/C2/course.json",
+      "version": 1
     }
   ]
 }

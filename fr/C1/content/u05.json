@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u05",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-001",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "poser un lapin",
+      "options": [
+        "dar plantón",
+        "estar deprimido",
+        "meter la pata"
+      ],
+      "answer": "dar plantón",
+      "why": "poser un lapin: dar plantón.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-002",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "avoir le cafard",
+      "options": [
+        "dar plantón",
+        "estar deprimido",
+        "tener hambre"
+      ],
+      "answer": "estar deprimido",
+      "why": "avoir le cafard: estar deprimido.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-003",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "coûter les yeux de la tête",
+      "options": [
+        "costar un ojo de la cara",
+        "dar mucha pena",
+        "ser muy feo"
+      ],
+      "answer": "costar un ojo de la cara",
+      "why": "coûter les yeux de la tête: costar un ojo de la cara.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-004",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "mettre les pieds dans le plat",
+      "options": [
+        "llegar tarde",
+        "meter la pata",
+        "ponerse a cocinar"
+      ],
+      "answer": "meter la pata",
+      "why": "mettre les pieds dans le plat: meter la pata.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-005",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "tomber des nues",
+      "options": [
+        "caerse de cansancio",
+        "enamorarse",
+        "quedarse de piedra"
+      ],
+      "answer": "quedarse de piedra",
+      "why": "tomber des nues: quedarse de piedra.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-006",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "avoir du pain sur la planche",
+      "options": [
+        "estar sin dinero",
+        "tener mucha hambre",
+        "tener mucho trabajo"
+      ],
+      "answer": "tener mucho trabajo",
+      "why": "avoir du pain sur la planche: tener mucho trabajo.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-007",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "ce n'est pas la mer à boire",
+      "options": [
+        "es imposible",
+        "no es para tanto",
+        "tengo mucha sed"
+      ],
+      "answer": "no es para tanto",
+      "why": "ce n'est pas la mer à boire: no es para tanto.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-008",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "avoir un verre dans le nez",
+      "options": [
+        "estar algo borracho",
+        "estar resfriado",
+        "llevar gafas"
+      ],
+      "answer": "estar algo borracho",
+      "why": "avoir un verre dans le nez: estar algo borracho.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-009",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "casser les pieds",
+      "options": [
+        "caminar mucho",
+        "dar la lata",
+        "hacer daño"
+      ],
+      "answer": "dar la lata",
+      "why": "casser les pieds: dar la lata.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-010",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "tirer les vers du nez",
+      "options": [
+        "burlarse",
+        "mentir",
+        "sonsacar"
+      ],
+      "answer": "sonsacar",
+      "why": "tirer les vers du nez: sonsacar.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-011",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "être dans la lune",
+      "options": [
+        "estar en las nubes",
+        "estar muy feliz",
+        "trabajar de noche"
+      ],
+      "answer": "estar en las nubes",
+      "why": "être dans la lune: estar en las nubes.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-012",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "donner sa langue au chat",
+      "options": [
+        "contar un secreto",
+        "hablar mucho",
+        "rendirse (en una adivinanza)"
+      ],
+      "answer": "rendirse (en una adivinanza)",
+      "why": "donner sa langue au chat: rendirse (en una adivinanza).",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-013",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "avoir la flemme",
+      "options": [
+        "tener fiebre",
+        "tener miedo",
+        "tener pereza"
+      ],
+      "answer": "tener pereza",
+      "why": "avoir la flemme: tener pereza.",
+      "game": "modismos"
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.g-modismos-014",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "prompt": "passer un savon",
+      "options": [
+        "echar la bronca",
+        "lavarse las manos",
+        "pasar desapercibido"
+      ],
+      "answer": "echar la bronca",
+      "why": "passer un savon: echar la bronca.",
+      "game": "modismos"
+    }
+  ]
+}

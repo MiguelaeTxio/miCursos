@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u04",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c1.u04.ne-expletivo.g-concesion-001",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "prompt": "Partons avant qu'il ___ pleuve.",
+      "options": [
+        "ne",
+        "pas",
+        "n'"
+      ],
+      "answer": "ne",
+      "why": "Ne expletivo tras avant que.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.g-concesion-002",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "prompt": "C'est plus difficile que je ___ le pensais.",
+      "options": [
+        "ne",
+        "n'",
+        "pas"
+      ],
+      "answer": "ne",
+      "why": "Ne expletivo en la comparación.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.g-concesion-001",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "prompt": "J'aurais aimé que tu ___ là.",
+      "options": [
+        "sois",
+        "étais",
+        "serais"
+      ],
+      "answer": "sois",
+      "why": "J'aurais aimé que + subjuntivo.",
+      "game": "concesion"
+    }
+  ]
+}

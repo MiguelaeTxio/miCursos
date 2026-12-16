@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u01",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-001",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il fit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "finir",
+        "falloir",
+        "faire"
+      ],
+      "answer": "faire",
+      "why": "il fit → faire (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-002",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il fut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "fuir",
+        "falloir",
+        "être"
+      ],
+      "answer": "être",
+      "why": "il fut → être (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-003",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il eut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "être",
+        "avoir",
+        "user"
+      ],
+      "answer": "avoir",
+      "why": "il eut → avoir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-004",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il vint",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "vendre",
+        "vaincre",
+        "venir"
+      ],
+      "answer": "venir",
+      "why": "il vint → venir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-005",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il vit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "vêtir",
+        "venir",
+        "voir"
+      ],
+      "answer": "voir",
+      "why": "il vit → voir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-006",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il vécut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "voir",
+        "vaincre",
+        "vivre"
+      ],
+      "answer": "vivre",
+      "why": "il vécut → vivre (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-007",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il prit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "prier",
+        "prendre",
+        "priver"
+      ],
+      "answer": "prendre",
+      "why": "il prit → prendre (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-008",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il mit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "mourir",
+        "mentir",
+        "mettre"
+      ],
+      "answer": "mettre",
+      "why": "il mit → mettre (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-009",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il dut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "dire",
+        "devoir",
+        "durer"
+      ],
+      "answer": "devoir",
+      "why": "il dut → devoir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-010",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il put",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "plaire",
+        "pouvoir",
+        "pleuvoir"
+      ],
+      "answer": "pouvoir",
+      "why": "il put → pouvoir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-011",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il sut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "savoir",
+        "sortir",
+        "suivre"
+      ],
+      "answer": "savoir",
+      "why": "il sut → savoir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-012",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il voulut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "valoir",
+        "vouloir",
+        "voler"
+      ],
+      "answer": "vouloir",
+      "why": "il voulut → vouloir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-013",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il naquit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "nuire",
+        "nager",
+        "naître"
+      ],
+      "answer": "naître",
+      "why": "il naquit → naître (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-014",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il mourut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "mordre",
+        "mourir",
+        "courir"
+      ],
+      "answer": "mourir",
+      "why": "il mourut → mourir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-015",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il dit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "devoir",
+        "dire",
+        "dormir"
+      ],
+      "answer": "dire",
+      "why": "il dit → dire (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-016",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il lut",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "lier",
+        "lire",
+        "luire"
+      ],
+      "answer": "lire",
+      "why": "il lut → lire (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-017",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il tint",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "teindre",
+        "tendre",
+        "tenir"
+      ],
+      "answer": "tenir",
+      "why": "il tint → tenir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-018",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il craignit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "craindre",
+        "crier",
+        "croire"
+      ],
+      "answer": "craindre",
+      "why": "il craignit → craindre (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-019",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "il conduisit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "conduire",
+        "connaître",
+        "conclure"
+      ],
+      "answer": "conduire",
+      "why": "il conduisit → conduire (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-020",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "ils allèrent",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "aller",
+        "allier",
+        "aimer"
+      ],
+      "answer": "aller",
+      "why": "ils allèrent → aller (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-021",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "ils reçurent",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "recourir",
+        "recevoir",
+        "revoir"
+      ],
+      "answer": "recevoir",
+      "why": "ils reçurent → recevoir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-022",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "elle écrivit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "écouter",
+        "éclore",
+        "écrire"
+      ],
+      "answer": "écrire",
+      "why": "elle écrivit → écrire (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-023",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "ils furent",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "être",
+        "fuir",
+        "faire"
+      ],
+      "answer": "être",
+      "why": "ils furent → être (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-024",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "elle ouvrit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "oser",
+        "oublier",
+        "ouvrir"
+      ],
+      "answer": "ouvrir",
+      "why": "elle ouvrit → ouvrir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-025",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "ils firent",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "faire",
+        "fixer",
+        "finir"
+      ],
+      "answer": "faire",
+      "why": "ils firent → faire (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-026",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "elle s'assit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "s'assurer",
+        "assister",
+        "s'asseoir"
+      ],
+      "answer": "s'asseoir",
+      "why": "elle s'assit → s'asseoir (passé simple).",
+      "game": "passe-simple"
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.g-passe-simple-027",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "prompt": "ils crurent",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "courir",
+        "croire",
+        "croître"
+      ],
+      "answer": "croire",
+      "why": "ils crurent → croire (passé simple).",
+      "game": "passe-simple"
+    }
+  ]
+}

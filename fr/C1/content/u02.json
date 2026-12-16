@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u02",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c1.u02.causa-c1.g-concesion-001",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "prompt": "Je ne sors pas, ___ plus qu'il pleut.",
+      "options": [
+        "d'autant",
+        "tant",
+        "autant"
+      ],
+      "answer": "d'autant",
+      "why": "D'autant plus que: con más razón porque.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u02.causa-c1.g-concesion-002",
+      "conceptId": "fr-c1.u02.causa-c1",
+      "prompt": "___ de temps, nous avons renoncé.",
+      "options": [
+        "Faute",
+        "Malgré",
+        "Grâce"
+      ],
+      "answer": "Faute",
+      "why": "Faute de: por falta de.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.g-concesion-001",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "prompt": "Parle fort de sorte qu'on t'___.",
+      "options": [
+        "entende",
+        "entend",
+        "entendra"
+      ],
+      "answer": "entende",
+      "why": "De sorte que con valor de finalidad + subjuntivo.",
+      "game": "concesion"
+    },
+    {
+      "id": "fr-c1.u02.finalidad-c1.g-concesion-002",
+      "conceptId": "fr-c1.u02.finalidad-c1",
+      "prompt": "Il s'est tu de peur qu'on ne se ___ de lui.",
+      "options": [
+        "moque",
+        "moquait",
+        "moquera"
+      ],
+      "answer": "moque",
+      "why": "De peur que + (ne) + subjuntivo.",
+      "game": "concesion"
+    }
+  ]
+}
