@@ -1,0 +1,1667 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u10",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e001",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ les mains.",
+      "options": [
+        {
+          "text": "lavé",
+          "correct": true
+        },
+        {
+          "text": "lavées",
+          "why": "El COD (les mains) va detrás: no concuerda."
+        },
+        {
+          "text": "lavés",
+          "why": "No concuerda."
+        },
+        {
+          "text": "lavée",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e002",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ (lavarse).",
+      "options": [
+        {
+          "text": "lavées",
+          "correct": true
+        },
+        {
+          "text": "lavé",
+          "why": "Se es COD y va delante: concuerda."
+        },
+        {
+          "text": "lavés",
+          "why": "Elles es femenino."
+        },
+        {
+          "text": "lavée",
+          "why": "Plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e003",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Ils se sont ___ hier (telefonearse).",
+      "options": [
+        {
+          "text": "téléphoné",
+          "correct": true
+        },
+        {
+          "text": "téléphonés",
+          "why": "Téléphoner à: se es COI, no concuerda."
+        },
+        {
+          "text": "téléphonées",
+          "why": "No concuerda."
+        },
+        {
+          "text": "téléphonée",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e004",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elle s'est ___ une robe.",
+      "options": [
+        {
+          "text": "acheté",
+          "correct": true
+        },
+        {
+          "text": "achetée",
+          "why": "El COD (une robe) va detrás."
+        },
+        {
+          "text": "achetées",
+          "why": "No concuerda."
+        },
+        {
+          "text": "achetés",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e005",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "La robe qu'elle s'est ___ est jolie.",
+      "options": [
+        {
+          "text": "achetée",
+          "correct": true
+        },
+        {
+          "text": "acheté",
+          "why": "El COD (que = la robe) va delante: achetée."
+        },
+        {
+          "text": "achetés",
+          "why": "Robe es femenino singular."
+        },
+        {
+          "text": "achetées",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e006",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Ils se sont ___ sans rien dire (sonreírse).",
+      "options": [
+        {
+          "text": "souri",
+          "correct": true
+        },
+        {
+          "text": "souris",
+          "why": "Sourire à: COI, invariable."
+        },
+        {
+          "text": "sourit",
+          "why": "Es presente."
+        },
+        {
+          "text": "souries",
+          "why": "Invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e007",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ (darse cuenta) de leur erreur.",
+      "options": [
+        {
+          "text": "aperçues",
+          "correct": true
+        },
+        {
+          "text": "aperçu",
+          "why": "S'apercevoir: pronominal esencial, concuerda con el sujeto."
+        },
+        {
+          "text": "aperçus",
+          "why": "Elles: femenino."
+        },
+        {
+          "text": "aperçue",
+          "why": "Plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e008",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Nous nous sommes ___ des lettres (escribirse).",
+      "options": [
+        {
+          "text": "écrit",
+          "correct": true
+        },
+        {
+          "text": "écrits",
+          "why": "COD detrás (des lettres)."
+        },
+        {
+          "text": "écrites",
+          "why": "No concuerda."
+        },
+        {
+          "text": "écrite",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e009",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Les lettres qu'ils se sont ___ …",
+      "options": [
+        {
+          "text": "écrites",
+          "correct": true
+        },
+        {
+          "text": "écrit",
+          "why": "COD delante (que = lettres)."
+        },
+        {
+          "text": "écrits",
+          "why": "Lettres es femenino."
+        },
+        {
+          "text": "écrite",
+          "why": "Plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e010",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "choice",
+      "prompt": "Elles se sont ___ (pelearse).",
+      "options": [
+        {
+          "text": "disputées",
+          "correct": true
+        },
+        {
+          "text": "disputé",
+          "why": "Se disputer: concuerda con el sujeto."
+        },
+        {
+          "text": "disputés",
+          "why": "Femenino."
+        },
+        {
+          "text": "disputée",
+          "why": "Plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e001",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un député» es…",
+      "options": [
+        {
+          "text": "un diputado",
+          "correct": true
+        },
+        {
+          "text": "un delegado de clase",
+          "why": "Es diputado."
+        },
+        {
+          "text": "un ministro",
+          "why": "Es un ministre."
+        },
+        {
+          "text": "un alcalde",
+          "why": "Es un maire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e002",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un projet de loi» es…",
+      "options": [
+        {
+          "text": "un proyecto de ley",
+          "correct": true
+        },
+        {
+          "text": "un plan de obra",
+          "why": "Es de ley."
+        },
+        {
+          "text": "una ley aprobada",
+          "why": "Es proyecto."
+        },
+        {
+          "text": "un programa electoral",
+          "why": "Es un programme."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e003",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Une manifestation» es…",
+      "options": [
+        {
+          "text": "una manifestación",
+          "correct": true
+        },
+        {
+          "text": "una feria",
+          "why": "Es une foire."
+        },
+        {
+          "text": "un mitin",
+          "why": "Es un meeting."
+        },
+        {
+          "text": "una votación",
+          "why": "Es un vote."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e004",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«La laïcité» es…",
+      "options": [
+        {
+          "text": "la laicidad",
+          "correct": true
+        },
+        {
+          "text": "la lealtad",
+          "why": "Es la loyauté."
+        },
+        {
+          "text": "la legalidad",
+          "why": "Es la légalité."
+        },
+        {
+          "text": "la religión oficial",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e005",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Le scrutin» es…",
+      "options": [
+        {
+          "text": "la votación / el escrutinio",
+          "correct": true
+        },
+        {
+          "text": "el escritorio",
+          "why": "Es le bureau."
+        },
+        {
+          "text": "el escrito",
+          "why": "Es l'écrit."
+        },
+        {
+          "text": "la escritura",
+          "why": "Es l'écriture."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e006",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«La citoyenneté» es…",
+      "options": [
+        {
+          "text": "la ciudadanía",
+          "correct": true
+        },
+        {
+          "text": "la ciudad",
+          "why": "Es la ville."
+        },
+        {
+          "text": "el ciudadano",
+          "why": "Es le citoyen."
+        },
+        {
+          "text": "la cita",
+          "why": "Es le rendez-vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e007",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Voter» significa…",
+      "options": [
+        {
+          "text": "votar",
+          "correct": true
+        },
+        {
+          "text": "botar",
+          "why": "Es votar."
+        },
+        {
+          "text": "vetar",
+          "why": "Es opposer un veto."
+        },
+        {
+          "text": "volar",
+          "why": "Es voler."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e008",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Le gouvernement» es…",
+      "options": [
+        {
+          "text": "el gobierno",
+          "correct": true
+        },
+        {
+          "text": "el gobernador",
+          "why": "Es le gouverneur."
+        },
+        {
+          "text": "el parlamento",
+          "why": "Es le Parlement."
+        },
+        {
+          "text": "el estado",
+          "why": "Es l'État."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e009",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«Un sondage» es…",
+      "options": [
+        {
+          "text": "un sondeo / una encuesta",
+          "correct": true
+        },
+        {
+          "text": "una sonda",
+          "why": "Es une sonde."
+        },
+        {
+          "text": "un sonido",
+          "why": "Es un son."
+        },
+        {
+          "text": "una elección",
+          "why": "Es une élection."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.politica.e010",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "choice",
+      "prompt": "«L'abstention» es…",
+      "options": [
+        {
+          "text": "la abstención",
+          "correct": true
+        },
+        {
+          "text": "la atención",
+          "why": "Es l'attention."
+        },
+        {
+          "text": "la abstracción",
+          "why": "Es l'abstraction."
+        },
+        {
+          "text": "la obtención",
+          "why": "Es l'obtention."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e001",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«L'auteur soutient que» significa…",
+      "options": [
+        {
+          "text": "el autor sostiene que",
+          "correct": true
+        },
+        {
+          "text": "el autor apoya económicamente",
+          "why": "Es sostiene."
+        },
+        {
+          "text": "el autor duda",
+          "why": "Es sostiene."
+        },
+        {
+          "text": "el autor niega",
+          "why": "Es sostiene."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e002",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il dénonce» significa…",
+      "options": [
+        {
+          "text": "denuncia",
+          "correct": true
+        },
+        {
+          "text": "anuncia",
+          "why": "Es annonce."
+        },
+        {
+          "text": "renuncia",
+          "why": "Es renonce."
+        },
+        {
+          "text": "pronuncia",
+          "why": "Es prononce."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e003",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il met en avant» significa…",
+      "options": [
+        {
+          "text": "destaca",
+          "correct": true
+        },
+        {
+          "text": "adelanta (el reloj)",
+          "why": "Es destaca."
+        },
+        {
+          "text": "pone delante de sí",
+          "why": "Es destaca."
+        },
+        {
+          "text": "oculta",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e004",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il s'appuie sur des chiffres» significa…",
+      "options": [
+        {
+          "text": "se basa en cifras",
+          "correct": true
+        },
+        {
+          "text": "se apoya físicamente",
+          "why": "Es se basa."
+        },
+        {
+          "text": "suma cifras",
+          "why": "Es se basa."
+        },
+        {
+          "text": "inventa cifras",
+          "why": "Es se basa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e005",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«On peut lui reprocher de généraliser» significa…",
+      "options": [
+        {
+          "text": "se le puede reprochar que generalice",
+          "correct": true
+        },
+        {
+          "text": "se le felicita",
+          "why": "Es reprochar."
+        },
+        {
+          "text": "generaliza bien",
+          "why": "Es reprochar."
+        },
+        {
+          "text": "nadie le reprocha",
+          "why": "Es reprochar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e006",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "Un discurso «démagogique»…",
+      "options": [
+        {
+          "text": "busca agradar al público con promesas fáciles",
+          "correct": true
+        },
+        {
+          "text": "es muy técnico",
+          "why": "Es demagógico."
+        },
+        {
+          "text": "es neutral",
+          "why": "Es demagógico."
+        },
+        {
+          "text": "es corto",
+          "why": "Es demagógico."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e007",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«L'argument est fallacieux» significa…",
+      "options": [
+        {
+          "text": "el argumento es engañoso",
+          "correct": true
+        },
+        {
+          "text": "el argumento es fallido por error de imprenta",
+          "why": "Es engañoso."
+        },
+        {
+          "text": "el argumento es sólido",
+          "why": "Es al revés."
+        },
+        {
+          "text": "el argumento es fácil",
+          "why": "Es engañoso."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e008",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "Para matizar el análisis:",
+      "options": [
+        {
+          "text": "Si l'auteur a raison sur ce point, il oublie cependant que…",
+          "correct": true
+        },
+        {
+          "text": "L'auteur a tort.",
+          "why": "No matiza."
+        },
+        {
+          "text": "L'auteur a raison.",
+          "why": "No matiza."
+        },
+        {
+          "text": "Je ne sais pas.",
+          "why": "No analiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e009",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Le ton est polémique» significa…",
+      "options": [
+        {
+          "text": "el tono es polémico",
+          "correct": true
+        },
+        {
+          "text": "el tono es político",
+          "why": "Es polémico."
+        },
+        {
+          "text": "el tono es neutro",
+          "why": "Es polémico."
+        },
+        {
+          "text": "el tono es poético",
+          "why": "Es polémico."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e010",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "choice",
+      "prompt": "«Il prône» significa…",
+      "options": [
+        {
+          "text": "preconiza",
+          "correct": true
+        },
+        {
+          "text": "pronostica",
+          "why": "Es pronostique."
+        },
+        {
+          "text": "prohíbe",
+          "why": "Es interdit."
+        },
+        {
+          "text": "protesta",
+          "why": "Es proteste."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e011",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (laver) les cheveux.",
+      "answers": [
+        "lavé"
+      ],
+      "explanation": "COD detrás: no concuerda."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e012",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (laver).",
+      "answers": [
+        "lavées"
+      ],
+      "explanation": "Se es COD: concuerda."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e013",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Ils se sont ___ (parler) longtemps.",
+      "answers": [
+        "parlé"
+      ],
+      "explanation": "Parler à: COI, invariable."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e014",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elle s'est ___ (couper) le doigt.",
+      "answers": [
+        "coupé"
+      ],
+      "explanation": "COD detrás."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e015",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elle s'est ___ (couper).",
+      "answers": [
+        "coupée"
+      ],
+      "explanation": "Se es COD."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e016",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Ils se sont ___ (dire) au revoir.",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Dire à: COI."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e017",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Les photos qu'ils se sont ___ (envoyer).",
+      "answers": [
+        "envoyées"
+      ],
+      "explanation": "COD delante."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e018",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (souvenir) de tout.",
+      "answers": [
+        "souvenues"
+      ],
+      "explanation": "Pronominal esencial: concuerda."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e019",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Nous nous sommes ___ (plaire) tout de suite.",
+      "answers": [
+        "plu"
+      ],
+      "explanation": "Plaire à: invariable."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.e020",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "type": "gap",
+      "prompt": "Elles se sont ___ (rencontrer) à Paris.",
+      "answers": [
+        "rencontrées"
+      ],
+      "explanation": "Se es COD."
+    },
+    {
+      "id": "fr-b2.u10.politica.e011",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Diputado: un ___.",
+      "answers": [
+        "député"
+      ],
+      "explanation": "Un député."
+    },
+    {
+      "id": "fr-b2.u10.politica.e012",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Proyecto de ley: un projet de ___.",
+      "answers": [
+        "loi"
+      ],
+      "explanation": "Un projet de loi."
+    },
+    {
+      "id": "fr-b2.u10.politica.e013",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Manifestación: une ___.",
+      "answers": [
+        "manifestation"
+      ],
+      "explanation": "Une manifestation."
+    },
+    {
+      "id": "fr-b2.u10.politica.e014",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Laicidad: la ___.",
+      "answers": [
+        "laïcité"
+      ],
+      "explanation": "La laïcité."
+    },
+    {
+      "id": "fr-b2.u10.politica.e015",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Ciudadanía: la ___.",
+      "answers": [
+        "citoyenneté"
+      ],
+      "explanation": "La citoyenneté."
+    },
+    {
+      "id": "fr-b2.u10.politica.e016",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Gobierno: le ___.",
+      "answers": [
+        "gouvernement"
+      ],
+      "explanation": "Le gouvernement."
+    },
+    {
+      "id": "fr-b2.u10.politica.e017",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Sondeo: un ___.",
+      "answers": [
+        "sondage"
+      ],
+      "explanation": "Un sondage."
+    },
+    {
+      "id": "fr-b2.u10.politica.e018",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Abstención: l'___.",
+      "answers": [
+        "abstention"
+      ],
+      "explanation": "L'abstention."
+    },
+    {
+      "id": "fr-b2.u10.politica.e019",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Elecciones: les ___.",
+      "answers": [
+        "élections"
+      ],
+      "explanation": "Les élections."
+    },
+    {
+      "id": "fr-b2.u10.politica.e020",
+      "conceptId": "fr-b2.u10.politica",
+      "type": "gap",
+      "prompt": "Alcalde: le ___.",
+      "answers": [
+        "maire"
+      ],
+      "explanation": "Le maire."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e011",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "L'auteur ___ que… (sostiene)",
+      "answers": [
+        "soutient"
+      ],
+      "explanation": "Soutenir."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e012",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (denuncia) les inégalités.",
+      "answers": [
+        "dénonce"
+      ],
+      "explanation": "Dénoncer."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e013",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il met en ___ (destaca) un problème.",
+      "answers": [
+        "avant"
+      ],
+      "explanation": "Mettre en avant."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e014",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il s'___ (se basa) sur des chiffres.",
+      "answers": [
+        "appuie"
+      ],
+      "explanation": "S'appuyer sur."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e015",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "On peut lui ___ (reprochar) de généraliser.",
+      "answers": [
+        "reprocher"
+      ],
+      "explanation": "Reprocher."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e016",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Il ___ (preconiza) une réforme.",
+      "answers": [
+        "prône"
+      ],
+      "explanation": "Prôner."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e017",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Le ton est ___ (polémico).",
+      "answers": [
+        "polémique"
+      ],
+      "explanation": "Polémique."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e018",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Un argument ___ (engañoso).",
+      "answers": [
+        "fallacieux"
+      ],
+      "explanation": "Fallacieux."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e019",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "Un discours ___ (demagógico).",
+      "answers": [
+        "démagogique"
+      ],
+      "explanation": "Démagogique."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.e020",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "type": "gap",
+      "prompt": "L'auteur ___ (concede) que…",
+      "answers": [
+        "admet",
+        "reconnaît",
+        "concède"
+      ],
+      "explanation": "Admettre / reconnaître / concéder."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u10.l01",
+      "kind": "listening",
+      "title": "Avant les élections",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu vas voter dimanche ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui. Je trouve que l'abstention est un vrai problème. La dernière fois, presque la moitié des électeurs ne se sont pas déplacés."
+        },
+        {
+          "speaker": "A",
+          "text": "Les candidats se sont beaucoup disputés pendant le débat."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est vrai, mais celle que je préfère s'est appuyée sur des chiffres précis."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u10.l01.q1",
+          "conceptId": "fr-b2.u10.politica",
+          "prompt": "Quel problème cite B ?",
+          "options": [
+            {
+              "text": "L'abstention",
+              "correct": true
+            },
+            {
+              "text": "La corruption",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le chômage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.l01.q2",
+          "conceptId": "fr-b2.u10.politica",
+          "prompt": "Combien d'électeurs ne sont pas venus la dernière fois ?",
+          "options": [
+            {
+              "text": "Presque la moitié",
+              "correct": true
+            },
+            {
+              "text": "Un quart",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Très peu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.l01.q3",
+          "conceptId": "fr-b2.u10.concordancia-excepciones",
+          "prompt": "Qu'ont fait les candidats pendant le débat ?",
+          "options": [
+            {
+              "text": "Ils se sont beaucoup disputés",
+              "correct": true
+            },
+            {
+              "text": "Ils se sont mis d'accord",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils n'ont pas parlé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ont quitté le débat",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.l01.q4",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Sur quoi s'est appuyée la candidate préférée ?",
+          "options": [
+            {
+              "text": "Des chiffres précis",
+              "correct": true
+            },
+            {
+              "text": "Des promesses",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des blagues",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des attaques",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.l02",
+      "kind": "listening",
+      "title": "Analyse d'un discours",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'as-tu pensé du discours du ministre ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Il met en avant la croissance, mais il ne parle pas des inégalités."
+        },
+        {
+          "speaker": "A",
+          "text": "Et ses arguments ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Assez démagogiques. On peut lui reprocher de promettre sans expliquer comment financer ses mesures."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u10.l02.q1",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Que met en avant le ministre ?",
+          "options": [
+            {
+              "text": "La croissance",
+              "correct": true
+            },
+            {
+              "text": "Les inégalités",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'écologie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'éducation",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.l02.q2",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "De quoi ne parle-t-il pas ?",
+          "options": [
+            {
+              "text": "Des inégalités",
+              "correct": true
+            },
+            {
+              "text": "De la croissance",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De l'emploi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des impôts",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.l02.q3",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Comment B trouve-t-il ses arguments ?",
+          "options": [
+            {
+              "text": "Démagogiques",
+              "correct": true
+            },
+            {
+              "text": "Convaincants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Techniques",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Neutres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.l02.q4",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Que lui reproche B ?",
+          "options": [
+            {
+              "text": "Ne pas expliquer le financement",
+              "correct": true
+            },
+            {
+              "text": "Parler trop longtemps",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Mentir sur les chiffres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Être trop technique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.r01",
+      "kind": "reading",
+      "title": "Éditorial : le vote obligatoire ?",
+      "text": "Faut-il rendre le vote obligatoire, comme en Belgique ? L'auteur de cet éditorial le soutient : selon lui, l'abstention affaiblit la démocratie. Il s'appuie sur l'exemple belge, où la participation dépasse largement celle de la France. Toutefois, on peut lui reprocher d'oublier que voter est un droit, et non un devoir. Ses adversaires prônent plutôt une meilleure éducation à la citoyenneté.",
+      "questions": [
+        {
+          "id": "fr-b2.u10.r01.q1",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Que soutient l'auteur ?",
+          "options": [
+            {
+              "text": "Le vote obligatoire",
+              "correct": true
+            },
+            {
+              "text": "L'abstention",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La suppression des élections",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le vote par internet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.r01.q2",
+          "conceptId": "fr-b2.u10.politica",
+          "prompt": "Selon lui, qu'affaiblit la démocratie ?",
+          "options": [
+            {
+              "text": "L'abstention",
+              "correct": true
+            },
+            {
+              "text": "Le vote obligatoire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les sondages",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les partis",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.r01.q3",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Sur quel exemple s'appuie-t-il ?",
+          "options": [
+            {
+              "text": "La Belgique",
+              "correct": true
+            },
+            {
+              "text": "La Suisse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le Canada",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'Espagne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.r01.q4",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Que prônent ses adversaires ?",
+          "options": [
+            {
+              "text": "Une meilleure éducation à la citoyenneté",
+              "correct": true
+            },
+            {
+              "text": "Le vote obligatoire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins d'élections",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des amendes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10.r02",
+      "kind": "reading",
+      "title": "La laïcité à l'école",
+      "text": "En France, la loi de 2004 interdit aux élèves de porter à l'école publique des signes religieux ostensibles. Ses défenseurs soutiennent qu'elle protège la neutralité de l'école ; ses critiques dénoncent une atteinte à la liberté individuelle. Les deux camps se sont souvent affrontés, mais la loi s'est maintenue.",
+      "questions": [
+        {
+          "id": "fr-b2.u10.r02.q1",
+          "conceptId": "fr-b2.u10.politica",
+          "prompt": "Qu'interdit la loi de 2004 ?",
+          "options": [
+            {
+              "text": "Les signes religieux ostensibles à l'école publique",
+              "correct": true
+            },
+            {
+              "text": "Les téléphones",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les uniformes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les écoles privées",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.r02.q2",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Que soutiennent ses défenseurs ?",
+          "options": [
+            {
+              "text": "Qu'elle protège la neutralité de l'école",
+              "correct": true
+            },
+            {
+              "text": "Qu'elle est inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elle coûte cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elle est récente",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.r02.q3",
+          "conceptId": "fr-b2.u10.analizar-discurso",
+          "prompt": "Que dénoncent ses critiques ?",
+          "options": [
+            {
+              "text": "Une atteinte à la liberté",
+              "correct": true
+            },
+            {
+              "text": "Un manque d'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une loi trop douce",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une loi oubliée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u10.r02.q4",
+          "conceptId": "fr-b2.u10.concordancia-excepciones",
+          "prompt": "Qu'est-il arrivé à la loi ?",
+          "options": [
+            {
+              "text": "Elle s'est maintenue",
+              "correct": true
+            },
+            {
+              "text": "Elle a été supprimée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle a changé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle n'a jamais été votée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el diputado",
+        "le député"
+      ],
+      [
+        "el proyecto de ley",
+        "le projet de loi"
+      ],
+      [
+        "la manifestación",
+        "la manifestation"
+      ],
+      [
+        "la laicidad",
+        "la laïcité"
+      ],
+      [
+        "la votación",
+        "le scrutin"
+      ],
+      [
+        "la ciudadanía",
+        "la citoyenneté"
+      ],
+      [
+        "el gobierno",
+        "le gouvernement"
+      ],
+      [
+        "el sondeo",
+        "le sondage"
+      ],
+      [
+        "la abstención",
+        "l'abstention"
+      ],
+      [
+        "el alcalde",
+        "le maire"
+      ],
+      [
+        "el elector",
+        "l'électeur"
+      ],
+      [
+        "el partido",
+        "le parti"
+      ],
+      [
+        "el derecho",
+        "le droit"
+      ],
+      [
+        "el deber",
+        "le devoir"
+      ],
+      [
+        "sostener",
+        "soutenir"
+      ],
+      [
+        "denunciar",
+        "dénoncer"
+      ],
+      [
+        "destacar",
+        "mettre en avant"
+      ],
+      [
+        "preconizar",
+        "prôner"
+      ],
+      [
+        "engañoso",
+        "fallacieux"
+      ],
+      [
+        "la libertad",
+        "la liberté"
+      ]
+    ],
+    "related": [
+      [
+        "voter",
+        "le vote"
+      ],
+      [
+        "élire",
+        "l'élection"
+      ],
+      [
+        "gouverner",
+        "le gouvernement"
+      ],
+      [
+        "manifester",
+        "la manifestation"
+      ],
+      [
+        "s'abstenir",
+        "l'abstention"
+      ],
+      [
+        "légiférer",
+        "la loi"
+      ],
+      [
+        "défendre",
+        "la défense"
+      ],
+      [
+        "dénoncer",
+        "la dénonciation"
+      ],
+      [
+        "réformer",
+        "la réforme"
+      ],
+      [
+        "débattre",
+        "le débat"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.p001",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "sentence": "Elles se sont lavé les mains."
+    },
+    {
+      "id": "fr-b2.u10.concordancia-excepciones.p002",
+      "conceptId": "fr-b2.u10.concordancia-excepciones",
+      "sentence": "Ils se sont téléphoné hier."
+    },
+    {
+      "id": "fr-b2.u10.politica.p001",
+      "conceptId": "fr-b2.u10.politica",
+      "sentence": "Le projet de loi a été voté hier."
+    },
+    {
+      "id": "fr-b2.u10.politica.p002",
+      "conceptId": "fr-b2.u10.politica",
+      "sentence": "Des milliers de personnes ont manifesté."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.p001",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "sentence": "L'auteur soutient que la réforme est injuste."
+    },
+    {
+      "id": "fr-b2.u10.analizar-discurso.p002",
+      "conceptId": "fr-b2.u10.analizar-discurso",
+      "sentence": "On peut lui reprocher de généraliser."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u10.w01",
+      "prompt": "Analiza un discurso o un artículo de opinión: tesis, argumentos y lo que se le puede reprochar.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u10.analizar-discurso",
+        "fr-b2.u10.politica"
+      ]
+    },
+    {
+      "id": "fr-b2.u10.w02",
+      "prompt": "Da tu opinión sobre el voto obligatorio.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u10.politica",
+        "fr-b2.u10.analizar-discurso"
+      ]
+    },
+    {
+      "id": "fr-b2.u10.w03",
+      "prompt": "Cuenta un debate en el que participaste y cómo se desarrolló (quién se peleó con quién, qué se dijeron).",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u10.concordancia-excepciones",
+        "fr-b2.u10.analizar-discurso"
+      ]
+    },
+    {
+      "id": "fr-b2.u10.w04",
+      "prompt": "Examen: escribe una carta al director de un periódico para rebatir un editorial sobre un tema político o social.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u10.analizar-discurso",
+        "fr-b2.u10.politica",
+        "fr-b2.u10.concordancia-excepciones"
+      ],
+      "exam": true
+    }
+  ]
+}
