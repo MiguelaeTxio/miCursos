@@ -1,0 +1,2023 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u03",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-b1.u03.mundo-laboral.e001",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "«Démissionner» significa…",
+      "options": [
+        {
+          "text": "dimitir",
+          "correct": true
+        },
+        {
+          "text": "despedir",
+          "why": "Despedir es licencier."
+        },
+        {
+          "text": "contratar",
+          "why": "Contratar es embaucher."
+        },
+        {
+          "text": "jubilarse",
+          "why": "Jubilarse es prendre sa retraite."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e002",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "«Être embauché» significa…",
+      "options": [
+        {
+          "text": "ser contratado",
+          "correct": true
+        },
+        {
+          "text": "ser despedido",
+          "why": "Eso es être licencié."
+        },
+        {
+          "text": "estar en paro",
+          "why": "Eso es être au chômage."
+        },
+        {
+          "text": "estar de baja",
+          "why": "Eso es être en arrêt maladie."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e003",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "Una entrevista de trabajo es…",
+      "options": [
+        {
+          "text": "un entretien d'embauche",
+          "correct": true
+        },
+        {
+          "text": "une interview d'emploi",
+          "why": "No se dice así."
+        },
+        {
+          "text": "un stage",
+          "why": "Un stage son unas prácticas."
+        },
+        {
+          "text": "un contrat",
+          "why": "Un contrat es un contrato."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e004",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "«Un stage» es…",
+      "options": [
+        {
+          "text": "unas prácticas",
+          "correct": true
+        },
+        {
+          "text": "un estadio",
+          "why": "Es un falso amigo."
+        },
+        {
+          "text": "una etapa",
+          "why": "Una etapa es une étape."
+        },
+        {
+          "text": "un ascenso",
+          "why": "Un ascenso es une promotion."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e005",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "Trabajar a jornada parcial:",
+      "options": [
+        {
+          "text": "travailler à temps partiel",
+          "correct": true
+        },
+        {
+          "text": "travailler à demi-temps complet",
+          "why": "No existe."
+        },
+        {
+          "text": "travailler à temps plein",
+          "why": "Eso es a jornada completa."
+        },
+        {
+          "text": "travailler en partie",
+          "why": "No se dice así."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e006",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "«Les congés payés» son…",
+      "options": [
+        {
+          "text": "las vacaciones pagadas",
+          "correct": true
+        },
+        {
+          "text": "los permisos de conducir",
+          "why": "Eso es le permis."
+        },
+        {
+          "text": "las pagas extra",
+          "why": "Eso es le treizième mois."
+        },
+        {
+          "text": "las bajas",
+          "why": "Eso es les arrêts maladie."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e007",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "Completa: Il a été ___ pour faute grave.",
+      "options": [
+        {
+          "text": "licencié",
+          "correct": true
+        },
+        {
+          "text": "embauché",
+          "why": "Por falta grave se despide."
+        },
+        {
+          "text": "promu",
+          "why": "Promu es ascendido."
+        },
+        {
+          "text": "retraité",
+          "why": "Es jubilado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e008",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "El sueldo es…",
+      "options": [
+        {
+          "text": "le salaire",
+          "correct": true
+        },
+        {
+          "text": "la solde",
+          "why": "La solde es la paga militar."
+        },
+        {
+          "text": "le salariat",
+          "why": "Es el conjunto de asalariados."
+        },
+        {
+          "text": "les soldes",
+          "why": "Les soldes son las rebajas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e009",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "«Un CV» se llama en francés…",
+      "options": [
+        {
+          "text": "un curriculum vitae",
+          "correct": true
+        },
+        {
+          "text": "un currículo",
+          "why": "No es francés."
+        },
+        {
+          "text": "une candidature",
+          "why": "La candidature es la solicitud."
+        },
+        {
+          "text": "une lettre de motivation",
+          "why": "Es la carta de motivación."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e010",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "choice",
+      "prompt": "Completa: J'ai envoyé ma ___ pour le poste.",
+      "options": [
+        {
+          "text": "candidature",
+          "correct": true
+        },
+        {
+          "text": "candidat",
+          "why": "Candidat es la persona."
+        },
+        {
+          "text": "candidate",
+          "why": "Candidate es la persona."
+        },
+        {
+          "text": "démission",
+          "why": "Démission es dimisión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e001",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Completa: Il chante en ___.",
+      "options": [
+        {
+          "text": "travaillant",
+          "correct": true
+        },
+        {
+          "text": "travaillent",
+          "why": "Es presente."
+        },
+        {
+          "text": "travaillé",
+          "why": "Es participio pasado."
+        },
+        {
+          "text": "travailler",
+          "why": "Tras en va el participio presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e002",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Gérondif de faire:",
+      "options": [
+        {
+          "text": "en faisant",
+          "correct": true
+        },
+        {
+          "text": "en fait",
+          "why": "Es una locución: de hecho."
+        },
+        {
+          "text": "en faiant",
+          "why": "La raíz es fais- (nous faisons)."
+        },
+        {
+          "text": "en faisé",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e003",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Gérondif de être:",
+      "options": [
+        {
+          "text": "en étant",
+          "correct": true
+        },
+        {
+          "text": "en soyant",
+          "why": "Être es irregular: étant."
+        },
+        {
+          "text": "en êtant",
+          "why": "Se escribe étant."
+        },
+        {
+          "text": "en sommant",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e004",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Gérondif de avoir:",
+      "options": [
+        {
+          "text": "en ayant",
+          "correct": true
+        },
+        {
+          "text": "en avant",
+          "why": "En avant es adelante."
+        },
+        {
+          "text": "en avoyant",
+          "why": "Avoir es irregular: ayant."
+        },
+        {
+          "text": "en eu",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e005",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Gérondif de savoir:",
+      "options": [
+        {
+          "text": "en sachant",
+          "correct": true
+        },
+        {
+          "text": "en savant",
+          "why": "Savoir es irregular: sachant."
+        },
+        {
+          "text": "en sait",
+          "why": "No existe."
+        },
+        {
+          "text": "en sachent",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e006",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "¿Qué expresa «J'ai appris le français en regardant des films»?",
+      "options": [
+        {
+          "text": "La manera",
+          "correct": true
+        },
+        {
+          "text": "La causa",
+          "why": "Dice cómo aprendió."
+        },
+        {
+          "text": "La finalidad",
+          "why": "No es para qué."
+        },
+        {
+          "text": "La concesión",
+          "why": "No hay oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e007",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Completa: Ne lis pas ___ mangeant !",
+      "options": [
+        {
+          "text": "en",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "El gérondif va con en."
+        },
+        {
+          "text": "par",
+          "why": "Con en."
+        },
+        {
+          "text": "pour",
+          "why": "Con en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e008",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Gérondif de manger:",
+      "options": [
+        {
+          "text": "en mangeant",
+          "correct": true
+        },
+        {
+          "text": "en mangant",
+          "why": "Hace falta la e: mangeant."
+        },
+        {
+          "text": "en mangé",
+          "why": "Es participio pasado."
+        },
+        {
+          "text": "en mangeons",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e009",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Gérondif de choisir:",
+      "options": [
+        {
+          "text": "en choisissant",
+          "correct": true
+        },
+        {
+          "text": "en choisant",
+          "why": "La raíz es choisiss-."
+        },
+        {
+          "text": "en choisi",
+          "why": "Es participio pasado."
+        },
+        {
+          "text": "en choisirant",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e010",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "choice",
+      "prompt": "Completa: ___ partant tôt, tu éviteras les bouchons.",
+      "options": [
+        {
+          "text": "En",
+          "correct": true
+        },
+        {
+          "text": "Par",
+          "why": "El gérondif va con en."
+        },
+        {
+          "text": "À",
+          "why": "Con en."
+        },
+        {
+          "text": "De",
+          "why": "Con en."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e001",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «recruter»:",
+      "options": [
+        {
+          "text": "le recrutement",
+          "correct": true
+        },
+        {
+          "text": "la recrutation",
+          "why": "No existe."
+        },
+        {
+          "text": "le recrutage",
+          "why": "No existe."
+        },
+        {
+          "text": "la recrute",
+          "why": "Es otra palabra."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e002",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «signer»:",
+      "options": [
+        {
+          "text": "la signature",
+          "correct": true
+        },
+        {
+          "text": "le signement",
+          "why": "No existe."
+        },
+        {
+          "text": "la signation",
+          "why": "No existe."
+        },
+        {
+          "text": "le signage",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e003",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «embaucher»:",
+      "options": [
+        {
+          "text": "l'embauche",
+          "correct": true
+        },
+        {
+          "text": "l'embauchement",
+          "why": "No se usa."
+        },
+        {
+          "text": "l'embauchation",
+          "why": "No existe."
+        },
+        {
+          "text": "l'embauchage",
+          "why": "No se usa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e004",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «licencier»:",
+      "options": [
+        {
+          "text": "le licenciement",
+          "correct": true
+        },
+        {
+          "text": "la licence",
+          "why": "La licence es un título."
+        },
+        {
+          "text": "la licenciation",
+          "why": "No existe."
+        },
+        {
+          "text": "le licenciage",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e005",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «former» (formar):",
+      "options": [
+        {
+          "text": "la formation",
+          "correct": true
+        },
+        {
+          "text": "le formement",
+          "why": "No existe."
+        },
+        {
+          "text": "la forme",
+          "why": "La forme es la forma."
+        },
+        {
+          "text": "le formage",
+          "why": "No en este sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e006",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «augmenter»:",
+      "options": [
+        {
+          "text": "l'augmentation",
+          "correct": true
+        },
+        {
+          "text": "l'augmentement",
+          "why": "No existe."
+        },
+        {
+          "text": "l'augment",
+          "why": "No existe."
+        },
+        {
+          "text": "l'augmentage",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e007",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «partir»:",
+      "options": [
+        {
+          "text": "le départ",
+          "correct": true
+        },
+        {
+          "text": "la partie",
+          "why": "La partie es una parte."
+        },
+        {
+          "text": "le partement",
+          "why": "No existe."
+        },
+        {
+          "text": "la partition",
+          "why": "Es la partitura."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e008",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Titular: «La réunion est annulée» →",
+      "options": [
+        {
+          "text": "Annulation de la réunion",
+          "correct": true
+        },
+        {
+          "text": "Annulement de la réunion",
+          "why": "El sustantivo es annulation."
+        },
+        {
+          "text": "Annulage de la réunion",
+          "why": "No existe."
+        },
+        {
+          "text": "Annule de la réunion",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e009",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «payer»:",
+      "options": [
+        {
+          "text": "le paiement",
+          "correct": true
+        },
+        {
+          "text": "la payation",
+          "why": "No existe."
+        },
+        {
+          "text": "la paye",
+          "why": "Es la paga, otra palabra."
+        },
+        {
+          "text": "le payage",
+          "why": "Es el peaje: péage."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e010",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "choice",
+      "prompt": "Sustantivo de «ouvrir»:",
+      "options": [
+        {
+          "text": "l'ouverture",
+          "correct": true
+        },
+        {
+          "text": "l'ouvrement",
+          "why": "No existe."
+        },
+        {
+          "text": "l'ouvrage",
+          "why": "Es una obra."
+        },
+        {
+          "text": "l'ouvrition",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e001",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Saludo de una carta formal si no conoces al destinatario:",
+      "options": [
+        {
+          "text": "Madame, Monsieur,",
+          "correct": true
+        },
+        {
+          "text": "Cher ami,",
+          "why": "Es informal."
+        },
+        {
+          "text": "Salut,",
+          "why": "Es muy familiar."
+        },
+        {
+          "text": "Coucou,",
+          "why": "Es muy familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e002",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Fórmula de cierre formal:",
+      "options": [
+        {
+          "text": "Veuillez agréer mes salutations distinguées.",
+          "correct": true
+        },
+        {
+          "text": "Bisous.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "À plus !",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Je t'embrasse.",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e003",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Para empezar con cortesía:",
+      "options": [
+        {
+          "text": "Je me permets de vous écrire au sujet de…",
+          "correct": true
+        },
+        {
+          "text": "Je t'écris pour…",
+          "why": "Tutea: informal."
+        },
+        {
+          "text": "Bon, alors…",
+          "why": "Es oral y familiar."
+        },
+        {
+          "text": "Écoute, …",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e004",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "«Dans l'attente de votre réponse» significa…",
+      "options": [
+        {
+          "text": "A la espera de su respuesta",
+          "correct": true
+        },
+        {
+          "text": "Esperando su llegada",
+          "why": "Réponse es respuesta."
+        },
+        {
+          "text": "Respondiendo a su espera",
+          "why": "Es al revés."
+        },
+        {
+          "text": "Gracias por su respuesta",
+          "why": "Eso es Merci de votre réponse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e005",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "En una carta formal se usa…",
+      "options": [
+        {
+          "text": "vous",
+          "correct": true
+        },
+        {
+          "text": "tu",
+          "why": "Tu es informal."
+        },
+        {
+          "text": "on",
+          "why": "On es coloquial."
+        },
+        {
+          "text": "toi",
+          "why": "Es informal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e006",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Para adjuntar documentos:",
+      "options": [
+        {
+          "text": "Vous trouverez ci-joint mon CV.",
+          "correct": true
+        },
+        {
+          "text": "Je te mets mon CV.",
+          "why": "Es informal."
+        },
+        {
+          "text": "Voilà mon CV, bisous.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Mon CV est là.",
+          "why": "Es demasiado oral."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e007",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Para pedir algo con cortesía:",
+      "options": [
+        {
+          "text": "Je vous serais reconnaissant de bien vouloir…",
+          "correct": true
+        },
+        {
+          "text": "Fais-moi…",
+          "why": "Es una orden familiar."
+        },
+        {
+          "text": "Tu peux…",
+          "why": "Es informal."
+        },
+        {
+          "text": "Il faut que vous…",
+          "why": "Es demasiado directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e008",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "«Objet :» en una carta es…",
+      "options": [
+        {
+          "text": "el asunto",
+          "correct": true
+        },
+        {
+          "text": "el objeto que se envía",
+          "why": "Es el asunto de la carta."
+        },
+        {
+          "text": "el destinatario",
+          "why": "Es el asunto."
+        },
+        {
+          "text": "la firma",
+          "why": "La firma es la signature."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e009",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Para pedir información:",
+      "options": [
+        {
+          "text": "Je souhaiterais obtenir des renseignements sur…",
+          "correct": true
+        },
+        {
+          "text": "Dis-moi…",
+          "why": "Es informal."
+        },
+        {
+          "text": "C'est quoi…",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Explique-moi…",
+          "why": "Es informal."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e010",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "choice",
+      "prompt": "Para expresar disponibilidad:",
+      "options": [
+        {
+          "text": "Je reste à votre disposition pour un entretien.",
+          "correct": true
+        },
+        {
+          "text": "Appelle-moi quand tu veux.",
+          "why": "Es informal."
+        },
+        {
+          "text": "Je suis là si besoin, ciao.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "On se voit ?",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e011",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "Dimitir: ___.",
+      "answers": [
+        "démissionner"
+      ],
+      "explanation": "Démissionner."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e012",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "Prácticas: un ___.",
+      "answers": [
+        "stage"
+      ],
+      "explanation": "Un stage."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e013",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "Despedir: ___.",
+      "answers": [
+        "licencier"
+      ],
+      "explanation": "Licencier."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e014",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "Contratar: ___.",
+      "answers": [
+        "embaucher",
+        "recruter"
+      ],
+      "explanation": "Embaucher o recruter."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e015",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "Jornada completa: à temps ___.",
+      "answers": [
+        "plein"
+      ],
+      "explanation": "À temps plein."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e016",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "El paro: le ___.",
+      "answers": [
+        "chômage"
+      ],
+      "explanation": "Le chômage."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e017",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "Un contrato indefinido: un ___ (siglas).",
+      "answers": [
+        "CDI"
+      ],
+      "explanation": "CDI: contrat à durée indéterminée."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e018",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "La jubilación: la ___.",
+      "answers": [
+        "retraite"
+      ],
+      "explanation": "La retraite."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e019",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "El ascenso: la ___.",
+      "answers": [
+        "promotion"
+      ],
+      "explanation": "La promotion."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.e020",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "type": "gap",
+      "prompt": "El jefe: le ___.",
+      "answers": [
+        "patron",
+        "chef"
+      ],
+      "explanation": "Le patron o le chef."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e011",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de lire: en ___.",
+      "answers": [
+        "lisant"
+      ],
+      "explanation": "Nous lisons → lisant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e012",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de prendre: en ___.",
+      "answers": [
+        "prenant"
+      ],
+      "explanation": "Nous prenons → prenant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e013",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de finir: en ___.",
+      "answers": [
+        "finissant"
+      ],
+      "explanation": "Nous finissons → finissant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e014",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de écrire: en ___.",
+      "answers": [
+        "écrivant"
+      ],
+      "explanation": "Nous écrivons → écrivant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e015",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de voir: en ___.",
+      "answers": [
+        "voyant"
+      ],
+      "explanation": "Nous voyons → voyant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e016",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de commencer: en ___.",
+      "answers": [
+        "commençant"
+      ],
+      "explanation": "Cedilla ante a: commençant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e017",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Gérondif de aller: en ___.",
+      "answers": [
+        "allant"
+      ],
+      "explanation": "Allant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e018",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Completa: Je me suis fait mal en ___ (courir).",
+      "answers": [
+        "courant"
+      ],
+      "explanation": "Courir → courant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e019",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Completa: Elle écoute de la musique en ___ (conduire).",
+      "answers": [
+        "conduisant"
+      ],
+      "explanation": "Nous conduisons → conduisant."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.e020",
+      "conceptId": "fr-b1.u03.gerondif",
+      "type": "gap",
+      "prompt": "Completa: En ___ (être) patient, tu réussiras.",
+      "answers": [
+        "étant"
+      ],
+      "explanation": "Être → étant."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e011",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de vendre: la ___.",
+      "answers": [
+        "vente"
+      ],
+      "explanation": "La vente."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e012",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de arriver: l'___.",
+      "answers": [
+        "arrivée"
+      ],
+      "explanation": "L'arrivée."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e013",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de changer: le ___.",
+      "answers": [
+        "changement"
+      ],
+      "explanation": "Le changement."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e014",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de réduire: la ___.",
+      "answers": [
+        "réduction"
+      ],
+      "explanation": "La réduction."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e015",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de développer: le ___.",
+      "answers": [
+        "développement"
+      ],
+      "explanation": "Le développement."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e016",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de fermer: la ___.",
+      "answers": [
+        "fermeture"
+      ],
+      "explanation": "La fermeture."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e017",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de choisir: le ___.",
+      "answers": [
+        "choix"
+      ],
+      "explanation": "Le choix."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e018",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de lancer: le ___.",
+      "answers": [
+        "lancement"
+      ],
+      "explanation": "Le lancement."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e019",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de créer: la ___.",
+      "answers": [
+        "création"
+      ],
+      "explanation": "La création."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.e020",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "type": "gap",
+      "prompt": "Sustantivo de nettoyer: le ___.",
+      "answers": [
+        "nettoyage"
+      ],
+      "explanation": "Le nettoyage."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e011",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Madame, ___,",
+      "answers": [
+        "Monsieur"
+      ],
+      "explanation": "Madame, Monsieur, (destinatario desconocido)."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e012",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Je me ___ de vous écrire…",
+      "answers": [
+        "permets"
+      ],
+      "explanation": "Je me permets de."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e013",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Vous trouverez ___-joint mon CV.",
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Ci-joint: adjunto."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e014",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Dans l'___ de votre réponse…",
+      "answers": [
+        "attente"
+      ],
+      "explanation": "Dans l'attente de."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e015",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Veuillez ___ mes salutations distinguées.",
+      "answers": [
+        "agréer"
+      ],
+      "explanation": "Veuillez agréer."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e016",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Je reste à votre ___.",
+      "answers": [
+        "disposition"
+      ],
+      "explanation": "À votre disposition."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e017",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: ___ : candidature au poste de vendeur.",
+      "answers": [
+        "Objet"
+      ],
+      "explanation": "Objet: asunto."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e018",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Je vous serais ___ de me répondre.",
+      "answers": [
+        "reconnaissant",
+        "reconnaissante"
+      ],
+      "explanation": "Je vous serais reconnaissant(e)."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e019",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: Je vous ___ par avance.",
+      "answers": [
+        "remercie"
+      ],
+      "explanation": "Je vous remercie par avance."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.e020",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "type": "gap",
+      "prompt": "Completa: ___ suite à votre annonce…",
+      "answers": [
+        "Je fais",
+        "Faisant"
+      ],
+      "explanation": "Je fais suite à / Faisant suite à."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u03.l01",
+      "kind": "listening",
+      "title": "Un entretien d'embauche",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, asseyez-vous. Parlez-moi de votre expérience."
+        },
+        {
+          "speaker": "B",
+          "text": "J'ai fait un stage de six mois dans une agence de voyages, puis j'ai travaillé deux ans dans un hôtel."
+        },
+        {
+          "speaker": "A",
+          "text": "Pourquoi voulez-vous quitter votre poste actuel ?"
+        },
+        {
+          "speaker": "B",
+          "text": "J'aimerais évoluer. En travaillant à l'hôtel, j'ai découvert que j'aimais organiser des événements."
+        },
+        {
+          "speaker": "A",
+          "text": "Vous seriez disponible quand ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Dès le mois prochain."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u03.l01.q1",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Combien de temps a duré son stage ?",
+          "options": [
+            {
+              "text": "Six mois",
+              "correct": true
+            },
+            {
+              "text": "Deux ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois mois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.l01.q2",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Où travaille-t-il actuellement ?",
+          "options": [
+            {
+              "text": "Dans un hôtel",
+              "correct": true
+            },
+            {
+              "text": "Dans une agence de voyages",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une banque",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un restaurant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.l01.q3",
+          "conceptId": "fr-b1.u03.gerondif",
+          "prompt": "Qu'a-t-il découvert en travaillant à l'hôtel ?",
+          "options": [
+            {
+              "text": "Qu'il aimait organiser des événements",
+              "correct": true
+            },
+            {
+              "text": "Qu'il voulait voyager",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il n'aimait pas les clients",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il voulait être cuisinier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.l01.q4",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Quand serait-il disponible ?",
+          "options": [
+            {
+              "text": "Le mois prochain",
+              "correct": true
+            },
+            {
+              "text": "Tout de suite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La semaine prochaine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.l02",
+      "kind": "listening",
+      "title": "La réunion du lundi",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour à tous. Premier point : le recrutement de deux commerciaux."
+        },
+        {
+          "speaker": "B",
+          "text": "Les entretiens commencent mercredi. Nous avons reçu trente candidatures."
+        },
+        {
+          "speaker": "A",
+          "text": "Très bien. Deuxième point : la fermeture du bureau en août."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, le bureau sera fermé trois semaines pour les congés."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u03.l02.q1",
+          "conceptId": "fr-b1.u03.nominalizacion",
+          "prompt": "Quel est le premier point ?",
+          "options": [
+            {
+              "text": "Le recrutement de deux commerciaux",
+              "correct": true
+            },
+            {
+              "text": "La fermeture du bureau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un nouveau client",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.l02.q2",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Combien de candidatures ont-ils reçues ?",
+          "options": [
+            {
+              "text": "Trente",
+              "correct": true
+            },
+            {
+              "text": "Treize",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vingt",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.l02.q3",
+          "conceptId": "fr-b1.u03.nominalizacion",
+          "prompt": "Quand le bureau ferme-t-il ?",
+          "options": [
+            {
+              "text": "En août",
+              "correct": true
+            },
+            {
+              "text": "En juillet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En décembre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Mercredi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.l02.q4",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Pendant combien de temps ?",
+          "options": [
+            {
+              "text": "Trois semaines",
+              "correct": true
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux semaines",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.r01",
+      "kind": "reading",
+      "title": "Annonce : recherche assistant(e)",
+      "text": "Société de logiciels recherche assistant(e) commercial(e) en CDI à temps plein. Missions : accueil des clients, gestion des commandes, organisation des réunions. Profil : diplôme en commerce, deux ans d'expérience, bon niveau d'anglais. Salaire selon expérience, tickets restaurant. Envoyez votre candidature (CV et lettre de motivation) avant le 30 juin.",
+      "questions": [
+        {
+          "id": "fr-b1.u03.r01.q1",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Quel type de contrat est proposé ?",
+          "options": [
+            {
+              "text": "Un CDI",
+              "correct": true
+            },
+            {
+              "text": "Un stage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un CDD",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un contrat à temps partiel",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.r01.q2",
+          "conceptId": "fr-b1.u03.nominalizacion",
+          "prompt": "Laquelle n'est pas une mission ?",
+          "options": [
+            {
+              "text": "La vente en magasin",
+              "correct": true
+            },
+            {
+              "text": "L'accueil des clients",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La gestion des commandes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'organisation des réunions",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.r01.q3",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Combien d'années d'expérience faut-il ?",
+          "options": [
+            {
+              "text": "Deux",
+              "correct": true
+            },
+            {
+              "text": "Aucune",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.r01.q4",
+          "conceptId": "fr-b1.u03.carta-formal",
+          "prompt": "Que faut-il envoyer ?",
+          "options": [
+            {
+              "text": "Un CV et une lettre de motivation",
+              "correct": true
+            },
+            {
+              "text": "Seulement un CV",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une photo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des diplômes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u03.r02",
+      "kind": "reading",
+      "title": "Lettre de démission",
+      "text": "Madame, Monsieur, je me permets de vous informer de ma décision de démissionner de mon poste de technicien, que j'occupe depuis cinq ans. En effectuant mon préavis d'un mois, je quitterai l'entreprise le 15 mars. Je vous remercie pour la confiance que vous m'avez accordée. Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "questions": [
+        {
+          "id": "fr-b1.u03.r02.q1",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Qu'annonce l'auteur ?",
+          "options": [
+            {
+              "text": "Sa démission",
+              "correct": true
+            },
+            {
+              "text": "Son licenciement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa promotion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ses congés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.r02.q2",
+          "conceptId": "fr-b1.u03.mundo-laboral",
+          "prompt": "Depuis combien de temps occupe-t-il son poste ?",
+          "options": [
+            {
+              "text": "Cinq ans",
+              "correct": true
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quinze ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.r02.q3",
+          "conceptId": "fr-b1.u03.gerondif",
+          "prompt": "Combien dure son préavis ?",
+          "options": [
+            {
+              "text": "Un mois",
+              "correct": true
+            },
+            {
+              "text": "Quinze jours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u03.r02.q4",
+          "conceptId": "fr-b1.u03.carta-formal",
+          "prompt": "Quand quittera-t-il l'entreprise ?",
+          "options": [
+            {
+              "text": "Le 15 mars",
+              "correct": true
+            },
+            {
+              "text": "Le 5 mars",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le 15 mai",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le 1er mars",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "dimitir",
+        "démissionner"
+      ],
+      [
+        "contratar",
+        "embaucher"
+      ],
+      [
+        "despedir",
+        "licencier"
+      ],
+      [
+        "el sueldo",
+        "le salaire"
+      ],
+      [
+        "las prácticas",
+        "le stage"
+      ],
+      [
+        "el paro",
+        "le chômage"
+      ],
+      [
+        "la jubilación",
+        "la retraite"
+      ],
+      [
+        "el ascenso",
+        "la promotion"
+      ],
+      [
+        "la entrevista",
+        "l'entretien"
+      ],
+      [
+        "la empresa",
+        "l'entreprise"
+      ],
+      [
+        "el puesto",
+        "le poste"
+      ],
+      [
+        "el contrato",
+        "le contrat"
+      ],
+      [
+        "la solicitud",
+        "la candidature"
+      ],
+      [
+        "el jefe",
+        "le patron"
+      ],
+      [
+        "el compañero",
+        "le collègue"
+      ],
+      [
+        "la reunión",
+        "la réunion"
+      ],
+      [
+        "adjunto",
+        "ci-joint"
+      ],
+      [
+        "el asunto",
+        "l'objet"
+      ],
+      [
+        "la formación",
+        "la formation"
+      ],
+      [
+        "la oferta",
+        "l'annonce"
+      ]
+    ],
+    "related": [
+      [
+        "embaucher",
+        "l'embauche"
+      ],
+      [
+        "licencier",
+        "le licenciement"
+      ],
+      [
+        "démissionner",
+        "la démission"
+      ],
+      [
+        "recruter",
+        "le recrutement"
+      ],
+      [
+        "signer",
+        "la signature"
+      ],
+      [
+        "former",
+        "la formation"
+      ],
+      [
+        "payer",
+        "le paiement"
+      ],
+      [
+        "vendre",
+        "la vente"
+      ],
+      [
+        "diriger",
+        "la direction"
+      ],
+      [
+        "produire",
+        "la production"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u03.mundo-laboral.p001",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "sentence": "J'ai passé un entretien d'embauche hier."
+    },
+    {
+      "id": "fr-b1.u03.mundo-laboral.p002",
+      "conceptId": "fr-b1.u03.mundo-laboral",
+      "sentence": "Elle fait un stage de six mois."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.p001",
+      "conceptId": "fr-b1.u03.gerondif",
+      "sentence": "J'ai trouvé ce travail en lisant le journal."
+    },
+    {
+      "id": "fr-b1.u03.gerondif.p002",
+      "conceptId": "fr-b1.u03.gerondif",
+      "sentence": "En partant tôt, tu éviteras les bouchons."
+    },
+    {
+      "id": "fr-b1.u03.nominalizacion.p001",
+      "conceptId": "fr-b1.u03.nominalizacion",
+      "sentence": "La signature du contrat aura lieu lundi."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.p001",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "sentence": "Madame, Monsieur, je me permets de vous écrire."
+    },
+    {
+      "id": "fr-b1.u03.carta-formal.p002",
+      "conceptId": "fr-b1.u03.carta-formal",
+      "sentence": "Veuillez agréer mes salutations distinguées."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u03.w01",
+      "prompt": "Habla de tu trabajo o de tus estudios: qué haces, cómo es un día normal y qué te gusta o no.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u03.mundo-laboral",
+        "fr-b1.u03.gerondif"
+      ]
+    },
+    {
+      "id": "fr-b1.u03.w02",
+      "prompt": "Escribe una carta formal para responder a una oferta de trabajo.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u03.carta-formal",
+        "fr-b1.u03.mundo-laboral"
+      ]
+    },
+    {
+      "id": "fr-b1.u03.w03",
+      "prompt": "Escribe un correo formal a una empresa para pedir información sobre unas prácticas.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u03.carta-formal",
+        "fr-b1.u03.nominalizacion"
+      ]
+    },
+    {
+      "id": "fr-b1.u03.w04",
+      "prompt": "Examen: escribe tu carta de motivación para un puesto que te interese, con tu experiencia y lo que aprendiste haciéndolo.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u03.carta-formal",
+        "fr-b1.u03.mundo-laboral",
+        "fr-b1.u03.gerondif",
+        "fr-b1.u03.nominalizacion"
+      ],
+      "exam": true
+    }
+  ]
+}
