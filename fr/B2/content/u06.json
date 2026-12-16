@@ -1,7 +1,1671 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u06",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e001",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il a tellement plu ___ la rivière a débordé.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "si",
+          "why": "Tellement… que."
+        },
+        {
+          "text": "dont",
+          "why": "Tellement… que."
+        },
+        {
+          "text": "comme",
+          "why": "Tellement… que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e002",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Les prix ont augmenté, ___ la colère des clients.",
+      "options": [
+        {
+          "text": "d'où",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "D'où + sustantivo."
+        },
+        {
+          "text": "car",
+          "why": "Car es causa."
+        },
+        {
+          "text": "puisque",
+          "why": "Puisque es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e003",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il parlait vite, ___ personne ne comprenait.",
+      "options": [
+        {
+          "text": "si bien que",
+          "correct": true
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "afin que",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "parce que",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e004",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il y avait ___ monde qu'on ne pouvait pas entrer.",
+      "options": [
+        {
+          "text": "tant de",
+          "correct": true
+        },
+        {
+          "text": "tellement",
+          "why": "Ante sustantivo: tant de / tellement de."
+        },
+        {
+          "text": "si",
+          "why": "Si va con adjetivo."
+        },
+        {
+          "text": "autant",
+          "why": "Autant compara."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e005",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il est ___ fatigué qu'il s'est endormi.",
+      "options": [
+        {
+          "text": "si",
+          "correct": true
+        },
+        {
+          "text": "tant",
+          "why": "Ante adjetivo: si / tellement."
+        },
+        {
+          "text": "tant de",
+          "why": "Ante adjetivo."
+        },
+        {
+          "text": "autant",
+          "why": "Autant compara."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e006",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Elle a crié ___ tout le monde l'a entendue.",
+      "options": [
+        {
+          "text": "de sorte que",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Es finalidad."
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "puisque",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e007",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "La pollution est telle ___ les habitants portent des masques.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "Tel… que."
+        },
+        {
+          "text": "si",
+          "why": "Tel… que."
+        },
+        {
+          "text": "comme",
+          "why": "Tel… que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e008",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "Il a neigé au point ___ les routes ont été fermées.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "de",
+          "why": "Au point que."
+        },
+        {
+          "text": "où",
+          "why": "Au point que."
+        },
+        {
+          "text": "si",
+          "why": "Au point que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e009",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«De sorte que» + indicativo expresa…",
+      "options": [
+        {
+          "text": "consecuencia",
+          "correct": true
+        },
+        {
+          "text": "finalidad",
+          "why": "Con indicativo: consecuencia."
+        },
+        {
+          "text": "causa",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "concesión",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e010",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "choice",
+      "prompt": "«Par conséquent» significa…",
+      "options": [
+        {
+          "text": "por consiguiente",
+          "correct": true
+        },
+        {
+          "text": "en consecuencia de un juicio",
+          "why": "Es por consiguiente."
+        },
+        {
+          "text": "sin embargo",
+          "why": "Es cependant."
+        },
+        {
+          "text": "porque",
+          "why": "Es parce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e001",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Il s'est ___ voler son vélo.",
+      "options": [
+        {
+          "text": "fait",
+          "correct": true
+        },
+        {
+          "text": "faite",
+          "why": "Se faire + infinitivo: fait invariable."
+        },
+        {
+          "text": "été",
+          "why": "Se faire voler."
+        },
+        {
+          "text": "faits",
+          "why": "Invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e002",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Le verre ___ facilement.",
+      "options": [
+        {
+          "text": "se recycle",
+          "correct": true
+        },
+        {
+          "text": "est recyclé par",
+          "why": "Sin agente: se recycle."
+        },
+        {
+          "text": "recycle",
+          "why": "Necesita se."
+        },
+        {
+          "text": "se recyclé",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e003",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Elle s'est fait ___ par un chien.",
+      "options": [
+        {
+          "text": "mordre",
+          "correct": true
+        },
+        {
+          "text": "mordue",
+          "why": "Se faire + infinitivo."
+        },
+        {
+          "text": "mord",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "mordu",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e004",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Ce plat ___ froid.",
+      "options": [
+        {
+          "text": "se mange",
+          "correct": true
+        },
+        {
+          "text": "mange",
+          "why": "Valor pasivo: se mange."
+        },
+        {
+          "text": "est mange",
+          "why": "No existe."
+        },
+        {
+          "text": "se mangé",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e005",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Pasiva de «On a abattu les arbres»:",
+      "options": [
+        {
+          "text": "Les arbres ont été abattus.",
+          "correct": true
+        },
+        {
+          "text": "Les arbres ont abattu.",
+          "why": "Es activa."
+        },
+        {
+          "text": "Les arbres sont été abattus.",
+          "why": "Passé composé: ont été."
+        },
+        {
+          "text": "Les arbres se sont abattu.",
+          "why": "Concordancia incorrecta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e006",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Ils se sont fait ___ à l'entrée.",
+      "options": [
+        {
+          "text": "refouler",
+          "correct": true
+        },
+        {
+          "text": "refoulés",
+          "why": "Se faire + infinitivo."
+        },
+        {
+          "text": "refoule",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "refoulé",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e007",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "«Ça ne se fait pas» significa…",
+      "options": [
+        {
+          "text": "eso no se hace",
+          "correct": true
+        },
+        {
+          "text": "eso no se fabrica",
+          "why": "Es una norma social."
+        },
+        {
+          "text": "eso no pasa",
+          "why": "Es eso no se hace."
+        },
+        {
+          "text": "no lo hagas tú",
+          "why": "Es general."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e008",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Ces déchets doivent ___ triés.",
+      "options": [
+        {
+          "text": "être",
+          "correct": true
+        },
+        {
+          "text": "avoir",
+          "why": "Pasiva: être."
+        },
+        {
+          "text": "se",
+          "why": "Doivent être triés."
+        },
+        {
+          "text": "été",
+          "why": "Infinitivo: être."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e009",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Il s'est fait ___ (despedir).",
+      "options": [
+        {
+          "text": "licencier",
+          "correct": true
+        },
+        {
+          "text": "licencié",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "licenciés",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "licencie",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e010",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "choice",
+      "prompt": "Ce mot ne ___ plus.",
+      "options": [
+        {
+          "text": "s'emploie",
+          "correct": true
+        },
+        {
+          "text": "emploie",
+          "why": "Valor pasivo: s'emploie."
+        },
+        {
+          "text": "est emploie",
+          "why": "No existe."
+        },
+        {
+          "text": "s'employé",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e001",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Le réchauffement climatique» es…",
+      "options": [
+        {
+          "text": "el calentamiento global",
+          "correct": true
+        },
+        {
+          "text": "la calefacción",
+          "why": "Es le chauffage."
+        },
+        {
+          "text": "el clima cálido",
+          "why": "Es calentamiento."
+        },
+        {
+          "text": "la ola de calor",
+          "why": "Es la canicule."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e002",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Les énergies renouvelables» son…",
+      "options": [
+        {
+          "text": "las energías renovables",
+          "correct": true
+        },
+        {
+          "text": "las energías nucleares",
+          "why": "Son renovables."
+        },
+        {
+          "text": "las energías renovadas",
+          "why": "Son renovables."
+        },
+        {
+          "text": "los combustibles fósiles",
+          "why": "Son les combustibles fossiles."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e003",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Le gaspillage» es…",
+      "options": [
+        {
+          "text": "el despilfarro",
+          "correct": true
+        },
+        {
+          "text": "el gas",
+          "why": "Es le gaz."
+        },
+        {
+          "text": "el reciclaje",
+          "why": "Es le recyclage."
+        },
+        {
+          "text": "la basura",
+          "why": "Es les déchets."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e004",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Trier» significa…",
+      "options": [
+        {
+          "text": "separar (la basura)",
+          "correct": true
+        },
+        {
+          "text": "tirar",
+          "why": "Es jeter."
+        },
+        {
+          "text": "triturar",
+          "why": "Es broyer."
+        },
+        {
+          "text": "triunfar",
+          "why": "Es triompher."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e005",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«La sécheresse» es…",
+      "options": [
+        {
+          "text": "la sequía",
+          "correct": true
+        },
+        {
+          "text": "la secadora",
+          "why": "Es le sèche-linge."
+        },
+        {
+          "text": "la seguridad",
+          "why": "Es la sécurité."
+        },
+        {
+          "text": "la inundación",
+          "why": "Es l'inondation."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e006",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«La biodiversité» es…",
+      "options": [
+        {
+          "text": "la biodiversidad",
+          "correct": true
+        },
+        {
+          "text": "la bioquímica",
+          "why": "Es la biochimie."
+        },
+        {
+          "text": "la agricultura biológica",
+          "why": "Es l'agriculture bio."
+        },
+        {
+          "text": "la diversión",
+          "why": "Es le divertissement."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e007",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Les déchets» son…",
+      "options": [
+        {
+          "text": "los residuos",
+          "correct": true
+        },
+        {
+          "text": "los derechos",
+          "why": "Son les droits."
+        },
+        {
+          "text": "los desechables",
+          "why": "Son residuos."
+        },
+        {
+          "text": "los deshechos de ropa",
+          "why": "Son residuos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e008",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Une canicule» es…",
+      "options": [
+        {
+          "text": "una ola de calor",
+          "correct": true
+        },
+        {
+          "text": "una canícula de perro",
+          "why": "Es ola de calor."
+        },
+        {
+          "text": "una tormenta",
+          "why": "Es un orage."
+        },
+        {
+          "text": "una sequía",
+          "why": "Es une sécheresse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e009",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«L'empreinte carbone» es…",
+      "options": [
+        {
+          "text": "la huella de carbono",
+          "correct": true
+        },
+        {
+          "text": "la impresión de carbón",
+          "why": "Es huella."
+        },
+        {
+          "text": "el carbón vegetal",
+          "why": "Es huella."
+        },
+        {
+          "text": "la imprenta",
+          "why": "Es l'imprimerie."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e010",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "choice",
+      "prompt": "«Les émissions de CO2» son…",
+      "options": [
+        {
+          "text": "las emisiones de CO2",
+          "correct": true
+        },
+        {
+          "text": "los programas de CO2",
+          "why": "Son emisiones."
+        },
+        {
+          "text": "los envíos",
+          "why": "Son emisiones."
+        },
+        {
+          "text": "las misiones",
+          "why": "Son emisiones."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e011",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il a ___ (tanto) travaillé qu'il est épuisé.",
+      "answers": [
+        "tellement",
+        "tant"
+      ],
+      "explanation": "Tellement / tant… que."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e012",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il y avait ___ de bruit que je n'entendais rien.",
+      "answers": [
+        "tant",
+        "tellement"
+      ],
+      "explanation": "Tant de / tellement de."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e013",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Les pluies ont été fortes, d'___ les inondations.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "D'où + sustantivo."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e014",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il pleuvait, si ___ que le match a été annulé.",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "Si bien que."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e015",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Elle est ___ (tan) gentille que tout le monde l'aime.",
+      "answers": [
+        "si",
+        "tellement"
+      ],
+      "explanation": "Si / tellement + adjetivo."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e016",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Au ___ que…",
+      "answers": [
+        "point"
+      ],
+      "explanation": "Au point que."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e017",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Par ___ (por consiguiente), il faut agir.",
+      "answers": [
+        "conséquent"
+      ],
+      "explanation": "Par conséquent."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e018",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "La chaleur était ___ que les arbres sont morts.",
+      "answers": [
+        "telle"
+      ],
+      "explanation": "Tel / telle… que."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e019",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "De ___ que tout le monde l'a su.",
+      "answers": [
+        "sorte"
+      ],
+      "explanation": "De sorte que."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.e020",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "type": "gap",
+      "prompt": "Il a ___ (tanto) d'amis qu'il sort tous les soirs.",
+      "answers": [
+        "tant",
+        "tellement"
+      ],
+      "explanation": "Tant de."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e011",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Il s'est fait ___ (voler) son sac.",
+      "answers": [
+        "voler"
+      ],
+      "explanation": "Se faire + infinitivo."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e012",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Le papier se ___ (recycler) bien.",
+      "answers": [
+        "recycle"
+      ],
+      "explanation": "Pasiva pronominal."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e013",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Elle s'est ___ opérer hier.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Se faire: fait invariable."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e014",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Les arbres ont été ___ (couper).",
+      "answers": [
+        "coupés"
+      ],
+      "explanation": "Pasiva: concuerda."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e015",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Ça ne se ___ pas (hacer).",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Ça ne se fait pas."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e016",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Les déchets doivent ___ triés.",
+      "answers": [
+        "être"
+      ],
+      "explanation": "Pasiva con être."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e017",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Ce vin se ___ (boire) frais.",
+      "answers": [
+        "boit"
+      ],
+      "explanation": "Pasiva pronominal."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e018",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Ils se sont fait ___ (arrêter) par la police.",
+      "answers": [
+        "arrêter"
+      ],
+      "explanation": "Se faire + infinitivo."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e019",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "La forêt a été ___ (détruire) par le feu.",
+      "answers": [
+        "détruite"
+      ],
+      "explanation": "Pasiva: concuerda."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.e020",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "type": "gap",
+      "prompt": "Ce livre se ___ (vendre) partout.",
+      "answers": [
+        "vend"
+      ],
+      "explanation": "Pasiva pronominal."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e011",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Calentamiento global: le ___ climatique.",
+      "answers": [
+        "réchauffement"
+      ],
+      "explanation": "Le réchauffement climatique."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e012",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Energías renovables: les énergies ___.",
+      "answers": [
+        "renouvelables"
+      ],
+      "explanation": "Renouvelables."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e013",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Despilfarro: le ___.",
+      "answers": [
+        "gaspillage"
+      ],
+      "explanation": "Le gaspillage."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e014",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Separar la basura: ___ les déchets.",
+      "answers": [
+        "trier"
+      ],
+      "explanation": "Trier."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e015",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Sequía: la ___.",
+      "answers": [
+        "sécheresse"
+      ],
+      "explanation": "La sécheresse."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e016",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Residuos: les ___.",
+      "answers": [
+        "déchets"
+      ],
+      "explanation": "Les déchets."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e017",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Ola de calor: une ___.",
+      "answers": [
+        "canicule"
+      ],
+      "explanation": "Une canicule."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e018",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Huella de carbono: l'___ carbone.",
+      "answers": [
+        "empreinte"
+      ],
+      "explanation": "L'empreinte carbone."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e019",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Reciclar: ___.",
+      "answers": [
+        "recycler"
+      ],
+      "explanation": "Recycler."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.e020",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "type": "gap",
+      "prompt": "Inundación: une ___.",
+      "answers": [
+        "inondation"
+      ],
+      "explanation": "Une inondation."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u06.l01",
+      "kind": "listening",
+      "title": "Canicule en ville",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Il fait tellement chaud que les écoles ferment l'après-midi."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, la canicule dure depuis dix jours, d'où les restrictions d'eau."
+        },
+        {
+          "speaker": "A",
+          "text": "On ne peut plus arroser les jardins ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, et l'eau des piscines privées ne se change plus. La sécheresse est telle que les rivières sont presque vides."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u06.l01.q1",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "Quelle conséquence de la chaleur est citée ?",
+          "options": [
+            {
+              "text": "Les écoles ferment l'après-midi",
+              "correct": true
+            },
+            {
+              "text": "Les magasins ferment",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les trains s'arrêtent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les gens partent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.l01.q2",
+          "conceptId": "fr-b2.u06.medio-ambiente",
+          "prompt": "Depuis combien de temps dure la canicule ?",
+          "options": [
+            {
+              "text": "Dix jours",
+              "correct": true
+            },
+            {
+              "text": "Deux jours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.l01.q3",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "D'où viennent les restrictions ?",
+          "options": [
+            {
+              "text": "De la canicule",
+              "correct": true
+            },
+            {
+              "text": "D'une panne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'une grève",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la pollution",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.l01.q4",
+          "conceptId": "fr-b2.u06.medio-ambiente",
+          "prompt": "Comment sont les rivières ?",
+          "options": [
+            {
+              "text": "Presque vides",
+              "correct": true
+            },
+            {
+              "text": "Polluées",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En crue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Gelées",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.l02",
+      "kind": "listening",
+      "title": "Le tri sélectif",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dans notre immeuble, les déchets se trient en quatre poubelles."
+        },
+        {
+          "speaker": "B",
+          "text": "Et ça marche ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Pas toujours : un voisin s'est fait sanctionner parce qu'il mélangeait tout."
+        },
+        {
+          "speaker": "B",
+          "text": "Au moins, le verre et le papier se recyclent facilement."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u06.l02.q1",
+          "conceptId": "fr-b2.u06.pasiva-se-faire",
+          "prompt": "En combien de poubelles se trient les déchets ?",
+          "options": [
+            {
+              "text": "Quatre",
+              "correct": true
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.l02.q2",
+          "conceptId": "fr-b2.u06.pasiva-se-faire",
+          "prompt": "Qu'est-il arrivé au voisin ?",
+          "options": [
+            {
+              "text": "Il s'est fait sanctionner",
+              "correct": true
+            },
+            {
+              "text": "Il a déménagé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a gagné un prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il s'est plaint",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.l02.q3",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "Pourquoi ?",
+          "options": [
+            {
+              "text": "Il mélangeait tout",
+              "correct": true
+            },
+            {
+              "text": "Il ne sortait pas ses poubelles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faisait du bruit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il brûlait ses déchets",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.l02.q4",
+          "conceptId": "fr-b2.u06.medio-ambiente",
+          "prompt": "Qu'est-ce qui se recycle facilement ?",
+          "options": [
+            {
+              "text": "Le verre et le papier",
+              "correct": true
+            },
+            {
+              "text": "Le plastique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les piles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les vêtements",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.r01",
+      "kind": "reading",
+      "title": "Le gaspillage alimentaire",
+      "text": "Chaque Français jette en moyenne une trentaine de kilos de nourriture par an. Ce gaspillage est tel que des lois ont été votées : les supermarchés ne peuvent plus détruire les invendus et doivent les donner à des associations. Par conséquent, des milliers de repas sont distribués. Mais les produits ne se conservent pas toujours longtemps, si bien que les associations doivent s'organiser très vite.",
+      "questions": [
+        {
+          "id": "fr-b2.u06.r01.q1",
+          "conceptId": "fr-b2.u06.medio-ambiente",
+          "prompt": "Combien de nourriture jette un Français par an ?",
+          "options": [
+            {
+              "text": "Une trentaine de kilos",
+              "correct": true
+            },
+            {
+              "text": "Trois kilos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trois cents kilos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une tonne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.r01.q2",
+          "conceptId": "fr-b2.u06.pasiva-se-faire",
+          "prompt": "Que ne peuvent plus faire les supermarchés ?",
+          "options": [
+            {
+              "text": "Détruire les invendus",
+              "correct": true
+            },
+            {
+              "text": "Vendre des produits frais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ouvrir le dimanche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Baisser les prix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.r01.q3",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "Quelle est la conséquence ?",
+          "options": [
+            {
+              "text": "Des milliers de repas sont distribués",
+              "correct": true
+            },
+            {
+              "text": "Les prix augmentent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les supermarchés ferment",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le gaspillage augmente",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.r01.q4",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "Pourquoi les associations doivent-elles s'organiser vite ?",
+          "options": [
+            {
+              "text": "Les produits ne se conservent pas longtemps",
+              "correct": true
+            },
+            {
+              "text": "Elles manquent de bénévoles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les lois changent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les gens ont faim",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06.r02",
+      "kind": "reading",
+      "title": "Les énergies renouvelables progressent",
+      "text": "La part des énergies renouvelables dans l'électricité augmente chaque année, au point que certains pays produisent plus de la moitié de leur électricité grâce au vent, au soleil et à l'eau. Toutefois, ces énergies dépendent de la météo, de sorte qu'il faut pouvoir stocker l'électricité. Des batteries géantes sont construites, mais elles se fabriquent avec des métaux rares.",
+      "questions": [
+        {
+          "id": "fr-b2.u06.r02.q1",
+          "conceptId": "fr-b2.u06.medio-ambiente",
+          "prompt": "Qu'est-ce qui augmente chaque année ?",
+          "options": [
+            {
+              "text": "La part des renouvelables",
+              "correct": true
+            },
+            {
+              "text": "La pollution",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le prix de l'électricité",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le nucléaire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.r02.q2",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "Que produisent certains pays ?",
+          "options": [
+            {
+              "text": "Plus de la moitié de leur électricité",
+              "correct": true
+            },
+            {
+              "text": "Toute leur électricité",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un dixième",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.r02.q3",
+          "conceptId": "fr-b2.u06.consecuencia-b2",
+          "prompt": "Pourquoi faut-il stocker l'électricité ?",
+          "options": [
+            {
+              "text": "Elles dépendent de la météo",
+              "correct": true
+            },
+            {
+              "text": "Elles sont chères",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles polluent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont dangereuses",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u06.r02.q4",
+          "conceptId": "fr-b2.u06.pasiva-se-faire",
+          "prompt": "Avec quoi se fabriquent les batteries ?",
+          "options": [
+            {
+              "text": "Des métaux rares",
+              "correct": true
+            },
+            {
+              "text": "Du plastique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du bois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du verre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el calentamiento global",
+        "le réchauffement climatique"
+      ],
+      [
+        "las energías renovables",
+        "les énergies renouvelables"
+      ],
+      [
+        "el despilfarro",
+        "le gaspillage"
+      ],
+      [
+        "separar la basura",
+        "trier"
+      ],
+      [
+        "la sequía",
+        "la sécheresse"
+      ],
+      [
+        "los residuos",
+        "les déchets"
+      ],
+      [
+        "la ola de calor",
+        "la canicule"
+      ],
+      [
+        "la inundación",
+        "l'inondation"
+      ],
+      [
+        "la huella de carbono",
+        "l'empreinte carbone"
+      ],
+      [
+        "reciclar",
+        "recycler"
+      ],
+      [
+        "la biodiversidad",
+        "la biodiversité"
+      ],
+      [
+        "el medio ambiente",
+        "l'environnement"
+      ],
+      [
+        "contaminar",
+        "polluer"
+      ],
+      [
+        "la cosecha",
+        "la récolte"
+      ],
+      [
+        "el bosque",
+        "la forêt"
+      ],
+      [
+        "por consiguiente",
+        "par conséquent"
+      ],
+      [
+        "de ahí",
+        "d'où"
+      ],
+      [
+        "tanto que",
+        "tellement que"
+      ],
+      [
+        "hasta el punto de que",
+        "au point que"
+      ],
+      [
+        "el invernadero",
+        "la serre"
+      ]
+    ],
+    "related": [
+      [
+        "polluer",
+        "la pollution"
+      ],
+      [
+        "recycler",
+        "le recyclage"
+      ],
+      [
+        "gaspiller",
+        "le gaspillage"
+      ],
+      [
+        "réchauffer",
+        "le réchauffement"
+      ],
+      [
+        "inonder",
+        "l'inondation"
+      ],
+      [
+        "trier",
+        "le tri"
+      ],
+      [
+        "émettre",
+        "l'émission"
+      ],
+      [
+        "protéger",
+        "la protection"
+      ],
+      [
+        "consommer",
+        "la consommation"
+      ],
+      [
+        "détruire",
+        "la destruction"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u06.consecuencia-b2.p001",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "sentence": "Il a tellement plu que la rivière a débordé."
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.p002",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "sentence": "Les prix ont augmenté, d'où la colère des clients."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.p001",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "sentence": "Il s'est fait voler son vélo."
+    },
+    {
+      "id": "fr-b2.u06.pasiva-se-faire.p002",
+      "conceptId": "fr-b2.u06.pasiva-se-faire",
+      "sentence": "Le verre se recycle facilement."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.p001",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "sentence": "Il faut réduire les émissions de CO2."
+    },
+    {
+      "id": "fr-b2.u06.medio-ambiente.p002",
+      "conceptId": "fr-b2.u06.medio-ambiente",
+      "sentence": "La sécheresse menace les récoltes."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u06.w01",
+      "prompt": "Explica un problema medioambiental de tu región, sus causas y consecuencias.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u06.medio-ambiente",
+        "fr-b2.u06.consecuencia-b2"
+      ]
+    },
+    {
+      "id": "fr-b2.u06.w02",
+      "prompt": "Escribe una carta al ayuntamiento para proponer medidas contra el despilfarro.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u06.medio-ambiente",
+        "fr-b2.u06.pasiva-se-faire"
+      ]
+    },
+    {
+      "id": "fr-b2.u06.w03",
+      "prompt": "Cuenta un episodio meteorológico extremo que hayas vivido y lo que provocó.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u06.consecuencia-b2",
+        "fr-b2.u06.pasiva-se-faire"
+      ]
+    },
+    {
+      "id": "fr-b2.u06.w04",
+      "prompt": "Examen: escribe un artículo sobre las energías renovables: ventajas, límites y consecuencias para tu país.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u06.medio-ambiente",
+        "fr-b2.u06.consecuencia-b2",
+        "fr-b2.u06.pasiva-se-faire"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u06.consecuencia-b2.g-conectores-001",
