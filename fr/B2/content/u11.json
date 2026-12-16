@@ -1,7 +1,1912 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u11",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u11.registros.e001",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «J'sais pas.»?",
+      "options": [
+        {
+          "text": "familiar",
+          "correct": true
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "cuidado",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e002",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Je l'ignore.»?",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e003",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Il bosse beaucoup.»?",
+      "options": [
+        {
+          "text": "familiar",
+          "correct": true
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "cuidado",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e004",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Il travaille beaucoup.»?",
+      "options": [
+        {
+          "text": "corriente",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "cuidado",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e005",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Cet ouvrage est remarquable.»?",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e006",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «T'as vu ma bagnole ?»?",
+      "options": [
+        {
+          "text": "familiar",
+          "correct": true
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "cuidado",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e007",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Je vous prie de bien vouloir patienter.»?",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e008",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Attendez un moment, s'il vous plaît.»?",
+      "options": [
+        {
+          "text": "corriente",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "cuidado",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e009",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Ouais, c'est clair.»?",
+      "options": [
+        {
+          "text": "familiar",
+          "correct": true
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "cuidado",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e010",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "¿Qué registro es «Cela me paraît pertinent.»?",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "corriente",
+          "why": "Familiar: ça, omisión de ne, léxico coloquial; cuidado: cela, inversión, léxico escogido."
+        },
+        {
+          "text": "argot técnico",
+          "why": "No es una jerga técnica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e011",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión corriente de «un bouquin»:",
+      "options": [
+        {
+          "text": "un livre",
+          "correct": true
+        },
+        {
+          "text": "un ouvrage",
+          "why": "Ouvrage es cuidado."
+        },
+        {
+          "text": "un bouquiniste",
+          "why": "Es un librero."
+        },
+        {
+          "text": "un bouquet",
+          "why": "Es un ramo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e012",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión cuidada de «ça»:",
+      "options": [
+        {
+          "text": "cela",
+          "correct": true
+        },
+        {
+          "text": "ceci-là",
+          "why": "No existe."
+        },
+        {
+          "text": "ça-là",
+          "why": "No existe."
+        },
+        {
+          "text": "c'",
+          "why": "No es la versión cuidada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e013",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión corriente de «bosser»:",
+      "options": [
+        {
+          "text": "travailler",
+          "correct": true
+        },
+        {
+          "text": "œuvrer",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "boxer",
+          "why": "Es boxear."
+        },
+        {
+          "text": "bousculer",
+          "why": "Es empujar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e014",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión corriente de «la bouffe»:",
+      "options": [
+        {
+          "text": "la nourriture",
+          "correct": true
+        },
+        {
+          "text": "les mets",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "la bouffée",
+          "why": "Es una bocanada."
+        },
+        {
+          "text": "le buffet",
+          "why": "Es el bufé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e015",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Pregunta en registro cuidado:",
+      "options": [
+        {
+          "text": "Pourriez-vous m'aider ?",
+          "correct": true
+        },
+        {
+          "text": "Tu peux m'aider ?",
+          "why": "Es familiar/corriente."
+        },
+        {
+          "text": "Vous pouvez m'aider ?",
+          "why": "Es corriente."
+        },
+        {
+          "text": "Tu m'aides ?",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e016",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión corriente de «un mec»:",
+      "options": [
+        {
+          "text": "un homme",
+          "correct": true
+        },
+        {
+          "text": "un monsieur distingué",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "un keum",
+          "why": "Es verlan."
+        },
+        {
+          "text": "un mécano",
+          "why": "Es un mecánico."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e017",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "En el familiar suele caer…",
+      "options": [
+        {
+          "text": "el ne de la negación",
+          "correct": true
+        },
+        {
+          "text": "el pas de la negación",
+          "why": "Cae el ne."
+        },
+        {
+          "text": "el sujeto",
+          "why": "Cae el ne."
+        },
+        {
+          "text": "el verbo",
+          "why": "Cae el ne."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e018",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "«Je ne saurais vous dire» es…",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "corriente",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "un error",
+          "why": "Es cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e019",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión cuidada de «on»:",
+      "options": [
+        {
+          "text": "nous",
+          "correct": true
+        },
+        {
+          "text": "ils",
+          "why": "On = nous."
+        },
+        {
+          "text": "eux",
+          "why": "On = nous."
+        },
+        {
+          "text": "vous",
+          "why": "On = nous."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e020",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "choice",
+      "prompt": "Versión corriente de «crevé»:",
+      "options": [
+        {
+          "text": "très fatigué",
+          "correct": true
+        },
+        {
+          "text": "épuisé de manière soutenue",
+          "why": "Es corriente."
+        },
+        {
+          "text": "mort",
+          "why": "Crevé aquí es cansado."
+        },
+        {
+          "text": "pincé",
+          "why": "Es pellizcado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e001",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "En un informe se prefiere…",
+      "options": [
+        {
+          "text": "un tono impersonal",
+          "correct": true
+        },
+        {
+          "text": "el tuteo",
+          "why": "No."
+        },
+        {
+          "text": "las exclamaciones",
+          "why": "No."
+        },
+        {
+          "text": "las abreviaturas de chat",
+          "why": "No."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e002",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "«Il convient de souligner que» sirve para…",
+      "options": [
+        {
+          "text": "destacar en un escrito formal",
+          "correct": true
+        },
+        {
+          "text": "pedir perdón",
+          "why": "Destaca."
+        },
+        {
+          "text": "saludar",
+          "why": "Destaca."
+        },
+        {
+          "text": "contar una anécdota",
+          "why": "Destaca."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e003",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "El «nous de modestie» es…",
+      "options": [
+        {
+          "text": "usar nous en vez de je",
+          "correct": true
+        },
+        {
+          "text": "hablar de los demás",
+          "why": "Es nous por je."
+        },
+        {
+          "text": "tratar de vous",
+          "why": "Es nous por je."
+        },
+        {
+          "text": "no usar pronombres",
+          "why": "Es nous por je."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e004",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "Versión nominal de «Les inscriptions ont baissé»:",
+      "options": [
+        {
+          "text": "La baisse des inscriptions",
+          "correct": true
+        },
+        {
+          "text": "Le baisser des inscriptions",
+          "why": "Sustantivo: la baisse."
+        },
+        {
+          "text": "Les inscriptions baissées",
+          "why": "No es nominalización."
+        },
+        {
+          "text": "Baissant les inscriptions",
+          "why": "Es participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e005",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "Un «compte rendu» es…",
+      "options": [
+        {
+          "text": "un acta / un informe",
+          "correct": true
+        },
+        {
+          "text": "una cuenta bancaria",
+          "why": "Es un acta."
+        },
+        {
+          "text": "un recibo",
+          "why": "Es un acta."
+        },
+        {
+          "text": "una factura",
+          "why": "Es un acta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e006",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "Para presentar el plan:",
+      "options": [
+        {
+          "text": "Dans un premier temps, nous verrons…",
+          "correct": true
+        },
+        {
+          "text": "Bon, alors…",
+          "why": "Es oral."
+        },
+        {
+          "text": "Bref…",
+          "why": "Es resumir."
+        },
+        {
+          "text": "Enfin…",
+          "why": "Es el final."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e007",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "Para la conclusión de un informe:",
+      "options": [
+        {
+          "text": "Au vu de ces éléments, il apparaît que…",
+          "correct": true
+        },
+        {
+          "text": "Voilà, c'est tout.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Salut !",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Bon, ben…",
+          "why": "Es oral."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e008",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "En un escrito académico se evita…",
+      "options": [
+        {
+          "text": "el lenguaje familiar",
+          "correct": true
+        },
+        {
+          "text": "los conectores",
+          "why": "Se usan."
+        },
+        {
+          "text": "las citas",
+          "why": "Se usan."
+        },
+        {
+          "text": "los párrafos",
+          "why": "Se usan."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e009",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "«Nous avons constaté que» es…",
+      "options": [
+        {
+          "text": "una fórmula de informe",
+          "correct": true
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es fórmula de informe."
+        },
+        {
+          "text": "un saludo",
+          "why": "Es fórmula."
+        },
+        {
+          "text": "una orden",
+          "why": "Es fórmula."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e010",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "choice",
+      "prompt": "«Force est de constater que» significa…",
+      "options": [
+        {
+          "text": "hay que reconocer que",
+          "correct": true
+        },
+        {
+          "text": "es fuerte constatar",
+          "why": "Es hay que reconocer."
+        },
+        {
+          "text": "la fuerza constata",
+          "why": "Es hay que reconocer."
+        },
+        {
+          "text": "se niega que",
+          "why": "Es al revés."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e001",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«L'enseignement supérieur» es…",
+      "options": [
+        {
+          "text": "la enseñanza superior",
+          "correct": true
+        },
+        {
+          "text": "la enseñanza secundaria",
+          "why": "Es le secondaire."
+        },
+        {
+          "text": "la enseñanza a distancia",
+          "why": "Es à distance."
+        },
+        {
+          "text": "la escuela de adultos",
+          "why": "Es superior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e002",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Une grande école» en Francia es…",
+      "options": [
+        {
+          "text": "una escuela superior de élite con oposición de entrada",
+          "correct": true
+        },
+        {
+          "text": "un colegio grande",
+          "why": "Es de élite."
+        },
+        {
+          "text": "una universidad pública cualquiera",
+          "why": "Es de élite."
+        },
+        {
+          "text": "una escuela primaria",
+          "why": "Es de élite."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e003",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Un concours» es…",
+      "options": [
+        {
+          "text": "una oposición / examen competitivo",
+          "correct": true
+        },
+        {
+          "text": "un concurso de televisión solamente",
+          "why": "En educación: oposición."
+        },
+        {
+          "text": "un curso",
+          "why": "Es un cours."
+        },
+        {
+          "text": "un concierto",
+          "why": "Es un concert."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e004",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«L'échec scolaire» es…",
+      "options": [
+        {
+          "text": "el fracaso escolar",
+          "correct": true
+        },
+        {
+          "text": "el ajedrez escolar",
+          "why": "Échec: fracaso."
+        },
+        {
+          "text": "el éxito escolar",
+          "why": "Es réussite."
+        },
+        {
+          "text": "la expulsión",
+          "why": "Es l'exclusion."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e005",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«L'orientation» es…",
+      "options": [
+        {
+          "text": "la orientación académica",
+          "correct": true
+        },
+        {
+          "text": "la geografía",
+          "why": "Es orientación."
+        },
+        {
+          "text": "la oriental",
+          "why": "Es orientación."
+        },
+        {
+          "text": "la ordenación",
+          "why": "Es orientación."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e006",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Les frais d'inscription» son…",
+      "options": [
+        {
+          "text": "las tasas de matrícula",
+          "correct": true
+        },
+        {
+          "text": "los frescos",
+          "why": "Son tasas."
+        },
+        {
+          "text": "las fresas",
+          "why": "Son des fraises."
+        },
+        {
+          "text": "las becas",
+          "why": "Son les bourses."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e007",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Le baccalauréat» es…",
+      "options": [
+        {
+          "text": "el examen final de bachillerato",
+          "correct": true
+        },
+        {
+          "text": "una licenciatura",
+          "why": "Es la licence."
+        },
+        {
+          "text": "el bacalao",
+          "why": "Es la morue."
+        },
+        {
+          "text": "el máster",
+          "why": "Es le master."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e008",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Un cursus» es…",
+      "options": [
+        {
+          "text": "un itinerario de estudios",
+          "correct": true
+        },
+        {
+          "text": "un cursor",
+          "why": "Es un curseur."
+        },
+        {
+          "text": "un curso de cocina",
+          "why": "Es itinerario."
+        },
+        {
+          "text": "un currículum vitae",
+          "why": "Es un CV."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e009",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Un établissement scolaire» es…",
+      "options": [
+        {
+          "text": "un centro escolar",
+          "correct": true
+        },
+        {
+          "text": "un establecimiento comercial",
+          "why": "Es escolar."
+        },
+        {
+          "text": "una estabilidad",
+          "why": "Es centro."
+        },
+        {
+          "text": "un estatuto",
+          "why": "Es un statut."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e010",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "choice",
+      "prompt": "«Décrocher» (un alumno) significa…",
+      "options": [
+        {
+          "text": "abandonar los estudios",
+          "correct": true
+        },
+        {
+          "text": "descolgar el teléfono solamente",
+          "why": "En educación: abandonar."
+        },
+        {
+          "text": "aprobar",
+          "why": "Es abandonar."
+        },
+        {
+          "text": "repetir",
+          "why": "Es redoubler."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.registros.e021",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Cuidado de «ça»: ___.",
+      "answers": [
+        "cela"
+      ],
+      "explanation": "Cela."
+    },
+    {
+      "id": "fr-b2.u11.registros.e022",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «bouquin»: un ___.",
+      "answers": [
+        "livre"
+      ],
+      "explanation": "Livre."
+    },
+    {
+      "id": "fr-b2.u11.registros.e023",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «bosser»: ___.",
+      "answers": [
+        "travailler"
+      ],
+      "explanation": "Travailler."
+    },
+    {
+      "id": "fr-b2.u11.registros.e024",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «bagnole»: une ___.",
+      "answers": [
+        "voiture"
+      ],
+      "explanation": "Voiture."
+    },
+    {
+      "id": "fr-b2.u11.registros.e025",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «bouffer»: ___.",
+      "answers": [
+        "manger"
+      ],
+      "explanation": "Manger."
+    },
+    {
+      "id": "fr-b2.u11.registros.e026",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «fric»: l'___.",
+      "answers": [
+        "argent"
+      ],
+      "explanation": "Argent."
+    },
+    {
+      "id": "fr-b2.u11.registros.e027",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «flic»: un ___.",
+      "answers": [
+        "policier"
+      ],
+      "explanation": "Policier."
+    },
+    {
+      "id": "fr-b2.u11.registros.e028",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «boulot»: le ___.",
+      "answers": [
+        "travail"
+      ],
+      "explanation": "Travail."
+    },
+    {
+      "id": "fr-b2.u11.registros.e029",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Corriente de «crevé»: ___.",
+      "answers": [
+        "fatigué",
+        "épuisé"
+      ],
+      "explanation": "Fatigué."
+    },
+    {
+      "id": "fr-b2.u11.registros.e030",
+      "conceptId": "fr-b2.u11.registros",
+      "type": "gap",
+      "prompt": "Cuidado: «Pouvez-vous» → «___-vous» (conditionnel).",
+      "answers": [
+        "Pourriez"
+      ],
+      "explanation": "Pourriez-vous."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e011",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Il ___ de souligner que… (conviene)",
+      "answers": [
+        "convient"
+      ],
+      "explanation": "Il convient de."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e012",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Nous avons ___ (constatado) une baisse.",
+      "answers": [
+        "constaté"
+      ],
+      "explanation": "Constater."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e013",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "La ___ (bajada) des inscriptions.",
+      "answers": [
+        "baisse"
+      ],
+      "explanation": "La baisse."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e014",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Le compte ___ (acta).",
+      "answers": [
+        "rendu"
+      ],
+      "explanation": "Le compte rendu."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e015",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Dans un premier ___, …",
+      "answers": [
+        "temps"
+      ],
+      "explanation": "Dans un premier temps."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e016",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Au ___ de ces éléments… (a la vista)",
+      "answers": [
+        "vu"
+      ],
+      "explanation": "Au vu de."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e017",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Force est de ___ que…",
+      "answers": [
+        "constater"
+      ],
+      "explanation": "Force est de constater."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e018",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "Il ___ (resulta) que les résultats sont bons.",
+      "answers": [
+        "apparaît",
+        "ressort"
+      ],
+      "explanation": "Il apparaît / ressort que."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e019",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "La ___ (puesta en marcha) du projet.",
+      "answers": [
+        "mise"
+      ],
+      "explanation": "La mise en place / en œuvre."
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.e020",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "type": "gap",
+      "prompt": "En ___ (conclusión), …",
+      "answers": [
+        "conclusion"
+      ],
+      "explanation": "En conclusion."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e011",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Enseñanza superior: l'enseignement ___.",
+      "answers": [
+        "supérieur"
+      ],
+      "explanation": "Supérieur."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e012",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Oposición: un ___.",
+      "answers": [
+        "concours"
+      ],
+      "explanation": "Un concours."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e013",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Fracaso escolar: l'___ scolaire.",
+      "answers": [
+        "échec"
+      ],
+      "explanation": "L'échec."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e014",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Tasas de matrícula: les ___ d'inscription.",
+      "answers": [
+        "frais"
+      ],
+      "explanation": "Les frais."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e015",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Bachillerato (examen): le ___.",
+      "answers": [
+        "baccalauréat",
+        "bac"
+      ],
+      "explanation": "Le baccalauréat."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e016",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Orientación: l'___.",
+      "answers": [
+        "orientation"
+      ],
+      "explanation": "L'orientation."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e017",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Centro escolar: un ___ scolaire.",
+      "answers": [
+        "établissement"
+      ],
+      "explanation": "Un établissement."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e018",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Abandonar los estudios: ___.",
+      "answers": [
+        "décrocher"
+      ],
+      "explanation": "Décrocher."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e019",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Profesor de universidad: un ___.",
+      "answers": [
+        "enseignant",
+        "professeur",
+        "maître de conférences"
+      ],
+      "explanation": "Enseignant."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.e020",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "type": "gap",
+      "prompt": "Beca: une ___.",
+      "answers": [
+        "bourse"
+      ],
+      "explanation": "Une bourse."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u11.l01",
+      "kind": "listening",
+      "title": "Deux façons de dire",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Salut ! T'as vu ? J'ai raté mon exam, j'suis dégoûté."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah mince… Tu vas le repasser ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ouais, en septembre. Bon, je dois écrire au prof. Tu m'aides ?"
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. Dans le mail, écris plutôt : « Je me permets de vous écrire au sujet de l'examen que je n'ai pas réussi. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u11.l01.q1",
+          "conceptId": "fr-b2.u11.registros",
+          "prompt": "Dans quel registre parle A au début ?",
+          "options": [
+            {
+              "text": "Familier",
+              "correct": true
+            },
+            {
+              "text": "Soutenu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Courant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Littéraire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.l01.q2",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Qu'est-il arrivé à A ?",
+          "options": [
+            {
+              "text": "Il a raté son examen",
+              "correct": true
+            },
+            {
+              "text": "Il a eu une bourse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a changé d'école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a abandonné",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.l01.q3",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Quand repassera-t-il l'examen ?",
+          "options": [
+            {
+              "text": "En septembre",
+              "correct": true
+            },
+            {
+              "text": "En juin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'année prochaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.l01.q4",
+          "conceptId": "fr-b2.u11.registros",
+          "prompt": "Que conseille B pour le mail ?",
+          "options": [
+            {
+              "text": "Un registre soutenu",
+              "correct": true
+            },
+            {
+              "text": "Un registre familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un SMS",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.l02",
+      "kind": "listening",
+      "title": "Orientation",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je ne sais pas quoi choisir : l'université ou une grande école."
+        },
+        {
+          "speaker": "B",
+          "text": "Pour une grande école, il faut préparer un concours, c'est très exigeant."
+        },
+        {
+          "speaker": "A",
+          "text": "Et les frais d'inscription ?"
+        },
+        {
+          "speaker": "B",
+          "text": "À l'université, ils sont faibles. Dans certaines écoles, ils sont élevés, mais il existe des bourses."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u11.l02.q1",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Qu'hésite à choisir A ?",
+          "options": [
+            {
+              "text": "L'université ou une grande école",
+              "correct": true
+            },
+            {
+              "text": "Travailler ou étudier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La France ou l'étranger",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux métiers",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.l02.q2",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Que faut-il pour une grande école ?",
+          "options": [
+            {
+              "text": "Préparer un concours",
+              "correct": true
+            },
+            {
+              "text": "Payer d'avance",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avoir un piston",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien de spécial",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.l02.q3",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Comment sont les frais à l'université ?",
+          "options": [
+            {
+              "text": "Faibles",
+              "correct": true
+            },
+            {
+              "text": "Très élevés",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Inexistants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Variables",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.l02.q4",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Qu'existe-t-il pour les écoles chères ?",
+          "options": [
+            {
+              "text": "Des bourses",
+              "correct": true
+            },
+            {
+              "text": "Des prêts gratuits",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des réductions pour tous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.r01",
+      "kind": "reading",
+      "title": "Rapport sur le décrochage scolaire",
+      "text": "Nous avons constaté une baisse du décrochage scolaire dans notre établissement au cours des trois dernières années. Dans un premier temps, nous présenterons les causes identifiées ; dans un second temps, les actions mises en place : tutorat, orientation personnalisée et suivi des absences. Force est de constater que l'accompagnement individuel est la mesure la plus efficace.",
+      "questions": [
+        {
+          "id": "fr-b2.u11.r01.q1",
+          "conceptId": "fr-b2.u11.escritos-academicos",
+          "prompt": "Qu'a-t-on constaté ?",
+          "options": [
+            {
+              "text": "Une baisse du décrochage",
+              "correct": true
+            },
+            {
+              "text": "Une hausse du décrochage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Plus d'absences",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Moins d'élèves",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.r01.q2",
+          "conceptId": "fr-b2.u11.escritos-academicos",
+          "prompt": "Que présente-t-on dans un premier temps ?",
+          "options": [
+            {
+              "text": "Les causes",
+              "correct": true
+            },
+            {
+              "text": "Les actions",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les chiffres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les professeurs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.r01.q3",
+          "conceptId": "fr-b2.u11.educacion-b2",
+          "prompt": "Laquelle n'est pas une action ?",
+          "options": [
+            {
+              "text": "Les cours du samedi",
+              "correct": true
+            },
+            {
+              "text": "Le tutorat",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'orientation personnalisée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le suivi des absences",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.r01.q4",
+          "conceptId": "fr-b2.u11.escritos-academicos",
+          "prompt": "Quelle mesure est la plus efficace ?",
+          "options": [
+            {
+              "text": "L'accompagnement individuel",
+              "correct": true
+            },
+            {
+              "text": "Les sanctions",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les examens",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les cours en ligne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11.r02",
+      "kind": "reading",
+      "title": "Parler comme on écrit ?",
+      "text": "À l'oral, on dit facilement « j'sais pas » ou « c'est quoi ce truc ? ». À l'écrit, surtout dans un courrier formel, on écrira plutôt « je ne sais pas » ou « de quoi s'agit-il ? ». Maîtriser les registres, ce n'est pas parler toujours de façon soutenue : c'est savoir adapter sa langue à la situation et à l'interlocuteur.",
+      "questions": [
+        {
+          "id": "fr-b2.u11.r02.q1",
+          "conceptId": "fr-b2.u11.registros",
+          "prompt": "Quelle expression est orale et familière ?",
+          "options": [
+            {
+              "text": "« J'sais pas »",
+              "correct": true
+            },
+            {
+              "text": "« Je ne sais pas »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "« De quoi s'agit-il ? »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "« Je l'ignore »",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.r02.q2",
+          "conceptId": "fr-b2.u11.registros",
+          "prompt": "Quelle forme convient à un courrier formel ?",
+          "options": [
+            {
+              "text": "« De quoi s'agit-il ? »",
+              "correct": true
+            },
+            {
+              "text": "« C'est quoi ce truc ? »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "« Hein ? »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "« Quoi ? »",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.r02.q3",
+          "conceptId": "fr-b2.u11.registros",
+          "prompt": "Selon le texte, maîtriser les registres, c'est…",
+          "options": [
+            {
+              "text": "adapter sa langue à la situation",
+              "correct": true
+            },
+            {
+              "text": "parler toujours soutenu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "éviter l'oral",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "écrire comme on parle",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u11.r02.q4",
+          "conceptId": "fr-b2.u11.registros",
+          "prompt": "À quoi faut-il aussi s'adapter ?",
+          "options": [
+            {
+              "text": "À l'interlocuteur",
+              "correct": true
+            },
+            {
+              "text": "Au temps qu'il fait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la longueur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'orthographe",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el libro (familiar)",
+        "le bouquin"
+      ],
+      [
+        "trabajar (familiar)",
+        "bosser"
+      ],
+      [
+        "el coche (familiar)",
+        "la bagnole"
+      ],
+      [
+        "el dinero (familiar)",
+        "le fric"
+      ],
+      [
+        "la comida (familiar)",
+        "la bouffe"
+      ],
+      [
+        "el tío (hombre)",
+        "le mec"
+      ],
+      [
+        "agotado (familiar)",
+        "crevé"
+      ],
+      [
+        "la enseñanza superior",
+        "l'enseignement supérieur"
+      ],
+      [
+        "la oposición",
+        "le concours"
+      ],
+      [
+        "el fracaso escolar",
+        "l'échec scolaire"
+      ],
+      [
+        "las tasas",
+        "les frais d'inscription"
+      ],
+      [
+        "la orientación",
+        "l'orientation"
+      ],
+      [
+        "abandonar los estudios",
+        "décrocher"
+      ],
+      [
+        "el centro escolar",
+        "l'établissement"
+      ],
+      [
+        "el informe",
+        "le rapport"
+      ],
+      [
+        "el acta",
+        "le compte rendu"
+      ],
+      [
+        "el registro",
+        "le registre"
+      ],
+      [
+        "hay que reconocer",
+        "force est de constater"
+      ],
+      [
+        "conviene",
+        "il convient de"
+      ],
+      [
+        "el tutor",
+        "le tuteur"
+      ]
+    ],
+    "related": [
+      [
+        "enseigner",
+        "l'enseignement"
+      ],
+      [
+        "échouer",
+        "l'échec"
+      ],
+      [
+        "orienter",
+        "l'orientation"
+      ],
+      [
+        "s'inscrire",
+        "l'inscription"
+      ],
+      [
+        "constater",
+        "le constat"
+      ],
+      [
+        "rapporter",
+        "le rapport"
+      ],
+      [
+        "accompagner",
+        "l'accompagnement"
+      ],
+      [
+        "suivre",
+        "le suivi"
+      ],
+      [
+        "décrocher",
+        "le décrochage"
+      ],
+      [
+        "évaluer",
+        "l'évaluation"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u11.registros.p001",
+      "conceptId": "fr-b2.u11.registros",
+      "sentence": "Je ne sais pas. / J'sais pas."
+    },
+    {
+      "id": "fr-b2.u11.registros.p002",
+      "conceptId": "fr-b2.u11.registros",
+      "sentence": "Il n'y a pas de problème. / Y a pas d'problème."
+    },
+    {
+      "id": "fr-b2.u11.registros.p003",
+      "conceptId": "fr-b2.u11.registros",
+      "sentence": "Pourriez-vous m'indiquer la sortie ?"
+    },
+    {
+      "id": "fr-b2.u11.escritos-academicos.p001",
+      "conceptId": "fr-b2.u11.escritos-academicos",
+      "sentence": "Il convient de souligner que les résultats sont bons."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.p001",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "sentence": "Elle prépare un concours d'entrée."
+    },
+    {
+      "id": "fr-b2.u11.educacion-b2.p002",
+      "conceptId": "fr-b2.u11.educacion-b2",
+      "sentence": "L'échec scolaire touche surtout les plus pauvres."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u11.w01",
+      "prompt": "Escribe el mismo mensaje dos veces: a un amigo y a un profesor, para pedir los apuntes de una clase.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u11.registros",
+        "fr-b2.u11.escritos-academicos"
+      ]
+    },
+    {
+      "id": "fr-b2.u11.w02",
+      "prompt": "Compara el sistema educativo de tu país con el francés.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u11.educacion-b2",
+        "fr-b2.u11.escritos-academicos"
+      ]
+    },
+    {
+      "id": "fr-b2.u11.w03",
+      "prompt": "Redacta un breve informe sobre un problema de tu centro de estudios o de trabajo.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u11.escritos-academicos",
+        "fr-b2.u11.educacion-b2"
+      ]
+    },
+    {
+      "id": "fr-b2.u11.w04",
+      "prompt": "Examen: escribe un informe para la dirección de un centro educativo sobre el abandono escolar, con datos, causas y propuestas.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u11.escritos-academicos",
+        "fr-b2.u11.educacion-b2",
+        "fr-b2.u11.registros"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u11.registros.g-registros-001",
