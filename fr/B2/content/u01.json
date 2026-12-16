@@ -1,7 +1,2015 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u01",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u01.futur-anterieur.e001",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Quand tu arriveras, j'___ fini.",
+      "options": [
+        {
+          "text": "aurai",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "aurais",
+          "why": "Es conditionnel."
+        },
+        {
+          "text": "serai",
+          "why": "Ese verbo va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e002",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Dès qu'il ___ parti, nous commencerons.",
+      "options": [
+        {
+          "text": "sera",
+          "correct": true
+        },
+        {
+          "text": "aura",
+          "why": "Ese verbo va con être."
+        },
+        {
+          "text": "est",
+          "why": "Acción futura anterior."
+        },
+        {
+          "text": "serait",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e003",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Il n'est pas là ? Il ___ oublié le rendez-vous.",
+      "options": [
+        {
+          "text": "aura",
+          "correct": true
+        },
+        {
+          "text": "avait",
+          "why": "Suposición sobre el pasado: futur antérieur."
+        },
+        {
+          "text": "a",
+          "why": "Sin matiz de suposición."
+        },
+        {
+          "text": "sera",
+          "why": "Ese verbo va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e004",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Futur antérieur de lire con nous:",
+      "options": [
+        {
+          "text": "nous aurons lu",
+          "correct": true
+        },
+        {
+          "text": "nous lirons",
+          "why": "Es futur simple: no expresa la anterioridad."
+        },
+        {
+          "text": "nous avons lu",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "nous aurions lu",
+          "why": "Es conditionnel passé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e005",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Futur antérieur de arriver con elles:",
+      "options": [
+        {
+          "text": "elles seront arrivées",
+          "correct": true
+        },
+        {
+          "text": "elles auront arrivé",
+          "why": "Ese verbo va con être."
+        },
+        {
+          "text": "elles arriveront",
+          "why": "Es futur simple: no expresa la anterioridad."
+        },
+        {
+          "text": "elles seront arrivés",
+          "why": "Concuerda: arrivées."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e006",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Lorsque vous ___ la lettre, répondez-moi.",
+      "options": [
+        {
+          "text": "aurez reçu",
+          "correct": true
+        },
+        {
+          "text": "recevrez",
+          "why": "Anterior a responder."
+        },
+        {
+          "text": "avez reçu",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "serez reçu",
+          "why": "Recevoir va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e007",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "D'ici juin, j'___ trouvé un travail.",
+      "options": [
+        {
+          "text": "aurai",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "D'ici juin: futuro."
+        },
+        {
+          "text": "aurais",
+          "why": "Es conditionnel."
+        },
+        {
+          "text": "serai",
+          "why": "Ese verbo va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e008",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Il ___ sans doute raté son train.",
+      "options": [
+        {
+          "text": "aura",
+          "correct": true
+        },
+        {
+          "text": "sera",
+          "why": "Ese verbo va con avoir."
+        },
+        {
+          "text": "avait",
+          "why": "Suposición: futur antérieur."
+        },
+        {
+          "text": "aurait",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e009",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Futur antérieur de se lever con tu:",
+      "options": [
+        {
+          "text": "tu te seras levé",
+          "correct": true
+        },
+        {
+          "text": "tu t'auras levé",
+          "why": "Pronominal: être."
+        },
+        {
+          "text": "tu te lèveras",
+          "why": "Es futur simple: no expresa la anterioridad."
+        },
+        {
+          "text": "tu t'es levé",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e010",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "choice",
+      "prompt": "Quand elle ___ ses études, elle voyagera.",
+      "options": [
+        {
+          "text": "aura terminé",
+          "correct": true
+        },
+        {
+          "text": "terminera",
+          "why": "Anterior a viajar."
+        },
+        {
+          "text": "a terminé",
+          "why": "Es passé composé."
+        },
+        {
+          "text": "sera terminée",
+          "why": "Terminer va con avoir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e001",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "___ de ces journaux lis-tu ?",
+      "options": [
+        {
+          "text": "Lequel",
+          "correct": true
+        },
+        {
+          "text": "Laquelle",
+          "why": "Journal es masculino."
+        },
+        {
+          "text": "Quel",
+          "why": "Quel va con un sustantivo."
+        },
+        {
+          "text": "Lesquels",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e002",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "Voici deux revues. ___ préfères-tu ?",
+      "options": [
+        {
+          "text": "Laquelle",
+          "correct": true
+        },
+        {
+          "text": "Lequel",
+          "why": "Revue es femenino."
+        },
+        {
+          "text": "Quelle",
+          "why": "Sin sustantivo: laquelle."
+        },
+        {
+          "text": "Lesquelles",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e003",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "___ de tes amis as-tu écrit ?",
+      "options": [
+        {
+          "text": "Auquel",
+          "correct": true
+        },
+        {
+          "text": "Lequel",
+          "why": "Écrire à: auquel."
+        },
+        {
+          "text": "Duquel",
+          "why": "Écrire à."
+        },
+        {
+          "text": "À lequel",
+          "why": "Se contrae: auquel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e004",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "___ de ces livres parles-tu ?",
+      "options": [
+        {
+          "text": "Duquel",
+          "correct": true
+        },
+        {
+          "text": "Lequel",
+          "why": "Parler de: duquel."
+        },
+        {
+          "text": "Auquel",
+          "why": "Parler de."
+        },
+        {
+          "text": "De lequel",
+          "why": "Se contrae: duquel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e005",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "Parmi ces articles, ___ sont les plus lus ?",
+      "options": [
+        {
+          "text": "lesquels",
+          "correct": true
+        },
+        {
+          "text": "lesquelles",
+          "why": "Articles es masculino."
+        },
+        {
+          "text": "lequel",
+          "why": "Plural."
+        },
+        {
+          "text": "quels",
+          "why": "Sin sustantivo: lesquels."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e006",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "___ de ces émissions as-tu participé ?",
+      "options": [
+        {
+          "text": "À laquelle",
+          "correct": true
+        },
+        {
+          "text": "Auquel",
+          "why": "Émission es femenino."
+        },
+        {
+          "text": "Laquelle",
+          "why": "Participer à."
+        },
+        {
+          "text": "De laquelle",
+          "why": "Participer à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e007",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "Tu as vu ces séries ? ___ t'ont plu ?",
+      "options": [
+        {
+          "text": "Lesquelles",
+          "correct": true
+        },
+        {
+          "text": "Lesquels",
+          "why": "Séries es femenino."
+        },
+        {
+          "text": "Laquelle",
+          "why": "Plural."
+        },
+        {
+          "text": "Quelles",
+          "why": "Sin sustantivo: lesquelles."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e008",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "«Lequel» sirve para…",
+      "options": [
+        {
+          "text": "elegir entre varios",
+          "correct": true
+        },
+        {
+          "text": "sustituir a un lugar",
+          "why": "Es interrogativo de elección."
+        },
+        {
+          "text": "expresar la causa",
+          "why": "Es interrogativo."
+        },
+        {
+          "text": "unir dos frases sin preposición",
+          "why": "Aquí: elegir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e009",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "___ de vos collègues vous a appelé ?",
+      "options": [
+        {
+          "text": "Lequel",
+          "correct": true
+        },
+        {
+          "text": "Auquel",
+          "why": "Es el sujeto: lequel."
+        },
+        {
+          "text": "Lesquels",
+          "why": "Singular: a appelé."
+        },
+        {
+          "text": "Quel",
+          "why": "Sin sustantivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e010",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "choice",
+      "prompt": "___ de ces sujets penses-tu ?",
+      "options": [
+        {
+          "text": "Auquel",
+          "correct": true
+        },
+        {
+          "text": "Duquel",
+          "why": "Penser à."
+        },
+        {
+          "text": "Lequel",
+          "why": "Penser à."
+        },
+        {
+          "text": "Auxquels",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e001",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Un quotidien» es…",
+      "options": [
+        {
+          "text": "un diario",
+          "correct": true
+        },
+        {
+          "text": "un semanal",
+          "why": "Es un hebdomadaire."
+        },
+        {
+          "text": "una rutina",
+          "why": "En prensa: diario."
+        },
+        {
+          "text": "un mensual",
+          "why": "Es un mensuel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e002",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«La une» de un periódico es…",
+      "options": [
+        {
+          "text": "la portada",
+          "correct": true
+        },
+        {
+          "text": "la primera noticia de la radio",
+          "why": "Es la portada."
+        },
+        {
+          "text": "la última página",
+          "why": "Es la portada."
+        },
+        {
+          "text": "el editorial",
+          "why": "Es l'éditorial."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e003",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Un hebdomadaire» es…",
+      "options": [
+        {
+          "text": "un semanario",
+          "correct": true
+        },
+        {
+          "text": "un diario",
+          "why": "Es un quotidien."
+        },
+        {
+          "text": "un mensual",
+          "why": "Es un mensuel."
+        },
+        {
+          "text": "un anuario",
+          "why": "Es un annuaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e004",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Une fausse information» es…",
+      "options": [
+        {
+          "text": "un bulo",
+          "correct": true
+        },
+        {
+          "text": "una información parcial",
+          "why": "Es falsa."
+        },
+        {
+          "text": "una errata",
+          "why": "Es une coquille."
+        },
+        {
+          "text": "un rumor cierto",
+          "why": "Es falsa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e005",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Une rubrique» es…",
+      "options": [
+        {
+          "text": "una sección",
+          "correct": true
+        },
+        {
+          "text": "una rúbrica (firma)",
+          "why": "En prensa: sección."
+        },
+        {
+          "text": "un titular",
+          "why": "Es un titre."
+        },
+        {
+          "text": "una columna de opinión",
+          "why": "Es une chronique."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e006",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "Le «journal télévisé» es…",
+      "options": [
+        {
+          "text": "el telediario",
+          "correct": true
+        },
+        {
+          "text": "el periódico",
+          "why": "Es le journal."
+        },
+        {
+          "text": "la revista",
+          "why": "Es le magazine."
+        },
+        {
+          "text": "la radio",
+          "why": "Es la radio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e007",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Les réseaux sociaux» son…",
+      "options": [
+        {
+          "text": "las redes sociales",
+          "correct": true
+        },
+        {
+          "text": "los grupos sociales",
+          "why": "Es redes sociales."
+        },
+        {
+          "text": "los servicios sociales",
+          "why": "Es redes sociales."
+        },
+        {
+          "text": "las asociaciones",
+          "why": "Es redes sociales."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e008",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Un abonné» es…",
+      "options": [
+        {
+          "text": "un suscriptor",
+          "correct": true
+        },
+        {
+          "text": "un abonado al gas solo",
+          "why": "Es suscriptor."
+        },
+        {
+          "text": "un abogado",
+          "why": "Es un avocat."
+        },
+        {
+          "text": "un lector ocasional",
+          "why": "Es suscriptor."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e009",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "Verificar las fuentes:",
+      "options": [
+        {
+          "text": "vérifier ses sources",
+          "correct": true
+        },
+        {
+          "text": "vérifier ses fontaines",
+          "why": "Source: fuente de información."
+        },
+        {
+          "text": "chercher ses ressources",
+          "why": "Es verificar fuentes."
+        },
+        {
+          "text": "contrôler ses origines",
+          "why": "Se dice vérifier ses sources."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.medios.e010",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "choice",
+      "prompt": "«Un envoyé spécial» es…",
+      "options": [
+        {
+          "text": "un enviado especial",
+          "correct": true
+        },
+        {
+          "text": "un paquete urgente",
+          "why": "Es un periodista."
+        },
+        {
+          "text": "un invitado",
+          "why": "Es un invité."
+        },
+        {
+          "text": "un anuncio",
+          "why": "Es une publicité."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e001",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«Il ressort de ces articles que…» significa…",
+      "options": [
+        {
+          "text": "de estos artículos se desprende que…",
+          "correct": true
+        },
+        {
+          "text": "estos artículos vuelven a salir",
+          "why": "Es se desprende."
+        },
+        {
+          "text": "estos artículos ocultan",
+          "why": "Es se desprende."
+        },
+        {
+          "text": "los artículos son falsos",
+          "why": "Es se desprende."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e002",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«Somme toute» significa…",
+      "options": [
+        {
+          "text": "en definitiva",
+          "correct": true
+        },
+        {
+          "text": "en total (suma)",
+          "why": "Es en definitiva."
+        },
+        {
+          "text": "sobre todo",
+          "why": "Es surtout."
+        },
+        {
+          "text": "al principio",
+          "why": "Es en definitiva."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e003",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«D'une part… d'autre part» sirve para…",
+      "options": [
+        {
+          "text": "presentar dos aspectos",
+          "correct": true
+        },
+        {
+          "text": "concluir",
+          "why": "Presenta dos aspectos."
+        },
+        {
+          "text": "oponerse totalmente",
+          "why": "Presenta dos aspectos."
+        },
+        {
+          "text": "dar un ejemplo",
+          "why": "Presenta dos aspectos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e004",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«En revanche» significa…",
+      "options": [
+        {
+          "text": "en cambio",
+          "correct": true
+        },
+        {
+          "text": "en venganza",
+          "why": "Es en cambio."
+        },
+        {
+          "text": "de nuevo",
+          "why": "Es en cambio."
+        },
+        {
+          "text": "por lo tanto",
+          "why": "Es donc."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e005",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "Para sintetizar:",
+      "options": [
+        {
+          "text": "L'essentiel est que les prix augmentent.",
+          "correct": true
+        },
+        {
+          "text": "Je ne sais pas.",
+          "why": "No sintetiza."
+        },
+        {
+          "text": "Les prix, bof.",
+          "why": "No sintetiza."
+        },
+        {
+          "text": "Il y a des prix.",
+          "why": "No sintetiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e006",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«Selon» significa…",
+      "options": [
+        {
+          "text": "según",
+          "correct": true
+        },
+        {
+          "text": "solo",
+          "why": "Es según."
+        },
+        {
+          "text": "siempre",
+          "why": "Es según."
+        },
+        {
+          "text": "salvo",
+          "why": "Es sauf."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e007",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«En résumé» va…",
+      "options": [
+        {
+          "text": "al final, para recapitular",
+          "correct": true
+        },
+        {
+          "text": "al principio",
+          "why": "Recapitula."
+        },
+        {
+          "text": "en medio, para cambiar de tema",
+          "why": "Recapitula."
+        },
+        {
+          "text": "para dar un ejemplo",
+          "why": "Recapitula."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e008",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "Para citar la fuente:",
+      "options": [
+        {
+          "text": "D'après Le Monde, …",
+          "correct": true
+        },
+        {
+          "text": "Contre Le Monde, …",
+          "why": "D'après: según."
+        },
+        {
+          "text": "Après Le Monde, …",
+          "why": "Après es después."
+        },
+        {
+          "text": "Par Le Monde, …",
+          "why": "Se dice d'après / selon."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e009",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«Les deux articles s'accordent sur…» significa…",
+      "options": [
+        {
+          "text": "los dos artículos coinciden en…",
+          "correct": true
+        },
+        {
+          "text": "los dos artículos se acuerdan",
+          "why": "Es coincidir."
+        },
+        {
+          "text": "los dos discrepan",
+          "why": "Es al revés."
+        },
+        {
+          "text": "los dos se citan",
+          "why": "Es coincidir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e010",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "choice",
+      "prompt": "«Contrairement à» significa…",
+      "options": [
+        {
+          "text": "a diferencia de",
+          "correct": true
+        },
+        {
+          "text": "de acuerdo con",
+          "why": "Es a diferencia de."
+        },
+        {
+          "text": "contrariamente feliz",
+          "why": "Es a diferencia de."
+        },
+        {
+          "text": "gracias a",
+          "why": "Es grâce à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e011",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Quand tu reviendras, j'___ (finir) le travail.",
+      "answers": [
+        "aurai fini"
+      ],
+      "explanation": "Futur antérieur con avoir."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e012",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Dès qu'elle ___ (partir), on fermera.",
+      "answers": [
+        "sera partie"
+      ],
+      "explanation": "Partir va con être y concuerda."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e013",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Il ___ (oublier) sans doute.",
+      "answers": [
+        "aura oublié"
+      ],
+      "explanation": "Suposición: futur antérieur."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e014",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Lorsque nous ___ (manger), nous sortirons.",
+      "answers": [
+        "aurons mangé"
+      ],
+      "explanation": "Futur antérieur."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e015",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "D'ici là, ils ___ (arriver).",
+      "answers": [
+        "seront arrivés"
+      ],
+      "explanation": "Arriver: être."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e016",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Quand vous ___ (lire) ce livre, prêtez-le-moi.",
+      "answers": [
+        "aurez lu"
+      ],
+      "explanation": "Futur antérieur."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e017",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Tu ___ (se tromper) de numéro.",
+      "answers": [
+        "te seras trompé",
+        "te seras trompée"
+      ],
+      "explanation": "Pronominal: être."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e018",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Après qu'il ___ (signer), le contrat sera valable.",
+      "answers": [
+        "aura signé"
+      ],
+      "explanation": "Futur antérieur."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e019",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Elle ___ (prendre) le mauvais bus.",
+      "answers": [
+        "aura pris"
+      ],
+      "explanation": "Suposición: futur antérieur."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.e020",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "type": "gap",
+      "prompt": "Dans un an, j'___ (apprendre) le français.",
+      "answers": [
+        "aurai appris"
+      ],
+      "explanation": "Futur antérieur."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e011",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ de ces deux films préfères-tu ?",
+      "answers": [
+        "Lequel"
+      ],
+      "explanation": "Film masculino."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e012",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ de ces robes est la tienne ?",
+      "answers": [
+        "Laquelle"
+      ],
+      "explanation": "Robe femenino."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e013",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ (à + lequel) de tes cours vas-tu ?",
+      "answers": [
+        "Auquel"
+      ],
+      "explanation": "À + lequel."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e014",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ (de + lequel) de ces livres as-tu besoin ?",
+      "answers": [
+        "Duquel"
+      ],
+      "explanation": "De + lequel."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e015",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ de ces chansons connais-tu ?",
+      "answers": [
+        "Lesquelles"
+      ],
+      "explanation": "Plural femenino."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e016",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ de ces journalistes sont venus ?",
+      "answers": [
+        "Lesquels"
+      ],
+      "explanation": "Plural masculino."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e017",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ (à + lesquels) de ces problèmes penses-tu ?",
+      "answers": [
+        "Auxquels"
+      ],
+      "explanation": "À + lesquels."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e018",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "Il y a trois chemins. ___ prends-tu ?",
+      "answers": [
+        "Lequel"
+      ],
+      "explanation": "Chemin masculino."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e019",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "___ (de + lesquelles) de ces idées parles-tu ?",
+      "answers": [
+        "Desquelles"
+      ],
+      "explanation": "De + lesquelles."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.e020",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "type": "gap",
+      "prompt": "Voici des journaux. ___ veux-tu ?",
+      "answers": [
+        "Lequel",
+        "Lesquels"
+      ],
+      "explanation": "Masculino."
+    },
+    {
+      "id": "fr-b2.u01.medios.e011",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Diario: un ___.",
+      "answers": [
+        "quotidien"
+      ],
+      "explanation": "Un quotidien."
+    },
+    {
+      "id": "fr-b2.u01.medios.e012",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Semanario: un ___.",
+      "answers": [
+        "hebdomadaire"
+      ],
+      "explanation": "Un hebdomadaire."
+    },
+    {
+      "id": "fr-b2.u01.medios.e013",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Portada: la ___.",
+      "answers": [
+        "une"
+      ],
+      "explanation": "La une."
+    },
+    {
+      "id": "fr-b2.u01.medios.e014",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Bulo: une ___ information.",
+      "answers": [
+        "fausse"
+      ],
+      "explanation": "Une fausse information."
+    },
+    {
+      "id": "fr-b2.u01.medios.e015",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Fuente: une ___.",
+      "answers": [
+        "source"
+      ],
+      "explanation": "Une source."
+    },
+    {
+      "id": "fr-b2.u01.medios.e016",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Redes sociales: les ___ sociaux.",
+      "answers": [
+        "réseaux"
+      ],
+      "explanation": "Les réseaux sociaux."
+    },
+    {
+      "id": "fr-b2.u01.medios.e017",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Telediario: le journal ___.",
+      "answers": [
+        "télévisé"
+      ],
+      "explanation": "Le journal télévisé."
+    },
+    {
+      "id": "fr-b2.u01.medios.e018",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Suscriptor: un ___.",
+      "answers": [
+        "abonné"
+      ],
+      "explanation": "Un abonné."
+    },
+    {
+      "id": "fr-b2.u01.medios.e019",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Periodista: un ___.",
+      "answers": [
+        "journaliste"
+      ],
+      "explanation": "Un journaliste."
+    },
+    {
+      "id": "fr-b2.u01.medios.e020",
+      "conceptId": "fr-b2.u01.medios",
+      "type": "gap",
+      "prompt": "Titular: le ___.",
+      "answers": [
+        "titre"
+      ],
+      "explanation": "Le titre."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e011",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "Il ___ de l'article que…",
+      "answers": [
+        "ressort"
+      ],
+      "explanation": "Il ressort."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e012",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "___ toute (en definitiva).",
+      "answers": [
+        "Somme"
+      ],
+      "explanation": "Somme toute."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e013",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "D'une part… d'___ part.",
+      "answers": [
+        "autre"
+      ],
+      "explanation": "D'autre part."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e014",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "En ___ (en cambio).",
+      "answers": [
+        "revanche"
+      ],
+      "explanation": "En revanche."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e015",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "___ (según) l'auteur…",
+      "answers": [
+        "Selon",
+        "D'après"
+      ],
+      "explanation": "Selon / d'après."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e016",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "En ___ (en resumen).",
+      "answers": [
+        "résumé"
+      ],
+      "explanation": "En résumé."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e017",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "L'___ (lo esencial) est que…",
+      "answers": [
+        "essentiel"
+      ],
+      "explanation": "L'essentiel."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e018",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "Contrairement ___ l'avis général…",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Contrairement à."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e019",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "Les articles s'___ sur ce point (coinciden).",
+      "answers": [
+        "accordent"
+      ],
+      "explanation": "S'accorder."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.e020",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "type": "gap",
+      "prompt": "En ___ (en conclusión)…",
+      "answers": [
+        "conclusion"
+      ],
+      "explanation": "En conclusion."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u01.l01",
+      "kind": "listening",
+      "title": "La revue de presse",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, voici la revue de presse. Ce matin, tous les quotidiens font leur une sur la grève des transports."
+        },
+        {
+          "speaker": "B",
+          "text": "Lequel en parle le plus ?"
+        },
+        {
+          "speaker": "A",
+          "text": "L'Écho du Sud y consacre trois pages. En revanche, Le Matin met l'accent sur les usagers."
+        },
+        {
+          "speaker": "B",
+          "text": "Et la grève durera longtemps ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Selon les syndicats, d'ici vendredi, un accord aura été trouvé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u01.l01.q1",
+          "conceptId": "fr-b2.u01.medios",
+          "prompt": "Sur quoi font-ils leur une ?",
+          "options": [
+            {
+              "text": "La grève des transports",
+              "correct": true
+            },
+            {
+              "text": "Les élections",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La météo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le sport",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.l01.q2",
+          "conceptId": "fr-b2.u01.interrogativo-lequel",
+          "prompt": "Quel journal y consacre trois pages ?",
+          "options": [
+            {
+              "text": "L'Écho du Sud",
+              "correct": true
+            },
+            {
+              "text": "Le Matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le Soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aucun",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.l01.q3",
+          "conceptId": "fr-b2.u01.sintetizar",
+          "prompt": "Sur quoi Le Matin met-il l'accent ?",
+          "options": [
+            {
+              "text": "Les usagers",
+              "correct": true
+            },
+            {
+              "text": "Les syndicats",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le gouvernement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les prix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.l01.q4",
+          "conceptId": "fr-b2.u01.futur-anterieur",
+          "prompt": "Que disent les syndicats ?",
+          "options": [
+            {
+              "text": "Un accord aura été trouvé d'ici vendredi",
+              "correct": true
+            },
+            {
+              "text": "La grève sera longue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ne négocieront pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La grève est finie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.l02",
+      "kind": "listening",
+      "title": "Fausses informations",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu as vu cette vidéo ? Elle dit que le lait sera interdit en 2030."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est une fausse information. Tu as vérifié la source ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non… Elle a été partagée par des milliers de personnes."
+        },
+        {
+          "speaker": "B",
+          "text": "Justement. Avant de partager, il faut toujours vérifier."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u01.l02.q1",
+          "conceptId": "fr-b2.u01.medios",
+          "prompt": "Que dit la vidéo ?",
+          "options": [
+            {
+              "text": "Le lait sera interdit",
+              "correct": true
+            },
+            {
+              "text": "Le lait est bon",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le lait coûtera plus cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le lait est dangereux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.l02.q2",
+          "conceptId": "fr-b2.u01.medios",
+          "prompt": "Que pense B ?",
+          "options": [
+            {
+              "text": "C'est une fausse information",
+              "correct": true
+            },
+            {
+              "text": "C'est vrai",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est possible",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est drôle",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.l02.q3",
+          "conceptId": "fr-b2.u01.medios",
+          "prompt": "Qu'est-ce que A n'a pas fait ?",
+          "options": [
+            {
+              "text": "Vérifier la source",
+              "correct": true
+            },
+            {
+              "text": "Regarder la vidéo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La partager",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La lire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.l02.q4",
+          "conceptId": "fr-b2.u01.sintetizar",
+          "prompt": "Quel conseil donne B ?",
+          "options": [
+            {
+              "text": "Vérifier avant de partager",
+              "correct": true
+            },
+            {
+              "text": "Ne jamais regarder de vidéos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Partager vite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Croire les médias",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.r01",
+      "kind": "reading",
+      "title": "Les jeunes et l'information",
+      "text": "Selon une étude récente, les jeunes de 18 à 24 ans s'informent surtout sur les réseaux sociaux. D'une part, ils accèdent ainsi à une information rapide et gratuite ; d'autre part, ils sont plus exposés aux fausses informations. Contrairement à leurs parents, ils lisent rarement un quotidien. Il ressort de l'étude qu'un jeune sur deux ne vérifie jamais ses sources. En revanche, ils regardent volontiers des vidéos explicatives.",
+      "questions": [
+        {
+          "id": "fr-b2.u01.r01.q1",
+          "conceptId": "fr-b2.u01.medios",
+          "prompt": "Où s'informent surtout les jeunes ?",
+          "options": [
+            {
+              "text": "Sur les réseaux sociaux",
+              "correct": true
+            },
+            {
+              "text": "Dans les quotidiens",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la radio",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la télévision",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.r01.q2",
+          "conceptId": "fr-b2.u01.sintetizar",
+          "prompt": "Quel avantage est cité ?",
+          "options": [
+            {
+              "text": "Une information rapide et gratuite",
+              "correct": true
+            },
+            {
+              "text": "Une information fiable",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des articles longs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des sources vérifiées",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.r01.q3",
+          "conceptId": "fr-b2.u01.sintetizar",
+          "prompt": "Combien ne vérifient jamais leurs sources ?",
+          "options": [
+            {
+              "text": "Un sur deux",
+              "correct": true
+            },
+            {
+              "text": "Un sur dix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aucun",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.r01.q4",
+          "conceptId": "fr-b2.u01.sintetizar",
+          "prompt": "Que regardent-ils volontiers ?",
+          "options": [
+            {
+              "text": "Des vidéos explicatives",
+              "correct": true
+            },
+            {
+              "text": "Le journal télévisé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des films",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des débats",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u01.r02",
+      "kind": "reading",
+      "title": "Le journal de demain",
+      "text": "Dans dix ans, le papier aura peut-être disparu. La plupart des journaux auront adopté un modèle numérique avec abonnement. Lequel de ces modèles réussira ? Les experts hésitent. Certains pensent que les lecteurs paieront pour une information de qualité ; d'autres, que la publicité restera indispensable. Somme toute, l'essentiel sera de garder la confiance du public.",
+      "questions": [
+        {
+          "id": "fr-b2.u01.r02.q1",
+          "conceptId": "fr-b2.u01.futur-anterieur",
+          "prompt": "Qu'aura peut-être disparu dans dix ans ?",
+          "options": [
+            {
+              "text": "Le papier",
+              "correct": true
+            },
+            {
+              "text": "Internet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La publicité",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les journalistes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.r02.q2",
+          "conceptId": "fr-b2.u01.futur-anterieur",
+          "prompt": "Quel modèle auront adopté les journaux ?",
+          "options": [
+            {
+              "text": "Le numérique avec abonnement",
+              "correct": true
+            },
+            {
+              "text": "Le papier gratuit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La radio",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La télévision",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.r02.q3",
+          "conceptId": "fr-b2.u01.interrogativo-lequel",
+          "prompt": "Sur quoi hésitent les experts ?",
+          "options": [
+            {
+              "text": "Le modèle qui réussira",
+              "correct": true
+            },
+            {
+              "text": "Le prix du papier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le nombre de journaux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u01.r02.q4",
+          "conceptId": "fr-b2.u01.sintetizar",
+          "prompt": "Quel sera l'essentiel ?",
+          "options": [
+            {
+              "text": "Garder la confiance du public",
+              "correct": true
+            },
+            {
+              "text": "Gagner de l'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vendre du papier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Faire de la publicité",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el diario",
+        "le quotidien"
+      ],
+      [
+        "el semanario",
+        "l'hebdomadaire"
+      ],
+      [
+        "la portada",
+        "la une"
+      ],
+      [
+        "el bulo",
+        "la fausse information"
+      ],
+      [
+        "la fuente",
+        "la source"
+      ],
+      [
+        "el titular",
+        "le titre"
+      ],
+      [
+        "el telediario",
+        "le journal télévisé"
+      ],
+      [
+        "el suscriptor",
+        "l'abonné"
+      ],
+      [
+        "la sección",
+        "la rubrique"
+      ],
+      [
+        "el editorial",
+        "l'éditorial"
+      ],
+      [
+        "el periodista",
+        "le journaliste"
+      ],
+      [
+        "la emisión",
+        "l'émission"
+      ],
+      [
+        "la cadena",
+        "la chaîne"
+      ],
+      [
+        "la huelga",
+        "la grève"
+      ],
+      [
+        "en cambio",
+        "en revanche"
+      ],
+      [
+        "en definitiva",
+        "somme toute"
+      ],
+      [
+        "según",
+        "selon"
+      ],
+      [
+        "la encuesta",
+        "le sondage"
+      ],
+      [
+        "la actualidad",
+        "l'actualité"
+      ],
+      [
+        "compartir",
+        "partager"
+      ]
+    ],
+    "related": [
+      [
+        "informer",
+        "l'information"
+      ],
+      [
+        "publier",
+        "la publication"
+      ],
+      [
+        "diffuser",
+        "la diffusion"
+      ],
+      [
+        "s'abonner",
+        "l'abonnement"
+      ],
+      [
+        "éditer",
+        "l'édition"
+      ],
+      [
+        "enquêter",
+        "l'enquête"
+      ],
+      [
+        "partager",
+        "le partage"
+      ],
+      [
+        "vérifier",
+        "la vérification"
+      ],
+      [
+        "résumer",
+        "le résumé"
+      ],
+      [
+        "commenter",
+        "le commentaire"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u01.futur-anterieur.p001",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "sentence": "Quand tu arriveras, j'aurai fini."
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.p002",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "sentence": "Il n'est pas là ? Il aura oublié."
+    },
+    {
+      "id": "fr-b2.u01.interrogativo-lequel.p001",
+      "conceptId": "fr-b2.u01.interrogativo-lequel",
+      "sentence": "Lequel de ces journaux lis-tu ?"
+    },
+    {
+      "id": "fr-b2.u01.medios.p001",
+      "conceptId": "fr-b2.u01.medios",
+      "sentence": "L'affaire fait la une de tous les quotidiens."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.p001",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "sentence": "Il ressort de ces articles que les prix augmentent."
+    },
+    {
+      "id": "fr-b2.u01.sintetizar.p002",
+      "conceptId": "fr-b2.u01.sintetizar",
+      "sentence": "D'une part c'est utile, d'autre part c'est cher."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u01.w01",
+      "prompt": "Resume dos noticias sobre un mismo tema de actualidad y compara cómo lo tratan.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u01.sintetizar",
+        "fr-b2.u01.medios"
+      ]
+    },
+    {
+      "id": "fr-b2.u01.w02",
+      "prompt": "¿Cómo te informas tú? Explica tus hábitos y lo que piensas de las redes sociales como fuente.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u01.medios",
+        "fr-b2.u01.sintetizar"
+      ]
+    },
+    {
+      "id": "fr-b2.u01.w03",
+      "prompt": "Imagina cómo será la prensa dentro de diez años: qué habrá cambiado y qué habrá desaparecido.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u01.futur-anterieur",
+        "fr-b2.u01.medios"
+      ]
+    },
+    {
+      "id": "fr-b2.u01.w04",
+      "prompt": "Examen: escribe un artículo para la revista de tu escuela sobre los bulos: qué son, cómo detectarlos y qué habremos conseguido si todos verificamos.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u01.medios",
+        "fr-b2.u01.sintetizar",
+        "fr-b2.u01.futur-anterieur",
+        "fr-b2.u01.interrogativo-lequel"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u01.futur-anterieur.g-conjugue-001",
