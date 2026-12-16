@@ -1,7 +1,1765 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u04",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e001",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Si j'avais accepté ce poste, je ___ à Lyon aujourd'hui.",
+      "options": [
+        {
+          "text": "vivrais",
+          "correct": true
+        },
+        {
+          "text": "aurais vécu",
+          "why": "Consecuencia presente: conditionnel présent."
+        },
+        {
+          "text": "vivrai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "vivais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e002",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Si tu m'avais prévenu, je ___ venu.",
+      "options": [
+        {
+          "text": "serais",
+          "correct": true
+        },
+        {
+          "text": "serai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "étais",
+          "why": "Pasado irreal: conditionnel passé."
+        },
+        {
+          "text": "suis",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e003",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "J'aurais aimé que tu ___ là.",
+      "options": [
+        {
+          "text": "sois",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "J'aurais aimé que + subjuntivo."
+        },
+        {
+          "text": "serais",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "étais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e004",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«Si + plus-que-parfait» expresa…",
+      "options": [
+        {
+          "text": "una condición no realizada en el pasado",
+          "correct": true
+        },
+        {
+          "text": "una condición futura",
+          "why": "Es pasado irreal."
+        },
+        {
+          "text": "una orden",
+          "why": "Es hipótesis."
+        },
+        {
+          "text": "un hecho real",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e005",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Serait-il malade, il ___ quand même.",
+      "options": [
+        {
+          "text": "viendrait",
+          "correct": true
+        },
+        {
+          "text": "vient",
+          "why": "Inversión hipotética + conditionnel."
+        },
+        {
+          "text": "viendra",
+          "why": "Conditionnel."
+        },
+        {
+          "text": "venait",
+          "why": "Conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e006",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«Serait-il malade, il viendrait» significa…",
+      "options": [
+        {
+          "text": "aunque estuviera enfermo, vendría",
+          "correct": true
+        },
+        {
+          "text": "¿está enfermo?",
+          "why": "No es pregunta."
+        },
+        {
+          "text": "como está enfermo, viene",
+          "why": "Es hipótesis concesiva."
+        },
+        {
+          "text": "estará enfermo",
+          "why": "Es hipótesis."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e007",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Si elle ___ plus tôt, elle aurait eu le train.",
+      "options": [
+        {
+          "text": "était partie",
+          "correct": true
+        },
+        {
+          "text": "serait partie",
+          "why": "Tras si: nunca condicional."
+        },
+        {
+          "text": "partait",
+          "why": "Pasado irreal: plus-que-parfait."
+        },
+        {
+          "text": "partira",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e008",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Para lamentar algo:",
+      "options": [
+        {
+          "text": "Si seulement j'avais écouté !",
+          "correct": true
+        },
+        {
+          "text": "Si j'écoute…",
+          "why": "Es condición real."
+        },
+        {
+          "text": "Quand j'écouterai…",
+          "why": "Es futuro."
+        },
+        {
+          "text": "Puisque j'écoute…",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e009",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«Au cas où» va con…",
+      "options": [
+        {
+          "text": "condicional",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Au cas où + condicional."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Condicional."
+        },
+        {
+          "text": "futuro",
+          "why": "Condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e010",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "J'aurais dû ___ plus tôt.",
+      "options": [
+        {
+          "text": "partir",
+          "correct": true
+        },
+        {
+          "text": "parti",
+          "why": "J'aurais dû + infinitivo."
+        },
+        {
+          "text": "partais",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "partirais",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e011",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«J'aurais dû» significa…",
+      "options": [
+        {
+          "text": "debería haber",
+          "correct": true
+        },
+        {
+          "text": "he debido",
+          "why": "Es debería haber."
+        },
+        {
+          "text": "debo",
+          "why": "Es je dois."
+        },
+        {
+          "text": "deberé",
+          "why": "Es je devrai."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e012",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Si j'étais toi, je ___ ce travail.",
+      "options": [
+        {
+          "text": "prendrais",
+          "correct": true
+        },
+        {
+          "text": "aurais pris",
+          "why": "Si + imparfait: conditionnel présent."
+        },
+        {
+          "text": "prendrai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "prends",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e013",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Sans ton aide, j'___ échoué.",
+      "options": [
+        {
+          "text": "aurais",
+          "correct": true
+        },
+        {
+          "text": "aurai",
+          "why": "Es futuro anterior."
+        },
+        {
+          "text": "avais",
+          "why": "Conditionnel passé."
+        },
+        {
+          "text": "ai",
+          "why": "Es passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e014",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«Il aurait fallu» significa…",
+      "options": [
+        {
+          "text": "habría hecho falta",
+          "correct": true
+        },
+        {
+          "text": "hará falta",
+          "why": "Es il faudra."
+        },
+        {
+          "text": "hacía falta",
+          "why": "Es il fallait."
+        },
+        {
+          "text": "hace falta",
+          "why": "Es il faut."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e015",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Je regrette qu'il ___ parti.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Regretter que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e016",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Ne serait-ce que pour lui, ___ venir.",
+      "options": [
+        {
+          "text": "il faudrait",
+          "correct": true
+        },
+        {
+          "text": "il faut que",
+          "why": "Hipótesis: condicional."
+        },
+        {
+          "text": "il faudra",
+          "why": "Condicional."
+        },
+        {
+          "text": "il fallait",
+          "why": "Condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e017",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«Ne serait-ce que» significa…",
+      "options": [
+        {
+          "text": "aunque solo sea",
+          "correct": true
+        },
+        {
+          "text": "no sería",
+          "why": "Es aunque solo sea."
+        },
+        {
+          "text": "sin ser",
+          "why": "Es aunque solo sea."
+        },
+        {
+          "text": "si no fuera",
+          "why": "Es aunque solo sea."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e018",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Quand bien même il ___, je refuserais.",
+      "options": [
+        {
+          "text": "insisterait",
+          "correct": true
+        },
+        {
+          "text": "insiste",
+          "why": "Quand bien même + condicional."
+        },
+        {
+          "text": "insistera",
+          "why": "Condicional."
+        },
+        {
+          "text": "insistait",
+          "why": "Condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e019",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "«Quand bien même» significa…",
+      "options": [
+        {
+          "text": "aun en el caso de que",
+          "correct": true
+        },
+        {
+          "text": "cuando bien",
+          "why": "Es aun en el caso."
+        },
+        {
+          "text": "mientras",
+          "why": "Es pendant que."
+        },
+        {
+          "text": "cuando",
+          "why": "Es quand."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e020",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "choice",
+      "prompt": "Si j'avais su, je ne ___ pas venu.",
+      "options": [
+        {
+          "text": "serais",
+          "correct": true
+        },
+        {
+          "text": "serai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "suis",
+          "why": "Es presente."
+        },
+        {
+          "text": "étais",
+          "why": "Conditionnel passé."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e001",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Partons avant qu'il ne ___.",
+      "options": [
+        {
+          "text": "pleuve",
+          "correct": true
+        },
+        {
+          "text": "pleut",
+          "why": "Avant que + subjuntivo."
+        },
+        {
+          "text": "pleuvra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "pleuvait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e002",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "El ne de «avant qu'il ne pleuve» es…",
+      "options": [
+        {
+          "text": "expletivo",
+          "correct": true
+        },
+        {
+          "text": "negativo",
+          "why": "No niega."
+        },
+        {
+          "text": "obligatorio",
+          "why": "Es opcional."
+        },
+        {
+          "text": "un error",
+          "why": "Es registro cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e003",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "C'était plus difficile que je ne le ___.",
+      "options": [
+        {
+          "text": "pensais",
+          "correct": true
+        },
+        {
+          "text": "pensait",
+          "why": "Es il o elle."
+        },
+        {
+          "text": "penserai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "pense pas",
+          "why": "No es negación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e004",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Je crains qu'il ne ___ en retard.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Craindre que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e005",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "«Je crains qu'il ne vienne» significa…",
+      "options": [
+        {
+          "text": "temo que venga",
+          "correct": true
+        },
+        {
+          "text": "temo que no venga",
+          "why": "El ne no niega."
+        },
+        {
+          "text": "no temo que venga",
+          "why": "El ne no niega."
+        },
+        {
+          "text": "temo venir",
+          "why": "Es temo que venga."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e006",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "«Je crains qu'il ne vienne pas» significa…",
+      "options": [
+        {
+          "text": "temo que no venga",
+          "correct": true
+        },
+        {
+          "text": "temo que venga",
+          "why": "Con pas sí niega."
+        },
+        {
+          "text": "no temo",
+          "why": "Con pas niega venir."
+        },
+        {
+          "text": "no vendrá",
+          "why": "Es temor."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e007",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "¿Tras qué conector aparece el ne expletivo?",
+      "options": [
+        {
+          "text": "à moins que",
+          "correct": true
+        },
+        {
+          "text": "bien que",
+          "why": "No lleva ne."
+        },
+        {
+          "text": "pour que",
+          "why": "No lleva ne."
+        },
+        {
+          "text": "parce que",
+          "why": "No lleva ne."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e008",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Il est moins grand qu'on ne le ___.",
+      "options": [
+        {
+          "text": "croit",
+          "correct": true
+        },
+        {
+          "text": "croie",
+          "why": "Comparación: indicativo."
+        },
+        {
+          "text": "croient",
+          "why": "El sujeto es on."
+        },
+        {
+          "text": "cru",
+          "why": "Falta el auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e009",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Évitez qu'il ne ___ (prendre) froid.",
+      "options": [
+        {
+          "text": "prenne",
+          "correct": true
+        },
+        {
+          "text": "prend",
+          "why": "Éviter que + subjuntivo."
+        },
+        {
+          "text": "prendra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "prenait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e010",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "choice",
+      "prompt": "Sin el ne expletivo, «avant qu'il pleuve» es…",
+      "options": [
+        {
+          "text": "correcto, más corriente",
+          "correct": true
+        },
+        {
+          "text": "incorrecto",
+          "why": "Es correcto."
+        },
+        {
+          "text": "negativo",
+          "why": "No niega."
+        },
+        {
+          "text": "familiar vulgar",
+          "why": "Es corriente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e021",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Si j'avais su, je ___ (venir) [conditionnel passé].",
+      "answers": [
+        "serais venu",
+        "serais venue"
+      ],
+      "explanation": "Serais venu(e)."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e022",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Si tu ___ (écouter) [plus-que-parfait], tu saurais.",
+      "answers": [
+        "avais écouté"
+      ],
+      "explanation": "Avais écouté."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e023",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "J'aurais aimé que tu ___ (venir).",
+      "answers": [
+        "viennes"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e024",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Serait-il ___ (rico), il ne serait pas heureux.",
+      "answers": [
+        "riche"
+      ],
+      "explanation": "Riche."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e025",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "J'aurais ___ partir (debería haber).",
+      "answers": [
+        "dû"
+      ],
+      "explanation": "J'aurais dû."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e026",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Il aurait ___ prévenir (habría hecho falta).",
+      "answers": [
+        "fallu"
+      ],
+      "explanation": "Il aurait fallu."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e027",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Si ___ (solo) j'avais su !",
+      "answers": [
+        "seulement"
+      ],
+      "explanation": "Si seulement."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e028",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Au cas où il ___ (pleuvoir)…",
+      "answers": [
+        "pleuvrait"
+      ],
+      "explanation": "Condicional."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e029",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Quand bien ___ il viendrait…",
+      "answers": [
+        "même"
+      ],
+      "explanation": "Quand bien même."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e030",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Ne serait-___ que pour lui…",
+      "answers": [
+        "ce"
+      ],
+      "explanation": "Ne serait-ce que."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e031",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Sans toi, j'___ (avoir) perdu.",
+      "answers": [
+        "aurais"
+      ],
+      "explanation": "J'aurais perdu."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e032",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Je regrette d'___ (avoir) parlé.",
+      "answers": [
+        "avoir"
+      ],
+      "explanation": "Regretter d'avoir."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e033",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Si nous étions partis, nous ___ (être) déjà là.",
+      "answers": [
+        "serions"
+      ],
+      "explanation": "Serions."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e034",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "À ta place, je ___ (accepter).",
+      "answers": [
+        "accepterais"
+      ],
+      "explanation": "Accepterais."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e035",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "J'aurais ___ (preferido) rester.",
+      "answers": [
+        "préféré"
+      ],
+      "explanation": "Préféré."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e036",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Si elle était ___ (llegar) à l'heure…",
+      "answers": [
+        "arrivée"
+      ],
+      "explanation": "Arrivée."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e037",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Il ___ (bastar) d'un mot [conditionnel passé].",
+      "answers": [
+        "aurait suffi"
+      ],
+      "explanation": "Il aurait suffi."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e038",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Que ne l'ai-je ___ (saber) plus tôt !",
+      "answers": [
+        "su"
+      ],
+      "explanation": "Su."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e039",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Le ___ (remordimiento)…",
+      "answers": [
+        "remords"
+      ],
+      "explanation": "Le remords."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.e040",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "type": "gap",
+      "prompt": "Le ___ (arrepentimiento, pena)…",
+      "answers": [
+        "regret"
+      ],
+      "explanation": "Le regret."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e011",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Avant qu'il ne ___ (partir)…",
+      "answers": [
+        "parte"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e012",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "À moins qu'il ne ___ (être) malade…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e013",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Je crains qu'elle ne ___ (savoir).",
+      "answers": [
+        "sache"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e014",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "De peur qu'on ne le ___ (voir)…",
+      "answers": [
+        "voie"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e015",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "C'est plus cher que je ne le ___ (croire, imparfait).",
+      "answers": [
+        "croyais"
+      ],
+      "explanation": "Croyais."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e016",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Il est moins tard qu'on ne le ___ (penser).",
+      "answers": [
+        "pense"
+      ],
+      "explanation": "Pense."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e017",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Évitez qu'il ne ___ (tomber).",
+      "answers": [
+        "tombe"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e018",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Avant que la nuit ne ___ (tomber)…",
+      "answers": [
+        "tombe"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e019",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Elle a peur que tu ne ___ (partir).",
+      "answers": [
+        "partes"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e020",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Il travaille mieux qu'il ne le ___ (dire).",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Dit."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e021",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "À moins que vous ne ___ (préférer) attendre…",
+      "answers": [
+        "préfériez"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e022",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Je doute fort qu'il ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Sin ne tras douter en afirmativa."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e023",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Partez avant qu'on ne vous ___ (voir).",
+      "answers": [
+        "voie"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e024",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Il est plus malin qu'il n'en a ___ (aire).",
+      "answers": [
+        "l'air"
+      ],
+      "explanation": "Qu'il n'en a l'air."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e025",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Je crains qu'il ne ___ (faire) trop chaud.",
+      "answers": [
+        "fasse"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e026",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "C'est pire que je ne l'___ (imaginer, imparfait).",
+      "answers": [
+        "imaginais"
+      ],
+      "explanation": "Imaginais."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e027",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Il viendra, à moins qu'il n'___ (avoir) un empêchement.",
+      "answers": [
+        "ait"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e028",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "On craint que la situation ne s'___ (aggraver).",
+      "answers": [
+        "aggrave"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e029",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Il réussira mieux que tu ne le ___ (croire).",
+      "answers": [
+        "crois"
+      ],
+      "explanation": "Crois."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.e030",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "type": "gap",
+      "prompt": "Rentrons avant que l'orage n'___ (éclater).",
+      "answers": [
+        "éclate"
+      ],
+      "explanation": "Subjuntivo."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c1.u04.l01",
+      "kind": "listening",
+      "title": "Des regrets",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Si j'avais accepté ce poste à Montréal, je vivrais au Canada aujourd'hui."
+        },
+        {
+          "speaker": "B",
+          "text": "Tu le regrettes ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Parfois. J'aurais aimé que mes parents me poussent un peu. Mais quand bien même ils l'auraient fait, j'aurais eu peur de partir."
+        },
+        {
+          "speaker": "B",
+          "text": "Il n'est pas trop tard, à moins que tu ne préfères rester ici."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u04.l01.q1",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Où A vivrait-il s'il avait accepté le poste ?",
+          "options": [
+            {
+              "text": "Au Canada",
+              "correct": true
+            },
+            {
+              "text": "En France",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En Suisse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En Belgique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.l01.q2",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Qu'aurait aimé A ?",
+          "options": [
+            {
+              "text": "Que ses parents le poussent",
+              "correct": true
+            },
+            {
+              "text": "Que B parte",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne jamais travailler",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rester enfant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.l01.q3",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Même poussé, qu'aurait ressenti A ?",
+          "options": [
+            {
+              "text": "De la peur",
+              "correct": true
+            },
+            {
+              "text": "De la joie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la colère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De l'ennui",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.l01.q4",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Que suggère B ?",
+          "options": [
+            {
+              "text": "Qu'il n'est pas trop tard",
+              "correct": true
+            },
+            {
+              "text": "Qu'il faut oublier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que A a eu tort",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que B va partir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.l02",
+      "kind": "listening",
+      "title": "Avant l'orage",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Rentrons avant que l'orage n'éclate."
+        },
+        {
+          "speaker": "B",
+          "text": "Il fait plus chaud que je ne le pensais."
+        },
+        {
+          "speaker": "A",
+          "text": "Je crains qu'il ne grêle. Si nous étions partis plus tôt, nous serions déjà à la maison."
+        },
+        {
+          "speaker": "B",
+          "text": "Au cas où il pleuvrait, j'ai pris un parapluie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u04.l02.q1",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Que propose A ?",
+          "options": [
+            {
+              "text": "Rentrer avant l'orage",
+              "correct": true
+            },
+            {
+              "text": "Attendre l'orage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sortir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dormir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.l02.q2",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Que dit B de la chaleur ?",
+          "options": [
+            {
+              "text": "Il fait plus chaud que prévu",
+              "correct": true
+            },
+            {
+              "text": "Il fait froid",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il fait doux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne dit rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.l02.q3",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Que craint A ?",
+          "options": [
+            {
+              "text": "Qu'il grêle",
+              "correct": true
+            },
+            {
+              "text": "Qu'il neige",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il fasse froid",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que B parte",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.l02.q4",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Qu'a fait B au cas où il pleuvrait ?",
+          "options": [
+            {
+              "text": "Il a pris un parapluie",
+              "correct": true
+            },
+            {
+              "text": "Il a pris la voiture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a appelé un taxi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.r01",
+      "kind": "reading",
+      "title": "Lettre d'un grand-père",
+      "text": "Mon cher petit, si j'avais été plus courageux, j'aurais quitté mon village à vingt ans pour devenir peintre. Je ne le regrette pas tout à fait : j'y ai rencontré ta grand-mère. Mais j'aurais aimé que quelqu'un me dise que les rêves ne vieillissent pas. Alors je te le dis, avant qu'il ne soit trop tard : ne serait-ce que pour essayer, pars.",
+      "questions": [
+        {
+          "id": "fr-c1.u04.r01.q1",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Que serait devenu le grand-père s'il avait été plus courageux ?",
+          "options": [
+            {
+              "text": "Peintre",
+              "correct": true
+            },
+            {
+              "text": "Médecin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Paysan",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Professeur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.r01.q2",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Pourquoi ne regrette-t-il pas tout à fait ?",
+          "options": [
+            {
+              "text": "Il a rencontré sa femme",
+              "correct": true
+            },
+            {
+              "text": "Il est devenu riche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a voyagé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est célèbre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.r01.q3",
+          "conceptId": "fr-c1.u04.hipotesis-c1",
+          "prompt": "Qu'aurait-il aimé ?",
+          "options": [
+            {
+              "text": "Qu'on lui dise que les rêves ne vieillissent pas",
+              "correct": true
+            },
+            {
+              "text": "Être riche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rester au village",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avoir plus d'enfants",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.r01.q4",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Que conseille-t-il ?",
+          "options": [
+            {
+              "text": "Partir, au moins pour essayer",
+              "correct": true
+            },
+            {
+              "text": "Rester",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Attendre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Peindre au village",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u04.r02",
+      "kind": "reading",
+      "title": "Le ne explétif",
+      "text": "Le ne explétif surprend les étudiants : il ressemble à une négation, mais ne nie rien. On le trouve après « avant que », « à moins que », « de peur que », après les verbes de crainte et dans les comparaisons d'inégalité. Il appartient au registre soutenu ; à l'oral courant, on l'omet volontiers sans commettre de faute.",
+      "questions": [
+        {
+          "id": "fr-c1.u04.r02.q1",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Pourquoi le ne explétif surprend-il ?",
+          "options": [
+            {
+              "text": "Il ressemble à une négation",
+              "correct": true
+            },
+            {
+              "text": "Il est rare",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est nouveau",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.r02.q2",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "Après quoi le trouve-t-on ?",
+          "options": [
+            {
+              "text": "Après « avant que »",
+              "correct": true
+            },
+            {
+              "text": "Après « parce que »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Après « bien que »",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Après « pour que »",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.r02.q3",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "À quel registre appartient-il ?",
+          "options": [
+            {
+              "text": "Au registre soutenu",
+              "correct": true
+            },
+            {
+              "text": "Au registre familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'argot",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au langage enfantin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u04.r02.q4",
+          "conceptId": "fr-c1.u04.ne-expletivo",
+          "prompt": "L'omettre à l'oral est…",
+          "options": [
+            {
+              "text": "correct",
+              "correct": true
+            },
+            {
+              "text": "une faute grave",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "interdit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "vulgaire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el arrepentimiento",
+        "le regret"
+      ],
+      [
+        "el remordimiento",
+        "le remords"
+      ],
+      [
+        "lamentar",
+        "regretter"
+      ],
+      [
+        "debería haber",
+        "j'aurais dû"
+      ],
+      [
+        "habría hecho falta",
+        "il aurait fallu"
+      ],
+      [
+        "si al menos",
+        "si seulement"
+      ],
+      [
+        "por si acaso",
+        "au cas où"
+      ],
+      [
+        "aun en el caso de que",
+        "quand bien même"
+      ],
+      [
+        "aunque solo sea",
+        "ne serait-ce que"
+      ],
+      [
+        "habría bastado",
+        "il aurait suffi"
+      ],
+      [
+        "la hipótesis",
+        "l'hypothèse"
+      ],
+      [
+        "la condición",
+        "la condition"
+      ],
+      [
+        "temer",
+        "craindre"
+      ],
+      [
+        "el temor",
+        "la crainte"
+      ],
+      [
+        "antes de que",
+        "avant que"
+      ],
+      [
+        "a menos que",
+        "à moins que"
+      ],
+      [
+        "por miedo a que",
+        "de peur que"
+      ],
+      [
+        "evitar",
+        "éviter"
+      ],
+      [
+        "la tormenta",
+        "l'orage"
+      ],
+      [
+        "el sueño (deseo)",
+        "le rêve"
+      ]
+    ],
+    "related": [
+      [
+        "regretter",
+        "le regret"
+      ],
+      [
+        "craindre",
+        "la crainte"
+      ],
+      [
+        "supposer",
+        "la supposition"
+      ],
+      [
+        "imaginer",
+        "l'imagination"
+      ],
+      [
+        "hésiter",
+        "l'hésitation"
+      ],
+      [
+        "choisir",
+        "le choix"
+      ],
+      [
+        "décider",
+        "la décision"
+      ],
+      [
+        "renoncer",
+        "le renoncement"
+      ],
+      [
+        "espérer",
+        "l'espoir"
+      ],
+      [
+        "douter",
+        "le doute"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c1.u04.hipotesis-c1.p001",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "sentence": "Si j'avais accepté ce poste, je vivrais à Lyon."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.p002",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "sentence": "J'aurais aimé que tu sois là."
+    },
+    {
+      "id": "fr-c1.u04.hipotesis-c1.p003",
+      "conceptId": "fr-c1.u04.hipotesis-c1",
+      "sentence": "Serait-il malade, il viendrait quand même."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.p001",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "sentence": "Partons avant qu'il ne pleuve."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.p002",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "sentence": "C'est plus difficile que je ne le pensais."
+    },
+    {
+      "id": "fr-c1.u04.ne-expletivo.p003",
+      "conceptId": "fr-c1.u04.ne-expletivo",
+      "sentence": "Je crains qu'il ne soit en retard."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c1.u04.w01",
+      "prompt": "Cuenta una decisión que lamentas y cómo sería tu vida si hubieras elegido otra cosa.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u04.hipotesis-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u04.w02",
+      "prompt": "Escribe una carta de consejo a alguien más joven, con hipótesis y ne expletivo.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u04.hipotesis-c1",
+        "fr-c1.u04.ne-expletivo"
+      ]
+    },
+    {
+      "id": "fr-c1.u04.w03",
+      "prompt": "Imagina cómo habría cambiado un hecho histórico si no hubiera ocurrido.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u04.hipotesis-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u04.w04",
+      "prompt": "Examen: ensayo sobre el arrepentimiento: ¿es útil lamentar las decisiones pasadas?",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c1.u04.hipotesis-c1",
+        "fr-c1.u04.ne-expletivo"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c1.u04.ne-expletivo.g-concesion-001",

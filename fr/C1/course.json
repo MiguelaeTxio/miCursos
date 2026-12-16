@@ -4,7 +4,7 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "C1",
-  "version": 4,
+  "version": 5,
   "title": "Francés C1 (MCER)",
   "content": [
     {
@@ -25,7 +25,7 @@
     {
       "unitId": "fr-c1.u04",
       "path": "fr/C1/content/u04.json",
-      "version": 1
+      "version": 2
     },
     {
       "unitId": "fr-c1.u05",
