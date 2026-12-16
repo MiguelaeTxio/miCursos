@@ -1,7 +1,2050 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u01",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u01.imparfait.e001",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa: Quand j'étais petit, je ___ au foot tous les samedis.",
+      "options": [
+        {
+          "text": "jouais",
+          "correct": true
+        },
+        {
+          "text": "ai joué",
+          "why": "Esa es la forma del passé composé, no del imparfait."
+        },
+        {
+          "text": "joue",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "jouait",
+          "why": "Jouait es de il / elle."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e002",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ à la campagne.",
+      "options": [
+        {
+          "text": "habitions",
+          "correct": true
+        },
+        {
+          "text": "habitons",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "habitaient",
+          "why": "Esa terminación es de otra persona."
+        },
+        {
+          "text": "avons habité",
+          "why": "Esa es la forma del passé composé, no del imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e003",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Elige la forma de être: Il ___ très timide.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "étais",
+          "why": "Étais es de je / tu."
+        },
+        {
+          "text": "a été",
+          "why": "Esa es la forma del passé composé, no del imparfait."
+        },
+        {
+          "text": "est",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e004",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa: Vous ___ beaucoup de devoirs ?",
+      "options": [
+        {
+          "text": "aviez",
+          "correct": true
+        },
+        {
+          "text": "avez",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "aviiez",
+          "why": "No existe: la raíz es av-."
+        },
+        {
+          "text": "auriez",
+          "why": "Auriez es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e005",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa con finir: Les cours ___ à cinq heures.",
+      "options": [
+        {
+          "text": "finissaient",
+          "correct": true
+        },
+        {
+          "text": "finissent",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "finaient",
+          "why": "La raíz es la de nous finissons: finiss-."
+        },
+        {
+          "text": "ont fini",
+          "why": "Esa es la forma del passé composé, no del imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e006",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa con manger: Je ___ toujours à la cantine.",
+      "options": [
+        {
+          "text": "mangeais",
+          "correct": true
+        },
+        {
+          "text": "mangais",
+          "why": "Hace falta la e para que g suene [ʒ]: mangeais."
+        },
+        {
+          "text": "mange",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "ai mangé",
+          "why": "Esa es la forma del passé composé, no del imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e007",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa con faire: Il ___ froid ce matin-là.",
+      "options": [
+        {
+          "text": "faisait",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "faiait",
+          "why": "La raíz es fais- (nous faisons)."
+        },
+        {
+          "text": "a fait",
+          "why": "Aquí describe el fondo: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e008",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa con commencer: Nous ___ à huit heures.",
+      "options": [
+        {
+          "text": "commencions",
+          "correct": true
+        },
+        {
+          "text": "commençions",
+          "why": "Ante i no hace falta la cedilla."
+        },
+        {
+          "text": "commençons",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "commencaient",
+          "why": "Es de ils y le falta la cedilla."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e009",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "¿Qué expresa el imparfait en «Le dimanche, on allait chez mes grands-parents» ?",
+      "options": [
+        {
+          "text": "Un hábito del pasado",
+          "correct": true
+        },
+        {
+          "text": "Una acción puntual",
+          "why": "Le dimanche indica repetición."
+        },
+        {
+          "text": "Una acción futura",
+          "why": "Es un tiempo del pasado."
+        },
+        {
+          "text": "Una orden",
+          "why": "No hay orden."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e010",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "choice",
+      "prompt": "Completa con prendre: Ils ___ le bus tous les jours.",
+      "options": [
+        {
+          "text": "prenaient",
+          "correct": true
+        },
+        {
+          "text": "prendaient",
+          "why": "La raíz es pren- (nous prenons)."
+        },
+        {
+          "text": "prennent",
+          "why": "Esa es la forma del presente."
+        },
+        {
+          "text": "ont pris",
+          "why": "Esa es la forma del passé composé, no del imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e001",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Je lisais quand le téléphone ___.",
+      "options": [
+        {
+          "text": "a sonné",
+          "correct": true
+        },
+        {
+          "text": "sonnait",
+          "why": "La acción que interrumpe va en passé composé."
+        },
+        {
+          "text": "avait sonné",
+          "why": "No es anterior: interrumpe la lectura."
+        },
+        {
+          "text": "sonne",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e002",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Il ___ beau, alors nous sommes sortis.",
+      "options": [
+        {
+          "text": "faisait",
+          "correct": true
+        },
+        {
+          "text": "a fait",
+          "why": "Es la descripción del fondo: imparfait."
+        },
+        {
+          "text": "fera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "fait",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e003",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Hier, j'___ trois heures à la bibliothèque.",
+      "options": [
+        {
+          "text": "ai passé",
+          "correct": true
+        },
+        {
+          "text": "passais",
+          "why": "Duración cerrada y contada: passé composé."
+        },
+        {
+          "text": "avais passé",
+          "why": "No es anterior a otra acción."
+        },
+        {
+          "text": "passe",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e004",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Pendant qu'elle cuisinait, les enfants ___.",
+      "options": [
+        {
+          "text": "jouaient",
+          "correct": true
+        },
+        {
+          "text": "ont joué",
+          "why": "Dos acciones en curso a la vez: imparfait."
+        },
+        {
+          "text": "avaient joué",
+          "why": "No es anterior."
+        },
+        {
+          "text": "jouent",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e005",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Soudain, la porte ___.",
+      "options": [
+        {
+          "text": "s'est ouverte",
+          "correct": true
+        },
+        {
+          "text": "s'ouvrait",
+          "why": "Soudain anuncia un hecho puntual."
+        },
+        {
+          "text": "s'était ouverte",
+          "why": "No es anterior."
+        },
+        {
+          "text": "s'ouvre",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e006",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Quand nous ___ jeunes, nous sortions beaucoup.",
+      "options": [
+        {
+          "text": "étions",
+          "correct": true
+        },
+        {
+          "text": "avons été",
+          "why": "Es el marco de una época: imparfait."
+        },
+        {
+          "text": "serons",
+          "why": "Es futuro."
+        },
+        {
+          "text": "sommes",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e007",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Elle ___ à Paris en 2010.",
+      "options": [
+        {
+          "text": "est née",
+          "correct": true
+        },
+        {
+          "text": "naissait",
+          "why": "Hecho único y fechado: passé composé."
+        },
+        {
+          "text": "était née",
+          "why": "No es anterior a otra acción."
+        },
+        {
+          "text": "naît",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e008",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Il ___ minuit quand ils sont arrivés.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "a été",
+          "why": "La hora es el decorado: imparfait."
+        },
+        {
+          "text": "avait été",
+          "why": "No es anterior."
+        },
+        {
+          "text": "est",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e009",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: L'été dernier, nous ___ en Bretagne.",
+      "options": [
+        {
+          "text": "sommes allés",
+          "correct": true
+        },
+        {
+          "text": "allions",
+          "why": "Hecho cerrado, sin idea de costumbre: passé composé."
+        },
+        {
+          "text": "étions allés",
+          "why": "No es anterior."
+        },
+        {
+          "text": "allons",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e010",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Je dormais quand tu m'___.",
+      "options": [
+        {
+          "text": "as appelé",
+          "correct": true
+        },
+        {
+          "text": "appelais",
+          "why": "La llamada interrumpe el sueño: passé composé."
+        },
+        {
+          "text": "avais appelé",
+          "why": "No es anterior."
+        },
+        {
+          "text": "appelles",
+          "why": "Esa es la forma del presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e001",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Quand je suis arrivé, le film ___ commencé.",
+      "options": [
+        {
+          "text": "avait déjà",
+          "correct": true
+        },
+        {
+          "text": "a déjà",
+          "why": "Es anterior a mi llegada: plus-que-parfait."
+        },
+        {
+          "text": "était déjà",
+          "why": "Commencer va con avoir."
+        },
+        {
+          "text": "aura déjà",
+          "why": "Es futuro anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e002",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Elle était fatiguée parce qu'elle ___ mal dormi.",
+      "options": [
+        {
+          "text": "avait",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "La causa es anterior: avait dormi."
+        },
+        {
+          "text": "était",
+          "why": "Dormir va con avoir."
+        },
+        {
+          "text": "aurait",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e003",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Ils ___ partis quand je suis arrivé.",
+      "options": [
+        {
+          "text": "étaient",
+          "correct": true
+        },
+        {
+          "text": "avaient",
+          "why": "Partir va con être."
+        },
+        {
+          "text": "sont",
+          "why": "Es anterior a mi llegada."
+        },
+        {
+          "text": "seront",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e004",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Il m'a rendu le livre que je lui ___ prêté.",
+      "options": [
+        {
+          "text": "avais",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "El préstamo es anterior a la devolución."
+        },
+        {
+          "text": "étais",
+          "why": "Prêter va con avoir."
+        },
+        {
+          "text": "aurai",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e005",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ jamais vu la mer avant ce voyage.",
+      "options": [
+        {
+          "text": "n'avions",
+          "correct": true
+        },
+        {
+          "text": "n'avons",
+          "why": "Es anterior al viaje."
+        },
+        {
+          "text": "n'étions",
+          "why": "Voir va con avoir."
+        },
+        {
+          "text": "n'aurons",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e006",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "¿Cómo se forma el plus-que-parfait?",
+      "options": [
+        {
+          "text": "Imparfait de avoir o être + participio",
+          "correct": true
+        },
+        {
+          "text": "Presente de avoir o être + participio",
+          "why": "Eso es el passé composé."
+        },
+        {
+          "text": "Futuro de avoir o être + participio",
+          "why": "Eso es el futur antérieur."
+        },
+        {
+          "text": "Infinitivo + -ais",
+          "why": "Eso es el conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e007",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Elle ___ levée avant le lever du soleil.",
+      "options": [
+        {
+          "text": "s'était",
+          "correct": true
+        },
+        {
+          "text": "s'avait",
+          "why": "Los pronominales van con être."
+        },
+        {
+          "text": "s'est",
+          "why": "Es anterior a otra acción pasada."
+        },
+        {
+          "text": "se sera",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e008",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: On m'a dit que tu ___ malade.",
+      "options": [
+        {
+          "text": "avais été",
+          "correct": true
+        },
+        {
+          "text": "as été",
+          "why": "Tras un verbo en pasado, lo anterior va en plus-que-parfait."
+        },
+        {
+          "text": "étais été",
+          "why": "Être va con avoir: avais été."
+        },
+        {
+          "text": "seras",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e009",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: J'ai retrouvé les clés que j'___ perdues.",
+      "options": [
+        {
+          "text": "avais",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "La pérdida es anterior al hallazgo."
+        },
+        {
+          "text": "étais",
+          "why": "Perdre va con avoir."
+        },
+        {
+          "text": "aurai",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e010",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "choice",
+      "prompt": "Completa: Quand nous sommes arrivés, le train ___.",
+      "options": [
+        {
+          "text": "était parti",
+          "correct": true
+        },
+        {
+          "text": "est parti",
+          "why": "Es anterior a la llegada."
+        },
+        {
+          "text": "avait parti",
+          "why": "Partir va con être."
+        },
+        {
+          "text": "partait",
+          "why": "Partía no expresa que ya se había ido."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e001",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige: ___, j'ai entendu un bruit étrange.",
+      "options": [
+        {
+          "text": "Soudain",
+          "correct": true
+        },
+        {
+          "text": "Pendant",
+          "why": "Pendant necesita un complemento."
+        },
+        {
+          "text": "Depuis",
+          "why": "Depuis indica el origen de una duración."
+        },
+        {
+          "text": "Avant",
+          "why": "Avant necesita un complemento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e002",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "«Le lendemain» significa…",
+      "options": [
+        {
+          "text": "el día siguiente",
+          "correct": true
+        },
+        {
+          "text": "el día anterior",
+          "why": "Eso es la veille."
+        },
+        {
+          "text": "ese mismo día",
+          "why": "Eso es ce jour-là."
+        },
+        {
+          "text": "mañana",
+          "why": "Mañana es demain."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e003",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "«La veille» significa…",
+      "options": [
+        {
+          "text": "el día anterior",
+          "correct": true
+        },
+        {
+          "text": "el día siguiente",
+          "why": "Eso es le lendemain."
+        },
+        {
+          "text": "la noche",
+          "why": "La noche es la nuit."
+        },
+        {
+          "text": "la vieja",
+          "why": "Es una trampa: la vieille."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e004",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige: Il a attendu et, ___ de deux heures, il est parti.",
+      "options": [
+        {
+          "text": "au bout",
+          "correct": true
+        },
+        {
+          "text": "à la fin",
+          "why": "No va seguido de de + duración."
+        },
+        {
+          "text": "en",
+          "why": "En no va así."
+        },
+        {
+          "text": "dès",
+          "why": "Dès indica desde."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e005",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige: ___-là, il neigeait sur toute la région.",
+      "options": [
+        {
+          "text": "Ce jour",
+          "correct": true
+        },
+        {
+          "text": "Cette jour",
+          "why": "Jour es masculino."
+        },
+        {
+          "text": "Le jour",
+          "why": "Con -là hace falta el demostrativo."
+        },
+        {
+          "text": "Un jour",
+          "why": "Un jour no lleva -là."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e006",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige el conector para cerrar el relato: ___, tout s'est bien terminé.",
+      "options": [
+        {
+          "text": "Finalement",
+          "correct": true
+        },
+        {
+          "text": "Soudain",
+          "why": "Soudain introduce un hecho inesperado."
+        },
+        {
+          "text": "D'abord",
+          "why": "D'abord abre."
+        },
+        {
+          "text": "Pendant",
+          "why": "Necesita complemento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e007",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige: ___ qu'il pleuvait, nous jouions aux cartes.",
+      "options": [
+        {
+          "text": "Pendant",
+          "correct": true
+        },
+        {
+          "text": "Soudain",
+          "why": "Soudain no va con que."
+        },
+        {
+          "text": "Au bout",
+          "why": "Au bout va con de."
+        },
+        {
+          "text": "Le lendemain",
+          "why": "No introduce una oración."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e008",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "«Tout à coup» equivale a…",
+      "options": [
+        {
+          "text": "soudain",
+          "correct": true
+        },
+        {
+          "text": "enfin",
+          "why": "Enfin es por fin."
+        },
+        {
+          "text": "souvent",
+          "why": "Souvent es a menudo."
+        },
+        {
+          "text": "ensuite",
+          "why": "Ensuite es después."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e009",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige: Il est arrivé à Paris un lundi et ___ il a trouvé un travail.",
+      "options": [
+        {
+          "text": "le lendemain",
+          "correct": true
+        },
+        {
+          "text": "demain",
+          "why": "En un relato pasado: le lendemain."
+        },
+        {
+          "text": "hier",
+          "why": "Hier va con el presente como referencia."
+        },
+        {
+          "text": "la veille",
+          "why": "La veille es antes, no después."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e010",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "choice",
+      "prompt": "Elige: Je l'avais rencontré ___ de partir.",
+      "options": [
+        {
+          "text": "la veille",
+          "correct": true
+        },
+        {
+          "text": "le lendemain",
+          "why": "El encuentro es antes de partir."
+        },
+        {
+          "text": "hier",
+          "why": "En un relato pasado: la veille."
+        },
+        {
+          "text": "demain",
+          "why": "Demain es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e011",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de parler: Nous ___ souvent de nos vacances.",
+      "answers": [
+        "parlions"
+      ],
+      "explanation": "Raíz parl- + -ions."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e012",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de être: Tu ___ fatigué.",
+      "answers": [
+        "étais"
+      ],
+      "explanation": "Être: j'étais, tu étais."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e013",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de avoir: Ils ___ un grand jardin.",
+      "answers": [
+        "avaient"
+      ],
+      "explanation": "Avoir: ils avaient."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e014",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de aller: J'___ à l'école à pied.",
+      "answers": [
+        "allais"
+      ],
+      "explanation": "Aller: j'allais."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e015",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de faire: Vous ___ du sport ?",
+      "answers": [
+        "faisiez"
+      ],
+      "explanation": "Faire: vous faisiez."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e016",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de lire: Elle ___ beaucoup.",
+      "answers": [
+        "lisait"
+      ],
+      "explanation": "Lire: nous lisons → elle lisait."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e017",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de boire: Nous ___ du lait le matin.",
+      "answers": [
+        "buvions"
+      ],
+      "explanation": "Boire: nous buvons → nous buvions."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e018",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de voir: On ___ la mer de la fenêtre.",
+      "answers": [
+        "voyait"
+      ],
+      "explanation": "Voir: nous voyons → on voyait."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e019",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de écrire: Tu ___ des lettres.",
+      "answers": [
+        "écrivais"
+      ],
+      "explanation": "Écrire: nous écrivons → tu écrivais."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.e020",
+      "conceptId": "fr-b1.u01.imparfait",
+      "type": "gap",
+      "prompt": "Imparfait de manger: Ils ___ ensemble.",
+      "answers": [
+        "mangeaient"
+      ],
+      "explanation": "Manger mantiene la e ante a: mangeaient."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e011",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Passé composé o imparfait de arriver: Quand il ___, je dormais.",
+      "answers": [
+        "est arrivé"
+      ],
+      "explanation": "Acción puntual: passé composé."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e012",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Imparfait o passé composé de pleuvoir: Il ___ toute la journée, alors on est restés.",
+      "answers": [
+        "pleuvait"
+      ],
+      "explanation": "Descripción del fondo: imparfait."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e013",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con être: Le ciel ___ gris.",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Descripción: imparfait."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e014",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con rencontrer: Ce jour-là, j'___ ma femme.",
+      "answers": [
+        "ai rencontré"
+      ],
+      "explanation": "Hecho único: passé composé."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e015",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con vivre: Avant, on ___ sans internet.",
+      "answers": [
+        "vivait"
+      ],
+      "explanation": "Costumbre de una época: imparfait."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e016",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con tomber: Elle marchait quand elle ___.",
+      "answers": [
+        "est tombée"
+      ],
+      "explanation": "Interrumpe la acción en curso: passé composé."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e017",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con avoir: J'___ dix ans quand j'ai déménagé.",
+      "answers": [
+        "avais"
+      ],
+      "explanation": "La edad es una circunstancia: imparfait."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e018",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con décider: Un jour, il ___ de partir.",
+      "answers": [
+        "a décidé"
+      ],
+      "explanation": "Un jour + hecho puntual: passé composé."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e019",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con regarder: Les enfants ___ la télé quand je suis rentré.",
+      "answers": [
+        "regardaient"
+      ],
+      "explanation": "Acción en curso: imparfait."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.e020",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "type": "gap",
+      "prompt": "Completa con travailler: Elle ___ trois ans à Lyon, puis elle est rentrée.",
+      "answers": [
+        "a travaillé"
+      ],
+      "explanation": "Periodo cerrado: passé composé."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e011",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de finir: Quand je suis arrivé, ils ___ de manger.",
+      "answers": [
+        "avaient fini"
+      ],
+      "explanation": "Avoir en imparfait + participio."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e012",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de partir: Elle ___ avant midi.",
+      "answers": [
+        "était partie"
+      ],
+      "explanation": "Partir va con être y concuerda: partie."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e013",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de oublier: Il n'a pas pu entrer : il ___ ses clés.",
+      "answers": [
+        "avait oublié"
+      ],
+      "explanation": "El olvido es anterior."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e014",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de voir: Je ne l'avais jamais ___ si content.",
+      "answers": [
+        "vu"
+      ],
+      "explanation": "Plus-que-parfait: avais vu."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e015",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de arriver: Nous ___ en retard.",
+      "answers": [
+        "étions arrivés"
+      ],
+      "explanation": "Arriver va con être: étions arrivés."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e016",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de se coucher: Il ___ tôt la veille.",
+      "answers": [
+        "s'était couché"
+      ],
+      "explanation": "Pronominal con être."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e017",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de prendre: Tu ___ ton parapluie ?",
+      "answers": [
+        "avais pris"
+      ],
+      "explanation": "Prendre: participio pris."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e018",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de faire: Ils ___ leurs devoirs avant de jouer.",
+      "answers": [
+        "avaient fait"
+      ],
+      "explanation": "Faire: participio fait."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e019",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de naître: Mon père ___ en Espagne.",
+      "answers": [
+        "était né"
+      ],
+      "explanation": "Naître va con être."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.e020",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "type": "gap",
+      "prompt": "Plus-que-parfait de dire: Je t'___ de venir !",
+      "answers": [
+        "avais dit"
+      ],
+      "explanation": "Dire: participio dit."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e011",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: Je l'ai vu jeudi ; ___ (el día anterior), il était à Rome.",
+      "answers": [
+        "la veille"
+      ],
+      "explanation": "La veille: el día anterior."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e012",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: Nous sommes arrivés lundi et ___ (al día siguiente) nous avons visité la ville.",
+      "answers": [
+        "le lendemain"
+      ],
+      "explanation": "Le lendemain: el día siguiente."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e013",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: ___ (de repente), il s'est mis à pleuvoir.",
+      "answers": [
+        "soudain",
+        "Soudain",
+        "tout à coup",
+        "Tout à coup"
+      ],
+      "explanation": "Soudain o tout à coup."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e014",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: Au ___ d'une heure, il est reparti.",
+      "answers": [
+        "bout"
+      ],
+      "explanation": "Au bout de: al cabo de."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e015",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: ___ qu'il dormait, on a préparé la fête.",
+      "answers": [
+        "Pendant"
+      ],
+      "explanation": "Pendant que: mientras."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e016",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: Ce ___-là, tout a changé.",
+      "answers": [
+        "jour"
+      ],
+      "explanation": "Ce jour-là: aquel día."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e017",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: ___ (por fin / finalmente), nous sommes rentrés.",
+      "answers": [
+        "Finalement",
+        "Enfin",
+        "finalement",
+        "enfin"
+      ],
+      "explanation": "Finalement o enfin cierran el relato."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e018",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: Un ___, j'ai décidé de tout quitter.",
+      "answers": [
+        "jour"
+      ],
+      "explanation": "Un jour: un día (abre un relato)."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e019",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: À ce ___-là, j'habitais à Nantes.",
+      "answers": [
+        "moment"
+      ],
+      "explanation": "À ce moment-là: en aquel momento."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.e020",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "type": "gap",
+      "prompt": "Completa: Tout à ___, la lumière s'est éteinte.",
+      "answers": [
+        "coup"
+      ],
+      "explanation": "Tout à coup: de repente."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u01.l01",
+      "kind": "listening",
+      "title": "Un souvenir d'enfance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu te souviens de tes vacances quand tu étais petite ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, très bien ! Chaque été, nous allions chez mes grands-parents en Bretagne."
+        },
+        {
+          "speaker": "A",
+          "text": "Et qu'est-ce que vous faisiez ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On allait à la plage tous les jours et le soir, mon grand-père nous racontait des histoires."
+        },
+        {
+          "speaker": "A",
+          "text": "Il s'est passé quelque chose de spécial ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, un jour, mon frère s'est perdu sur la plage. On l'a cherché pendant deux heures !"
+        },
+        {
+          "speaker": "A",
+          "text": "Et vous l'avez retrouvé où ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Chez un marchand de glaces, bien sûr !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u01.l01.q1",
+          "conceptId": "fr-b1.u01.imparfait",
+          "prompt": "Où allait-elle chaque été ?",
+          "options": [
+            {
+              "text": "En Bretagne",
+              "correct": true
+            },
+            {
+              "text": "En Provence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En Alsace",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.l01.q2",
+          "conceptId": "fr-b1.u01.imparfait",
+          "prompt": "Que faisait le grand-père le soir ?",
+          "options": [
+            {
+              "text": "Il racontait des histoires",
+              "correct": true
+            },
+            {
+              "text": "Il cuisinait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il jouait aux cartes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il allait à la plage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.l01.q3",
+          "conceptId": "fr-b1.u01.passe-compose-imparfait",
+          "prompt": "Qu'est-il arrivé un jour ?",
+          "options": [
+            {
+              "text": "Son frère s'est perdu",
+              "correct": true
+            },
+            {
+              "text": "Elle s'est blessée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a plu tout le jour",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le grand-père est tombé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.l01.q4",
+          "conceptId": "fr-b1.u01.marcadores-relato",
+          "prompt": "Combien de temps l'ont-ils cherché ?",
+          "options": [
+            {
+              "text": "Deux heures",
+              "correct": true
+            },
+            {
+              "text": "Une heure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toute la journée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dix minutes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.l02",
+      "kind": "listening",
+      "title": "Un voyage raté",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Alors, ce voyage à Rome ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Une catastrophe ! Quand nous sommes arrivés à l'aéroport, l'avion était déjà parti."
+        },
+        {
+          "speaker": "A",
+          "text": "Comment ça ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On s'était trompés d'heure. On avait lu dix-sept heures au lieu de sept heures."
+        },
+        {
+          "speaker": "A",
+          "text": "Et qu'est-ce que vous avez fait ?"
+        },
+        {
+          "speaker": "B",
+          "text": "On a pris le vol suivant, le lendemain matin. On a dormi à l'hôtel de l'aéroport."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u01.l02.q1",
+          "conceptId": "fr-b1.u01.plus-que-parfait",
+          "prompt": "Quand ils sont arrivés, l'avion…",
+          "options": [
+            {
+              "text": "était déjà parti",
+              "correct": true
+            },
+            {
+              "text": "partait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "allait partir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "avait du retard",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.l02.q2",
+          "conceptId": "fr-b1.u01.plus-que-parfait",
+          "prompt": "Pourquoi ont-ils raté l'avion ?",
+          "options": [
+            {
+              "text": "Ils s'étaient trompés d'heure",
+              "correct": true
+            },
+            {
+              "text": "Il y avait des bouchons",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils avaient perdu les billets",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils s'étaient réveillés tard",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.l02.q3",
+          "conceptId": "fr-b1.u01.marcadores-relato",
+          "prompt": "Quand ont-ils pris un autre vol ?",
+          "options": [
+            {
+              "text": "Le lendemain matin",
+              "correct": true
+            },
+            {
+              "text": "Le soir même",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La veille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une semaine après",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.l02.q4",
+          "conceptId": "fr-b1.u01.passe-compose-imparfait",
+          "prompt": "Où ont-ils dormi ?",
+          "options": [
+            {
+              "text": "À l'hôtel de l'aéroport",
+              "correct": true
+            },
+            {
+              "text": "Chez des amis",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans l'avion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Chez eux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.r01",
+      "kind": "reading",
+      "title": "Ma première journée de travail",
+      "text": "Je m'en souviens comme si c'était hier. C'était un lundi de septembre et il pleuvait. J'avais vingt-deux ans et je venais de finir mes études. La veille, j'avais préparé mes vêtements et j'avais mal dormi. Quand je suis arrivé au bureau, tout le monde était déjà là. Ma cheffe m'a présenté à l'équipe et m'a montré mon bureau. Soudain, j'ai renversé mon café sur le clavier de l'ordinateur ! Tout le monde a ri, et moi aussi, finalement. Ce jour-là, j'ai compris qu'on apprend beaucoup de ses erreurs.",
+      "questions": [
+        {
+          "id": "fr-b1.u01.r01.q1",
+          "conceptId": "fr-b1.u01.imparfait",
+          "prompt": "Quel temps faisait-il ?",
+          "options": [
+            {
+              "text": "Il pleuvait",
+              "correct": true
+            },
+            {
+              "text": "Il faisait beau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il neigeait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faisait chaud",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.r01.q2",
+          "conceptId": "fr-b1.u01.plus-que-parfait",
+          "prompt": "Qu'avait-il fait la veille ?",
+          "options": [
+            {
+              "text": "Il avait préparé ses vêtements",
+              "correct": true
+            },
+            {
+              "text": "Il était sorti avec des amis",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il avait fini sa thèse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il avait bien dormi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.r01.q3",
+          "conceptId": "fr-b1.u01.passe-compose-imparfait",
+          "prompt": "Qu'est-il arrivé soudain ?",
+          "options": [
+            {
+              "text": "Il a renversé son café",
+              "correct": true
+            },
+            {
+              "text": "Il est tombé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'ordinateur a pris feu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa cheffe s'est fâchée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.r01.q4",
+          "conceptId": "fr-b1.u01.marcadores-relato",
+          "prompt": "Qu'a-t-il compris ce jour-là ?",
+          "options": [
+            {
+              "text": "Qu'on apprend de ses erreurs",
+              "correct": true
+            },
+            {
+              "text": "Qu'il n'aimait pas son travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il fallait arriver tôt",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que le café est dangereux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u01.r02",
+      "kind": "reading",
+      "title": "La maison de mon village",
+      "text": "Quand j'étais enfant, nous habitions une vieille maison au bord d'une rivière. Il y avait un grand jardin où nous jouions tout l'été. Ma mère cultivait des tomates et mon père réparait des vélos dans le garage. Un hiver, la rivière a débordé et l'eau est entrée dans la maison. Nous avons dû partir chez ma tante pendant un mois. Quand nous sommes revenus, mon père avait déjà tout nettoyé. Aujourd'hui, la maison est vendue, mais je n'ai rien oublié.",
+      "questions": [
+        {
+          "id": "fr-b1.u01.r02.q1",
+          "conceptId": "fr-b1.u01.imparfait",
+          "prompt": "Où se trouvait la maison ?",
+          "options": [
+            {
+              "text": "Au bord d'une rivière",
+              "correct": true
+            },
+            {
+              "text": "Au centre de la ville",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la montagne",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Près de la mer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.r02.q2",
+          "conceptId": "fr-b1.u01.imparfait",
+          "prompt": "Que faisait son père ?",
+          "options": [
+            {
+              "text": "Il réparait des vélos",
+              "correct": true
+            },
+            {
+              "text": "Il cultivait des tomates",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il construisait des maisons",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il pêchait dans la rivière",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.r02.q3",
+          "conceptId": "fr-b1.u01.passe-compose-imparfait",
+          "prompt": "Qu'est-il arrivé un hiver ?",
+          "options": [
+            {
+              "text": "La rivière a débordé",
+              "correct": true
+            },
+            {
+              "text": "Il a beaucoup neigé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La maison a brûlé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ont vendu la maison",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u01.r02.q4",
+          "conceptId": "fr-b1.u01.plus-que-parfait",
+          "prompt": "Qu'avait fait le père à leur retour ?",
+          "options": [
+            {
+              "text": "Il avait tout nettoyé",
+              "correct": true
+            },
+            {
+              "text": "Il avait vendu la maison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il était parti",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il avait acheté des vélos",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el recuerdo",
+        "le souvenir"
+      ],
+      [
+        "la infancia",
+        "l'enfance"
+      ],
+      [
+        "de repente",
+        "soudain"
+      ],
+      [
+        "el día siguiente",
+        "le lendemain"
+      ],
+      [
+        "el día anterior",
+        "la veille"
+      ],
+      [
+        "al cabo de",
+        "au bout de"
+      ],
+      [
+        "la anécdota",
+        "l'anecdote"
+      ],
+      [
+        "mientras",
+        "pendant que"
+      ],
+      [
+        "por fin",
+        "enfin"
+      ],
+      [
+        "aquel día",
+        "ce jour-là"
+      ],
+      [
+        "acordarse de",
+        "se souvenir de"
+      ],
+      [
+        "contar",
+        "raconter"
+      ],
+      [
+        "perderse",
+        "se perdre"
+      ],
+      [
+        "olvidar",
+        "oublier"
+      ],
+      [
+        "la juventud",
+        "la jeunesse"
+      ],
+      [
+        "el pueblo",
+        "le village"
+      ],
+      [
+        "crecer",
+        "grandir"
+      ],
+      [
+        "la época",
+        "l'époque"
+      ],
+      [
+        "mudarse",
+        "déménager"
+      ],
+      [
+        "volver",
+        "revenir"
+      ]
+    ],
+    "related": [
+      [
+        "se souvenir",
+        "un souvenir"
+      ],
+      [
+        "raconter",
+        "un récit"
+      ],
+      [
+        "naître",
+        "la naissance"
+      ],
+      [
+        "grandir",
+        "la croissance"
+      ],
+      [
+        "voyager",
+        "un voyage"
+      ],
+      [
+        "déménager",
+        "un déménagement"
+      ],
+      [
+        "rencontrer",
+        "une rencontre"
+      ],
+      [
+        "se marier",
+        "un mariage"
+      ],
+      [
+        "perdre",
+        "la perte"
+      ],
+      [
+        "oublier",
+        "l'oubli"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u01.liaison-facultativa.p001",
+      "conceptId": "fr-b1.u01.liaison-facultativa",
+      "sentence": "Je suis‿allé au marché ce matin."
+    },
+    {
+      "id": "fr-b1.u01.liaison-facultativa.p002",
+      "conceptId": "fr-b1.u01.liaison-facultativa",
+      "sentence": "Il n'est pas‿encore arrivé."
+    },
+    {
+      "id": "fr-b1.u01.liaison-facultativa.p003",
+      "conceptId": "fr-b1.u01.liaison-facultativa",
+      "sentence": "Nous étions‿amis depuis longtemps."
+    },
+    {
+      "id": "fr-b1.u01.liaison-facultativa.p004",
+      "conceptId": "fr-b1.u01.liaison-facultativa",
+      "sentence": "C'est‿un souvenir très‿important pour moi."
+    },
+    {
+      "id": "fr-b1.u01.imparfait.p001",
+      "conceptId": "fr-b1.u01.imparfait",
+      "sentence": "Quand j'étais petit, nous habitions à la campagne."
+    },
+    {
+      "id": "fr-b1.u01.passe-compose-imparfait.p001",
+      "conceptId": "fr-b1.u01.passe-compose-imparfait",
+      "sentence": "Je lisais tranquillement quand le téléphone a sonné."
+    },
+    {
+      "id": "fr-b1.u01.plus-que-parfait.p001",
+      "conceptId": "fr-b1.u01.plus-que-parfait",
+      "sentence": "Quand je suis arrivé, le film avait déjà commencé."
+    },
+    {
+      "id": "fr-b1.u01.marcadores-relato.p001",
+      "conceptId": "fr-b1.u01.marcadores-relato",
+      "sentence": "Le lendemain, tout à coup, il est revenu."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u01.w01",
+      "prompt": "Cuenta un recuerdo de tu infancia: dónde vivías, cómo era tu vida y algo especial que pasó un día.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u01.imparfait",
+        "fr-b1.u01.passe-compose-imparfait",
+        "fr-b1.u01.marcadores-relato"
+      ]
+    },
+    {
+      "id": "fr-b1.u01.w02",
+      "prompt": "Cuenta una anécdota divertida o un pequeño desastre que te pasó en un viaje, con lo que había pasado antes.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u01.passe-compose-imparfait",
+        "fr-b1.u01.plus-que-parfait",
+        "fr-b1.u01.marcadores-relato"
+      ]
+    },
+    {
+      "id": "fr-b1.u01.w03",
+      "prompt": "Escribe a un amigo francés contándole cómo era tu primer trabajo o tu primer día en un sitio nuevo.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u01.imparfait",
+        "fr-b1.u01.passe-compose-imparfait"
+      ]
+    },
+    {
+      "id": "fr-b1.u01.w04",
+      "prompt": "Examen: cuenta un acontecimiento que cambió tu vida: la situación antes, lo que pasó, lo que había pasado antes y cómo terminó.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u01.imparfait",
+        "fr-b1.u01.passe-compose-imparfait",
+        "fr-b1.u01.plus-que-parfait",
+        "fr-b1.u01.marcadores-relato"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u01.imparfait.g-conjugue-001",
