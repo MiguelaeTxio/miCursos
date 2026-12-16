@@ -1,7 +1,1568 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u07",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u07.figuras-estilo.e001",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Cette obscure clarté qui tombe des étoiles» (Corneille) es…",
+      "options": [
+        {
+          "text": "un oxímoron",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Une dos contrarios."
+        },
+        {
+          "text": "una anáfora",
+          "why": "Une contrarios."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Une contrarios."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e002",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Je meurs de soif» es…",
+      "options": [
+        {
+          "text": "una hipérbole",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Exagera."
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Exagera."
+        },
+        {
+          "text": "una metáfora",
+          "why": "Es exageración."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e003",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Va, je ne te hais point» (Corneille) es…",
+      "options": [
+        {
+          "text": "una litote",
+          "correct": true
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Dice menos para decir más."
+        },
+        {
+          "text": "un oxímoron",
+          "why": "Es litote."
+        },
+        {
+          "text": "una anáfora",
+          "why": "Es litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e004",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "La antítesis consiste en…",
+      "options": [
+        {
+          "text": "oponer dos ideas en la misma frase",
+          "correct": true
+        },
+        {
+          "text": "repetir",
+          "why": "Es la anáfora."
+        },
+        {
+          "text": "exagerar",
+          "why": "Es la hipérbole."
+        },
+        {
+          "text": "atenuar",
+          "why": "Es la litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e005",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "Diferencia entre antítesis y oxímoron:",
+      "options": [
+        {
+          "text": "el oxímoron une los contrarios en un solo grupo",
+          "correct": true
+        },
+        {
+          "text": "ninguna",
+          "why": "Hay diferencia."
+        },
+        {
+          "text": "la antítesis es más corta",
+          "why": "Es al revés."
+        },
+        {
+          "text": "el oxímoron es una comparación",
+          "why": "Une contrarios."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e006",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«La nature est un temple» (Baudelaire) es…",
+      "options": [
+        {
+          "text": "una metáfora",
+          "correct": true
+        },
+        {
+          "text": "una comparación",
+          "why": "No hay comme."
+        },
+        {
+          "text": "una litote",
+          "why": "Es metáfora."
+        },
+        {
+          "text": "una personificación",
+          "why": "Es metáfora."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e007",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Le vent hurlait» es…",
+      "options": [
+        {
+          "text": "una personificación",
+          "correct": true
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Da rasgos humanos."
+        },
+        {
+          "text": "una litote",
+          "why": "Es personificación."
+        },
+        {
+          "text": "un oxímoron",
+          "why": "Es personificación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e008",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Rome, l'unique objet de mon ressentiment ! Rome…» (Corneille) es…",
+      "options": [
+        {
+          "text": "una anáfora",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Repite al inicio."
+        },
+        {
+          "text": "un oxímoron",
+          "why": "Es anáfora."
+        },
+        {
+          "text": "una comparación",
+          "why": "Es anáfora."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e009",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Beau comme un dieu» es…",
+      "options": [
+        {
+          "text": "una comparación",
+          "correct": true
+        },
+        {
+          "text": "una metáfora",
+          "why": "Lleva comme."
+        },
+        {
+          "text": "una litote",
+          "why": "Es comparación."
+        },
+        {
+          "text": "una antítesis",
+          "why": "Es comparación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e010",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Un silence assourdissant» es…",
+      "options": [
+        {
+          "text": "un oxímoron",
+          "correct": true
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Une contrarios."
+        },
+        {
+          "text": "una anáfora",
+          "why": "Une contrarios."
+        },
+        {
+          "text": "una litote",
+          "why": "Une contrarios."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e011",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "La metonimia («boire un verre») consiste en…",
+      "options": [
+        {
+          "text": "nombrar el continente por el contenido",
+          "correct": true
+        },
+        {
+          "text": "exagerar",
+          "why": "Es desplazamiento."
+        },
+        {
+          "text": "repetir",
+          "why": "Es desplazamiento."
+        },
+        {
+          "text": "comparar",
+          "why": "Es desplazamiento."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e012",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "choice",
+      "prompt": "«Ce n'est pas mauvais» por «c'est très bon» es…",
+      "options": [
+        {
+          "text": "una litote",
+          "correct": true
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Para elogiar: litote."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Es litote."
+        },
+        {
+          "text": "un oxímoron",
+          "why": "Es litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e001",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Septante» (Bélgica, Suiza) es…",
+      "options": [
+        {
+          "text": "setenta",
+          "correct": true
+        },
+        {
+          "text": "diecisiete",
+          "why": "Es dix-sept."
+        },
+        {
+          "text": "setecientos",
+          "why": "Es sept cents."
+        },
+        {
+          "text": "ochenta",
+          "why": "Es quatre-vingts."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e002",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Nonante» es…",
+      "options": [
+        {
+          "text": "noventa",
+          "correct": true
+        },
+        {
+          "text": "nueve",
+          "why": "Es neuf."
+        },
+        {
+          "text": "diecinueve",
+          "why": "Es dix-neuf."
+        },
+        {
+          "text": "noventa y nueve",
+          "why": "Es nonante-neuf."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e003",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Huitante» se usa en…",
+      "options": [
+        {
+          "text": "algunos cantones suizos",
+          "correct": true
+        },
+        {
+          "text": "toda Bélgica",
+          "why": "En Bélgica: quatre-vingts."
+        },
+        {
+          "text": "Quebec",
+          "why": "En Quebec: quatre-vingts."
+        },
+        {
+          "text": "París",
+          "why": "En Francia: quatre-vingts."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e004",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Magasiner» (Quebec) significa…",
+      "options": [
+        {
+          "text": "ir de compras",
+          "correct": true
+        },
+        {
+          "text": "almacenar",
+          "why": "Es ir de compras."
+        },
+        {
+          "text": "trabajar en una tienda",
+          "why": "Es ir de compras."
+        },
+        {
+          "text": "cerrar",
+          "why": "Es ir de compras."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e005",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un char» (Quebec) es…",
+      "options": [
+        {
+          "text": "un coche",
+          "correct": true
+        },
+        {
+          "text": "un tanque solo",
+          "why": "En Quebec es coche."
+        },
+        {
+          "text": "una charla",
+          "why": "Es coche."
+        },
+        {
+          "text": "un gato",
+          "why": "Es un chat."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e006",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un courriel» es…",
+      "options": [
+        {
+          "text": "un correo electrónico",
+          "correct": true
+        },
+        {
+          "text": "un correo postal",
+          "why": "Es électronique."
+        },
+        {
+          "text": "un mensajero",
+          "why": "Es correo."
+        },
+        {
+          "text": "una carrera",
+          "why": "Es une course."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e007",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Une essencerie» (África occidental) es…",
+      "options": [
+        {
+          "text": "una gasolinera",
+          "correct": true
+        },
+        {
+          "text": "una perfumería",
+          "why": "Es une parfumerie."
+        },
+        {
+          "text": "una esencia",
+          "why": "Es une essence."
+        },
+        {
+          "text": "una escuela",
+          "why": "Es une école."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e008",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«La fin de semaine» (Quebec) es…",
+      "options": [
+        {
+          "text": "el fin de semana",
+          "correct": true
+        },
+        {
+          "text": "el final del mes",
+          "why": "Es el fin de semana."
+        },
+        {
+          "text": "el viernes solo",
+          "why": "Es el fin de semana."
+        },
+        {
+          "text": "el lunes",
+          "why": "Es el fin de semana."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e009",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Le dîner» en Bélgica, Suiza y Quebec es…",
+      "options": [
+        {
+          "text": "la comida del mediodía",
+          "correct": true
+        },
+        {
+          "text": "la cena",
+          "why": "En Francia sí; allí es el mediodía."
+        },
+        {
+          "text": "el desayuno",
+          "why": "Es el mediodía."
+        },
+        {
+          "text": "la merienda",
+          "why": "Es el mediodía."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e010",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un natel» (Suiza) es…",
+      "options": [
+        {
+          "text": "un móvil",
+          "correct": true
+        },
+        {
+          "text": "una natilla",
+          "why": "Es móvil."
+        },
+        {
+          "text": "un nacimiento",
+          "why": "Es móvil."
+        },
+        {
+          "text": "un barco",
+          "why": "Es móvil."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e011",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un GSM» (Bélgica) es…",
+      "options": [
+        {
+          "text": "un móvil",
+          "correct": true
+        },
+        {
+          "text": "un GPS",
+          "why": "Es móvil."
+        },
+        {
+          "text": "un garaje",
+          "why": "Es móvil."
+        },
+        {
+          "text": "un gimnasio",
+          "why": "Es móvil."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e012",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Il drache» (Bélgica) significa…",
+      "options": [
+        {
+          "text": "llueve a cántaros",
+          "correct": true
+        },
+        {
+          "text": "hace sol",
+          "why": "Llueve mucho."
+        },
+        {
+          "text": "nieva",
+          "why": "Llueve mucho."
+        },
+        {
+          "text": "hace viento",
+          "why": "Llueve mucho."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e013",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "«Un dépanneur» (Quebec) es…",
+      "options": [
+        {
+          "text": "una tienda de barrio",
+          "correct": true
+        },
+        {
+          "text": "una grúa",
+          "why": "En Quebec es tienda."
+        },
+        {
+          "text": "un fontanero",
+          "why": "Es tienda."
+        },
+        {
+          "text": "un taller",
+          "why": "Es tienda."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e014",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "choice",
+      "prompt": "La francofonía reúne…",
+      "options": [
+        {
+          "text": "a los países y hablantes de francés",
+          "correct": true
+        },
+        {
+          "text": "solo a Francia y Bélgica",
+          "why": "Es mundial."
+        },
+        {
+          "text": "a los países de Europa",
+          "why": "Es mundial."
+        },
+        {
+          "text": "a las antiguas colonias solo",
+          "why": "Es mundial."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e013",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "L'___ (oxímoron).",
+      "answers": [
+        "oxymore"
+      ],
+      "explanation": "L'oxymore."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e014",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "L'___ (hipérbole).",
+      "answers": [
+        "hyperbole"
+      ],
+      "explanation": "L'hyperbole."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e015",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "La ___ (litote).",
+      "answers": [
+        "litote"
+      ],
+      "explanation": "La litote."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e016",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "L'___ (antítesis).",
+      "answers": [
+        "antithèse"
+      ],
+      "explanation": "L'antithèse."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e017",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "La ___ (metáfora).",
+      "answers": [
+        "métaphore"
+      ],
+      "explanation": "La métaphore."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e018",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "La ___ (comparación).",
+      "answers": [
+        "comparaison"
+      ],
+      "explanation": "La comparaison."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e019",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "La ___ (personificación).",
+      "answers": [
+        "personnification"
+      ],
+      "explanation": "La personnification."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e020",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "L'___ (anáfora).",
+      "answers": [
+        "anaphore"
+      ],
+      "explanation": "L'anaphore."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e021",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "La ___ (metonimia).",
+      "answers": [
+        "métonymie"
+      ],
+      "explanation": "La métonymie."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e022",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Cette obscure ___ qui tombe des étoiles.",
+      "answers": [
+        "clarté"
+      ],
+      "explanation": "Clarté."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e023",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Je ___ de soif (hipérbole).",
+      "answers": [
+        "meurs"
+      ],
+      "explanation": "Je meurs."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e024",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Un silence ___ (ensordecedor).",
+      "answers": [
+        "assourdissant"
+      ],
+      "explanation": "Assourdissant."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e025",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Beau ___ un dieu.",
+      "answers": [
+        "comme"
+      ],
+      "explanation": "Comme."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e026",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Le vent ___ (aullaba).",
+      "answers": [
+        "hurlait"
+      ],
+      "explanation": "Hurlait."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.e027",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "type": "gap",
+      "prompt": "Une figure de ___ (estilo).",
+      "answers": [
+        "style"
+      ],
+      "explanation": "Une figure de style."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e015",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "70 en Belgique: ___.",
+      "answers": [
+        "septante"
+      ],
+      "explanation": "Septante."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e016",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "90 en Belgique: ___.",
+      "answers": [
+        "nonante"
+      ],
+      "explanation": "Nonante."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e017",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "80 dans certains cantons suisses: ___.",
+      "answers": [
+        "huitante"
+      ],
+      "explanation": "Huitante."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e018",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Ir de compras (Quebec): ___.",
+      "answers": [
+        "magasiner"
+      ],
+      "explanation": "Magasiner."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e019",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Coche (Quebec): un ___.",
+      "answers": [
+        "char"
+      ],
+      "explanation": "Un char."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e020",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Correo electrónico (Quebec): un ___.",
+      "answers": [
+        "courriel"
+      ],
+      "explanation": "Un courriel."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e021",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Gasolinera (África occidental): une ___.",
+      "answers": [
+        "essencerie"
+      ],
+      "explanation": "Une essencerie."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e022",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Móvil (Suiza): un ___.",
+      "answers": [
+        "natel"
+      ],
+      "explanation": "Un natel."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e023",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Móvil (Bélgica): un ___.",
+      "answers": [
+        "GSM"
+      ],
+      "explanation": "Un GSM."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e024",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Tienda de barrio (Quebec): un ___.",
+      "answers": [
+        "dépanneur"
+      ],
+      "explanation": "Un dépanneur."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e025",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Llueve a cántaros (Bélgica): il ___.",
+      "answers": [
+        "drache"
+      ],
+      "explanation": "Il drache."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e026",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Fin de semana (Quebec): la ___ de semaine.",
+      "answers": [
+        "fin"
+      ],
+      "explanation": "La fin de semaine."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e027",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "La ___ (francofonía).",
+      "answers": [
+        "francophonie"
+      ],
+      "explanation": "La francophonie."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e028",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Un ___ (belgicismo).",
+      "answers": [
+        "belgicisme"
+      ],
+      "explanation": "Un belgicisme."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.e029",
+      "conceptId": "fr-c2.u07.francofonia",
+      "type": "gap",
+      "prompt": "Un ___ (quebequismo).",
+      "answers": [
+        "québécisme"
+      ],
+      "explanation": "Un québécisme."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u07.l01",
+      "kind": "listening",
+      "title": "Au téléphone avec Bruxelles",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ça coûte septante euros, et le dîner est servi à midi."
+        },
+        {
+          "speaker": "B",
+          "text": "Le dîner à midi ? Chez nous, à Paris, c'est le déjeuner."
+        },
+        {
+          "speaker": "A",
+          "text": "Ici, on déjeune le matin, on dîne à midi et on soupe le soir. Et prends un parapluie : il drache !"
+        },
+        {
+          "speaker": "B",
+          "text": "Il drache ? Ah, il pleut fort. J'apprends tous les jours."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u07.l01.q1",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Combien ça coûte ?",
+          "options": [
+            {
+              "text": "Soixante-dix euros",
+              "correct": true
+            },
+            {
+              "text": "Dix-sept euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre-vingt-dix euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sept euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.l01.q2",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Qu'est-ce que le dîner à Bruxelles ?",
+          "options": [
+            {
+              "text": "Le repas de midi",
+              "correct": true
+            },
+            {
+              "text": "Le repas du soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le petit-déjeuner",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le goûter",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.l01.q3",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Comment s'appelle le repas du soir en Belgique ?",
+          "options": [
+            {
+              "text": "Le souper",
+              "correct": true
+            },
+            {
+              "text": "Le dîner",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le déjeuner",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le brunch",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.l01.q4",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Que signifie « il drache » ?",
+          "options": [
+            {
+              "text": "Il pleut fort",
+              "correct": true
+            },
+            {
+              "text": "Il fait chaud",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il neige",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il fait du vent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.l02",
+      "kind": "listening",
+      "title": "Analyse d'un poème",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dans ce vers, « un silence assourdissant », il y a un oxymore."
+        },
+        {
+          "speaker": "B",
+          "text": "Et plus loin, « je meurs d'ennui » : une hyperbole."
+        },
+        {
+          "speaker": "A",
+          "text": "Exactement. Et « le vent hurlait », c'est une personnification."
+        },
+        {
+          "speaker": "B",
+          "text": "Le poète accumule les figures pour rendre l'angoisse palpable."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u07.l02.q1",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Quelle figure dans « un silence assourdissant » ?",
+          "options": [
+            {
+              "text": "Un oxymore",
+              "correct": true
+            },
+            {
+              "text": "Une litote",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une anaphore",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une comparaison",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.l02.q2",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Et dans « je meurs d'ennui » ?",
+          "options": [
+            {
+              "text": "Une hyperbole",
+              "correct": true
+            },
+            {
+              "text": "Une litote",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un oxymore",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une métonymie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.l02.q3",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Et dans « le vent hurlait » ?",
+          "options": [
+            {
+              "text": "Une personnification",
+              "correct": true
+            },
+            {
+              "text": "Une hyperbole",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une antithèse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une comparaison",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.l02.q4",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Pourquoi le poète accumule-t-il les figures ?",
+          "options": [
+            {
+              "text": "Pour rendre l'angoisse palpable",
+              "correct": true
+            },
+            {
+              "text": "Pour faire rire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour rimer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par erreur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.r01",
+      "kind": "reading",
+      "title": "Un français, des français",
+      "text": "Près de trois cents millions de personnes parlent français sur cinq continents, et toutes ne le parlent pas de la même façon. Le Québécois magasine la fin de semaine, le Belge compte en septante et nonante, le Sénégalais fait le plein à l'essencerie. Ces variantes, longtemps regardées de haut depuis Paris, sont aujourd'hui reconnues comme une richesse de la langue.",
+      "questions": [
+        {
+          "id": "fr-c2.u07.r01.q1",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Combien de personnes parlent français ?",
+          "options": [
+            {
+              "text": "Près de trois cents millions",
+              "correct": true
+            },
+            {
+              "text": "Trente millions",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un milliard",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cent millions",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.r01.q2",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Que fait le Québécois la fin de semaine ?",
+          "options": [
+            {
+              "text": "Il magasine",
+              "correct": true
+            },
+            {
+              "text": "Il travaille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il dort",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il voyage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.r01.q3",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Où le Sénégalais fait-il le plein ?",
+          "options": [
+            {
+              "text": "À l'essencerie",
+              "correct": true
+            },
+            {
+              "text": "Au dépanneur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au marché",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la gare",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.r01.q4",
+          "conceptId": "fr-c2.u07.francofonia",
+          "prompt": "Comment sont vues aujourd'hui ces variantes ?",
+          "options": [
+            {
+              "text": "Comme une richesse",
+              "correct": true
+            },
+            {
+              "text": "Comme des fautes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme du passé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme un danger",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07.r02",
+      "kind": "reading",
+      "title": "L'oxymore",
+      "text": "Figure de l'alliance des contraires, l'oxymore réunit dans un même groupe deux termes qui s'excluent : « obscure clarté », « silence éloquent », « douce violence ». Loin d'être une simple coquetterie, il exprime ce que le langage ordinaire peine à dire : l'ambivalence des sentiments, la complexité du réel. C'est pourquoi les poètes l'affectionnent.",
+      "questions": [
+        {
+          "id": "fr-c2.u07.r02.q1",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Que réunit l'oxymore ?",
+          "options": [
+            {
+              "text": "Deux termes contraires",
+              "correct": true
+            },
+            {
+              "text": "Deux synonymes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux phrases",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux couleurs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.r02.q2",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Lequel est un oxymore ?",
+          "options": [
+            {
+              "text": "Silence éloquent",
+              "correct": true
+            },
+            {
+              "text": "Silence total",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Grand silence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Silence profond",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.r02.q3",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Qu'exprime-t-il ?",
+          "options": [
+            {
+              "text": "L'ambivalence des sentiments",
+              "correct": true
+            },
+            {
+              "text": "Une vérité simple",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un ordre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une date",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u07.r02.q4",
+          "conceptId": "fr-c2.u07.figuras-estilo",
+          "prompt": "Qui l'affectionne ?",
+          "options": [
+            {
+              "text": "Les poètes",
+              "correct": true
+            },
+            {
+              "text": "Les juristes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les scientifiques",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les journalistes sportifs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el oxímoron",
+        "l'oxymore"
+      ],
+      [
+        "la hipérbole",
+        "l'hyperbole"
+      ],
+      [
+        "la antítesis",
+        "l'antithèse"
+      ],
+      [
+        "la metáfora",
+        "la métaphore"
+      ],
+      [
+        "la comparación",
+        "la comparaison"
+      ],
+      [
+        "la personificación",
+        "la personnification"
+      ],
+      [
+        "la anáfora",
+        "l'anaphore"
+      ],
+      [
+        "la metonimia",
+        "la métonymie"
+      ],
+      [
+        "la figura de estilo",
+        "la figure de style"
+      ],
+      [
+        "el verso",
+        "le vers"
+      ],
+      [
+        "la estrofa",
+        "la strophe"
+      ],
+      [
+        "setenta (BE)",
+        "septante"
+      ],
+      [
+        "noventa (BE)",
+        "nonante"
+      ],
+      [
+        "ochenta (CH)",
+        "huitante"
+      ],
+      [
+        "ir de compras (QC)",
+        "magasiner"
+      ],
+      [
+        "el coche (QC)",
+        "le char"
+      ],
+      [
+        "el correo electrónico",
+        "le courriel"
+      ],
+      [
+        "la gasolinera (SN)",
+        "l'essencerie"
+      ],
+      [
+        "el móvil (CH)",
+        "le natel"
+      ],
+      [
+        "la tienda de barrio (QC)",
+        "le dépanneur"
+      ]
+    ],
+    "related": [
+      [
+        "soixante-dix",
+        "septante"
+      ],
+      [
+        "quatre-vingt-dix",
+        "nonante"
+      ],
+      [
+        "quatre-vingts",
+        "huitante"
+      ],
+      [
+        "faire les courses",
+        "magasiner"
+      ],
+      [
+        "voiture",
+        "char"
+      ],
+      [
+        "e-mail",
+        "courriel"
+      ],
+      [
+        "station-service",
+        "essencerie"
+      ],
+      [
+        "portable (CH)",
+        "natel"
+      ],
+      [
+        "portable (BE)",
+        "GSM"
+      ],
+      [
+        "supérette",
+        "dépanneur"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u07.figuras-estilo.p001",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "sentence": "Cette obscure clarté qui tombe des étoiles."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.p002",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "sentence": "Va, je ne te hais point."
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.p003",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "sentence": "Je meurs de soif."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.p001",
+      "conceptId": "fr-c2.u07.francofonia",
+      "sentence": "Ça coûte septante euros."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.p002",
+      "conceptId": "fr-c2.u07.francofonia",
+      "sentence": "Je vais magasiner cet après-midi."
+    },
+    {
+      "id": "fr-c2.u07.francofonia.p003",
+      "conceptId": "fr-c2.u07.francofonia",
+      "sentence": "Il drache depuis ce matin."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u07.w01",
+      "prompt": "Comenta un poema francés que conozcas analizando sus figuras de estilo.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u07.figuras-estilo"
+      ]
+    },
+    {
+      "id": "fr-c2.u07.w02",
+      "prompt": "Escribe una carta de un viajero que descubre las variantes del francés en Bélgica, Suiza y Quebec.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u07.francofonia"
+      ]
+    },
+    {
+      "id": "fr-c2.u07.w03",
+      "prompt": "Escribe la crítica de una película francófona no francesa.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u07.francofonia",
+        "fr-c2.u07.figuras-estilo"
+      ]
+    },
+    {
+      "id": "fr-c2.u07.w04",
+      "prompt": "Examen (DALF C2): ensayo sobre la francofonía: ¿una lengua común o muchas lenguas?",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u07.francofonia",
+        "fr-c2.u07.figuras-estilo"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u07.figuras-estilo.g-figuras-001",
