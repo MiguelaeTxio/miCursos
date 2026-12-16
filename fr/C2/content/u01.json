@@ -1,7 +1,1714 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u01",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e001",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Il est temps que tu ___ une décision.",
+      "options": [
+        {
+          "text": "prennes",
+          "correct": true
+        },
+        {
+          "text": "prends",
+          "why": "Il est temps que + subjuntivo."
+        },
+        {
+          "text": "prendras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "prendrais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e002",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Non qu'il ___ méchant, mais il est maladroit.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Non que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e003",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "C'est le seul qui ___ répondre.",
+      "options": [
+        {
+          "text": "sache",
+          "correct": true
+        },
+        {
+          "text": "sait",
+          "why": "Le seul qui + subjuntivo (registro cuidado)."
+        },
+        {
+          "text": "saura",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "saurait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e004",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Je cherche quelqu'un qui ___ m'aider.",
+      "options": [
+        {
+          "text": "puisse",
+          "correct": true
+        },
+        {
+          "text": "peut",
+          "why": "Persona aún no encontrada: subjuntivo."
+        },
+        {
+          "text": "pourra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "pouvait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e005",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Je connais quelqu'un qui ___ t'aider.",
+      "options": [
+        {
+          "text": "peut",
+          "correct": true
+        },
+        {
+          "text": "puisse",
+          "why": "Persona conocida: indicativo."
+        },
+        {
+          "text": "pût",
+          "why": "Indicativo."
+        },
+        {
+          "text": "puissent",
+          "why": "Indicativo singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e006",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Il est parti sans que personne ne le ___.",
+      "options": [
+        {
+          "text": "voie",
+          "correct": true
+        },
+        {
+          "text": "voit",
+          "why": "Sans que + subjuntivo."
+        },
+        {
+          "text": "verra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "voyait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e007",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Le «ne» de «sans que personne ne le voie» es…",
+      "options": [
+        {
+          "text": "admitido, aunque se discute",
+          "correct": true
+        },
+        {
+          "text": "obligatorio",
+          "why": "Es opcional."
+        },
+        {
+          "text": "un ne negativo con pas",
+          "why": "No hay pas."
+        },
+        {
+          "text": "imposible",
+          "why": "Se usa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e008",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "C'est le meilleur film que j'___ vu.",
+      "options": [
+        {
+          "text": "aie",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "Superlativo + que: subjuntivo frecuente."
+        },
+        {
+          "text": "aurai",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "aurais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e009",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Il n'y a personne qui ___ le faire.",
+      "options": [
+        {
+          "text": "veuille",
+          "correct": true
+        },
+        {
+          "text": "veut",
+          "why": "Relativa tras negación: subjuntivo."
+        },
+        {
+          "text": "voudra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "voulait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e010",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Je ne pense pas qu'il ___ raison.",
+      "options": [
+        {
+          "text": "ait",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Opinión negada: subjuntivo."
+        },
+        {
+          "text": "aura",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "avait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e011",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Je pense qu'il ___ raison.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Opinión afirmada: indicativo."
+        },
+        {
+          "text": "eût",
+          "why": "Indicativo."
+        },
+        {
+          "text": "aie",
+          "why": "Indicativo, 3.ª persona."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e012",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "choice",
+      "prompt": "Bien qu'il ___ tard, il travaille.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Bien que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e001",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "Il fallait qu'il ___ (partir).",
+      "options": [
+        {
+          "text": "partît",
+          "correct": true
+        },
+        {
+          "text": "partit",
+          "why": "Sin acento es passé simple."
+        },
+        {
+          "text": "partirait",
+          "why": "Es condicional."
+        },
+        {
+          "text": "partait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e002",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "«Qu'il fût» es…",
+      "options": [
+        {
+          "text": "subjuntivo imperfecto de être",
+          "correct": true
+        },
+        {
+          "text": "passé simple de être",
+          "why": "Ese es il fut, sin acento."
+        },
+        {
+          "text": "condicional",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "futuro",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e003",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "«Il eût fallu le dire» equivale a…",
+      "options": [
+        {
+          "text": "il aurait fallu le dire",
+          "correct": true
+        },
+        {
+          "text": "il a fallu",
+          "why": "Es conditionnel passé 2e forme."
+        },
+        {
+          "text": "il fallait",
+          "why": "Es conditionnel passé 2e forme."
+        },
+        {
+          "text": "il faudra",
+          "why": "Es conditionnel passé 2e forme."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e004",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "«Qu'il eût été» es…",
+      "options": [
+        {
+          "text": "subjuntivo pluscuamperfecto",
+          "correct": true
+        },
+        {
+          "text": "passé antérieur",
+          "why": "Ese es il eut été, sin acento."
+        },
+        {
+          "text": "futuro anterior",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "presente",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e005",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "Diferencia entre «il fut» e «il fût»:",
+      "options": [
+        {
+          "text": "el acento: passé simple / subjuntivo imperfecto",
+          "correct": true
+        },
+        {
+          "text": "ninguna",
+          "why": "El acento cambia el modo."
+        },
+        {
+          "text": "el número",
+          "why": "Es el modo."
+        },
+        {
+          "text": "la persona",
+          "why": "Es el modo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e006",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "J'aurais voulu qu'il ___ (venir) [registro literario].",
+      "options": [
+        {
+          "text": "vînt",
+          "correct": true
+        },
+        {
+          "text": "vint",
+          "why": "Sin acento es passé simple."
+        },
+        {
+          "text": "viendrait",
+          "why": "Es condicional."
+        },
+        {
+          "text": "venait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e007",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "Subjuntivo imperfecto de aimer, 3.ª persona:",
+      "options": [
+        {
+          "text": "qu'il aimât",
+          "correct": true
+        },
+        {
+          "text": "qu'il aima",
+          "why": "Es passé simple."
+        },
+        {
+          "text": "qu'il aimait",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "qu'il aimerait",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e008",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "Hoy, en el oral corriente, «qu'il partît» se sustituye por…",
+      "options": [
+        {
+          "text": "qu'il parte",
+          "correct": true
+        },
+        {
+          "text": "qu'il partit",
+          "why": "Es passé simple."
+        },
+        {
+          "text": "qu'il partirait",
+          "why": "Es condicional."
+        },
+        {
+          "text": "qu'il part",
+          "why": "Es indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e009",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "Subjuntivo imperfecto de faire, 3.ª persona:",
+      "options": [
+        {
+          "text": "qu'il fît",
+          "correct": true
+        },
+        {
+          "text": "qu'il fit",
+          "why": "Es passé simple."
+        },
+        {
+          "text": "qu'il faisait",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "qu'il fasse",
+          "why": "Es subjuntivo presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e010",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "choice",
+      "prompt": "«Eût-il su, il serait venu» significa…",
+      "options": [
+        {
+          "text": "si hubiera sabido, habría venido",
+          "correct": true
+        },
+        {
+          "text": "¿lo sabía?",
+          "why": "No es pregunta."
+        },
+        {
+          "text": "lo sabrá",
+          "why": "Es irreal pasado."
+        },
+        {
+          "text": "lo supo y vino",
+          "why": "Es irreal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e001",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "Ce n'est pas tant le prix ___ la qualité qui compte.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "mais",
+          "why": "Pas tant… que."
+        },
+        {
+          "text": "comme",
+          "why": "Pas tant… que."
+        },
+        {
+          "text": "plutôt",
+          "why": "Pas tant… que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e002",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "___ l'on attendait un progrès, rien n'a changé.",
+      "options": [
+        {
+          "text": "Là où",
+          "correct": true
+        },
+        {
+          "text": "Là que",
+          "why": "No existe así."
+        },
+        {
+          "text": "Où que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "Tandis",
+          "why": "Tandis que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e003",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "Il lit, ___ sa sœur regarde la télé.",
+      "options": [
+        {
+          "text": "tandis que",
+          "correct": true
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "pour que",
+          "why": "Es fin."
+        },
+        {
+          "text": "afin que",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e004",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "___, il a du talent, mais il manque de rigueur.",
+      "options": [
+        {
+          "text": "Certes",
+          "correct": true
+        },
+        {
+          "text": "Donc",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "Ainsi",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "Car",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e005",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "Il préfère lire ___ sortir.",
+      "options": [
+        {
+          "text": "plutôt que de",
+          "correct": true
+        },
+        {
+          "text": "tant que",
+          "why": "Es duración."
+        },
+        {
+          "text": "là où",
+          "why": "Es lugar u oposición."
+        },
+        {
+          "text": "non que",
+          "why": "Va con subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e006",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "Non pas qu'il soit pauvre, ___ il est avare.",
+      "options": [
+        {
+          "text": "mais",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Non pas que… mais."
+        },
+        {
+          "text": "donc",
+          "why": "Non pas que… mais."
+        },
+        {
+          "text": "car",
+          "why": "Non pas que… mais."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e007",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "«Ce n'est pas tant… que…» significa…",
+      "options": [
+        {
+          "text": "no es tanto… como…",
+          "correct": true
+        },
+        {
+          "text": "no es tan… que",
+          "why": "Es no tanto… como."
+        },
+        {
+          "text": "tanto… como…",
+          "why": "Es contraste."
+        },
+        {
+          "text": "nada de…",
+          "why": "Es contraste."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e008",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "«Là où» puede expresar…",
+      "options": [
+        {
+          "text": "oposición, además de lugar",
+          "correct": true
+        },
+        {
+          "text": "solo lugar",
+          "why": "También opone."
+        },
+        {
+          "text": "tiempo",
+          "why": "Opone."
+        },
+        {
+          "text": "finalidad",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e009",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "«Alors que» y «tandis que» expresan…",
+      "options": [
+        {
+          "text": "oposición o simultaneidad",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Oposición."
+        },
+        {
+          "text": "finalidad",
+          "why": "Oposición."
+        },
+        {
+          "text": "condición",
+          "why": "Oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e010",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "choice",
+      "prompt": "«Au lieu de» va con…",
+      "options": [
+        {
+          "text": "infinitivo o sustantivo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "indicativo",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "participio",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e013",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "Il est temps que nous ___ (partir).",
+      "answers": [
+        "partions"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e014",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "Non qu'il ___ (avoir) tort, mais…",
+      "answers": [
+        "ait"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e015",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "C'est le seul qui ___ (comprendre).",
+      "answers": [
+        "comprenne"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e016",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "Je cherche un livre qui ___ (être) simple.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e017",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "Sans qu'il le ___ (savoir)…",
+      "answers": [
+        "sache"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e018",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "C'est la plus belle ville que je ___ (connaître).",
+      "answers": [
+        "connaisse"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e019",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "Il n'y a rien qui ___ (pouvoir) le consoler.",
+      "answers": [
+        "puisse"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e020",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "Je ne crois pas qu'elle ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e021",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "De crainte qu'on ne le ___ (reconnaître)…",
+      "answers": [
+        "reconnaisse"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.e022",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "type": "gap",
+      "prompt": "À moins qu'il ne ___ (faire) beau…",
+      "answers": [
+        "fasse"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e011",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Il fallait qu'il ___ (être) là [literario].",
+      "answers": [
+        "fût"
+      ],
+      "explanation": "Fût."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e012",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Il eût ___ (falloir) le dire.",
+      "answers": [
+        "fallu"
+      ],
+      "explanation": "Il eût fallu."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e013",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Qu'il ___ (avoir) [literario]…",
+      "answers": [
+        "eût"
+      ],
+      "explanation": "Eût."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e014",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Je voulais qu'il ___ (venir) [literario].",
+      "answers": [
+        "vînt"
+      ],
+      "explanation": "Vînt."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e015",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Qu'il ___ (faire) [literario]…",
+      "answers": [
+        "fît"
+      ],
+      "explanation": "Fît."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e016",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Qu'il ___ (aimer) [literario]…",
+      "answers": [
+        "aimât"
+      ],
+      "explanation": "Aimât."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e017",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Qu'il ___ (pouvoir) [literario]…",
+      "answers": [
+        "pût"
+      ],
+      "explanation": "Pût."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e018",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Qu'il ___ (savoir) [literario]…",
+      "answers": [
+        "sût"
+      ],
+      "explanation": "Sût."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e019",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "Qu'il ___ (finir) [literario]…",
+      "answers": [
+        "finît"
+      ],
+      "explanation": "Finît."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.e020",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "type": "gap",
+      "prompt": "___-il su, il serait venu (hubiera).",
+      "answers": [
+        "Eût"
+      ],
+      "explanation": "Eût-il su."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e011",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "Ce n'est pas ___ le prix que…",
+      "answers": [
+        "tant"
+      ],
+      "explanation": "Pas tant… que."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e012",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "___ où (allí donde)…",
+      "answers": [
+        "Là"
+      ],
+      "explanation": "Là où."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e013",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "Il travaille, ___ que (mientras) elle dort.",
+      "answers": [
+        "tandis",
+        "alors"
+      ],
+      "explanation": "Tandis / alors que."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e014",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "___ (cierto), il a raison, mais…",
+      "answers": [
+        "Certes"
+      ],
+      "explanation": "Certes."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e015",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "___ que (más que) de pleurer…",
+      "answers": [
+        "Plutôt"
+      ],
+      "explanation": "Plutôt que de."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e016",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "Non ___ qu'il…, mais…",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Non pas que."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e017",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "Au ___ de (en vez de) se plaindre…",
+      "answers": [
+        "lieu"
+      ],
+      "explanation": "Au lieu de."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e018",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "En ___ (en cambio)…",
+      "answers": [
+        "revanche"
+      ],
+      "explanation": "En revanche."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e019",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "À l'___ (al contrario)…",
+      "answers": [
+        "inverse"
+      ],
+      "explanation": "À l'inverse."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.e020",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "type": "gap",
+      "prompt": "Loin ___ (lejos de) moi cette idée.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Loin de."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u01.l01",
+      "kind": "listening",
+      "title": "Un recrutement difficile",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Nous cherchons quelqu'un qui sache gérer une équipe et qui puisse voyager."
+        },
+        {
+          "speaker": "B",
+          "text": "Il est temps que nous prenions une décision : le poste est vacant depuis trois mois."
+        },
+        {
+          "speaker": "A",
+          "text": "Non que les candidats soient mauvais, mais aucun n'a l'expérience requise."
+        },
+        {
+          "speaker": "B",
+          "text": "Ce n'est pas tant l'expérience que la motivation qui compte, à mon avis."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u01.l01.q1",
+          "conceptId": "fr-c2.u01.subjuntivo-c2",
+          "prompt": "Quel profil cherchent-ils ?",
+          "options": [
+            {
+              "text": "Quelqu'un qui sache gérer une équipe",
+              "correct": true
+            },
+            {
+              "text": "Un étudiant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un ami",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un technicien seulement",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.l01.q2",
+          "conceptId": "fr-c2.u01.subjuntivo-c2",
+          "prompt": "Depuis quand le poste est-il vacant ?",
+          "options": [
+            {
+              "text": "Trois mois",
+              "correct": true
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.l01.q3",
+          "conceptId": "fr-c2.u01.oposicion-c2",
+          "prompt": "Pourquoi aucun candidat n'a-t-il été choisi ?",
+          "options": [
+            {
+              "text": "Ils manquent d'expérience",
+              "correct": true
+            },
+            {
+              "text": "Ils sont mauvais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont trop chers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ont refusé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.l01.q4",
+          "conceptId": "fr-c2.u01.oposicion-c2",
+          "prompt": "Selon B, qu'est-ce qui compte le plus ?",
+          "options": [
+            {
+              "text": "La motivation",
+              "correct": true
+            },
+            {
+              "text": "L'expérience",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le diplôme",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le salaire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.l02",
+      "kind": "listening",
+      "title": "Une lecture ancienne",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dans ce roman du XIXe siècle, je lis : « Il eût fallu qu'il partît plus tôt »."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est du subjonctif imparfait. Aujourd'hui, on dirait : « Il aurait fallu qu'il parte »."
+        },
+        {
+          "speaker": "A",
+          "text": "Et « fût » avec un accent, c'est pareil ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, c'est le subjonctif. Sans accent, « fut », c'est le passé simple."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u01.l02.q1",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "De quel siècle est le roman ?",
+          "options": [
+            {
+              "text": "Du XIXe siècle",
+              "correct": true
+            },
+            {
+              "text": "Du XXIe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du XVIe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du Moyen Âge",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.l02.q2",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Comment dirait-on aujourd'hui ?",
+          "options": [
+            {
+              "text": "Il aurait fallu qu'il parte",
+              "correct": true
+            },
+            {
+              "text": "Il faut qu'il part",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il fallait qu'il partait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faudra partir",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.l02.q3",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Qu'est-ce que « fût » avec accent ?",
+          "options": [
+            {
+              "text": "Le subjonctif",
+              "correct": true
+            },
+            {
+              "text": "Le passé simple",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'imparfait",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.l02.q4",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Et « fut » sans accent ?",
+          "options": [
+            {
+              "text": "Le passé simple",
+              "correct": true
+            },
+            {
+              "text": "Le subjonctif",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le conditionnel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le présent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.r01",
+      "kind": "reading",
+      "title": "Le subjonctif imparfait",
+      "text": "Longtemps obligatoire après un verbe principal au passé, le subjonctif imparfait a presque disparu de l'usage courant. Qui dirait encore « je voulais qu'il vînt » ? Pourtant, il survit dans la littérature, dans certains discours solennels et, surtout, à la troisième personne du singulier, la moins déroutante. Le reconnaître reste indispensable pour lire les classiques.",
+      "questions": [
+        {
+          "id": "fr-c2.u01.r01.q1",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Quand le subjonctif imparfait était-il obligatoire ?",
+          "options": [
+            {
+              "text": "Après un verbe principal au passé",
+              "correct": true
+            },
+            {
+              "text": "Au futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'impératif",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.r01.q2",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Où survit-il ?",
+          "options": [
+            {
+              "text": "En littérature et dans des discours solennels",
+              "correct": true
+            },
+            {
+              "text": "Dans les SMS",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans la rue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans la publicité",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.r01.q3",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Quelle personne résiste le mieux ?",
+          "options": [
+            {
+              "text": "La troisième du singulier",
+              "correct": true
+            },
+            {
+              "text": "La première du pluriel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La deuxième du pluriel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aucune",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.r01.q4",
+          "conceptId": "fr-c2.u01.subjuntivo-literario",
+          "prompt": "Pourquoi faut-il le reconnaître ?",
+          "options": [
+            {
+              "text": "Pour lire les classiques",
+              "correct": true
+            },
+            {
+              "text": "Pour parler aux enfants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour écrire des courriels",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour les examens oraux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u01.r02",
+      "kind": "reading",
+      "title": "Ville et campagne",
+      "text": "Là où la ville offre l'anonymat, le village impose le regard des autres. Certes, la campagne promet le calme, mais elle exige aussi une voiture et de la patience. Ce n'est pas tant la distance que l'isolement qui pèse sur les nouveaux venus. Non qu'ils regrettent leur choix, mais ils découvrent un mode de vie qu'ils avaient idéalisé.",
+      "questions": [
+        {
+          "id": "fr-c2.u01.r02.q1",
+          "conceptId": "fr-c2.u01.oposicion-c2",
+          "prompt": "Qu'offre la ville selon le texte ?",
+          "options": [
+            {
+              "text": "L'anonymat",
+              "correct": true
+            },
+            {
+              "text": "Le calme",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le regard des autres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La nature",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.r02.q2",
+          "conceptId": "fr-c2.u01.oposicion-c2",
+          "prompt": "Qu'exige la campagne ?",
+          "options": [
+            {
+              "text": "Une voiture et de la patience",
+              "correct": true
+            },
+            {
+              "text": "Beaucoup d'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un diplôme",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des enfants",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.r02.q3",
+          "conceptId": "fr-c2.u01.oposicion-c2",
+          "prompt": "Qu'est-ce qui pèse le plus ?",
+          "options": [
+            {
+              "text": "L'isolement",
+              "correct": true
+            },
+            {
+              "text": "La distance",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le bruit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le prix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u01.r02.q4",
+          "conceptId": "fr-c2.u01.subjuntivo-c2",
+          "prompt": "Les nouveaux venus regrettent-ils leur choix ?",
+          "options": [
+            {
+              "text": "Non, mais ils l'avaient idéalisé",
+              "correct": true
+            },
+            {
+              "text": "Oui, tous",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils repartent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ne savent pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "ya es hora de que",
+        "il est temps que"
+      ],
+      [
+        "no es que… sino",
+        "non que… mais"
+      ],
+      [
+        "el único que sepa",
+        "le seul qui sache"
+      ],
+      [
+        "sin que",
+        "sans que"
+      ],
+      [
+        "por temor a que",
+        "de crainte que"
+      ],
+      [
+        "habría hecho falta (lit.)",
+        "il eût fallu"
+      ],
+      [
+        "que fuera (lit.)",
+        "qu'il fût"
+      ],
+      [
+        "que tuviera (lit.)",
+        "qu'il eût"
+      ],
+      [
+        "que viniera (lit.)",
+        "qu'il vînt"
+      ],
+      [
+        "que hiciera (lit.)",
+        "qu'il fît"
+      ],
+      [
+        "no tanto… como",
+        "pas tant… que"
+      ],
+      [
+        "allí donde",
+        "là où"
+      ],
+      [
+        "mientras que",
+        "tandis que"
+      ],
+      [
+        "ciertamente",
+        "certes"
+      ],
+      [
+        "en lugar de",
+        "au lieu de"
+      ],
+      [
+        "más que",
+        "plutôt que"
+      ],
+      [
+        "en cambio",
+        "en revanche"
+      ],
+      [
+        "a la inversa",
+        "à l'inverse"
+      ],
+      [
+        "lejos de",
+        "loin de"
+      ],
+      [
+        "sin embargo",
+        "pourtant"
+      ]
+    ],
+    "related": [
+      [
+        "être",
+        "qu'il fût"
+      ],
+      [
+        "avoir",
+        "qu'il eût"
+      ],
+      [
+        "venir",
+        "qu'il vînt"
+      ],
+      [
+        "faire",
+        "qu'il fît"
+      ],
+      [
+        "pouvoir",
+        "qu'il pût"
+      ],
+      [
+        "savoir",
+        "qu'il sût"
+      ],
+      [
+        "aimer",
+        "qu'il aimât"
+      ],
+      [
+        "finir",
+        "qu'il finît"
+      ],
+      [
+        "partir",
+        "qu'il partît"
+      ],
+      [
+        "prendre",
+        "qu'il prît"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.p001",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "sentence": "Non qu'il soit méchant, mais il est maladroit."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.p002",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "sentence": "C'est le seul qui sache répondre."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.p001",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "sentence": "Il fallait qu'il partît."
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.p002",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "sentence": "Il eût fallu le dire."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.p001",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "sentence": "Ce n'est pas tant le prix que la qualité qui compte."
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.p002",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "sentence": "Là où l'on attendait un progrès, rien n'a changé."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u01.w01",
+      "prompt": "Escribe un anuncio de empleo y una carta de candidatura con subjuntivos en relativas.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u01.subjuntivo-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u01.w02",
+      "prompt": "Reescribe en francés actual un pasaje con subjuntivos literarios y explica la diferencia.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u01.subjuntivo-literario"
+      ]
+    },
+    {
+      "id": "fr-c2.u01.w03",
+      "prompt": "Contrasta dos modos de vida con conectores de oposición de nivel C2.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u01.oposicion-c2",
+        "fr-c2.u01.subjuntivo-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u01.w04",
+      "prompt": "Examen (DALF C2): texto estructurado sobre la vida en la ciudad frente a la del campo, a partir de tus lecturas.",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u01.subjuntivo-c2",
+        "fr-c2.u01.oposicion-c2",
+        "fr-c2.u01.subjuntivo-literario"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-001",
