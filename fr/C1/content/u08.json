@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u08",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c1.u08.tipos-escritos.e001",
@@ -1647,7 +1647,7 @@
       "id": "fr-c1.u08.ortografia-c1.e021",
       "conceptId": "fr-c1.u08.ortografia-c1",
       "type": "gap",
-      "prompt": "Elle était ___ étonnée.",
+      "prompt": "Elle était ___ étonnée (escríbelo).",
       "answers": [
         "tout"
       ],
