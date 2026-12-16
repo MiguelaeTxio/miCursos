@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u06",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u06.partitivos.e001",
@@ -5250,6 +5250,594 @@
       "answer": "ces",
       "why": "Plural, masculino o femenino: ces.",
       "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-001",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Je mange ___ pain.",
+      "options": [
+        "de la",
+        "de l'",
+        "des",
+        "du"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-002",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Elle boit ___ eau.",
+      "options": [
+        "du",
+        "d'",
+        "de",
+        "de l'"
+      ],
+      "answer": "de l'",
+      "why": "Delante de vocal o h muda: de l'.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-003",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Tu veux ___ salade ?",
+      "options": [
+        "de la",
+        "du",
+        "de l'",
+        "des"
+      ],
+      "answer": "de la",
+      "why": "Femenino que no se cuenta: de la.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-004",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Nous achetons ___ pommes.",
+      "options": [
+        "des",
+        "de l'",
+        "d'",
+        "du"
+      ],
+      "answer": "des",
+      "why": "Plural: des.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-005",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Il prend ___ fromage.",
+      "options": [
+        "des",
+        "du",
+        "de l'",
+        "de la"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-006",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Je bois ___ café le matin.",
+      "options": [
+        "des",
+        "de la",
+        "de",
+        "du"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-007",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Vous voulez ___ soupe ?",
+      "options": [
+        "de la",
+        "d'",
+        "de l'",
+        "de"
+      ],
+      "answer": "de la",
+      "why": "Femenino que no se cuenta: de la.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-008",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Elle mange ___ viande.",
+      "options": [
+        "des",
+        "du",
+        "de la",
+        "de"
+      ],
+      "answer": "de la",
+      "why": "Femenino que no se cuenta: de la.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-009",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "On achète ___ œufs.",
+      "options": [
+        "de",
+        "des",
+        "d'",
+        "de l'"
+      ],
+      "answer": "des",
+      "why": "Plural: des.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-010",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Je mets ___ sucre dans mon thé.",
+      "options": [
+        "d'",
+        "du",
+        "de l'",
+        "de"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-011",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Il boit ___ lait.",
+      "options": [
+        "de la",
+        "de",
+        "du",
+        "des"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-012",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Tu as ___ argent ?",
+      "options": [
+        "d'",
+        "de l'",
+        "des",
+        "de la"
+      ],
+      "answer": "de l'",
+      "why": "Delante de vocal o h muda: de l'.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-013",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Je voudrais ___ confiture.",
+      "options": [
+        "de l'",
+        "d'",
+        "de la",
+        "de"
+      ],
+      "answer": "de la",
+      "why": "Femenino que no se cuenta: de la.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-014",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Nous mangeons ___ pâtes.",
+      "options": [
+        "de",
+        "d'",
+        "des",
+        "de l'"
+      ],
+      "answer": "des",
+      "why": "Plural: des.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-015",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Il y a ___ vin sur la table.",
+      "options": [
+        "de",
+        "du",
+        "de la",
+        "de l'"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-016",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Elle met ___ huile dans la salade.",
+      "options": [
+        "d'",
+        "des",
+        "de l'",
+        "de la"
+      ],
+      "answer": "de l'",
+      "why": "Delante de vocal o h muda: de l'.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-017",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Je cherche ___ tomates.",
+      "options": [
+        "des",
+        "de l'",
+        "du",
+        "de"
+      ],
+      "answer": "des",
+      "why": "Plural: des.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-018",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Tu prends ___ thé ?",
+      "options": [
+        "d'",
+        "des",
+        "de la",
+        "du"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-019",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Ils mangent ___ poisson le vendredi.",
+      "options": [
+        "du",
+        "de l'",
+        "des",
+        "de"
+      ],
+      "answer": "du",
+      "why": "Masculino que no se cuenta: du.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-020",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Je veux ___ glace au chocolat.",
+      "options": [
+        "d'",
+        "de la",
+        "de l'",
+        "de"
+      ],
+      "answer": "de la",
+      "why": "Femenino que no se cuenta: de la.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-021",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "On achète ___ fruits au marché.",
+      "options": [
+        "des",
+        "de",
+        "de la",
+        "d'"
+      ],
+      "answer": "des",
+      "why": "Plural: des.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.partitivos.g-partitivos-022",
+      "conceptId": "fr-a2.u06.partitivos",
+      "prompt": "Il faut ___ farine pour le gâteau.",
+      "options": [
+        "de la",
+        "d'",
+        "de",
+        "de l'"
+      ],
+      "answer": "de la",
+      "why": "Femenino que no se cuenta: de la.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-001",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Un kilo ___ pommes, s'il vous plaît.",
+      "options": [
+        "de",
+        "d'",
+        "des",
+        "du"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-002",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Une bouteille ___ eau.",
+      "options": [
+        "du",
+        "de",
+        "de l'",
+        "d'"
+      ],
+      "answer": "d'",
+      "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-003",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Il y a beaucoup ___ sucre.",
+      "options": [
+        "de",
+        "de l'",
+        "du",
+        "d'"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-004",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Je voudrais un peu ___ lait.",
+      "options": [
+        "de l'",
+        "d'",
+        "de",
+        "des"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-005",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Je ne mange pas ___ viande.",
+      "options": [
+        "des",
+        "d'",
+        "de la",
+        "de"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-006",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Un paquet ___ café.",
+      "options": [
+        "des",
+        "de la",
+        "d'",
+        "de"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-007",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Une tranche ___ jambon.",
+      "options": [
+        "de",
+        "des",
+        "d'",
+        "de la"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-008",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Il y a trop ___ sel.",
+      "options": [
+        "de",
+        "d'",
+        "de la",
+        "de l'"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-009",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Elle n'a pas ___ voiture.",
+      "options": [
+        "de",
+        "de la",
+        "d'",
+        "des"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-010",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Nous avons assez ___ pain.",
+      "options": [
+        "de",
+        "du",
+        "de la",
+        "d'"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-011",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Deux cents grammes ___ fromage.",
+      "options": [
+        "de la",
+        "du",
+        "d'",
+        "de"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-012",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Un litre ___ huile.",
+      "options": [
+        "de",
+        "de l'",
+        "d'",
+        "de la"
+      ],
+      "answer": "d'",
+      "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-013",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Une boîte ___ thon.",
+      "options": [
+        "de",
+        "d'",
+        "des",
+        "de l'"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-014",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Je n'achète pas ___ pain aujourd'hui.",
+      "options": [
+        "de la",
+        "d'",
+        "de l'",
+        "de"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-015",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Nous n'avons pas ___ œufs.",
+      "options": [
+        "des",
+        "d'",
+        "de",
+        "de l'"
+      ],
+      "answer": "d'",
+      "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-016",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Un verre ___ vin rouge.",
+      "options": [
+        "des",
+        "de la",
+        "de",
+        "d'"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-017",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Combien ___ pommes voulez-vous ?",
+      "options": [
+        "de l'",
+        "d'",
+        "des",
+        "de"
+      ],
+      "answer": "de",
+      "why": "Tras una cantidad o una negación, solo de.",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-018",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Il ne boit pas ___ alcool.",
+      "options": [
+        "des",
+        "d'",
+        "de",
+        "du"
+      ],
+      "answer": "d'",
+      "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-019",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Beaucoup ___ enfants aiment le chocolat.",
+      "options": [
+        "du",
+        "de la",
+        "de",
+        "d'"
+      ],
+      "answer": "d'",
+      "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
+      "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.cantidades.g-partitivos-020",
+      "conceptId": "fr-a2.u06.cantidades",
+      "prompt": "Une douzaine ___ œufs.",
+      "options": [
+        "de",
+        "de la",
+        "d'",
+        "du"
+      ],
+      "answer": "d'",
+      "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
+      "game": "partitivos"
     }
   ]
 }
