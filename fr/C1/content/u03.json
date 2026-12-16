@@ -1,7 +1,1667 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u03",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e001",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il a insisté ___ elle a cédé.",
+      "options": [
+        {
+          "text": "à tel point qu'",
+          "correct": true
+        },
+        {
+          "text": "de peur qu'",
+          "why": "Es temor."
+        },
+        {
+          "text": "bien qu'",
+          "why": "Es concesión."
+        },
+        {
+          "text": "afin qu'",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e002",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "«À tel point que» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "La consecuencia real: indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "condicional siempre",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e003",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "La situation s'est aggravée ___ l'usine a fermé.",
+      "options": [
+        {
+          "text": "au point que",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Es fin."
+        },
+        {
+          "text": "quoique",
+          "why": "Es concesión."
+        },
+        {
+          "text": "faute que",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e004",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il a tant travaillé ___ il est tombé malade.",
+      "options": [
+        {
+          "text": "qu'",
+          "correct": true
+        },
+        {
+          "text": "que de",
+          "why": "Tant… que."
+        },
+        {
+          "text": "pour",
+          "why": "Tant… que."
+        },
+        {
+          "text": "si bien",
+          "why": "Sobra con tant."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e005",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il pleuvait, ___ le match a été annulé.",
+      "options": [
+        {
+          "text": "si bien que",
+          "correct": true
+        },
+        {
+          "text": "bien que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "pour que",
+          "why": "Es fin."
+        },
+        {
+          "text": "afin que",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e006",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "«Tant et si bien que» expresa…",
+      "options": [
+        {
+          "text": "una consecuencia acumulada",
+          "correct": true
+        },
+        {
+          "text": "una concesión",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "una causa",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "una finalidad",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e007",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il parle ___ vite qu'on ne le comprend pas.",
+      "options": [
+        {
+          "text": "si",
+          "correct": true
+        },
+        {
+          "text": "tant",
+          "why": "Ante adjetivo/adverbio: si."
+        },
+        {
+          "text": "tel",
+          "why": "Va con sustantivo."
+        },
+        {
+          "text": "autant",
+          "why": "Es comparación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e008",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il a ___ de travail qu'il ne dort plus.",
+      "options": [
+        {
+          "text": "tant",
+          "correct": true
+        },
+        {
+          "text": "si",
+          "why": "Ante sustantivo: tant de."
+        },
+        {
+          "text": "tel",
+          "why": "Tel va sin de."
+        },
+        {
+          "text": "trop",
+          "why": "Trop… pour."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e009",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il fait une ___ chaleur qu'on ne peut pas sortir.",
+      "options": [
+        {
+          "text": "telle",
+          "correct": true
+        },
+        {
+          "text": "tel",
+          "why": "Concuerda: telle chaleur."
+        },
+        {
+          "text": "si",
+          "why": "Ante sustantivo: tel."
+        },
+        {
+          "text": "tant",
+          "why": "Tant de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e010",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "choice",
+      "prompt": "Il est trop fatigué ___ conduire.",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Trop… pour."
+        },
+        {
+          "text": "de",
+          "why": "Trop… pour."
+        },
+        {
+          "text": "à",
+          "why": "Trop… pour."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e001",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "___ intelligent qu'il soit, il a tort.",
+      "options": [
+        {
+          "text": "Si",
+          "correct": true
+        },
+        {
+          "text": "Tant",
+          "why": "Si… que + subjuntivo."
+        },
+        {
+          "text": "Tel",
+          "why": "Si… que."
+        },
+        {
+          "text": "Bien",
+          "why": "Si… que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e002",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "Quoi que tu ___, fais-le bien.",
+      "options": [
+        {
+          "text": "fasses",
+          "correct": true
+        },
+        {
+          "text": "fais",
+          "why": "Quoi que + subjuntivo."
+        },
+        {
+          "text": "feras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "ferais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e003",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "___ que soient les difficultés, continue.",
+      "options": [
+        {
+          "text": "Quelles",
+          "correct": true
+        },
+        {
+          "text": "Quoi",
+          "why": "Ante être + sustantivo: quel que."
+        },
+        {
+          "text": "Quels",
+          "why": "Concuerda con difficultés."
+        },
+        {
+          "text": "Quel",
+          "why": "Concuerda en plural femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e004",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "«Quoique» (una palabra) significa…",
+      "options": [
+        {
+          "text": "aunque",
+          "correct": true
+        },
+        {
+          "text": "lo que sea",
+          "why": "Eso es quoi que."
+        },
+        {
+          "text": "porque",
+          "why": "Es parce que."
+        },
+        {
+          "text": "para que",
+          "why": "Es pour que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e005",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "«Quoi que» (dos palabras) significa…",
+      "options": [
+        {
+          "text": "lo que sea que",
+          "correct": true
+        },
+        {
+          "text": "aunque",
+          "why": "Eso es quoique."
+        },
+        {
+          "text": "porque",
+          "why": "Es parce que."
+        },
+        {
+          "text": "cuando",
+          "why": "Es quand."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e006",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "Où que tu ___, je te retrouverai.",
+      "options": [
+        {
+          "text": "ailles",
+          "correct": true
+        },
+        {
+          "text": "vas",
+          "why": "Où que + subjuntivo."
+        },
+        {
+          "text": "iras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "irais",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e007",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "Qui que vous ___, vous devez attendre.",
+      "options": [
+        {
+          "text": "soyez",
+          "correct": true
+        },
+        {
+          "text": "êtes",
+          "why": "Qui que + subjuntivo."
+        },
+        {
+          "text": "serez",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "seriez",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e008",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "C'est un bon film, encore qu'il ___ un peu long.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Encore que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e009",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "«Encore que» significa…",
+      "options": [
+        {
+          "text": "si bien / aunque",
+          "correct": true
+        },
+        {
+          "text": "todavía que",
+          "why": "Es concesión."
+        },
+        {
+          "text": "otra vez",
+          "why": "Es encore solo."
+        },
+        {
+          "text": "para que",
+          "why": "Es pour que."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e010",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "choice",
+      "prompt": "«Avoir beau» + infinitivo expresa…",
+      "options": [
+        {
+          "text": "concesión: por más que",
+          "correct": true
+        },
+        {
+          "text": "belleza",
+          "why": "Es por más que."
+        },
+        {
+          "text": "causa",
+          "why": "Es concesión."
+        },
+        {
+          "text": "fin",
+          "why": "Es concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e001",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "Para interrumpir con cortesía:",
+      "options": [
+        {
+          "text": "Je me permets de vous interrompre.",
+          "correct": true
+        },
+        {
+          "text": "Taisez-vous !",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Stop !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Vous dites n'importe quoi.",
+          "why": "Es grosero."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e002",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "Para discrepar con cortesía:",
+      "options": [
+        {
+          "text": "Vous me permettrez de ne pas partager cet avis.",
+          "correct": true
+        },
+        {
+          "text": "Vous avez tort, c'est tout.",
+          "why": "Es brusco."
+        },
+        {
+          "text": "N'importe quoi !",
+          "why": "Es grosero."
+        },
+        {
+          "text": "C'est nul.",
+          "why": "Es grosero."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e003",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "«J'entends bien, mais…» sirve para…",
+      "options": [
+        {
+          "text": "reconocer el argumento y objetar",
+          "correct": true
+        },
+        {
+          "text": "decir que se oye bien",
+          "why": "Es una fórmula de debate."
+        },
+        {
+          "text": "aceptar del todo",
+          "why": "Objeta."
+        },
+        {
+          "text": "pedir que repitan",
+          "why": "Objeta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e004",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "«Sans vouloir vous contredire» introduce…",
+      "options": [
+        {
+          "text": "una objeción cortés",
+          "correct": true
+        },
+        {
+          "text": "un acuerdo total",
+          "why": "Objeta."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Objeta."
+        },
+        {
+          "text": "una conclusión",
+          "why": "Objeta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e005",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "Para pedir la palabra:",
+      "options": [
+        {
+          "text": "Si vous me permettez d'ajouter un mot…",
+          "correct": true
+        },
+        {
+          "text": "À moi !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Laissez-moi parler !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Chut !",
+          "why": "Es grosero."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e006",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "Para volver a dar la palabra:",
+      "options": [
+        {
+          "text": "Je vous laisse poursuivre.",
+          "correct": true
+        },
+        {
+          "text": "Arrêtez.",
+          "why": "La quita."
+        },
+        {
+          "text": "C'est fini.",
+          "why": "La quita."
+        },
+        {
+          "text": "Passons.",
+          "why": "Cambia de tema."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e007",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "Para reformular la idea del otro:",
+      "options": [
+        {
+          "text": "Si je vous comprends bien, vous dites que…",
+          "correct": true
+        },
+        {
+          "text": "Vous ne dites rien.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Je ne vous écoute pas.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Quoi ?",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e008",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "«Permettez-moi d'insister» sirve para…",
+      "options": [
+        {
+          "text": "mantener el argumento",
+          "correct": true
+        },
+        {
+          "text": "ceder",
+          "why": "Mantiene."
+        },
+        {
+          "text": "callar",
+          "why": "Mantiene."
+        },
+        {
+          "text": "despedirse",
+          "why": "Mantiene."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e009",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "Para conceder un punto:",
+      "options": [
+        {
+          "text": "Je vous l'accorde, mais…",
+          "correct": true
+        },
+        {
+          "text": "Jamais de la vie.",
+          "why": "Rechaza."
+        },
+        {
+          "text": "Absolument pas.",
+          "why": "Rechaza."
+        },
+        {
+          "text": "C'est faux.",
+          "why": "Rechaza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.debate.e010",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "choice",
+      "prompt": "«Vous faites fausse route» significa…",
+      "options": [
+        {
+          "text": "se equivoca usted",
+          "correct": true
+        },
+        {
+          "text": "va por buen camino",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "se ha perdido en la calle",
+          "why": "Es figurado."
+        },
+        {
+          "text": "tiene prisa",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e011",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "À tel ___ que…",
+      "answers": [
+        "point"
+      ],
+      "explanation": "À tel point que."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e012",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Au ___ que…",
+      "answers": [
+        "point"
+      ],
+      "explanation": "Au point que."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e013",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Si ___ que (de modo que)…",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "Si bien que."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e014",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Tant et si ___ que…",
+      "answers": [
+        "bien"
+      ],
+      "explanation": "Tant et si bien que."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e015",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Il est ___ fatigué qu'il dort (tan).",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Si… que."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e016",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Il a ___ de dettes qu'il vend tout.",
+      "answers": [
+        "tant"
+      ],
+      "explanation": "Tant de."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e017",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Une ___ colère qu'il a crié (tal).",
+      "answers": [
+        "telle"
+      ],
+      "explanation": "Telle."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e018",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Trop jeune ___ voter.",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Trop… pour."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e019",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "De façon ___ réussir.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "De façon à."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.e020",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "type": "gap",
+      "prompt": "Assez riche ___ voyager.",
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Assez… pour."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e011",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Si riche qu'il ___ (être)…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e012",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Quoi que tu ___ (dire)…",
+      "answers": [
+        "dises"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e013",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Quel que ___ le prix…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Quel que soit."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e014",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Quelle que soit la ___ (respuesta)…",
+      "answers": [
+        "réponse"
+      ],
+      "explanation": "La réponse."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e015",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Où que vous ___ (aller)…",
+      "answers": [
+        "alliez"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e016",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Qui que tu ___ (être)…",
+      "answers": [
+        "sois"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e017",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Encore qu'il ___ (avoir) raison…",
+      "answers": [
+        "ait"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e018",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "J'ai ___ essayer, rien ne marche.",
+      "answers": [
+        "beau"
+      ],
+      "explanation": "Avoir beau."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e019",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "___ (aunque) malade, il est venu.",
+      "answers": [
+        "Quoique",
+        "Bien que"
+      ],
+      "explanation": "Quoique / bien que."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.e020",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "type": "gap",
+      "prompt": "Si ___ (poco) que ce soit…",
+      "answers": [
+        "peu"
+      ],
+      "explanation": "Si peu que."
+    },
+    {
+      "id": "fr-c1.u03.debate.e011",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Je me ___ de vous interrompre.",
+      "answers": [
+        "permets"
+      ],
+      "explanation": "Je me permets."
+    },
+    {
+      "id": "fr-c1.u03.debate.e012",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Vous me ___ de ne pas partager cet avis.",
+      "answers": [
+        "permettrez"
+      ],
+      "explanation": "Vous me permettrez."
+    },
+    {
+      "id": "fr-c1.u03.debate.e013",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "J'___ bien, mais…",
+      "answers": [
+        "entends"
+      ],
+      "explanation": "J'entends bien."
+    },
+    {
+      "id": "fr-c1.u03.debate.e014",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Sans vouloir vous ___…",
+      "answers": [
+        "contredire"
+      ],
+      "explanation": "Sans vouloir vous contredire."
+    },
+    {
+      "id": "fr-c1.u03.debate.e015",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Je vous l'___, mais…",
+      "answers": [
+        "accorde"
+      ],
+      "explanation": "Je vous l'accorde."
+    },
+    {
+      "id": "fr-c1.u03.debate.e016",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Permettez-moi d'___.",
+      "answers": [
+        "insister"
+      ],
+      "explanation": "Permettez-moi d'insister."
+    },
+    {
+      "id": "fr-c1.u03.debate.e017",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Vous faites fausse ___.",
+      "answers": [
+        "route"
+      ],
+      "explanation": "Vous faites fausse route."
+    },
+    {
+      "id": "fr-c1.u03.debate.e018",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Je vous laisse ___ (continuar).",
+      "answers": [
+        "poursuivre"
+      ],
+      "explanation": "Je vous laisse poursuivre."
+    },
+    {
+      "id": "fr-c1.u03.debate.e019",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Si je vous ___ bien…",
+      "answers": [
+        "comprends"
+      ],
+      "explanation": "Si je vous comprends bien."
+    },
+    {
+      "id": "fr-c1.u03.debate.e020",
+      "conceptId": "fr-c1.u03.debate",
+      "type": "gap",
+      "prompt": "Prendre la ___ (la palabra).",
+      "answers": [
+        "parole"
+      ],
+      "explanation": "Prendre la parole."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c1.u03.l01",
+      "kind": "listening",
+      "title": "Débat télévisé",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je me permets de vous interrompre : les chiffres que vous citez datent de dix ans."
+        },
+        {
+          "speaker": "B",
+          "text": "Je vous l'accorde, mais la tendance n'a pas changé."
+        },
+        {
+          "speaker": "A",
+          "text": "Sans vouloir vous contredire, le chômage a baissé à tel point que certaines entreprises ne trouvent plus de candidats."
+        },
+        {
+          "speaker": "B",
+          "text": "Quelle que soit la baisse, les emplois restent précaires. Permettez-moi d'insister sur ce point."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u03.l01.q1",
+          "conceptId": "fr-c1.u03.debate",
+          "prompt": "Pourquoi A interrompt-il B ?",
+          "options": [
+            {
+              "text": "Ses chiffres sont anciens",
+              "correct": true
+            },
+            {
+              "text": "Il a fini de parler",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est impoli",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il change de sujet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.l01.q2",
+          "conceptId": "fr-c1.u03.debate",
+          "prompt": "Que concède B ?",
+          "options": [
+            {
+              "text": "Que les chiffres sont anciens",
+              "correct": true
+            },
+            {
+              "text": "Qu'il a tort sur tout",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que le chômage a monté",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.l01.q3",
+          "conceptId": "fr-c1.u03.consecuencia-c1",
+          "prompt": "Quelle conséquence de la baisse du chômage cite A ?",
+          "options": [
+            {
+              "text": "Des entreprises ne trouvent plus de candidats",
+              "correct": true
+            },
+            {
+              "text": "Les salaires baissent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les usines ferment",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les impôts montent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.l01.q4",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Sur quoi B insiste-t-il ?",
+          "options": [
+            {
+              "text": "La précarité des emplois",
+              "correct": true
+            },
+            {
+              "text": "Les vieux chiffres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La croissance",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.l02",
+      "kind": "listening",
+      "title": "Un projet difficile",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "J'ai beau relire le rapport, je n'y comprends rien."
+        },
+        {
+          "speaker": "B",
+          "text": "Il est si mal écrit que personne ne s'y retrouve."
+        },
+        {
+          "speaker": "A",
+          "text": "Quoi qu'on en dise, il faudra le réécrire."
+        },
+        {
+          "speaker": "B",
+          "text": "Encore qu'il y ait de bonnes idées dedans. Gardons l'essentiel."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u03.l02.q1",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Que dit A du rapport ?",
+          "options": [
+            {
+              "text": "Il n'y comprend rien malgré ses efforts",
+              "correct": true
+            },
+            {
+              "text": "Il le trouve parfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne l'a pas lu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il l'a écrit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.l02.q2",
+          "conceptId": "fr-c1.u03.consecuencia-c1",
+          "prompt": "Pourquoi personne ne s'y retrouve ?",
+          "options": [
+            {
+              "text": "Il est très mal écrit",
+              "correct": true
+            },
+            {
+              "text": "Il est trop court",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est en anglais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est perdu",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.l02.q3",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Que faudra-t-il faire selon A ?",
+          "options": [
+            {
+              "text": "Le réécrire",
+              "correct": true
+            },
+            {
+              "text": "Le publier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le jeter",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le traduire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.l02.q4",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Quelle nuance apporte B ?",
+          "options": [
+            {
+              "text": "Il y a de bonnes idées",
+              "correct": true
+            },
+            {
+              "text": "Tout est faux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faut tout jeter",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faut le publier tel quel",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.r01",
+      "kind": "reading",
+      "title": "La crise du logement",
+      "text": "Les loyers ont tellement augmenté que de nombreux jeunes renoncent à vivre en centre-ville. Si ambitieuses qu'elles soient, les mesures prises par les mairies restent insuffisantes, encore que certaines aient porté leurs fruits. Quoi qu'on fasse, la solution passera par la construction de logements sociaux, faute de quoi la ville se vide de ses habitants les plus modestes.",
+      "questions": [
+        {
+          "id": "fr-c1.u03.r01.q1",
+          "conceptId": "fr-c1.u03.consecuencia-c1",
+          "prompt": "Quelle conséquence de la hausse des loyers ?",
+          "options": [
+            {
+              "text": "Des jeunes renoncent au centre-ville",
+              "correct": true
+            },
+            {
+              "text": "Les jeunes achètent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les loyers baissent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les mairies ferment",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.r01.q2",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Que dit le texte des mesures des mairies ?",
+          "options": [
+            {
+              "text": "Elles sont insuffisantes malgré leur ambition",
+              "correct": true
+            },
+            {
+              "text": "Elles sont parfaites",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles n'existent pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont trop chères",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.r01.q3",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Quelle nuance apporte « encore que » ?",
+          "options": [
+            {
+              "text": "Certaines mesures ont réussi",
+              "correct": true
+            },
+            {
+              "text": "Aucune n'a réussi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont nouvelles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont illégales",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.r01.q4",
+          "conceptId": "fr-c1.u03.consecuencia-c1",
+          "prompt": "Que se passera-t-il sans logements sociaux ?",
+          "options": [
+            {
+              "text": "La ville perdra ses habitants modestes",
+              "correct": true
+            },
+            {
+              "text": "Les loyers baisseront",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La ville grandira",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u03.r02",
+      "kind": "reading",
+      "title": "L'art du débat",
+      "text": "Un bon débatteur ne coupe pas la parole : il se permet d'interrompre. Il ne dit pas « vous avez tort », mais « vous me permettrez de ne pas partager cet avis ». Il sait concéder un point pour mieux défendre l'essentiel : « je vous l'accorde, mais… ». Ces formules ne sont pas de simples politesses ; elles permettent de garder un échange serein, si vif que soit le désaccord.",
+      "questions": [
+        {
+          "id": "fr-c1.u03.r02.q1",
+          "conceptId": "fr-c1.u03.debate",
+          "prompt": "Comment le bon débatteur interrompt-il ?",
+          "options": [
+            {
+              "text": "Avec une formule polie",
+              "correct": true
+            },
+            {
+              "text": "En criant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il n'interrompt jamais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En partant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.r02.q2",
+          "conceptId": "fr-c1.u03.debate",
+          "prompt": "Que fait-il pour défendre l'essentiel ?",
+          "options": [
+            {
+              "text": "Il concède un point",
+              "correct": true
+            },
+            {
+              "text": "Il insulte",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il se tait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il change de sujet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.r02.q3",
+          "conceptId": "fr-c1.u03.debate",
+          "prompt": "Selon le texte, ces formules sont…",
+          "options": [
+            {
+              "text": "plus que des politesses",
+              "correct": true
+            },
+            {
+              "text": "inutiles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "ridicules",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "interdites",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u03.r02.q4",
+          "conceptId": "fr-c1.u03.concesion-c1",
+          "prompt": "Que permet de garder « si vif que soit le désaccord » ?",
+          "options": [
+            {
+              "text": "Un échange serein",
+              "correct": true
+            },
+            {
+              "text": "Le silence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La victoire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le temps",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "hasta tal punto que",
+        "à tel point que"
+      ],
+      [
+        "hasta el punto de que",
+        "au point que"
+      ],
+      [
+        "de modo que",
+        "si bien que"
+      ],
+      [
+        "tanto que",
+        "tant que"
+      ],
+      [
+        "tan… que",
+        "si… que"
+      ],
+      [
+        "demasiado… para",
+        "trop… pour"
+      ],
+      [
+        "por rico que sea",
+        "si riche qu'il soit"
+      ],
+      [
+        "lo que sea que",
+        "quoi que"
+      ],
+      [
+        "aunque",
+        "quoique"
+      ],
+      [
+        "dondequiera que",
+        "où que"
+      ],
+      [
+        "quienquiera que",
+        "qui que"
+      ],
+      [
+        "si bien",
+        "encore que"
+      ],
+      [
+        "por más que",
+        "avoir beau"
+      ],
+      [
+        "le concedo",
+        "je vous l'accorde"
+      ],
+      [
+        "interrumpir",
+        "interrompre"
+      ],
+      [
+        "contradecir",
+        "contredire"
+      ],
+      [
+        "insistir",
+        "insister"
+      ],
+      [
+        "se equivoca",
+        "vous faites fausse route"
+      ],
+      [
+        "la palabra (turno)",
+        "la parole"
+      ],
+      [
+        "el desacuerdo",
+        "le désaccord"
+      ]
+    ],
+    "related": [
+      [
+        "interrompre",
+        "l'interruption"
+      ],
+      [
+        "contredire",
+        "la contradiction"
+      ],
+      [
+        "accorder",
+        "l'accord"
+      ],
+      [
+        "insister",
+        "l'insistance"
+      ],
+      [
+        "conséquent",
+        "la conséquence"
+      ],
+      [
+        "concéder",
+        "la concession"
+      ],
+      [
+        "débattre",
+        "le débat"
+      ],
+      [
+        "objecter",
+        "l'objection"
+      ],
+      [
+        "réfuter",
+        "la réfutation"
+      ],
+      [
+        "désapprouver",
+        "la désapprobation"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c1.u03.consecuencia-c1.p001",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "sentence": "Il a insisté à tel point qu'elle a cédé."
+    },
+    {
+      "id": "fr-c1.u03.consecuencia-c1.p002",
+      "conceptId": "fr-c1.u03.consecuencia-c1",
+      "sentence": "Il parle si vite qu'on ne le comprend pas."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.p001",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "sentence": "Si intelligent qu'il soit, il a tort."
+    },
+    {
+      "id": "fr-c1.u03.concesion-c1.p002",
+      "conceptId": "fr-c1.u03.concesion-c1",
+      "sentence": "Quoi que tu fasses, fais-le bien."
+    },
+    {
+      "id": "fr-c1.u03.debate.p001",
+      "conceptId": "fr-c1.u03.debate",
+      "sentence": "Sans vouloir vous contredire, les chiffres disent autre chose."
+    },
+    {
+      "id": "fr-c1.u03.debate.p002",
+      "conceptId": "fr-c1.u03.debate",
+      "sentence": "Je vous l'accorde, mais ce n'est pas le sujet."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c1.u03.w01",
+      "prompt": "Explica las consecuencias de un problema social con conectores de consecuencia intensa.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u03.consecuencia-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u03.w02",
+      "prompt": "Defiende una postura concediendo los argumentos contrarios.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u03.concesion-c1",
+        "fr-c1.u03.debate"
+      ]
+    },
+    {
+      "id": "fr-c1.u03.w03",
+      "prompt": "Escribe el guion de un debate cortés entre dos personas que no están de acuerdo.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u03.debate",
+        "fr-c1.u03.concesion-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u03.w04",
+      "prompt": "Examen: ensayo sobre la crisis de la vivienda con consecuencias, concesiones y refutación.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c1.u03.consecuencia-c1",
+        "fr-c1.u03.concesion-c1",
+        "fr-c1.u03.debate"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c1.u03.consecuencia-c1.g-concesion-001",
