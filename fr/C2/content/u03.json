@@ -1,7 +1,2008 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u03",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u03.frase-nominal.e001",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Grève générale demain dans les transports.» es…",
+      "options": [
+        {
+          "text": "una frase nominal",
+          "correct": true
+        },
+        {
+          "text": "una frase con verbo",
+          "why": "No tiene verbo."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es titular."
+        },
+        {
+          "text": "una orden",
+          "why": "Es titular."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e002",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "La frase nominal es típica de…",
+      "options": [
+        {
+          "text": "titulares y notas",
+          "correct": true
+        },
+        {
+          "text": "conversaciones largas",
+          "why": "Es de titulares."
+        },
+        {
+          "text": "cartas de amor",
+          "why": "Es de titulares."
+        },
+        {
+          "text": "contratos",
+          "why": "Es de titulares."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e003",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Il y a une grève générale demain» en titular:",
+      "options": [
+        {
+          "text": "Grève générale demain",
+          "correct": true
+        },
+        {
+          "text": "Il grève demain",
+          "why": "No existe."
+        },
+        {
+          "text": "Demain on grève",
+          "why": "Es oral."
+        },
+        {
+          "text": "Grever général",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e004",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Nuit noire. Pas un bruit.» produce un efecto de…",
+      "options": [
+        {
+          "text": "tensión y concisión",
+          "correct": true
+        },
+        {
+          "text": "humor",
+          "why": "Es tensión."
+        },
+        {
+          "text": "confusión gramatical",
+          "why": "Es estilo."
+        },
+        {
+          "text": "lentitud",
+          "why": "Es concisión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e005",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Le président démissionne» en titular nominal:",
+      "options": [
+        {
+          "text": "Démission du président",
+          "correct": true
+        },
+        {
+          "text": "Président démissionné",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "Démissionner président",
+          "why": "No es nominal."
+        },
+        {
+          "text": "La démission présidentielle de",
+          "why": "Incompleto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e006",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Les prix augmentent fortement» en titular:",
+      "options": [
+        {
+          "text": "Forte hausse des prix",
+          "correct": true
+        },
+        {
+          "text": "Prix forts haussent",
+          "why": "No existe."
+        },
+        {
+          "text": "Hausser fort prix",
+          "why": "No existe."
+        },
+        {
+          "text": "Haute prix",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e007",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Silence total dans la salle.» Falta…",
+      "options": [
+        {
+          "text": "el verbo",
+          "correct": true
+        },
+        {
+          "text": "el sujeto solo",
+          "why": "Falta el verbo."
+        },
+        {
+          "text": "el adjetivo",
+          "why": "Lo tiene."
+        },
+        {
+          "text": "nada",
+          "why": "Falta el verbo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e008",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«On a arrêté le suspect» en titular:",
+      "options": [
+        {
+          "text": "Arrestation du suspect",
+          "correct": true
+        },
+        {
+          "text": "Arrêter le suspect",
+          "why": "No es nominal."
+        },
+        {
+          "text": "Suspect arrêtant",
+          "why": "No existe."
+        },
+        {
+          "text": "L'arrêt du suspect",
+          "why": "Arrêt es parada."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e009",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Interdiction de fumer.» es…",
+      "options": [
+        {
+          "text": "una frase nominal de aviso",
+          "correct": true
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es aviso."
+        },
+        {
+          "text": "un error",
+          "why": "Es correcta."
+        },
+        {
+          "text": "una frase familiar",
+          "why": "Es formal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e010",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "choice",
+      "prompt": "«Les négociations ont échoué» en titular:",
+      "options": [
+        {
+          "text": "Échec des négociations",
+          "correct": true
+        },
+        {
+          "text": "Échouer négociations",
+          "why": "No es nominal."
+        },
+        {
+          "text": "Négociations échouant",
+          "why": "No existe."
+        },
+        {
+          "text": "Écho des négociations",
+          "why": "Écho es eco."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e001",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "Arrivé à la gare, ___.",
+      "options": [
+        {
+          "text": "il comprit son erreur",
+          "correct": true
+        },
+        {
+          "text": "son erreur lui apparut",
+          "why": "El sujeto debe ser el que llega."
+        },
+        {
+          "text": "on lui expliqua tout",
+          "why": "Sujeto distinto."
+        },
+        {
+          "text": "la nuit tomba",
+          "why": "La noche no llega a la estación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e002",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        {
+          "text": "Fatigué, il s'est couché tôt.",
+          "correct": true
+        },
+        {
+          "text": "Fatigué, la soirée a fini tôt.",
+          "why": "La soirée no está cansada."
+        },
+        {
+          "text": "Fatigué, le lit l'attendait.",
+          "why": "El lit no está cansado."
+        },
+        {
+          "text": "Fatigué, on lui a dit de dormir.",
+          "why": "Sujeto distinto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e003",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Tout en reconnaissant ses torts, il refusa…» expresa…",
+      "options": [
+        {
+          "text": "concesión",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Tout en… aquí concede."
+        },
+        {
+          "text": "fin",
+          "why": "Concesión."
+        },
+        {
+          "text": "condición",
+          "why": "Concesión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e004",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Ayant terminé, il sortit» expresa…",
+      "options": [
+        {
+          "text": "anterioridad",
+          "correct": true
+        },
+        {
+          "text": "simultaneidad",
+          "why": "Ayant + participio: anterior."
+        },
+        {
+          "text": "futuro",
+          "why": "Anterioridad."
+        },
+        {
+          "text": "hipótesis",
+          "why": "Anterioridad."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e005",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Étant malade, il n'est pas venu» expresa…",
+      "options": [
+        {
+          "text": "causa",
+          "correct": true
+        },
+        {
+          "text": "concesión",
+          "why": "Causa."
+        },
+        {
+          "text": "tiempo",
+          "why": "Causa."
+        },
+        {
+          "text": "fin",
+          "why": "Causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e006",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "Error típico del participio desprendido:",
+      "options": [
+        {
+          "text": "que su sujeto no sea el de la principal",
+          "correct": true
+        },
+        {
+          "text": "ponerlo al principio",
+          "why": "Es correcto."
+        },
+        {
+          "text": "usar ayant",
+          "why": "Es correcto."
+        },
+        {
+          "text": "usar una coma",
+          "why": "Es correcto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e007",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Partis tôt, ils arrivèrent à l'heure.» Partis concuerda con…",
+      "options": [
+        {
+          "text": "ils",
+          "correct": true
+        },
+        {
+          "text": "tôt",
+          "why": "Es adverbio."
+        },
+        {
+          "text": "l'heure",
+          "why": "Concuerda con el sujeto."
+        },
+        {
+          "text": "nada",
+          "why": "Concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e008",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Une fois la décision prise, …» es…",
+      "options": [
+        {
+          "text": "una construcción absoluta",
+          "correct": true
+        },
+        {
+          "text": "una frase sin sentido",
+          "why": "Es construcción absoluta."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es absoluta."
+        },
+        {
+          "text": "una pasiva completa",
+          "why": "Es absoluta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e009",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "«Le repas terminé, chacun rentra chez soi.» significa…",
+      "options": [
+        {
+          "text": "una vez terminada la comida…",
+          "correct": true
+        },
+        {
+          "text": "la comida terminó a todos",
+          "why": "Es absoluta."
+        },
+        {
+          "text": "la comida estaba sin terminar",
+          "why": "Terminada."
+        },
+        {
+          "text": "antes de la comida",
+          "why": "Después."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e010",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "choice",
+      "prompt": "Né en Bretagne, ___.",
+      "options": [
+        {
+          "text": "il aimait la mer",
+          "correct": true
+        },
+        {
+          "text": "la mer lui plaisait",
+          "why": "El sujeto debe ser el nacido."
+        },
+        {
+          "text": "ses parents y vivaient",
+          "why": "Sujeto distinto."
+        },
+        {
+          "text": "le climat lui convenait",
+          "why": "Sujeto distinto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e001",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Nous voulons la justice, nous voulons la liberté, nous voulons la paix.» La figura es…",
+      "options": [
+        {
+          "text": "la anáfora",
+          "correct": true
+        },
+        {
+          "text": "la litote",
+          "why": "Es repetición."
+        },
+        {
+          "text": "la metáfora",
+          "why": "Es repetición."
+        },
+        {
+          "text": "el oxímoron",
+          "why": "Es repetición."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e002",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "El paralelismo consiste en…",
+      "options": [
+        {
+          "text": "repetir una misma estructura",
+          "correct": true
+        },
+        {
+          "text": "contradecirse",
+          "why": "Repite estructura."
+        },
+        {
+          "text": "exagerar",
+          "why": "Es hipérbole."
+        },
+        {
+          "text": "atenuar",
+          "why": "Es litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e003",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "La anáfora sirve para…",
+      "options": [
+        {
+          "text": "dar fuerza al discurso",
+          "correct": true
+        },
+        {
+          "text": "aburrir",
+          "why": "Da fuerza."
+        },
+        {
+          "text": "esconder la idea",
+          "why": "Da fuerza."
+        },
+        {
+          "text": "abreviar",
+          "why": "Da fuerza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e004",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "La enumeración en tres tiempos (ritmo ternario)…",
+      "options": [
+        {
+          "text": "da sensación de plenitud",
+          "correct": true
+        },
+        {
+          "text": "es un error",
+          "why": "Es un recurso."
+        },
+        {
+          "text": "solo vale en poesía",
+          "why": "Vale en discursos."
+        },
+        {
+          "text": "debilita",
+          "why": "Refuerza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e005",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Ni oubli, ni pardon» es…",
+      "options": [
+        {
+          "text": "un paralelismo",
+          "correct": true
+        },
+        {
+          "text": "una metáfora",
+          "why": "Es paralelismo."
+        },
+        {
+          "text": "una litote",
+          "why": "Es paralelismo."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es paralelismo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e006",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Plus on lit, plus on comprend» es…",
+      "options": [
+        {
+          "text": "un paralelismo comparativo",
+          "correct": true
+        },
+        {
+          "text": "un error",
+          "why": "Es correcto."
+        },
+        {
+          "text": "una anáfora pura",
+          "why": "Es paralelismo."
+        },
+        {
+          "text": "una cita",
+          "why": "Es paralelismo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e007",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "La epífora repite…",
+      "options": [
+        {
+          "text": "al final de las frases",
+          "correct": true
+        },
+        {
+          "text": "al principio",
+          "why": "Eso es la anáfora."
+        },
+        {
+          "text": "en medio",
+          "why": "Al final."
+        },
+        {
+          "text": "nada",
+          "why": "Repite al final."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e008",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "El quiasmo invierte…",
+      "options": [
+        {
+          "text": "el orden en dos segmentos (AB / BA)",
+          "correct": true
+        },
+        {
+          "text": "el sentido",
+          "why": "Invierte el orden."
+        },
+        {
+          "text": "las letras",
+          "why": "El orden."
+        },
+        {
+          "text": "el tiempo verbal",
+          "why": "El orden."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e009",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "«Il faut manger pour vivre et non vivre pour manger» es…",
+      "options": [
+        {
+          "text": "un quiasmo",
+          "correct": true
+        },
+        {
+          "text": "una anáfora",
+          "why": "Es quiasmo."
+        },
+        {
+          "text": "una litote",
+          "why": "Es quiasmo."
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Es quiasmo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e010",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "choice",
+      "prompt": "Abusar de la anáfora…",
+      "options": [
+        {
+          "text": "puede resultar pesado",
+          "correct": true
+        },
+        {
+          "text": "siempre embellece",
+          "why": "Se dosifica."
+        },
+        {
+          "text": "es obligatorio",
+          "why": "Se dosifica."
+        },
+        {
+          "text": "es incorrecto",
+          "why": "Es correcto pero pesado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e001",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Elle s'est vu ___ un poste à Paris.",
+      "options": [
+        {
+          "text": "proposer",
+          "correct": true
+        },
+        {
+          "text": "proposé",
+          "why": "Se voir + infinitivo."
+        },
+        {
+          "text": "proposée",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "proposant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e002",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Il s'est vu refuser l'entrée» significa…",
+      "options": [
+        {
+          "text": "le negaron la entrada",
+          "correct": true
+        },
+        {
+          "text": "se vio negando la entrada",
+          "why": "Él sufre la acción."
+        },
+        {
+          "text": "vio que se negaba",
+          "why": "Él sufre la acción."
+        },
+        {
+          "text": "se negó a entrar",
+          "why": "Él sufre la acción."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e003",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«La décision a été prise hier» es pasiva con…",
+      "options": [
+        {
+          "text": "agente implícito",
+          "correct": true
+        },
+        {
+          "text": "agente explícito",
+          "why": "No dice quién."
+        },
+        {
+          "text": "verbo pronominal",
+          "why": "Es être + participio."
+        },
+        {
+          "text": "se faire",
+          "why": "Es être."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e004",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Il s'est fait voler son portefeuille» significa…",
+      "options": [
+        {
+          "text": "le robaron la cartera",
+          "correct": true
+        },
+        {
+          "text": "robó una cartera",
+          "why": "Él sufre."
+        },
+        {
+          "text": "se robó a sí mismo",
+          "why": "Él sufre."
+        },
+        {
+          "text": "hizo que alguien robara",
+          "why": "Aquí sufre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e005",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Pasiva pronominal: «Ce vin se boit frais» significa…",
+      "options": [
+        {
+          "text": "este vino se bebe fresco",
+          "correct": true
+        },
+        {
+          "text": "este vino se bebe solo",
+          "why": "Es pasiva."
+        },
+        {
+          "text": "este vino bebe",
+          "why": "Es pasiva."
+        },
+        {
+          "text": "este vino está fresco",
+          "why": "Es pasiva."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e006",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "Elles se sont vu ___ le prix.",
+      "options": [
+        {
+          "text": "remettre",
+          "correct": true
+        },
+        {
+          "text": "remis",
+          "why": "Se voir + infinitivo."
+        },
+        {
+          "text": "remises",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "remettant",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e007",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "La pasiva con agente implícito sirve para…",
+      "options": [
+        {
+          "text": "no decir quién actúa",
+          "correct": true
+        },
+        {
+          "text": "insistir en el agente",
+          "why": "Lo oculta."
+        },
+        {
+          "text": "expresar futuro",
+          "why": "Oculta."
+        },
+        {
+          "text": "dar órdenes",
+          "why": "Oculta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e008",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Les résultats seront publiés demain» es…",
+      "options": [
+        {
+          "text": "pasiva de futuro",
+          "correct": true
+        },
+        {
+          "text": "activa",
+          "why": "Être + participio."
+        },
+        {
+          "text": "condicional",
+          "why": "Es futuro."
+        },
+        {
+          "text": "pronominal",
+          "why": "Es être."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e009",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Il se laisse convaincre» significa…",
+      "options": [
+        {
+          "text": "se deja convencer",
+          "correct": true
+        },
+        {
+          "text": "convence a otros",
+          "why": "Se deja."
+        },
+        {
+          "text": "no se deja",
+          "why": "Se deja."
+        },
+        {
+          "text": "se convence solo",
+          "why": "Se deja."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e010",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "choice",
+      "prompt": "«Elle s'est vu décerner un prix» es…",
+      "options": [
+        {
+          "text": "registro cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "incorrecto",
+          "why": "Es correcto."
+        },
+        {
+          "text": "vulgar",
+          "why": "Es cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e011",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (huelga) générale demain.",
+      "answers": [
+        "Grève"
+      ],
+      "explanation": "Grève."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e012",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (dimisión) du ministre.",
+      "answers": [
+        "Démission"
+      ],
+      "explanation": "Démission."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e013",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "Forte ___ (subida) des prix.",
+      "answers": [
+        "hausse"
+      ],
+      "explanation": "Hausse."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e014",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (detención) du suspect.",
+      "answers": [
+        "Arrestation"
+      ],
+      "explanation": "Arrestation."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e015",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (fracaso) des négociations.",
+      "answers": [
+        "Échec"
+      ],
+      "explanation": "Échec."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e016",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (prohibición) de fumer.",
+      "answers": [
+        "Interdiction"
+      ],
+      "explanation": "Interdiction."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e017",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "Silence ___ dans la salle.",
+      "answers": [
+        "total"
+      ],
+      "explanation": "Total."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e018",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "Nuit ___. Pas un bruit.",
+      "answers": [
+        "noire"
+      ],
+      "explanation": "Noire."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e019",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (cierre) de l'usine.",
+      "answers": [
+        "Fermeture"
+      ],
+      "explanation": "Fermeture."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.e020",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "type": "gap",
+      "prompt": "___ (llegada) du printemps.",
+      "answers": [
+        "Arrivée"
+      ],
+      "explanation": "Arrivée."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e011",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (llegar) à la gare, il comprit.",
+      "answers": [
+        "Arrivé"
+      ],
+      "explanation": "Arrivé."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e012",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (habiendo) terminé, il sortit.",
+      "answers": [
+        "Ayant"
+      ],
+      "explanation": "Ayant."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e013",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (estando) malade, il resta.",
+      "answers": [
+        "Étant"
+      ],
+      "explanation": "Étant."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e014",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Tout en ___ (reconocer) ses torts…",
+      "answers": [
+        "reconnaissant"
+      ],
+      "explanation": "Reconnaissant."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e015",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Une fois la décision ___ (tomada)…",
+      "answers": [
+        "prise"
+      ],
+      "explanation": "Prise."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e016",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Le repas ___ (terminado)…",
+      "answers": [
+        "terminé"
+      ],
+      "explanation": "Terminé."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e017",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (nacido) en Bretagne, il aimait la mer.",
+      "answers": [
+        "Né"
+      ],
+      "explanation": "Né."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e018",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (partidas) tôt, elles arrivèrent.",
+      "answers": [
+        "Parties"
+      ],
+      "explanation": "Parties."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e019",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "___ (cansada), elle dormit.",
+      "answers": [
+        "Fatiguée"
+      ],
+      "explanation": "Fatiguée."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.e020",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "type": "gap",
+      "prompt": "Les travaux ___ (acabados), on déménagea.",
+      "answers": [
+        "finis",
+        "terminés"
+      ],
+      "explanation": "Finis."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e011",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "La ___ (anáfora).",
+      "answers": [
+        "anaphore"
+      ],
+      "explanation": "L'anaphore."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e012",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Le ___ (paralelismo).",
+      "answers": [
+        "parallélisme"
+      ],
+      "explanation": "Le parallélisme."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e013",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "L'___ (epífora).",
+      "answers": [
+        "épiphore"
+      ],
+      "explanation": "L'épiphore."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e014",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Le ___ (quiasmo).",
+      "answers": [
+        "chiasme"
+      ],
+      "explanation": "Le chiasme."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e015",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "L'___ (enumeración).",
+      "answers": [
+        "énumération"
+      ],
+      "explanation": "L'énumération."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e016",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Le rythme ___ (ternario).",
+      "answers": [
+        "ternaire"
+      ],
+      "explanation": "Ternaire."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e017",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "___ on lit, plus on comprend.",
+      "answers": [
+        "Plus"
+      ],
+      "explanation": "Plus… plus."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e018",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Ni oubli, ___ pardon.",
+      "answers": [
+        "ni"
+      ],
+      "explanation": "Ni… ni."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e019",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Manger pour vivre et non vivre pour ___.",
+      "answers": [
+        "manger"
+      ],
+      "explanation": "Quiasmo."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.e020",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "type": "gap",
+      "prompt": "Nous voulons la paix, nous ___ la justice.",
+      "answers": [
+        "voulons"
+      ],
+      "explanation": "Anáfora."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e011",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Elle s'est vu ___ (offrir) un poste.",
+      "answers": [
+        "offrir"
+      ],
+      "explanation": "Infinitivo."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e012",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Il s'est vu ___ (refuser) l'entrée.",
+      "answers": [
+        "refuser"
+      ],
+      "explanation": "Infinitivo."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e013",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "La décision a été ___ (tomar).",
+      "answers": [
+        "prise"
+      ],
+      "explanation": "Prise."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e014",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Il s'est fait ___ (robar) son sac.",
+      "answers": [
+        "voler"
+      ],
+      "explanation": "Se faire + infinitivo."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e015",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Ce vin se ___ (beber) frais.",
+      "answers": [
+        "boit"
+      ],
+      "explanation": "Se boit."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e016",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Les résultats seront ___ (publicar).",
+      "answers": [
+        "publiés"
+      ],
+      "explanation": "Publiés."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e017",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Il se ___ (deja) convaincre.",
+      "answers": [
+        "laisse"
+      ],
+      "explanation": "Se laisser."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e018",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "La loi a été ___ (votar) hier.",
+      "answers": [
+        "votée"
+      ],
+      "explanation": "Votée."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e019",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Elles se sont vu ___ (remettre) un prix.",
+      "answers": [
+        "remettre"
+      ],
+      "explanation": "Infinitivo."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.e020",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "type": "gap",
+      "prompt": "Ça ne se ___ (hace) pas.",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Ça ne se fait pas."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u03.l01",
+      "kind": "listening",
+      "title": "Revue de presse",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Les titres du jour : « Grève générale demain », « Forte hausse des prix de l'énergie »."
+        },
+        {
+          "speaker": "B",
+          "text": "Et en une du Matin : « Démission surprise du directeur de l'hôpital »."
+        },
+        {
+          "speaker": "A",
+          "text": "Le directeur s'est vu reprocher sa gestion de la crise, selon le journal."
+        },
+        {
+          "speaker": "B",
+          "text": "Une fois la démission acceptée, un intérim sera assuré."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u03.l01.q1",
+          "conceptId": "fr-c2.u03.frase-nominal",
+          "prompt": "Quel est le premier titre ?",
+          "options": [
+            {
+              "text": "Grève générale demain",
+              "correct": true
+            },
+            {
+              "text": "Hausse des salaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Élections demain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Nouvelle loi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.l01.q2",
+          "conceptId": "fr-c2.u03.frase-nominal",
+          "prompt": "Quels prix augmentent ?",
+          "options": [
+            {
+              "text": "Ceux de l'énergie",
+              "correct": true
+            },
+            {
+              "text": "Ceux du pain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ceux des loyers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ceux des voitures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.l01.q3",
+          "conceptId": "fr-c2.u03.pasiva-c2",
+          "prompt": "Que s'est vu reprocher le directeur ?",
+          "options": [
+            {
+              "text": "Sa gestion de la crise",
+              "correct": true
+            },
+            {
+              "text": "Son salaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ses absences",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Son âge",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.l01.q4",
+          "conceptId": "fr-c2.u03.participio-desprendido",
+          "prompt": "Que se passera-t-il une fois la démission acceptée ?",
+          "options": [
+            {
+              "text": "Un intérim sera assuré",
+              "correct": true
+            },
+            {
+              "text": "L'hôpital fermera",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il reviendra",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.l02",
+      "kind": "listening",
+      "title": "Préparer un discours",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ton discours manque de souffle. Essaie l'anaphore : « Nous voulons…, nous voulons…, nous voulons… »."
+        },
+        {
+          "speaker": "B",
+          "text": "Et un rythme ternaire pour la conclusion ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Parfait. Mais attention aux participes en début de phrase : « Arrivé au pouvoir, les réformes ont commencé », c'est faux."
+        },
+        {
+          "speaker": "B",
+          "text": "Il faut que le sujet soit le même : « Arrivé au pouvoir, il a lancé les réformes »."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u03.l02.q1",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "Que manque-t-il au discours ?",
+          "options": [
+            {
+              "text": "Du souffle",
+              "correct": true
+            },
+            {
+              "text": "Des chiffres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des citations",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une introduction",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.l02.q2",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "Quelle figure propose A ?",
+          "options": [
+            {
+              "text": "L'anaphore",
+              "correct": true
+            },
+            {
+              "text": "La litote",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'euphémisme",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La métaphore",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.l02.q3",
+          "conceptId": "fr-c2.u03.participio-desprendido",
+          "prompt": "Pourquoi « Arrivé au pouvoir, les réformes… » est faux ?",
+          "options": [
+            {
+              "text": "Le sujet n'est pas le même",
+              "correct": true
+            },
+            {
+              "text": "Il manque un verbe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est trop long",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le temps est faux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.l02.q4",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "Que propose B pour la conclusion ?",
+          "options": [
+            {
+              "text": "Un rythme ternaire",
+              "correct": true
+            },
+            {
+              "text": "Une question",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une blague",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un silence",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.r01",
+      "kind": "reading",
+      "title": "L'art du titre",
+      "text": "Le titre de presse obéit à une économie stricte : peu de mots, aucun verbe superflu. « Démission du ministre », « Échec des négociations » : la phrase nominale condense l'événement et frappe l'œil. Mais elle a un prix : en supprimant le verbe, elle efface souvent l'agent et le temps. Qui a échoué ? Quand ? Le lecteur pressé ne se pose plus la question.",
+      "questions": [
+        {
+          "id": "fr-c2.u03.r01.q1",
+          "conceptId": "fr-c2.u03.frase-nominal",
+          "prompt": "À quoi obéit le titre de presse ?",
+          "options": [
+            {
+              "text": "À une économie stricte",
+              "correct": true
+            },
+            {
+              "text": "À la poésie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À la grammaire orale",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au hasard",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.r01.q2",
+          "conceptId": "fr-c2.u03.frase-nominal",
+          "prompt": "Que fait la phrase nominale ?",
+          "options": [
+            {
+              "text": "Elle condense l'événement",
+              "correct": true
+            },
+            {
+              "text": "Elle l'explique en détail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle le cache",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle le critique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.r01.q3",
+          "conceptId": "fr-c2.u03.frase-nominal",
+          "prompt": "Qu'efface-t-elle souvent ?",
+          "options": [
+            {
+              "text": "L'agent et le temps",
+              "correct": true
+            },
+            {
+              "text": "Le lieu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le titre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le journal",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.r01.q4",
+          "conceptId": "fr-c2.u03.frase-nominal",
+          "prompt": "Que ne fait plus le lecteur pressé ?",
+          "options": [
+            {
+              "text": "Se poser des questions",
+              "correct": true
+            },
+            {
+              "text": "Lire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Acheter le journal",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Voter",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03.r02",
+      "kind": "reading",
+      "title": "Discours et rythme",
+      "text": "Les grands discours se reconnaissent à leur rythme. L'anaphore martèle une idée ; le parallélisme oppose ou rapproche ; le rythme ternaire donne une impression d'achèvement. Ces procédés, hérités de la rhétorique antique, restent efficaces, pourvu qu'on ne les accumule pas : un discours trop orné finit par sonner creux.",
+      "questions": [
+        {
+          "id": "fr-c2.u03.r02.q1",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "À quoi reconnaît-on les grands discours ?",
+          "options": [
+            {
+              "text": "À leur rythme",
+              "correct": true
+            },
+            {
+              "text": "À leur longueur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À leur vocabulaire rare",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À leurs chiffres",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.r02.q2",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "Que fait l'anaphore ?",
+          "options": [
+            {
+              "text": "Elle martèle une idée",
+              "correct": true
+            },
+            {
+              "text": "Elle atténue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle cache",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle interroge",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.r02.q3",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "D'où viennent ces procédés ?",
+          "options": [
+            {
+              "text": "De la rhétorique antique",
+              "correct": true
+            },
+            {
+              "text": "De la publicité",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'Internet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du théâtre moderne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u03.r02.q4",
+          "conceptId": "fr-c2.u03.paralelismo-anafora",
+          "prompt": "Quel est le risque de l'excès ?",
+          "options": [
+            {
+              "text": "Le discours sonne creux",
+              "correct": true
+            },
+            {
+              "text": "Il devient trop court",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est incompris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est interdit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "la huelga",
+        "la grève"
+      ],
+      [
+        "la dimisión",
+        "la démission"
+      ],
+      [
+        "la subida",
+        "la hausse"
+      ],
+      [
+        "la detención",
+        "l'arrestation"
+      ],
+      [
+        "el fracaso",
+        "l'échec"
+      ],
+      [
+        "la prohibición",
+        "l'interdiction"
+      ],
+      [
+        "el titular",
+        "le titre"
+      ],
+      [
+        "la portada",
+        "la une"
+      ],
+      [
+        "habiendo terminado",
+        "ayant terminé"
+      ],
+      [
+        "una vez tomada la decisión",
+        "une fois la décision prise"
+      ],
+      [
+        "la anáfora",
+        "l'anaphore"
+      ],
+      [
+        "el paralelismo",
+        "le parallélisme"
+      ],
+      [
+        "el quiasmo",
+        "le chiasme"
+      ],
+      [
+        "el ritmo ternario",
+        "le rythme ternaire"
+      ],
+      [
+        "la enumeración",
+        "l'énumération"
+      ],
+      [
+        "le ofrecieron",
+        "il s'est vu offrir"
+      ],
+      [
+        "le robaron",
+        "il s'est fait voler"
+      ],
+      [
+        "dejarse convencer",
+        "se laisser convaincre"
+      ],
+      [
+        "eso no se hace",
+        "ça ne se fait pas"
+      ],
+      [
+        "el discurso",
+        "le discours"
+      ]
+    ],
+    "related": [
+      [
+        "démissionner",
+        "la démission"
+      ],
+      [
+        "arrêter",
+        "l'arrestation"
+      ],
+      [
+        "échouer",
+        "l'échec"
+      ],
+      [
+        "interdire",
+        "l'interdiction"
+      ],
+      [
+        "hausser",
+        "la hausse"
+      ],
+      [
+        "fermer",
+        "la fermeture"
+      ],
+      [
+        "arriver",
+        "l'arrivée"
+      ],
+      [
+        "énumérer",
+        "l'énumération"
+      ],
+      [
+        "répéter",
+        "la répétition"
+      ],
+      [
+        "publier",
+        "la publication"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u03.frase-nominal.p001",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "sentence": "Grève générale demain dans les transports."
+    },
+    {
+      "id": "fr-c2.u03.frase-nominal.p002",
+      "conceptId": "fr-c2.u03.frase-nominal",
+      "sentence": "Nuit noire. Pas un bruit."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.p001",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "sentence": "Arrivé à la gare, il comprit son erreur."
+    },
+    {
+      "id": "fr-c2.u03.participio-desprendido.p002",
+      "conceptId": "fr-c2.u03.participio-desprendido",
+      "sentence": "Tout en reconnaissant ses torts, il refusa de s'excuser."
+    },
+    {
+      "id": "fr-c2.u03.paralelismo-anafora.p001",
+      "conceptId": "fr-c2.u03.paralelismo-anafora",
+      "sentence": "Nous voulons la justice, nous voulons la liberté, nous voulons la paix."
+    },
+    {
+      "id": "fr-c2.u03.pasiva-c2.p001",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "sentence": "Elle s'est vu proposer un poste à Paris."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u03.w01",
+      "prompt": "Escribe diez titulares nominales y luego la noticia completa de uno de ellos.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u03.frase-nominal",
+        "fr-c2.u03.pasiva-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u03.w02",
+      "prompt": "Escribe un discurso de inauguración con anáforas, paralelismos y ritmo ternario.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u03.paralelismo-anafora"
+      ]
+    },
+    {
+      "id": "fr-c2.u03.w03",
+      "prompt": "Narra un día de trabajo con participios desprendidos y construcciones absolutas.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u03.participio-desprendido",
+        "fr-c2.u03.pasiva-c2"
+      ]
+    },
+    {
+      "id": "fr-c2.u03.w04",
+      "prompt": "Examen (DALF C2): discurso persuasivo para una causa, con recursos de estilo variados.",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u03.frase-nominal",
+        "fr-c2.u03.participio-desprendido",
+        "fr-c2.u03.paralelismo-anafora",
+        "fr-c2.u03.pasiva-c2"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u03.pasiva-c2.g-matices-001",
