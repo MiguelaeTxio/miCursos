@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u08",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u08.preposiciones-lugares.e001",
@@ -4115,6 +4115,586 @@
         "fr-a2.u08.preposiciones-lugares"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-001",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Elle est née ___ Paris.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-002",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Il travaille ___ Madrid.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-003",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Ils passent les vacances ___ Rome.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-004",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Il travaille ___ Londres.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-005",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Tu vis ___ Lyon ?",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-006",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Ils passent les vacances ___ Barcelone.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-007",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Tu vis ___ Bruxelles ?",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-008",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Ils passent les vacances ___ Berlin.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-009",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Ils passent les vacances ___ Lisbonne.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-010",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Elle est née ___ Marseille.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "à",
+      "why": "Ciudad: à (à Paris).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-011",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "J'habite ___ France.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-012",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Tu vis ___ Espagne ?",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-013",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Nous partons ___ Italie.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-014",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Tu vis ___ Allemagne ?",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-015",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Je vais ___ Belgique.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-016",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Ils passent les vacances ___ Suisse.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-017",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "J'habite ___ Angleterre.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-018",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Je vais ___ Chine.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-019",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "J'habite ___ Grèce.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-020",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Il travaille ___ Irlande.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "en",
+      "why": "País femenino (acaba casi siempre en -e): en (en France).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-021",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Nous partons ___ Portugal.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-022",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Tu vis ___ Japon ?",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-023",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Je vais ___ Canada.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-024",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Nous partons ___ Maroc.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-025",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Elle est née ___ Mexique.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-026",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "J'habite ___ Brésil.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-027",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Elle est née ___ Sénégal.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-028",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Je vais ___ Pérou.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-029",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "J'habite ___ Danemark.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "au",
+      "why": "País masculino: au (au Portugal).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-030",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Ils passent les vacances ___ États-Unis.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "aux",
+      "why": "País en plural: aux (aux États-Unis).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.preposiciones-lugares.g-lugares-031",
+      "conceptId": "fr-a2.u08.preposiciones-lugares",
+      "prompt": "Je vais ___ Pays-Bas.",
+      "options": [
+        "à",
+        "en",
+        "au",
+        "aux"
+      ],
+      "answer": "aux",
+      "why": "País en plural: aux (aux États-Unis).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-001",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Je vais au travail ___ train.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-002",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Elle part ___ voiture.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-003",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Nous voyageons ___ avion.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-004",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Il rentre ___ bus.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-005",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "On va au centre ___ métro.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-006",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Ils traversent ___ bateau.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-007",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Je rentre ___ taxi.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "en",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-008",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Je vais à l'école ___ pied.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "à",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-009",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Elle va au travail ___ vélo.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "à",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-010",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Ils arrivent ___ pied.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "à",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-011",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Nous nous promenons ___ cheval.",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "à",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
+    },
+    {
+      "id": "fr-a2.u08.medios-transporte.g-lugares-012",
+      "conceptId": "fr-a2.u08.medios-transporte",
+      "prompt": "Tu viens ___ pied ou à vélo ?",
+      "options": [
+        "en",
+        "à"
+      ],
+      "answer": "à",
+      "why": "Con vehículo en el que se va dentro: en (en train); a pie o montado encima: à (à pied, à vélo).",
+      "game": "lugares"
     }
   ]
 }

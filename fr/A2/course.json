@@ -4,7 +4,7 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 18,
+  "version": 19,
   "title": "Francés A2 (MCER)",
   "content": [
     {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 3},
@@ -14,7 +14,7 @@
     {"unitId": "fr-a2.u05", "path": "fr/A2/content/u05.json", "version": 3},
     {"unitId": "fr-a2.u06", "path": "fr/A2/content/u06.json", "version": 3},
     {"unitId": "fr-a2.u07", "path": "fr/A2/content/u07.json", "version": 1},
-    {"unitId": "fr-a2.u08", "path": "fr/A2/content/u08.json", "version": 1},
+    {"unitId": "fr-a2.u08", "path": "fr/A2/content/u08.json", "version": 2},
     {"unitId": "fr-a2.u09", "path": "fr/A2/content/u09.json", "version": 1},
     {"unitId": "fr-a2.u10", "path": "fr/A2/content/u10.json", "version": 2},
     {"unitId": "fr-a2.u11", "path": "fr/A2/content/u11.json", "version": 1},
@@ -23,7 +23,8 @@
   "games": [
     {"id": "conjugue", "title": "Conjuga al vuelo", "icon": "🔁", "description": "Sale un sujeto con el infinitivo encima y eliges la forma del verbo", "pace": "quick"},
     {"id": "determinantes", "title": "Mon, ma, mes · ce, cette", "icon": "🎯", "description": "Eliges el posesivo o el demostrativo que va con el sustantivo", "pace": "quick"},
-    {"id": "partitivos", "title": "Du, de la, des… o de", "icon": "🥖", "description": "Eliges el artículo partitivo, o de tras una cantidad o una negación", "pace": "read"}
+    {"id": "partitivos", "title": "Du, de la, des… o de", "icon": "🥖", "description": "Eliges el artículo partitivo, o de tras una cantidad o una negación", "pace": "read"},
+    {"id": "lugares", "title": "À, en, au, aux", "icon": "🗺️", "description": "Eliges la preposición de la ciudad, el país o el transporte", "pace": "read"}
   ],
   "teaching": {
     "languageName": "francés",
