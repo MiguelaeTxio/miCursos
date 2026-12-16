@@ -1,7 +1,2013 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u12",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b2.u12.restriccion.e001",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Je viendrai, ___ s'il pleut.",
+      "options": [
+        {
+          "text": "sauf",
+          "correct": true
+        },
+        {
+          "text": "malgré",
+          "why": "Sauf si: excepto si."
+        },
+        {
+          "text": "même",
+          "why": "Même si es aunque."
+        },
+        {
+          "text": "pourvu",
+          "why": "Pourvu que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e002",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Tout le monde est venu, ___ Paul.",
+      "options": [
+        {
+          "text": "excepté",
+          "correct": true
+        },
+        {
+          "text": "sauf si",
+          "why": "Ante sustantivo: excepté / sauf."
+        },
+        {
+          "text": "à moins de",
+          "why": "Va con infinitivo."
+        },
+        {
+          "text": "malgré",
+          "why": "Es a pesar de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e003",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Je ne partirai pas, à moins ___ être obligé.",
+      "options": [
+        {
+          "text": "d'",
+          "correct": true
+        },
+        {
+          "text": "qu'",
+          "why": "À moins de + infinitivo."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        },
+        {
+          "text": "à",
+          "why": "À moins de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e004",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Nous sortirons à moins qu'il ne ___.",
+      "options": [
+        {
+          "text": "pleuve",
+          "correct": true
+        },
+        {
+          "text": "pleut",
+          "why": "À moins que + subjuntivo."
+        },
+        {
+          "text": "pleuvra",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "pleuvait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e005",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "«Hormis» significa…",
+      "options": [
+        {
+          "text": "salvo",
+          "correct": true
+        },
+        {
+          "text": "además",
+          "why": "Es de plus."
+        },
+        {
+          "text": "incluido",
+          "why": "Es y compris."
+        },
+        {
+          "text": "gracias a",
+          "why": "Es grâce à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e006",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Sauf si + …",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Sauf si + indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "conditionnel",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e007",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Le magasin est ouvert tous les jours ___ le dimanche.",
+      "options": [
+        {
+          "text": "sauf",
+          "correct": true
+        },
+        {
+          "text": "sauf si",
+          "why": "Ante sustantivo: sauf."
+        },
+        {
+          "text": "à moins que",
+          "why": "Va con oración."
+        },
+        {
+          "text": "même",
+          "why": "Es sauf."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e008",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "«Y compris» significa…",
+      "options": [
+        {
+          "text": "incluido",
+          "correct": true
+        },
+        {
+          "text": "salvo",
+          "why": "Es sauf."
+        },
+        {
+          "text": "comprendido (entendido)",
+          "why": "Es incluido."
+        },
+        {
+          "text": "sin",
+          "why": "Es sans."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e009",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "«Seulement si» significa…",
+      "options": [
+        {
+          "text": "solo si",
+          "correct": true
+        },
+        {
+          "text": "aunque",
+          "why": "Es même si."
+        },
+        {
+          "text": "excepto si",
+          "why": "Es sauf si."
+        },
+        {
+          "text": "como si",
+          "why": "Es comme si."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e010",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "choice",
+      "prompt": "Le remboursement est possible, ___ les produits soldés.",
+      "options": [
+        {
+          "text": "hormis",
+          "correct": true
+        },
+        {
+          "text": "y compris",
+          "why": "Contradice el sentido."
+        },
+        {
+          "text": "sauf si",
+          "why": "Ante sustantivo."
+        },
+        {
+          "text": "pourvu",
+          "why": "No va así."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e001",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«Quoi qu'il en soit» significa…",
+      "options": [
+        {
+          "text": "sea como sea",
+          "correct": true
+        },
+        {
+          "text": "qué sea",
+          "why": "Es sea como sea."
+        },
+        {
+          "text": "aunque sea",
+          "why": "Es sea como sea."
+        },
+        {
+          "text": "lo que sea que diga",
+          "why": "Es sea como sea."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e002",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«Tout compte fait» significa…",
+      "options": [
+        {
+          "text": "pensándolo bien",
+          "correct": true
+        },
+        {
+          "text": "todas las cuentas hechas",
+          "why": "Es pensándolo bien."
+        },
+        {
+          "text": "todo está pagado",
+          "why": "Es pensándolo bien."
+        },
+        {
+          "text": "sin contar",
+          "why": "Es pensándolo bien."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e003",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«En somme» significa…",
+      "options": [
+        {
+          "text": "en suma",
+          "correct": true
+        },
+        {
+          "text": "en sueño",
+          "why": "Es en suma."
+        },
+        {
+          "text": "en total de dinero",
+          "why": "Es en suma."
+        },
+        {
+          "text": "en cambio",
+          "why": "Es en revanche."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e004",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«Après tout» significa…",
+      "options": [
+        {
+          "text": "al fin y al cabo",
+          "correct": true
+        },
+        {
+          "text": "después de todo lo demás",
+          "why": "Es al fin y al cabo."
+        },
+        {
+          "text": "sobre todo",
+          "why": "Es surtout."
+        },
+        {
+          "text": "antes que nada",
+          "why": "Es avant tout."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e005",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«De toute façon» significa…",
+      "options": [
+        {
+          "text": "de todos modos",
+          "correct": true
+        },
+        {
+          "text": "de todas las caras",
+          "why": "Es de todos modos."
+        },
+        {
+          "text": "de ninguna manera",
+          "why": "Es en aucun cas."
+        },
+        {
+          "text": "de vez en cuando",
+          "why": "Es de temps en temps."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e006",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«En fin de compte» significa…",
+      "options": [
+        {
+          "text": "a fin de cuentas",
+          "correct": true
+        },
+        {
+          "text": "al final del cuento",
+          "why": "Es a fin de cuentas."
+        },
+        {
+          "text": "al final del mes",
+          "why": "Es a fin de cuentas."
+        },
+        {
+          "text": "sin cuenta",
+          "why": "Es a fin de cuentas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e007",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "Para cerrar un debate:",
+      "options": [
+        {
+          "text": "En définitive, les deux options se valent.",
+          "correct": true
+        },
+        {
+          "text": "Pour commencer, …",
+          "why": "Abre."
+        },
+        {
+          "text": "D'abord, …",
+          "why": "Abre."
+        },
+        {
+          "text": "Par exemple, …",
+          "why": "Ejemplifica."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e008",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«Bref» sirve para…",
+      "options": [
+        {
+          "text": "resumir y cerrar",
+          "correct": true
+        },
+        {
+          "text": "abrir",
+          "why": "Cierra."
+        },
+        {
+          "text": "añadir",
+          "why": "Cierra."
+        },
+        {
+          "text": "contradecir",
+          "why": "Cierra."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e009",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«Pour toutes ces raisons» sirve para…",
+      "options": [
+        {
+          "text": "concluir a partir de lo dicho",
+          "correct": true
+        },
+        {
+          "text": "empezar",
+          "why": "Concluye."
+        },
+        {
+          "text": "dudar",
+          "why": "Concluye."
+        },
+        {
+          "text": "preguntar",
+          "why": "Concluye."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.concluir.e010",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "choice",
+      "prompt": "«Somme toute» equivale a…",
+      "options": [
+        {
+          "text": "en somme",
+          "correct": true
+        },
+        {
+          "text": "en tout cas exacto",
+          "why": "Es en suma."
+        },
+        {
+          "text": "sobre todo",
+          "why": "Es surtout."
+        },
+        {
+          "text": "todo junto",
+          "why": "Es en suma."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e001",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "Para reclamar formalmente:",
+      "options": [
+        {
+          "text": "Je me vois dans l'obligation de contester cette facture.",
+          "correct": true
+        },
+        {
+          "text": "Cette facture, c'est du vol !",
+          "why": "Es agresivo."
+        },
+        {
+          "text": "Je paie pas.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Votre facture est nulle.",
+          "why": "Es grosero."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e002",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«Je vous serais reconnaissant de…» significa…",
+      "options": [
+        {
+          "text": "le agradecería que…",
+          "correct": true
+        },
+        {
+          "text": "le reconozco que…",
+          "why": "Es le agradecería."
+        },
+        {
+          "text": "le recordaría que…",
+          "why": "Es le agradecería."
+        },
+        {
+          "text": "le reconocería si…",
+          "why": "Es le agradecería."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e003",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«À défaut de» significa…",
+      "options": [
+        {
+          "text": "a falta de",
+          "correct": true
+        },
+        {
+          "text": "por defecto de fábrica",
+          "why": "Es a falta de."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "gracias a",
+          "why": "Es grâce à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e004",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«Un dédommagement» es…",
+      "options": [
+        {
+          "text": "una indemnización",
+          "correct": true
+        },
+        {
+          "text": "un daño",
+          "why": "Es un dommage."
+        },
+        {
+          "text": "un descuento",
+          "why": "Es une remise."
+        },
+        {
+          "text": "un recibo",
+          "why": "Es un reçu."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e005",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«Saisir le service client» significa…",
+      "options": [
+        {
+          "text": "acudir al servicio de atención al cliente",
+          "correct": true
+        },
+        {
+          "text": "agarrar al cliente",
+          "why": "Es acudir."
+        },
+        {
+          "text": "cerrar el servicio",
+          "why": "Es acudir."
+        },
+        {
+          "text": "despedir al cliente",
+          "why": "Es acudir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e006",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "Para exigir un plazo:",
+      "options": [
+        {
+          "text": "Je vous demande de me répondre sous quinze jours.",
+          "correct": true
+        },
+        {
+          "text": "Répondez quand vous voulez.",
+          "why": "No exige."
+        },
+        {
+          "text": "Peut-être un jour…",
+          "why": "No exige."
+        },
+        {
+          "text": "Rien ne presse.",
+          "why": "No exige."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e007",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«Un litige» es…",
+      "options": [
+        {
+          "text": "un litigio / una disputa",
+          "correct": true
+        },
+        {
+          "text": "una lista",
+          "why": "Es une liste."
+        },
+        {
+          "text": "un ligamento",
+          "why": "Es un ligament."
+        },
+        {
+          "text": "un lío amoroso",
+          "why": "Es une liaison."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e008",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«Contester» significa…",
+      "options": [
+        {
+          "text": "impugnar / disputar",
+          "correct": true
+        },
+        {
+          "text": "contestar (responder)",
+          "why": "Responder es répondre."
+        },
+        {
+          "text": "constatar",
+          "why": "Es constater."
+        },
+        {
+          "text": "consultar",
+          "why": "Es consulter."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e009",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«La garantie légale» es…",
+      "options": [
+        {
+          "text": "la garantía legal",
+          "correct": true
+        },
+        {
+          "text": "la ganancia legal",
+          "why": "Es garantía."
+        },
+        {
+          "text": "el seguro",
+          "why": "Es l'assurance."
+        },
+        {
+          "text": "la factura",
+          "why": "Es la facture."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e010",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "choice",
+      "prompt": "«Sans réponse de votre part» significa…",
+      "options": [
+        {
+          "text": "si no recibo respuesta suya",
+          "correct": true
+        },
+        {
+          "text": "sin respuesta para usted",
+          "why": "Es si no recibo."
+        },
+        {
+          "text": "sin preguntarle",
+          "why": "Es si no recibo."
+        },
+        {
+          "text": "con su respuesta",
+          "why": "Es al revés."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e001",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Le pouvoir d'achat» es…",
+      "options": [
+        {
+          "text": "el poder adquisitivo",
+          "correct": true
+        },
+        {
+          "text": "el poder de compra de una empresa",
+          "why": "Es adquisitivo."
+        },
+        {
+          "text": "el precio",
+          "why": "Es le prix."
+        },
+        {
+          "text": "el sueldo",
+          "why": "Es le salaire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e002",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«L'inflation» es…",
+      "options": [
+        {
+          "text": "la inflación",
+          "correct": true
+        },
+        {
+          "text": "la deflación",
+          "why": "Es la déflation."
+        },
+        {
+          "text": "la inflamación",
+          "why": "Es l'inflammation."
+        },
+        {
+          "text": "la crisis",
+          "why": "Es la crise."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e003",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Un crédit» es…",
+      "options": [
+        {
+          "text": "un préstamo / crédito",
+          "correct": true
+        },
+        {
+          "text": "una creencia",
+          "why": "Es une croyance."
+        },
+        {
+          "text": "un credo",
+          "why": "Es un credo."
+        },
+        {
+          "text": "una deuda pagada",
+          "why": "Es préstamo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e004",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Un devis» es…",
+      "options": [
+        {
+          "text": "un presupuesto",
+          "correct": true
+        },
+        {
+          "text": "una divisa",
+          "why": "Es une devise."
+        },
+        {
+          "text": "un aviso",
+          "why": "Es un avis."
+        },
+        {
+          "text": "una factura",
+          "why": "Es une facture."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e005",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Les soldes» son…",
+      "options": [
+        {
+          "text": "las rebajas",
+          "correct": true
+        },
+        {
+          "text": "los soldados",
+          "why": "Son les soldats."
+        },
+        {
+          "text": "los sueldos",
+          "why": "Son les salaires."
+        },
+        {
+          "text": "los saldos bancarios",
+          "why": "Son les soldes de compte."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e006",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Une arnaque» es…",
+      "options": [
+        {
+          "text": "una estafa",
+          "correct": true
+        },
+        {
+          "text": "una araña",
+          "why": "Es une araignée."
+        },
+        {
+          "text": "un arnés",
+          "why": "Es un harnais."
+        },
+        {
+          "text": "una oferta",
+          "why": "Es une offre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e007",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Un remboursement» es…",
+      "options": [
+        {
+          "text": "un reembolso",
+          "correct": true
+        },
+        {
+          "text": "un rebote",
+          "why": "Es un rebond."
+        },
+        {
+          "text": "un recargo",
+          "why": "Es une majoration."
+        },
+        {
+          "text": "un pago a plazos",
+          "why": "Es un paiement échelonné."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e008",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Une facture» es…",
+      "options": [
+        {
+          "text": "una factura",
+          "correct": true
+        },
+        {
+          "text": "una fractura",
+          "why": "Es une fracture."
+        },
+        {
+          "text": "una fábrica",
+          "why": "Es une usine."
+        },
+        {
+          "text": "una hechura",
+          "why": "Es une façon."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e009",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Économiser» significa…",
+      "options": [
+        {
+          "text": "ahorrar",
+          "correct": true
+        },
+        {
+          "text": "economizar en sentido de gastar",
+          "why": "Es ahorrar."
+        },
+        {
+          "text": "gastar",
+          "why": "Es dépenser."
+        },
+        {
+          "text": "invertir",
+          "why": "Es investir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.economia.e010",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "choice",
+      "prompt": "«Les impôts» son…",
+      "options": [
+        {
+          "text": "los impuestos",
+          "correct": true
+        },
+        {
+          "text": "los importes",
+          "why": "Son les montants."
+        },
+        {
+          "text": "las importaciones",
+          "why": "Son les importations."
+        },
+        {
+          "text": "los imprevistos",
+          "why": "Son les imprévus."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e011",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Je sors, ___ (excepto) s'il pleut.",
+      "answers": [
+        "sauf"
+      ],
+      "explanation": "Sauf si."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e012",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Tous, ___ (excepto) Marie.",
+      "answers": [
+        "sauf",
+        "excepté",
+        "hormis"
+      ],
+      "explanation": "Sauf / excepté / hormis."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e013",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "À moins ___ partir tôt…",
+      "answers": [
+        "de"
+      ],
+      "explanation": "À moins de."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e014",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "À moins qu'il ne ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Subjuntivo."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e015",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Y ___ (incluido) les enfants.",
+      "answers": [
+        "compris"
+      ],
+      "explanation": "Y compris."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e016",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Seulement ___ tu veux.",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Seulement si."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e017",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "___ (salvo) quelques détails, c'est parfait.",
+      "answers": [
+        "Hormis",
+        "Sauf",
+        "Excepté"
+      ],
+      "explanation": "Hormis / sauf."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e018",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Ouvert tous les jours sauf le ___ (lunes).",
+      "answers": [
+        "lundi"
+      ],
+      "explanation": "Lundi."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e019",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Sauf ___ contraire (indicación).",
+      "answers": [
+        "avis"
+      ],
+      "explanation": "Sauf avis contraire."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.e020",
+      "conceptId": "fr-b2.u12.restriccion",
+      "type": "gap",
+      "prompt": "Excepté ___ (en) cas d'urgence.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Excepté en cas de."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e011",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "Quoi qu'il en ___…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Quoi qu'il en soit."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e012",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "Tout compte ___…",
+      "answers": [
+        "fait"
+      ],
+      "explanation": "Tout compte fait."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e013",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "En ___ (en suma)…",
+      "answers": [
+        "somme"
+      ],
+      "explanation": "En somme."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e014",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "Après ___ (al fin y al cabo)…",
+      "answers": [
+        "tout"
+      ],
+      "explanation": "Après tout."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e015",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "De toute ___…",
+      "answers": [
+        "façon"
+      ],
+      "explanation": "De toute façon."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e016",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "En fin de ___…",
+      "answers": [
+        "compte"
+      ],
+      "explanation": "En fin de compte."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e017",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "En ___ (en definitiva)…",
+      "answers": [
+        "définitive"
+      ],
+      "explanation": "En définitive."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e018",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "Pour toutes ces ___…",
+      "answers": [
+        "raisons"
+      ],
+      "explanation": "Pour toutes ces raisons."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e019",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "___ toute (en resumidas cuentas)…",
+      "answers": [
+        "Somme"
+      ],
+      "explanation": "Somme toute."
+    },
+    {
+      "id": "fr-b2.u12.concluir.e020",
+      "conceptId": "fr-b2.u12.concluir",
+      "type": "gap",
+      "prompt": "Pour ___ (concluir)…",
+      "answers": [
+        "conclure"
+      ],
+      "explanation": "Pour conclure."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e011",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Je me vois dans l'___ de…",
+      "answers": [
+        "obligation"
+      ],
+      "explanation": "Dans l'obligation de."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e012",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Je vous serais ___ de…",
+      "answers": [
+        "reconnaissant",
+        "reconnaissante"
+      ],
+      "explanation": "Reconnaissant(e)."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e013",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "À ___ de réponse…",
+      "answers": [
+        "défaut"
+      ],
+      "explanation": "À défaut de."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e014",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Je souhaiterais un ___ (indemnización).",
+      "answers": [
+        "dédommagement"
+      ],
+      "explanation": "Un dédommagement."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e015",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Je vais ___ le service client (acudir).",
+      "answers": [
+        "saisir"
+      ],
+      "explanation": "Saisir."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e016",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Un ___ (litigio).",
+      "answers": [
+        "litige"
+      ],
+      "explanation": "Un litige."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e017",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Je ___ (impugno) cette facture.",
+      "answers": [
+        "conteste"
+      ],
+      "explanation": "Contester."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e018",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Sous quinze ___.",
+      "answers": [
+        "jours"
+      ],
+      "explanation": "Sous quinze jours."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e019",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "La garantie ___ (legal).",
+      "answers": [
+        "légale"
+      ],
+      "explanation": "La garantie légale."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.e020",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "type": "gap",
+      "prompt": "Sans réponse de votre ___…",
+      "answers": [
+        "part"
+      ],
+      "explanation": "De votre part."
+    },
+    {
+      "id": "fr-b2.u12.economia.e011",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Poder adquisitivo: le pouvoir d'___.",
+      "answers": [
+        "achat"
+      ],
+      "explanation": "Le pouvoir d'achat."
+    },
+    {
+      "id": "fr-b2.u12.economia.e012",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Inflación: l'___.",
+      "answers": [
+        "inflation"
+      ],
+      "explanation": "L'inflation."
+    },
+    {
+      "id": "fr-b2.u12.economia.e013",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Presupuesto: un ___.",
+      "answers": [
+        "devis"
+      ],
+      "explanation": "Un devis."
+    },
+    {
+      "id": "fr-b2.u12.economia.e014",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Rebajas: les ___.",
+      "answers": [
+        "soldes"
+      ],
+      "explanation": "Les soldes."
+    },
+    {
+      "id": "fr-b2.u12.economia.e015",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Estafa: une ___.",
+      "answers": [
+        "arnaque"
+      ],
+      "explanation": "Une arnaque."
+    },
+    {
+      "id": "fr-b2.u12.economia.e016",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Reembolso: un ___.",
+      "answers": [
+        "remboursement"
+      ],
+      "explanation": "Un remboursement."
+    },
+    {
+      "id": "fr-b2.u12.economia.e017",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Factura: une ___.",
+      "answers": [
+        "facture"
+      ],
+      "explanation": "Une facture."
+    },
+    {
+      "id": "fr-b2.u12.economia.e018",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Ahorrar: ___.",
+      "answers": [
+        "économiser"
+      ],
+      "explanation": "Économiser."
+    },
+    {
+      "id": "fr-b2.u12.economia.e019",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Impuestos: les ___.",
+      "answers": [
+        "impôts"
+      ],
+      "explanation": "Les impôts."
+    },
+    {
+      "id": "fr-b2.u12.economia.e020",
+      "conceptId": "fr-b2.u12.economia",
+      "type": "gap",
+      "prompt": "Gastar: ___.",
+      "answers": [
+        "dépenser"
+      ],
+      "explanation": "Dépenser."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u12.l01",
+      "kind": "listening",
+      "title": "Au service client",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, j'ai acheté un téléphone qui ne fonctionne plus après un mois."
+        },
+        {
+          "speaker": "B",
+          "text": "Il est sous garantie légale. Nous pouvons le réparer, sauf s'il a été endommagé par l'eau."
+        },
+        {
+          "speaker": "A",
+          "text": "Non, il n'est jamais tombé dans l'eau. Je souhaiterais plutôt un remboursement."
+        },
+        {
+          "speaker": "B",
+          "text": "Le remboursement n'est possible qu'à défaut de réparation. Quoi qu'il en soit, laissez-le-nous."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u12.l01.q1",
+          "conceptId": "fr-b2.u12.reclamacion",
+          "prompt": "Quel est le problème ?",
+          "options": [
+            {
+              "text": "Le téléphone ne fonctionne plus",
+              "correct": true
+            },
+            {
+              "text": "Il est trop cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est cassé à la livraison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il manque des accessoires",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.l01.q2",
+          "conceptId": "fr-b2.u12.restriccion",
+          "prompt": "Dans quel cas ne peut-on pas le réparer ?",
+          "options": [
+            {
+              "text": "S'il a été endommagé par l'eau",
+              "correct": true
+            },
+            {
+              "text": "S'il a plus d'un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Si A n'a pas la facture",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.l01.q3",
+          "conceptId": "fr-b2.u12.reclamacion",
+          "prompt": "Que souhaite A ?",
+          "options": [
+            {
+              "text": "Un remboursement",
+              "correct": true
+            },
+            {
+              "text": "Un échange",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une réparation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un bon d'achat",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.l01.q4",
+          "conceptId": "fr-b2.u12.reclamacion",
+          "prompt": "Quand le remboursement est-il possible ?",
+          "options": [
+            {
+              "text": "À défaut de réparation",
+              "correct": true
+            },
+            {
+              "text": "Tout de suite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Après un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.l02",
+      "kind": "listening",
+      "title": "Le budget du mois",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Avec l'inflation, notre pouvoir d'achat baisse."
+        },
+        {
+          "speaker": "B",
+          "text": "On pourrait économiser sur les courses, sauf sur les produits frais."
+        },
+        {
+          "speaker": "A",
+          "text": "Et attendre les soldes pour les vêtements."
+        },
+        {
+          "speaker": "B",
+          "text": "En somme, on dépense moins sans se priver de l'essentiel."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u12.l02.q1",
+          "conceptId": "fr-b2.u12.economia",
+          "prompt": "Qu'est-ce qui baisse ?",
+          "options": [
+            {
+              "text": "Le pouvoir d'achat",
+              "correct": true
+            },
+            {
+              "text": "Les prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salaires",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.l02.q2",
+          "conceptId": "fr-b2.u12.restriccion",
+          "prompt": "Sur quoi ne veulent-ils pas économiser ?",
+          "options": [
+            {
+              "text": "Les produits frais",
+              "correct": true
+            },
+            {
+              "text": "Les vêtements",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les loisirs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le loyer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.l02.q3",
+          "conceptId": "fr-b2.u12.economia",
+          "prompt": "Quand acheter les vêtements ?",
+          "options": [
+            {
+              "text": "Pendant les soldes",
+              "correct": true
+            },
+            {
+              "text": "À Noël",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En ligne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.l02.q4",
+          "conceptId": "fr-b2.u12.concluir",
+          "prompt": "Quelle est la conclusion ?",
+          "options": [
+            {
+              "text": "Dépenser moins sans se priver de l'essentiel",
+              "correct": true
+            },
+            {
+              "text": "Ne plus rien acheter",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prendre un crédit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Changer de travail",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.r01",
+      "kind": "reading",
+      "title": "Lettre de réclamation",
+      "text": "Madame, Monsieur, le 3 mars, j'ai commandé sur votre site un lave-linge, livré avec trois semaines de retard et endommagé. Malgré deux appels, je n'ai obtenu aucune réponse. Je me vois donc dans l'obligation de vous demander soit l'échange de l'appareil, soit son remboursement intégral, ainsi qu'un dédommagement pour le retard. À défaut de réponse sous quinze jours, je saisirai une association de consommateurs.",
+      "questions": [
+        {
+          "id": "fr-b2.u12.r01.q1",
+          "conceptId": "fr-b2.u12.reclamacion",
+          "prompt": "Qu'a-t-il commandé ?",
+          "options": [
+            {
+              "text": "Un lave-linge",
+              "correct": true
+            },
+            {
+              "text": "Un réfrigérateur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un téléphone",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un four",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.r01.q2",
+          "conceptId": "fr-b2.u12.reclamacion",
+          "prompt": "Quels problèmes cite-t-il ?",
+          "options": [
+            {
+              "text": "Retard et appareil endommagé",
+              "correct": true
+            },
+            {
+              "text": "Mauvais modèle",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prix trop élevé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Livraison à la mauvaise adresse",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.r01.q3",
+          "conceptId": "fr-b2.u12.reclamacion",
+          "prompt": "Que demande-t-il ?",
+          "options": [
+            {
+              "text": "Un échange ou un remboursement, et un dédommagement",
+              "correct": true
+            },
+            {
+              "text": "Seulement des excuses",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une réduction",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un deuxième appareil",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.r01.q4",
+          "conceptId": "fr-b2.u12.restriccion",
+          "prompt": "Que fera-t-il sans réponse sous quinze jours ?",
+          "options": [
+            {
+              "text": "Saisir une association de consommateurs",
+              "correct": true
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Commander ailleurs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Écrire au journal",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12.r02",
+      "kind": "reading",
+      "title": "Les arnaques en ligne",
+      "text": "Les arnaques en ligne se multiplient : faux sites de soldes, messages promettant un remboursement, offres trop belles pour être vraies. Les experts conseillent de ne jamais donner ses coordonnées bancaires, sauf sur un site sécurisé et connu. Tout compte fait, la meilleure protection reste la prudence : en cas de doute, mieux vaut ne pas acheter.",
+      "questions": [
+        {
+          "id": "fr-b2.u12.r02.q1",
+          "conceptId": "fr-b2.u12.economia",
+          "prompt": "Qu'est-ce qui se multiplie ?",
+          "options": [
+            {
+              "text": "Les arnaques en ligne",
+              "correct": true
+            },
+            {
+              "text": "Les soldes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les remboursements",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les sites sécurisés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.r02.q2",
+          "conceptId": "fr-b2.u12.economia",
+          "prompt": "Quel exemple d'arnaque est cité ?",
+          "options": [
+            {
+              "text": "Les faux sites de soldes",
+              "correct": true
+            },
+            {
+              "text": "Les factures papier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les magasins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les impôts",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.r02.q3",
+          "conceptId": "fr-b2.u12.restriccion",
+          "prompt": "Quand peut-on donner ses coordonnées bancaires ?",
+          "options": [
+            {
+              "text": "Sur un site sécurisé et connu",
+              "correct": true
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par téléphone",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par e-mail",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u12.r02.q4",
+          "conceptId": "fr-b2.u12.concluir",
+          "prompt": "Quelle est la meilleure protection ?",
+          "options": [
+            {
+              "text": "La prudence",
+              "correct": true
+            },
+            {
+              "text": "Un antivirus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La banque",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La police",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "excepto",
+        "sauf"
+      ],
+      [
+        "salvo",
+        "hormis"
+      ],
+      [
+        "incluido",
+        "y compris"
+      ],
+      [
+        "a menos que",
+        "à moins que"
+      ],
+      [
+        "sea como sea",
+        "quoi qu'il en soit"
+      ],
+      [
+        "pensándolo bien",
+        "tout compte fait"
+      ],
+      [
+        "en suma",
+        "en somme"
+      ],
+      [
+        "al fin y al cabo",
+        "après tout"
+      ],
+      [
+        "de todos modos",
+        "de toute façon"
+      ],
+      [
+        "a falta de",
+        "à défaut de"
+      ],
+      [
+        "la indemnización",
+        "le dédommagement"
+      ],
+      [
+        "el litigio",
+        "le litige"
+      ],
+      [
+        "impugnar",
+        "contester"
+      ],
+      [
+        "el poder adquisitivo",
+        "le pouvoir d'achat"
+      ],
+      [
+        "el presupuesto",
+        "le devis"
+      ],
+      [
+        "las rebajas",
+        "les soldes"
+      ],
+      [
+        "la estafa",
+        "l'arnaque"
+      ],
+      [
+        "el reembolso",
+        "le remboursement"
+      ],
+      [
+        "los impuestos",
+        "les impôts"
+      ],
+      [
+        "ahorrar",
+        "économiser"
+      ]
+    ],
+    "related": [
+      [
+        "rembourser",
+        "le remboursement"
+      ],
+      [
+        "dédommager",
+        "le dédommagement"
+      ],
+      [
+        "contester",
+        "la contestation"
+      ],
+      [
+        "réclamer",
+        "la réclamation"
+      ],
+      [
+        "économiser",
+        "l'économie"
+      ],
+      [
+        "dépenser",
+        "la dépense"
+      ],
+      [
+        "consommer",
+        "le consommateur"
+      ],
+      [
+        "facturer",
+        "la facture"
+      ],
+      [
+        "arnaquer",
+        "l'arnaque"
+      ],
+      [
+        "garantir",
+        "la garantie"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u12.restriccion.p001",
+      "conceptId": "fr-b2.u12.restriccion",
+      "sentence": "Je viendrai, sauf s'il pleut."
+    },
+    {
+      "id": "fr-b2.u12.restriccion.p002",
+      "conceptId": "fr-b2.u12.restriccion",
+      "sentence": "Tout le monde est venu, excepté Paul."
+    },
+    {
+      "id": "fr-b2.u12.concluir.p001",
+      "conceptId": "fr-b2.u12.concluir",
+      "sentence": "Quoi qu'il en soit, la décision est prise."
+    },
+    {
+      "id": "fr-b2.u12.concluir.p002",
+      "conceptId": "fr-b2.u12.concluir",
+      "sentence": "Tout compte fait, je préfère rester."
+    },
+    {
+      "id": "fr-b2.u12.reclamacion.p001",
+      "conceptId": "fr-b2.u12.reclamacion",
+      "sentence": "Je vous serais reconnaissant de me rembourser."
+    },
+    {
+      "id": "fr-b2.u12.economia.p001",
+      "conceptId": "fr-b2.u12.economia",
+      "sentence": "L'inflation réduit le pouvoir d'achat."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u12.w01",
+      "prompt": "Escribe una carta de reclamación por un producto defectuoso o un servicio mal prestado.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u12.reclamacion",
+        "fr-b2.u12.restriccion"
+      ]
+    },
+    {
+      "id": "fr-b2.u12.w02",
+      "prompt": "Da consejos para ahorrar en el día a día en tiempos de inflación.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u12.economia",
+        "fr-b2.u12.concluir"
+      ]
+    },
+    {
+      "id": "fr-b2.u12.w03",
+      "prompt": "Escribe la conclusión de un debate sobre el consumo en línea, con sus excepciones.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u12.concluir",
+        "fr-b2.u12.restriccion"
+      ]
+    },
+    {
+      "id": "fr-b2.u12.w04",
+      "prompt": "Examen: escribe a una asociación de consumidores para exponer un litigio con una empresa, lo que ya has hecho y lo que pides.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u12.reclamacion",
+        "fr-b2.u12.economia",
+        "fr-b2.u12.restriccion",
+        "fr-b2.u12.concluir"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b2.u12.concluir.g-conectores-001",

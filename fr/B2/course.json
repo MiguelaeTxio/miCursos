@@ -4,7 +4,7 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "B2",
-  "version": 12,
+  "version": 13,
   "title": "Francés B2 (MCER)",
   "content": [
     {
@@ -65,7 +65,7 @@
     {
       "unitId": "fr-b2.u12",
       "path": "fr/B2/content/u12.json",
-      "version": 1
+      "version": 2
     }
   ],
   "games": [
