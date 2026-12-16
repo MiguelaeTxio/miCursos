@@ -1,7 +1,1670 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u02",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u02.passe-anterieur.e001",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "Dès qu'il ___ fini, il partit.",
+      "options": [
+        {
+          "text": "eut",
+          "correct": true
+        },
+        {
+          "text": "eût",
+          "why": "Con acento es subjuntivo."
+        },
+        {
+          "text": "ait",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "aura",
+          "why": "Es futuro anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e002",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "À peine ___-elle sortie qu'il se mit à pleuvoir.",
+      "options": [
+        {
+          "text": "fut",
+          "correct": true
+        },
+        {
+          "text": "soit",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "fût",
+          "why": "Con acento es subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e003",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "«À peine… que» provoca…",
+      "options": [
+        {
+          "text": "la inversión del sujeto",
+          "correct": true
+        },
+        {
+          "text": "el subjuntivo",
+          "why": "Provoca inversión."
+        },
+        {
+          "text": "la negación",
+          "why": "Provoca inversión."
+        },
+        {
+          "text": "el infinitivo",
+          "why": "Provoca inversión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e004",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "El passé antérieur se usa sobre todo…",
+      "options": [
+        {
+          "text": "en el relato escrito, en subordinadas de tiempo",
+          "correct": true
+        },
+        {
+          "text": "en la conversación",
+          "why": "Es escrito."
+        },
+        {
+          "text": "en cartas informales",
+          "why": "Es literario."
+        },
+        {
+          "text": "para el futuro",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e005",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "Lorsqu'ils ___ arrivés, la fête commença.",
+      "options": [
+        {
+          "text": "furent",
+          "correct": true
+        },
+        {
+          "text": "fussent",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "soient",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "seront",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e006",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "Quand elle ___ lu la lettre, elle la brûla.",
+      "options": [
+        {
+          "text": "eut",
+          "correct": true
+        },
+        {
+          "text": "eût",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "a",
+          "why": "Rompe el registro."
+        },
+        {
+          "text": "aura",
+          "why": "Es futuro anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e007",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "Aussitôt qu'il ___ parlé, tous se turent.",
+      "options": [
+        {
+          "text": "eut",
+          "correct": true
+        },
+        {
+          "text": "aie",
+          "why": "Es subjuntivo, 1.ª persona."
+        },
+        {
+          "text": "ait",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "aurait",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e008",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "Equivalente oral de «quand il eut fini, il partit»:",
+      "options": [
+        {
+          "text": "quand il a eu fini, il est parti",
+          "correct": true
+        },
+        {
+          "text": "quand il finit, il partait",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "quand il finira, il partira",
+          "why": "Es futuro."
+        },
+        {
+          "text": "quand il finissait",
+          "why": "Es habitual."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e009",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "Après qu'il ___ parti, elle pleura.",
+      "options": [
+        {
+          "text": "fut",
+          "correct": true
+        },
+        {
+          "text": "soit",
+          "why": "Après que + indicativo."
+        },
+        {
+          "text": "fût",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e010",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "choice",
+      "prompt": "«Après que» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Lo normativo es indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "condicional",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e001",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "«Elle regarda la mer. Demain, elle partirait.» El segundo enunciado es…",
+      "options": [
+        {
+          "text": "estilo indirecto libre",
+          "correct": true
+        },
+        {
+          "text": "estilo directo",
+          "why": "No hay comillas."
+        },
+        {
+          "text": "estilo indirecto",
+          "why": "No hay verbo introductor."
+        },
+        {
+          "text": "una cita",
+          "why": "Es libre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e002",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "El estilo indirecto libre no lleva…",
+      "options": [
+        {
+          "text": "verbo introductor ni «que»",
+          "correct": true
+        },
+        {
+          "text": "tiempos del relato",
+          "why": "Sí los lleva."
+        },
+        {
+          "text": "tercera persona",
+          "why": "Sí la lleva."
+        },
+        {
+          "text": "puntuación",
+          "why": "Sí la lleva."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e003",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "En estilo indirecto libre, «Je partirai demain» se vuelve…",
+      "options": [
+        {
+          "text": "Il partirait le lendemain",
+          "correct": true
+        },
+        {
+          "text": "Je partirai demain",
+          "why": "Es directo."
+        },
+        {
+          "text": "Il a dit qu'il partirait",
+          "why": "Es indirecto."
+        },
+        {
+          "text": "« Je partirai »",
+          "why": "Es directo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e004",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "Ventaja del estilo indirecto libre:",
+      "options": [
+        {
+          "text": "mezcla la voz del narrador y la del personaje",
+          "correct": true
+        },
+        {
+          "text": "es más corto siempre",
+          "why": "Mezcla voces."
+        },
+        {
+          "text": "evita los tiempos pasados",
+          "why": "Los usa."
+        },
+        {
+          "text": "es más formal",
+          "why": "Mezcla voces."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e005",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "«Il hésita. Fallait-il vraiment tout abandonner ?» La pregunta es…",
+      "options": [
+        {
+          "text": "el pensamiento del personaje",
+          "correct": true
+        },
+        {
+          "text": "una pregunta al lector",
+          "why": "Es su pensamiento."
+        },
+        {
+          "text": "un diálogo",
+          "why": "No hay comillas."
+        },
+        {
+          "text": "una cita",
+          "why": "Es libre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e006",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "En estilo indirecto libre, el presente del personaje pasa a…",
+      "options": [
+        {
+          "text": "imparfait",
+          "correct": true
+        },
+        {
+          "text": "futur",
+          "why": "Pasa a imparfait."
+        },
+        {
+          "text": "passé simple",
+          "why": "Pasa a imparfait."
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Pasa a imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e007",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "El futuro del personaje pasa a…",
+      "options": [
+        {
+          "text": "conditionnel présent",
+          "correct": true
+        },
+        {
+          "text": "futur antérieur",
+          "why": "Pasa a condicional."
+        },
+        {
+          "text": "imparfait",
+          "why": "Pasa a condicional."
+        },
+        {
+          "text": "présent",
+          "why": "Pasa a condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e008",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "«Aujourd'hui» del personaje puede pasar a…",
+      "options": [
+        {
+          "text": "ce jour-là",
+          "correct": true
+        },
+        {
+          "text": "hier",
+          "why": "Es ce jour-là."
+        },
+        {
+          "text": "demain",
+          "why": "Es ce jour-là."
+        },
+        {
+          "text": "toujours",
+          "why": "Es ce jour-là."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e009",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "Autor famoso por el estilo indirecto libre:",
+      "options": [
+        {
+          "text": "Flaubert",
+          "correct": true
+        },
+        {
+          "text": "Molière",
+          "why": "Escribía teatro."
+        },
+        {
+          "text": "La Fontaine",
+          "why": "Escribía fábulas en verso."
+        },
+        {
+          "text": "Rabelais",
+          "why": "Es anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e010",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "choice",
+      "prompt": "«Ah ! qu'il était fatigué de cette vie !» en un relato es…",
+      "options": [
+        {
+          "text": "estilo indirecto libre",
+          "correct": true
+        },
+        {
+          "text": "estilo directo",
+          "why": "No hay comillas."
+        },
+        {
+          "text": "un error",
+          "why": "Es un recurso."
+        },
+        {
+          "text": "una cita",
+          "why": "Es libre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e001",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Il faisait nuit quand il ___.",
+      "options": [
+        {
+          "text": "arriva",
+          "correct": true
+        },
+        {
+          "text": "arrivait",
+          "why": "El hecho puntual: passé simple."
+        },
+        {
+          "text": "arrivera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "arrive",
+          "why": "Rompe el tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e002",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Il savait que la terre ___.",
+      "options": [
+        {
+          "text": "tourne",
+          "correct": true
+        },
+        {
+          "text": "tournera",
+          "why": "Verdad general: presente."
+        },
+        {
+          "text": "tourna",
+          "why": "Es un hecho puntual."
+        },
+        {
+          "text": "tournerait",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e003",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Para una verdad general en el relato se usa…",
+      "options": [
+        {
+          "text": "el presente o el imparfait",
+          "correct": true
+        },
+        {
+          "text": "el passé simple",
+          "why": "Es para hechos."
+        },
+        {
+          "text": "el futuro",
+          "why": "Presente o imparfait."
+        },
+        {
+          "text": "el subjuntivo",
+          "why": "Presente o imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e004",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Chaque matin, il ___ (se lever) à six heures.",
+      "options": [
+        {
+          "text": "se levait",
+          "correct": true
+        },
+        {
+          "text": "se leva",
+          "why": "Hábito: imparfait."
+        },
+        {
+          "text": "se lèvera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "se lève",
+          "why": "Rompe el tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e005",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Ce matin-là, il ___ (se lever) à midi.",
+      "options": [
+        {
+          "text": "se leva",
+          "correct": true
+        },
+        {
+          "text": "se levait",
+          "why": "Hecho único: passé simple."
+        },
+        {
+          "text": "se lèvera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "se lève",
+          "why": "Rompe el tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e006",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "El imparfait de ruptura («Deux heures plus tard, il mourait») sirve para…",
+      "options": [
+        {
+          "text": "dar relieve a un hecho puntual",
+          "correct": true
+        },
+        {
+          "text": "indicar un hábito",
+          "why": "Es un efecto de estilo."
+        },
+        {
+          "text": "describir",
+          "why": "Es un hecho."
+        },
+        {
+          "text": "expresar duda",
+          "why": "Es un hecho."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e007",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Le soleil ___ quand ils partirent.",
+      "options": [
+        {
+          "text": "se couchait",
+          "correct": true
+        },
+        {
+          "text": "se coucha",
+          "why": "El decorado: imparfait."
+        },
+        {
+          "text": "se couchera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "se couche",
+          "why": "Rompe el tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e008",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Soudain, la porte ___.",
+      "options": [
+        {
+          "text": "s'ouvrit",
+          "correct": true
+        },
+        {
+          "text": "s'ouvrait",
+          "why": "Soudain marca hecho puntual."
+        },
+        {
+          "text": "s'ouvrira",
+          "why": "Es futuro."
+        },
+        {
+          "text": "s'ouvre",
+          "why": "Rompe el tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e009",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Il ___ (vivre) dix ans à Rome.",
+      "options": [
+        {
+          "text": "vécut",
+          "correct": true
+        },
+        {
+          "text": "vivait",
+          "why": "Duración cerrada: passé simple."
+        },
+        {
+          "text": "vivra",
+          "why": "Es futuro."
+        },
+        {
+          "text": "vit",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e010",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "choice",
+      "prompt": "Elle ignorait que Paris ___ la capitale.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "fut",
+          "why": "Estado: imparfait."
+        },
+        {
+          "text": "sera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "serait",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e011",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Dès qu'il ___ fini, il sortit.",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Il eut fini."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e012",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "À peine ___-il arrivé qu'il repartit.",
+      "answers": [
+        "fut"
+      ],
+      "explanation": "Fut-il arrivé."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e013",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Quand elle ___ compris, elle rit.",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Elle eut compris."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e014",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Lorsqu'ils ___ partis, on ferma.",
+      "answers": [
+        "furent"
+      ],
+      "explanation": "Ils furent partis."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e015",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Après qu'il ___ parlé, on vota.",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Il eut parlé."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e016",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Aussitôt qu'elle ___ entrée, il se leva.",
+      "answers": [
+        "fut"
+      ],
+      "explanation": "Elle fut entrée."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e017",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Quand nous ___ mangé, nous dormîmes.",
+      "answers": [
+        "eûmes"
+      ],
+      "explanation": "Nous eûmes mangé."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e018",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Dès que vous ___ signé, tout changea.",
+      "answers": [
+        "eûtes"
+      ],
+      "explanation": "Vous eûtes signé."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e019",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "À peine ___-je fermé la porte que…",
+      "answers": [
+        "eus"
+      ],
+      "explanation": "Eus-je fermé."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.e020",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "type": "gap",
+      "prompt": "Une fois qu'il ___ terminé, il se reposa.",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Il eut terminé."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e011",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "Il partirait le ___ (día siguiente).",
+      "answers": [
+        "lendemain"
+      ],
+      "explanation": "Le lendemain."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e012",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "Ce ___-là (aquel día)…",
+      "answers": [
+        "jour"
+      ],
+      "explanation": "Ce jour-là."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e013",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "La ___ (víspera)…",
+      "answers": [
+        "veille"
+      ],
+      "explanation": "La veille."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e014",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "«Je suis fatigué» → Il ___ fatigué.",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Imparfait."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e015",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "«Je viendrai» → Il ___.",
+      "answers": [
+        "viendrait"
+      ],
+      "explanation": "Conditionnel."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e016",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "«J'ai menti» → Il ___ menti.",
+      "answers": [
+        "avait"
+      ],
+      "explanation": "Plus-que-parfait."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e017",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "«Ici» → ___.",
+      "answers": [
+        "là"
+      ],
+      "explanation": "Là."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e018",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "«Maintenant» → ___ (entonces).",
+      "answers": [
+        "alors"
+      ],
+      "explanation": "Alors."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e019",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "Le style indirect ___.",
+      "answers": [
+        "libre"
+      ],
+      "explanation": "Le style indirect libre."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.e020",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "type": "gap",
+      "prompt": "Fallait-il vraiment ___ (partir) ?",
+      "answers": [
+        "partir"
+      ],
+      "explanation": "Pregunta del personaje."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e011",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Il ___ (faire) nuit quand il arriva.",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Imparfait."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e012",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Quand il arriva, il ___ (pleuvoir).",
+      "answers": [
+        "pleuvait"
+      ],
+      "explanation": "Imparfait."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e013",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Soudain, le téléphone ___ (sonner).",
+      "answers": [
+        "sonna"
+      ],
+      "explanation": "Passé simple."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e014",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Chaque été, ils ___ (aller) à la mer.",
+      "answers": [
+        "allaient"
+      ],
+      "explanation": "Hábito."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e015",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Cet été-là, ils ___ (aller) en Grèce.",
+      "answers": [
+        "allèrent"
+      ],
+      "explanation": "Hecho único."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e016",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Il savait que l'eau ___ (bouillir) à 100 degrés.",
+      "answers": [
+        "bout"
+      ],
+      "explanation": "Verdad general."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e017",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Deux jours plus tard, il ___ (mourir) [imparfait de ruptura].",
+      "answers": [
+        "mourait"
+      ],
+      "explanation": "Mourait."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e018",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Elle ___ (vivre) vingt ans à Lyon (duración cerrada).",
+      "answers": [
+        "vécut"
+      ],
+      "explanation": "Vécut."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e019",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Le vent ___ (souffler) quand ils sortirent.",
+      "answers": [
+        "soufflait"
+      ],
+      "explanation": "Imparfait."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.e020",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "type": "gap",
+      "prompt": "Tout à coup, il ___ (comprendre).",
+      "answers": [
+        "comprit"
+      ],
+      "explanation": "Passé simple."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u02.l01",
+      "kind": "listening",
+      "title": "Cours de littérature",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dans ce passage, Flaubert ne dit pas « elle pensa que sa vie était ratée »."
+        },
+        {
+          "speaker": "B",
+          "text": "Il écrit directement : « Sa vie était ratée. » C'est le style indirect libre."
+        },
+        {
+          "speaker": "A",
+          "text": "Exactement. On entend la voix du personnage, mais avec les temps du récit."
+        },
+        {
+          "speaker": "B",
+          "text": "Et le lecteur ne sait plus très bien qui parle : le narrateur ou Emma."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u02.l01.q1",
+          "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+          "prompt": "Quel auteur étudient-ils ?",
+          "options": [
+            {
+              "text": "Flaubert",
+              "correct": true
+            },
+            {
+              "text": "Hugo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Zola",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Molière",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.l01.q2",
+          "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+          "prompt": "Qu'est-ce qui manque dans le style indirect libre ?",
+          "options": [
+            {
+              "text": "Le verbe introducteur",
+              "correct": true
+            },
+            {
+              "text": "Le personnage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les temps du passé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La ponctuation",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.l01.q3",
+          "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+          "prompt": "Qu'entend-on selon A ?",
+          "options": [
+            {
+              "text": "La voix du personnage",
+              "correct": true
+            },
+            {
+              "text": "La voix de l'auteur seule",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un dialogue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une chanson",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.l01.q4",
+          "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+          "prompt": "Quel effet sur le lecteur ?",
+          "options": [
+            {
+              "text": "Il ne sait plus très bien qui parle",
+              "correct": true
+            },
+            {
+              "text": "Il s'ennuie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il comprend tout",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il arrête de lire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.l02",
+      "kind": "listening",
+      "title": "Atelier : réécrire un récit",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dans ton texte, tu écris : « Dès qu'il avait fini, il partit »."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est faux ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Avec un passé simple dans la principale, mieux vaut le passé antérieur : « dès qu'il eut fini »."
+        },
+        {
+          "speaker": "B",
+          "text": "Et « chaque matin, il se leva » ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Là, c'est une habitude : il faut l'imparfait, « il se levait »."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u02.l02.q1",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "Quel temps conseille A après « dès que » ?",
+          "options": [
+            {
+              "text": "Le passé antérieur",
+              "correct": true
+            },
+            {
+              "text": "Le plus-que-parfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le présent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.l02.q2",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "Pourquoi ?",
+          "options": [
+            {
+              "text": "La principale est au passé simple",
+              "correct": true
+            },
+            {
+              "text": "La principale est au futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est un dialogue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est une habitude",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.l02.q3",
+          "conceptId": "fr-c2.u02.imparfait-passe-simple",
+          "prompt": "Que pose problème dans « chaque matin, il se leva » ?",
+          "options": [
+            {
+              "text": "C'est une habitude",
+              "correct": true
+            },
+            {
+              "text": "C'est un futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il manque un sujet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est trop long",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.l02.q4",
+          "conceptId": "fr-c2.u02.imparfait-passe-simple",
+          "prompt": "Quel temps faut-il pour l'habitude ?",
+          "options": [
+            {
+              "text": "L'imparfait",
+              "correct": true
+            },
+            {
+              "text": "Le passé simple",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le passé antérieur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.r01",
+      "kind": "reading",
+      "title": "Le départ",
+      "text": "Le jour se levait à peine. Marthe ferma la valise, jeta un dernier regard sur la chambre. Demain, elle serait loin ; plus personne ne lui dicterait sa conduite. Dès qu'elle eut refermé la porte, une étrange légèreté l'envahit. Avait-elle peur ? Non, pas vraiment. Elle descendit l'escalier sans se retourner.",
+      "questions": [
+        {
+          "id": "fr-c2.u02.r01.q1",
+          "conceptId": "fr-c2.u02.imparfait-passe-simple",
+          "prompt": "À quel moment de la journée se passe la scène ?",
+          "options": [
+            {
+              "text": "À l'aube",
+              "correct": true
+            },
+            {
+              "text": "Le soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À midi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La nuit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.r01.q2",
+          "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+          "prompt": "« Demain, elle serait loin » est…",
+          "options": [
+            {
+              "text": "du style indirect libre",
+              "correct": true
+            },
+            {
+              "text": "du style direct",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "une citation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "une description",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.r01.q3",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "Quel temps dans « dès qu'elle eut refermé » ?",
+          "options": [
+            {
+              "text": "Le passé antérieur",
+              "correct": true
+            },
+            {
+              "text": "Le plus-que-parfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le passé composé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur antérieur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.r01.q4",
+          "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+          "prompt": "Que ressent Marthe ?",
+          "options": [
+            {
+              "text": "Une étrange légèreté",
+              "correct": true
+            },
+            {
+              "text": "Une grande peur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la colère",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De la tristesse",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02.r02",
+      "kind": "reading",
+      "title": "Le passé antérieur, temps rare",
+      "text": "Le passé antérieur est sans doute le temps le plus rare de la langue française. On ne l'entend jamais à l'oral ; à l'écrit, il n'apparaît guère qu'après « quand », « lorsque », « dès que », « après que » ou « à peine… que », pour marquer qu'une action s'est achevée juste avant une autre au passé simple. Sa rareté même lui donne une couleur littéraire.",
+      "questions": [
+        {
+          "id": "fr-c2.u02.r02.q1",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "Comment le texte présente-t-il le passé antérieur ?",
+          "options": [
+            {
+              "text": "Comme le temps le plus rare",
+              "correct": true
+            },
+            {
+              "text": "Comme un temps oral",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme un temps fréquent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Comme un temps futur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.r02.q2",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "L'entend-on à l'oral ?",
+          "options": [
+            {
+              "text": "Jamais",
+              "correct": true
+            },
+            {
+              "text": "Souvent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Toujours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans les journaux télévisés",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.r02.q3",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "Que marque-t-il ?",
+          "options": [
+            {
+              "text": "Une action achevée juste avant une autre",
+              "correct": true
+            },
+            {
+              "text": "Une habitude",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une hypothèse",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u02.r02.q4",
+          "conceptId": "fr-c2.u02.passe-anterieur",
+          "prompt": "Que lui donne sa rareté ?",
+          "options": [
+            {
+              "text": "Une couleur littéraire",
+              "correct": true
+            },
+            {
+              "text": "Un air familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une difficulté inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un sens comique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "en cuanto hubo terminado",
+        "dès qu'il eut fini"
+      ],
+      [
+        "apenas hubo salido",
+        "à peine fut-elle sortie"
+      ],
+      [
+        "cuando hubo leído",
+        "quand elle eut lu"
+      ],
+      [
+        "el día siguiente",
+        "le lendemain"
+      ],
+      [
+        "la víspera",
+        "la veille"
+      ],
+      [
+        "aquel día",
+        "ce jour-là"
+      ],
+      [
+        "entonces",
+        "alors"
+      ],
+      [
+        "el estilo indirecto libre",
+        "le style indirect libre"
+      ],
+      [
+        "el narrador",
+        "le narrateur"
+      ],
+      [
+        "la voz",
+        "la voix"
+      ],
+      [
+        "el relato",
+        "le récit"
+      ],
+      [
+        "el decorado",
+        "le décor"
+      ],
+      [
+        "de repente",
+        "soudain"
+      ],
+      [
+        "de pronto",
+        "tout à coup"
+      ],
+      [
+        "cada mañana",
+        "chaque matin"
+      ],
+      [
+        "aquella mañana",
+        "ce matin-là"
+      ],
+      [
+        "el hábito",
+        "l'habitude"
+      ],
+      [
+        "la verdad general",
+        "la vérité générale"
+      ],
+      [
+        "el personaje",
+        "le personnage"
+      ],
+      [
+        "el pensamiento",
+        "la pensée"
+      ]
+    ],
+    "related": [
+      [
+        "avoir (p. simple)",
+        "il eut"
+      ],
+      [
+        "être (p. simple)",
+        "il fut"
+      ],
+      [
+        "finir",
+        "il eut fini"
+      ],
+      [
+        "partir",
+        "il fut parti"
+      ],
+      [
+        "arriver",
+        "il fut arrivé"
+      ],
+      [
+        "lire",
+        "il eut lu"
+      ],
+      [
+        "comprendre",
+        "il eut compris"
+      ],
+      [
+        "sortir",
+        "il fut sorti"
+      ],
+      [
+        "parler",
+        "il eut parlé"
+      ],
+      [
+        "entrer",
+        "il fut entré"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u02.passe-anterieur.p001",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "sentence": "Dès qu'il eut fini, il partit."
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.p002",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "sentence": "À peine fut-elle sortie qu'il se mit à pleuvoir."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.p001",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "sentence": "Elle regarda la mer. Demain, elle partirait."
+    },
+    {
+      "id": "fr-c2.u02.estilo-indirecto-libre.p002",
+      "conceptId": "fr-c2.u02.estilo-indirecto-libre",
+      "sentence": "Fallait-il vraiment tout abandonner ?"
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.p001",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "sentence": "Il faisait nuit quand il arriva."
+    },
+    {
+      "id": "fr-c2.u02.imparfait-passe-simple.p002",
+      "conceptId": "fr-c2.u02.imparfait-passe-simple",
+      "sentence": "Il savait que la terre tourne."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u02.w01",
+      "prompt": "Escribe un fragmento de relato con al menos tres passés antérieurs.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u02.passe-anterieur",
+        "fr-c2.u02.imparfait-passe-simple"
+      ]
+    },
+    {
+      "id": "fr-c2.u02.w02",
+      "prompt": "Cuenta los pensamientos de un personaje en estilo indirecto libre.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u02.estilo-indirecto-libre"
+      ]
+    },
+    {
+      "id": "fr-c2.u02.w03",
+      "prompt": "Reescribe una escena oral en tiempos literarios, con fondo y hechos bien distinguidos.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u02.imparfait-passe-simple",
+        "fr-c2.u02.passe-anterieur"
+      ]
+    },
+    {
+      "id": "fr-c2.u02.w04",
+      "prompt": "Examen (DALF C2): relato literario con decorado, estilo indirecto libre y un giro final.",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u02.passe-anterieur",
+        "fr-c2.u02.estilo-indirecto-libre",
+        "fr-c2.u02.imparfait-passe-simple"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-001",
