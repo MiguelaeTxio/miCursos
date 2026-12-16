@@ -4,7 +4,7 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "C2",
-  "version": 11,
+  "version": 12,
   "title": "Francés C2 (MCER)",
   "content": [
     {
@@ -50,7 +50,7 @@
     {
       "unitId": "fr-c2.u09",
       "path": "fr/C2/content/u09.json",
-      "version": 2
+      "version": 3
     }
   ],
   "games": [

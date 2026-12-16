@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u09",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c2.u09.argot-verlan.e001",
@@ -753,7 +753,7 @@
       "id": "fr-c2.u09.r01",
       "kind": "reading",
       "title": "Le verlan",
-      "text": "Né dans les banlieues, le verlan consiste à inverser les syllabes : « l'envers » devient « verlan », « fou » devient « ouf ». D'abord langue codée, destinée à n'être comprise que des initiés, il a gagné toute la société : « meuf » ou « relou » figurent aujourd'hui dans les dictionnaires. Certains mots ont même été « reverlanisés » : « beur » a donné « rebeu ».",
+      "text": "Né dans les banlieues, le verlan consiste à inverser les syllabes : « l'envers » devient « verlan », « fou » devient « ouf ». D'abord langue codée, destinée à n'être comprise que des initiés, il a gagné toute la société : « meuf » ou « relou » figurent aujourd'hui dans les dictionnaires. Certains mots ont même été « reverlanisés » : « meuf » a donné « feumeu ».",
       "questions": [
         {
           "id": "fr-c2.u09.r01.q1",
@@ -1071,8 +1071,8 @@
         "laisse béton"
       ],
       [
-        "comme ça",
-        "comme ça"
+        "pourri",
+        "ripou"
       ]
     ]
   },
