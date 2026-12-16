@@ -1,7 +1,2031 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u02",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u02.caracter.e001",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Alguien que nunca cambia de opinión es…",
+      "options": [
+        {
+          "text": "têtu",
+          "correct": true
+        },
+        {
+          "text": "timide",
+          "why": "Timide es tímido."
+        },
+        {
+          "text": "drôle",
+          "why": "Drôle es gracioso."
+        },
+        {
+          "text": "généreux",
+          "why": "Généreux es generoso."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e002",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Femenino de «généreux»:",
+      "options": [
+        {
+          "text": "généreuse",
+          "correct": true
+        },
+        {
+          "text": "généreuxe",
+          "why": "-eux hace -euse."
+        },
+        {
+          "text": "généreusse",
+          "why": "Una sola s."
+        },
+        {
+          "text": "généreue",
+          "why": "-eux hace -euse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e003",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Femenino de «jaloux»:",
+      "options": [
+        {
+          "text": "jalouse",
+          "correct": true
+        },
+        {
+          "text": "jalousse",
+          "why": "Una sola s."
+        },
+        {
+          "text": "jalouxe",
+          "why": "-oux hace -ouse."
+        },
+        {
+          "text": "jaloue",
+          "why": "-oux hace -ouse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e004",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "«S'entendre bien avec quelqu'un» significa…",
+      "options": [
+        {
+          "text": "llevarse bien con alguien",
+          "correct": true
+        },
+        {
+          "text": "oír bien a alguien",
+          "why": "Es una expresión fija."
+        },
+        {
+          "text": "entender a alguien",
+          "why": "Comprendre es entender."
+        },
+        {
+          "text": "esperar a alguien",
+          "why": "Esperar es attendre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e005",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Lo contrario de «bavard» (hablador) es…",
+      "options": [
+        {
+          "text": "discret",
+          "correct": true
+        },
+        {
+          "text": "drôle",
+          "why": "Drôle es gracioso."
+        },
+        {
+          "text": "gentil",
+          "why": "Gentil es amable."
+        },
+        {
+          "text": "paresseux",
+          "why": "Paresseux es perezoso."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e006",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Completa: Ils se ___ souvent pour des bêtises.",
+      "options": [
+        {
+          "text": "disputent",
+          "correct": true
+        },
+        {
+          "text": "entendent",
+          "why": "S'entendre es llevarse bien."
+        },
+        {
+          "text": "marient",
+          "why": "Se marier es casarse."
+        },
+        {
+          "text": "rencontrent",
+          "why": "Se rencontrer es conocerse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e007",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Alguien que no quiere trabajar es…",
+      "options": [
+        {
+          "text": "paresseux",
+          "correct": true
+        },
+        {
+          "text": "travailleur",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "têtu",
+          "why": "Têtu es testarudo."
+        },
+        {
+          "text": "sérieux",
+          "why": "Sérieux es serio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e008",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "«Tomber amoureux de quelqu'un» significa…",
+      "options": [
+        {
+          "text": "enamorarse de alguien",
+          "correct": true
+        },
+        {
+          "text": "caerse delante de alguien",
+          "why": "Es una expresión fija."
+        },
+        {
+          "text": "enfadarse con alguien",
+          "why": "Eso es se fâcher avec."
+        },
+        {
+          "text": "echar de menos a alguien",
+          "why": "Eso es manquer à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e009",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "Completa: Elle a les cheveux ___ et les yeux bleus.",
+      "options": [
+        {
+          "text": "blonds",
+          "correct": true
+        },
+        {
+          "text": "blondes",
+          "why": "Cheveux es masculino."
+        },
+        {
+          "text": "blond",
+          "why": "Cheveux es plural."
+        },
+        {
+          "text": "blonde",
+          "why": "Cheveux es masculino plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e010",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "choice",
+      "prompt": "«Ma belle-sœur» es…",
+      "options": [
+        {
+          "text": "mi cuñada",
+          "correct": true
+        },
+        {
+          "text": "mi hermana guapa",
+          "why": "Belle-sœur es la cuñada."
+        },
+        {
+          "text": "mi suegra",
+          "why": "La suegra es la belle-mère."
+        },
+        {
+          "text": "mi hermanastra",
+          "why": "Es la cuñada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e001",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "C'est l'ami ___ je t'ai parlé.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Parler de: dont."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e002",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "Voici le livre ___ j'ai besoin.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Avoir besoin de: dont."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e003",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "La femme ___ tu vois la photo est ma tante.",
+      "options": [
+        {
+          "text": "que",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "Voir no rige de: que."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e004",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "C'est un collègue ___ je suis fier.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Être fier de: dont."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e005",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "J'ai un voisin ___ le chien aboie toute la nuit.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "El perro es del vecino: complemento del nombre, dont."
+        },
+        {
+          "text": "que",
+          "why": "Complemento del nombre: dont."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e006",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "Le quartier ___ j'ai grandi a changé.",
+      "options": [
+        {
+          "text": "où",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "Grandir dans un lieu: où."
+        },
+        {
+          "text": "que",
+          "why": "Que es complemento directo."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e007",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "C'est le film ___ tout le monde parle.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Parler de: dont."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e008",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "La personne ___ m'a aidé s'appelle Léa.",
+      "options": [
+        {
+          "text": "qui",
+          "correct": true
+        },
+        {
+          "text": "dont",
+          "why": "Es el sujeto de m'a aidé: qui."
+        },
+        {
+          "text": "que",
+          "why": "Que es complemento directo."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e009",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "Ce sont des souvenirs ___ je me souviendrai toujours.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Se souvenir de: dont."
+        },
+        {
+          "text": "qui",
+          "why": "Qui es sujeto del verbo que sigue."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e010",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "choice",
+      "prompt": "J'ai rencontré une fille ___ les parents sont italiens.",
+      "options": [
+        {
+          "text": "dont",
+          "correct": true
+        },
+        {
+          "text": "qui",
+          "why": "Complemento del nombre: dont."
+        },
+        {
+          "text": "que",
+          "why": "Complemento del nombre: dont."
+        },
+        {
+          "text": "où",
+          "why": "Où sustituye a un lugar o un momento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e001",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "La raison pour ___ je suis venu est simple.",
+      "options": [
+        {
+          "text": "laquelle",
+          "correct": true
+        },
+        {
+          "text": "lequel",
+          "why": "Raison es femenino."
+        },
+        {
+          "text": "qui",
+          "why": "Para cosas, lequel."
+        },
+        {
+          "text": "lesquelles",
+          "why": "Raison es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e002",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "Le projet ___ je travaille avance.",
+      "options": [
+        {
+          "text": "auquel",
+          "correct": true
+        },
+        {
+          "text": "duquel",
+          "why": "Travailler à: à + lequel = auquel."
+        },
+        {
+          "text": "lequel",
+          "why": "Hace falta la preposición à."
+        },
+        {
+          "text": "à lequel",
+          "why": "À + lequel se contrae: auquel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e003",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "Les amis avec ___ je pars sont sympas.",
+      "options": [
+        {
+          "text": "lesquels",
+          "correct": true
+        },
+        {
+          "text": "lequel",
+          "why": "Amis es plural."
+        },
+        {
+          "text": "lesquelles",
+          "why": "Amis es masculino."
+        },
+        {
+          "text": "que",
+          "why": "Tras preposición no va que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e004",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "Le parc près ___ j'habite est immense.",
+      "options": [
+        {
+          "text": "duquel",
+          "correct": true
+        },
+        {
+          "text": "auquel",
+          "why": "Près de + lequel = duquel."
+        },
+        {
+          "text": "dont",
+          "why": "Dont no va tras una locución como près de."
+        },
+        {
+          "text": "lequel",
+          "why": "Hace falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e005",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "Les questions ___ tu penses sont difficiles.",
+      "options": [
+        {
+          "text": "auxquelles",
+          "correct": true
+        },
+        {
+          "text": "auxquels",
+          "why": "Questions es femenino."
+        },
+        {
+          "text": "desquelles",
+          "why": "Penser à: auxquelles."
+        },
+        {
+          "text": "lesquelles",
+          "why": "Hace falta à."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e006",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "La table sur ___ j'ai posé mes clés est là.",
+      "options": [
+        {
+          "text": "laquelle",
+          "correct": true
+        },
+        {
+          "text": "lequel",
+          "why": "Table es femenino."
+        },
+        {
+          "text": "qui",
+          "why": "Para cosas, laquelle."
+        },
+        {
+          "text": "quoi",
+          "why": "Quoi no se refiere a un sustantivo concreto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e007",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "Le stylo avec ___ j'écris est neuf.",
+      "options": [
+        {
+          "text": "lequel",
+          "correct": true
+        },
+        {
+          "text": "laquelle",
+          "why": "Stylo es masculino."
+        },
+        {
+          "text": "qui",
+          "why": "Para cosas, lequel."
+        },
+        {
+          "text": "que",
+          "why": "Tras preposición no va que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e008",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "Les réunions ___ j'assiste sont longues.",
+      "options": [
+        {
+          "text": "auxquelles",
+          "correct": true
+        },
+        {
+          "text": "auxquels",
+          "why": "Réunions es femenino."
+        },
+        {
+          "text": "lesquelles",
+          "why": "Assister à: auxquelles."
+        },
+        {
+          "text": "dont",
+          "why": "Assister rige à, no de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e009",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "C'est l'entreprise pour ___ elle travaille.",
+      "options": [
+        {
+          "text": "laquelle",
+          "correct": true
+        },
+        {
+          "text": "lequel",
+          "why": "Entreprise es femenino."
+        },
+        {
+          "text": "que",
+          "why": "Tras preposición no va que."
+        },
+        {
+          "text": "auquel",
+          "why": "Pour no se contrae."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e010",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "choice",
+      "prompt": "L'arbre au pied ___ nous avons mangé était vieux.",
+      "options": [
+        {
+          "text": "duquel",
+          "correct": true
+        },
+        {
+          "text": "auquel",
+          "why": "Au pied de + lequel = duquel."
+        },
+        {
+          "text": "dont",
+          "why": "Dont no va tras una locución."
+        },
+        {
+          "text": "lequel",
+          "why": "Hace falta de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e001",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Ces photos, je les ai ___ à Rome.",
+      "options": [
+        {
+          "text": "prises",
+          "correct": true
+        },
+        {
+          "text": "pris",
+          "why": "Les (photos) va delante: concuerda, prises."
+        },
+        {
+          "text": "prise",
+          "why": "Photos es plural."
+        },
+        {
+          "text": "prit",
+          "why": "Es passé simple."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e002",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "La lettre que j'ai ___ est partie.",
+      "options": [
+        {
+          "text": "écrite",
+          "correct": true
+        },
+        {
+          "text": "écrit",
+          "why": "Que (la lettre) va delante: écrite."
+        },
+        {
+          "text": "écrits",
+          "why": "Lettre es femenino singular."
+        },
+        {
+          "text": "écrites",
+          "why": "Lettre es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e003",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "J'ai ___ une lettre.",
+      "options": [
+        {
+          "text": "écrit",
+          "correct": true
+        },
+        {
+          "text": "écrite",
+          "why": "El complemento va detrás: no concuerda."
+        },
+        {
+          "text": "écrites",
+          "why": "No concuerda."
+        },
+        {
+          "text": "écrits",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e004",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Tes clés ? Je les ai ___ sur la table.",
+      "options": [
+        {
+          "text": "laissées",
+          "correct": true
+        },
+        {
+          "text": "laissé",
+          "why": "Les (clés) va delante: laissées."
+        },
+        {
+          "text": "laissés",
+          "why": "Clés es femenino."
+        },
+        {
+          "text": "laissée",
+          "why": "Clés es plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e005",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Elle a ___ ses amis.",
+      "options": [
+        {
+          "text": "invité",
+          "correct": true
+        },
+        {
+          "text": "invitée",
+          "why": "Con avoir no concuerda con el sujeto."
+        },
+        {
+          "text": "invités",
+          "why": "El complemento va detrás."
+        },
+        {
+          "text": "invitées",
+          "why": "No concuerda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e006",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Quelle robe as-tu ___ ?",
+      "options": [
+        {
+          "text": "choisie",
+          "correct": true
+        },
+        {
+          "text": "choisi",
+          "why": "Quelle robe va delante: choisie."
+        },
+        {
+          "text": "choisis",
+          "why": "Robe es singular."
+        },
+        {
+          "text": "choisies",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e007",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Les gâteaux que nous avons ___ étaient bons.",
+      "options": [
+        {
+          "text": "mangés",
+          "correct": true
+        },
+        {
+          "text": "mangé",
+          "why": "Que (gâteaux) va delante: mangés."
+        },
+        {
+          "text": "mangées",
+          "why": "Gâteaux es masculino."
+        },
+        {
+          "text": "mangée",
+          "why": "Plural masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e008",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Marie ? Je l'ai ___ hier.",
+      "options": [
+        {
+          "text": "vue",
+          "correct": true
+        },
+        {
+          "text": "vu",
+          "why": "L' (Marie) va delante: vue."
+        },
+        {
+          "text": "vues",
+          "why": "Singular."
+        },
+        {
+          "text": "vus",
+          "why": "Femenino singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e009",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Ils ont ___ leurs devoirs.",
+      "options": [
+        {
+          "text": "fini",
+          "correct": true
+        },
+        {
+          "text": "finis",
+          "why": "Con avoir no concuerda con el sujeto."
+        },
+        {
+          "text": "finies",
+          "why": "El complemento va detrás."
+        },
+        {
+          "text": "finit",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e010",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "choice",
+      "prompt": "Les chansons qu'il a ___ sont belles.",
+      "options": [
+        {
+          "text": "chantées",
+          "correct": true
+        },
+        {
+          "text": "chanté",
+          "why": "Que (chansons) va delante."
+        },
+        {
+          "text": "chantés",
+          "why": "Chansons es femenino."
+        },
+        {
+          "text": "chantée",
+          "why": "Plural."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.caracter.e011",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Lo contrario de timide: ___ (sociable).",
+      "answers": [
+        "sociable"
+      ],
+      "explanation": "Sociable: sociable."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e012",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Femenino de sérieux: elle est ___.",
+      "answers": [
+        "sérieuse"
+      ],
+      "explanation": "-eux → -euse."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e013",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Femenino de gentil: elle est ___.",
+      "answers": [
+        "gentille"
+      ],
+      "explanation": "Gentil → gentille."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e014",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Femenino de travailleur: elle est ___.",
+      "answers": [
+        "travailleuse"
+      ],
+      "explanation": "-eur → -euse."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e015",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Completa: Je m'___ bien avec mon frère.",
+      "answers": [
+        "entends"
+      ],
+      "explanation": "S'entendre: je m'entends."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e016",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Completa: Ils sont tombés ___ (enamorados).",
+      "answers": [
+        "amoureux"
+      ],
+      "explanation": "Tomber amoureux."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e017",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Masculino de belle-mère (suegra): ___.",
+      "answers": [
+        "beau-père"
+      ],
+      "explanation": "Beau-père: suegro."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e018",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Femenino de drôle: elle est ___.",
+      "answers": [
+        "drôle"
+      ],
+      "explanation": "Drôle no cambia en femenino."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e019",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Completa: Il a les yeux ___ (marrones).",
+      "answers": [
+        "marron"
+      ],
+      "explanation": "Marron es invariable."
+    },
+    {
+      "id": "fr-b1.u02.caracter.e020",
+      "conceptId": "fr-b1.u02.caracter",
+      "type": "gap",
+      "prompt": "Completa: Nous nous ___ (pelearse) rarement.",
+      "answers": [
+        "disputons"
+      ],
+      "explanation": "Se disputer: nous nous disputons."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e011",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "C'est la chanson ___ je t'ai parlé.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Parler de: dont."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e012",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Le stylo ___ j'ai besoin est rouge.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Avoir besoin de: dont."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e013",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "La ville ___ je viens est petite.",
+      "answers": [
+        "dont",
+        "d'où"
+      ],
+      "explanation": "Venir de: dont o d'où."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e014",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Un ami ___ la sœur est actrice.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Complemento del nombre: dont."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e015",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Le travail ___ il est content.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Être content de: dont."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e016",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Les gens ___ j'ai peur.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Avoir peur de: dont."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e017",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Le pays ___ je rêve.",
+      "answers": [
+        "dont"
+      ],
+      "explanation": "Rêver de: dont."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e018",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Le restaurant ___ nous avons dîné.",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Lugar: où."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e019",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "Le roman ___ je lis.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Lire qqch: que."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.e020",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "type": "gap",
+      "prompt": "La voisine ___ habite en face.",
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Sujeto: qui."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e011",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Le bureau dans ___ je travaille.",
+      "answers": [
+        "lequel"
+      ],
+      "explanation": "Bureau, masculino: lequel."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e012",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "La fête à ___ je suis invité.",
+      "answers": [
+        "laquelle"
+      ],
+      "explanation": "À + laquelle no se contrae."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e013",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Les sujets ___ (à + lesquels) je réfléchis.",
+      "answers": [
+        "auxquels"
+      ],
+      "explanation": "À + lesquels = auxquels."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e014",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Le lac près ___ (de + lequel) on campe.",
+      "answers": [
+        "duquel"
+      ],
+      "explanation": "De + lequel = duquel."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e015",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Les raisons pour ___ il est parti.",
+      "answers": [
+        "lesquelles"
+      ],
+      "explanation": "Raisons, femenino plural."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e016",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Le concours ___ (à + lequel) je participe.",
+      "answers": [
+        "auquel"
+      ],
+      "explanation": "À + lequel = auquel."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e017",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "La maison à côté ___ (de + laquelle) j'habite.",
+      "answers": [
+        "de laquelle"
+      ],
+      "explanation": "De + laquelle no se contrae."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e018",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Les outils avec ___ il répare.",
+      "answers": [
+        "lesquels"
+      ],
+      "explanation": "Outils, masculino plural."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e019",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "La boîte dans ___ j'ai mis les photos.",
+      "answers": [
+        "laquelle"
+      ],
+      "explanation": "Boîte, femenino."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.e020",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "type": "gap",
+      "prompt": "Le chemin par ___ on est passés.",
+      "answers": [
+        "lequel"
+      ],
+      "explanation": "Chemin, masculino."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e011",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "La voiture qu'il a ___ (acheter) est rouge.",
+      "answers": [
+        "achetée"
+      ],
+      "explanation": "Que (la voiture) delante: achetée."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e012",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Ces livres, je les ai ___ (lire).",
+      "answers": [
+        "lus"
+      ],
+      "explanation": "Les (livres) delante: lus."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e013",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Elle a ___ (prendre) le train.",
+      "answers": [
+        "pris"
+      ],
+      "explanation": "Complemento detrás: no concuerda."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e014",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Mes lunettes ? Je les ai ___ (perdre).",
+      "answers": [
+        "perdues"
+      ],
+      "explanation": "Les (lunettes) delante: perdues."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e015",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Les filles que j'ai ___ (voir).",
+      "answers": [
+        "vues"
+      ],
+      "explanation": "Que (filles) delante: vues."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e016",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Nous avons ___ (visiter) Paris.",
+      "answers": [
+        "visité"
+      ],
+      "explanation": "Con avoir no concuerda con el sujeto."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e017",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "La pomme qu'il a ___ (manger).",
+      "answers": [
+        "mangée"
+      ],
+      "explanation": "Que (pomme) delante: mangée."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e018",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Quels films as-tu ___ (aimer) ?",
+      "answers": [
+        "aimés"
+      ],
+      "explanation": "Quels films delante: aimés."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e019",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Ta sœur ? Je l'ai ___ (appeler).",
+      "answers": [
+        "appelée"
+      ],
+      "explanation": "L' (ta sœur) delante: appelée."
+    },
+    {
+      "id": "fr-b1.u02.concordancia-avoir.e020",
+      "conceptId": "fr-b1.u02.concordancia-avoir",
+      "type": "gap",
+      "prompt": "Ils ont ___ (ouvrir) les fenêtres.",
+      "answers": [
+        "ouvert"
+      ],
+      "explanation": "Complemento detrás: no concuerda."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u02.l01",
+      "kind": "listening",
+      "title": "Ma nouvelle collègue",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Alors, comment est ta nouvelle collègue ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Elle est très sympa, un peu timide au début, mais drôle quand on la connaît."
+        },
+        {
+          "speaker": "A",
+          "text": "C'est celle dont tu m'as parlé la semaine dernière ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, c'est elle. Elle vient de Lyon et elle est très travailleuse."
+        },
+        {
+          "speaker": "A",
+          "text": "Et tu t'entends bien avec elle ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Très bien ! On déjeune ensemble tous les jours."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u02.l01.q1",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "Comment est la collègue au début ?",
+          "options": [
+            {
+              "text": "Un peu timide",
+              "correct": true
+            },
+            {
+              "text": "Très bavarde",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Désagréable",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Paresseuse",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.l01.q2",
+          "conceptId": "fr-b1.u02.relativo-dont",
+          "prompt": "B lui avait parlé d'elle…",
+          "options": [
+            {
+              "text": "La semaine dernière",
+              "correct": true
+            },
+            {
+              "text": "Hier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le mois dernier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ce matin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.l01.q3",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "D'où vient-elle ?",
+          "options": [
+            {
+              "text": "De Lyon",
+              "correct": true
+            },
+            {
+              "text": "De Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De Marseille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De Lille",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.l01.q4",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "Que font-elles tous les jours ?",
+          "options": [
+            {
+              "text": "Elles déjeunent ensemble",
+              "correct": true
+            },
+            {
+              "text": "Elles vont au sport",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles se disputent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles rentrent ensemble",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.l02",
+      "kind": "listening",
+      "title": "Les photos de vacances",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu as vu les photos de Paul ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, il me les a montrées hier. Celles de la montagne sont superbes."
+        },
+        {
+          "speaker": "A",
+          "text": "Et la photo sur laquelle il est avec son frère ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je ne l'ai pas vue. Son frère, c'est celui qui est pilote ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Non, c'est celui dont la femme est médecin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u02.l02.q1",
+          "conceptId": "fr-b1.u02.concordancia-avoir",
+          "prompt": "Quand Paul a-t-il montré les photos ?",
+          "options": [
+            {
+              "text": "Hier",
+              "correct": true
+            },
+            {
+              "text": "Aujourd'hui",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La semaine dernière",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ce matin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.l02.q2",
+          "conceptId": "fr-b1.u02.concordancia-avoir",
+          "prompt": "Quelles photos sont superbes ?",
+          "options": [
+            {
+              "text": "Celles de la montagne",
+              "correct": true
+            },
+            {
+              "text": "Celles de la plage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Celles de la ville",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Celles de la fête",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.l02.q3",
+          "conceptId": "fr-b1.u02.relativos-compuestos",
+          "prompt": "Sur la photo que B n'a pas vue, Paul est avec…",
+          "options": [
+            {
+              "text": "son frère",
+              "correct": true
+            },
+            {
+              "text": "sa femme",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "un pilote",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "un médecin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.l02.q4",
+          "conceptId": "fr-b1.u02.relativo-dont",
+          "prompt": "La femme du frère est…",
+          "options": [
+            {
+              "text": "médecin",
+              "correct": true
+            },
+            {
+              "text": "pilote",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "professeur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "photographe",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.r01",
+      "kind": "reading",
+      "title": "Portrait de ma grand-mère",
+      "text": "Ma grand-mère s'appelait Rosa. C'était une petite femme aux cheveux blancs, aux yeux noirs et au sourire immense. Elle était généreuse, un peu têtue et très drôle. Elle avait une maison dont le jardin était plein de fleurs. Les recettes qu'elle m'a apprises, je les cuisine encore aujourd'hui. C'est la personne avec laquelle j'ai passé les meilleurs étés de mon enfance, et c'est elle dont je parle le plus à mes enfants.",
+      "questions": [
+        {
+          "id": "fr-b1.u02.r01.q1",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "Comment étaient ses cheveux ?",
+          "options": [
+            {
+              "text": "Blancs",
+              "correct": true
+            },
+            {
+              "text": "Noirs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Gris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Blonds",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.r01.q2",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "Quel trait de caractère n'est pas cité ?",
+          "options": [
+            {
+              "text": "Timide",
+              "correct": true
+            },
+            {
+              "text": "Généreuse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Têtue",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Drôle",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.r01.q3",
+          "conceptId": "fr-b1.u02.relativo-dont",
+          "prompt": "Comment était son jardin ?",
+          "options": [
+            {
+              "text": "Plein de fleurs",
+              "correct": true
+            },
+            {
+              "text": "Plein de légumes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Très petit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Abandonné",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.r01.q4",
+          "conceptId": "fr-b1.u02.concordancia-avoir",
+          "prompt": "Que fait l'auteur avec les recettes ?",
+          "options": [
+            {
+              "text": "Il les cuisine encore",
+              "correct": true
+            },
+            {
+              "text": "Il les a oubliées",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il les a vendues",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il les a perdues",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u02.r02",
+      "kind": "reading",
+      "title": "Courrier des lecteurs : mon colocataire",
+      "text": "J'habite avec un colocataire que j'ai rencontré à l'université. Au début, on s'entendait très bien, mais maintenant on se dispute souvent. Il est bavard, désordonné et il ne fait jamais la vaisselle. La chose dont j'ai le plus besoin, c'est le calme. Les règles que nous avions écrites ensemble, il les a oubliées. Je ne sais pas quoi faire : c'est un ami auquel je tiens beaucoup.",
+      "questions": [
+        {
+          "id": "fr-b1.u02.r02.q1",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "Où se sont-ils rencontrés ?",
+          "options": [
+            {
+              "text": "À l'université",
+              "correct": true
+            },
+            {
+              "text": "Au travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au lycée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un bar",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.r02.q2",
+          "conceptId": "fr-b1.u02.caracter",
+          "prompt": "Comment est le colocataire ?",
+          "options": [
+            {
+              "text": "Bavard et désordonné",
+              "correct": true
+            },
+            {
+              "text": "Timide et ordonné",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Calme et sérieux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Paresseux et silencieux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.r02.q3",
+          "conceptId": "fr-b1.u02.relativo-dont",
+          "prompt": "De quoi l'auteur a-t-il le plus besoin ?",
+          "options": [
+            {
+              "text": "De calme",
+              "correct": true
+            },
+            {
+              "text": "D'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'un autre appartement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'amis",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u02.r02.q4",
+          "conceptId": "fr-b1.u02.concordancia-avoir",
+          "prompt": "Qu'est-il arrivé aux règles ?",
+          "options": [
+            {
+              "text": "Le colocataire les a oubliées",
+              "correct": true
+            },
+            {
+              "text": "Ils les ont changées",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elles sont affichées",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils ne les ont jamais écrites",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "testarudo",
+        "têtu"
+      ],
+      [
+        "generoso",
+        "généreux"
+      ],
+      [
+        "tímido",
+        "timide"
+      ],
+      [
+        "gracioso",
+        "drôle"
+      ],
+      [
+        "celoso",
+        "jaloux"
+      ],
+      [
+        "perezoso",
+        "paresseux"
+      ],
+      [
+        "hablador",
+        "bavard"
+      ],
+      [
+        "trabajador",
+        "travailleur"
+      ],
+      [
+        "la cuñada",
+        "la belle-sœur"
+      ],
+      [
+        "el suegro",
+        "le beau-père"
+      ],
+      [
+        "llevarse bien",
+        "s'entendre bien"
+      ],
+      [
+        "pelearse",
+        "se disputer"
+      ],
+      [
+        "enamorarse",
+        "tomber amoureux"
+      ],
+      [
+        "el carácter",
+        "le caractère"
+      ],
+      [
+        "la sonrisa",
+        "le sourire"
+      ],
+      [
+        "el pelo",
+        "les cheveux"
+      ],
+      [
+        "amable",
+        "gentil"
+      ],
+      [
+        "serio",
+        "sérieux"
+      ],
+      [
+        "el vecino",
+        "le voisin"
+      ],
+      [
+        "el compañero de piso",
+        "le colocataire"
+      ]
+    ],
+    "related": [
+      [
+        "sourire",
+        "un sourire"
+      ],
+      [
+        "aimer",
+        "l'amour"
+      ],
+      [
+        "se disputer",
+        "une dispute"
+      ],
+      [
+        "admirer",
+        "l'admiration"
+      ],
+      [
+        "se fâcher",
+        "la colère"
+      ],
+      [
+        "rire",
+        "le rire"
+      ],
+      [
+        "partager",
+        "le partage"
+      ],
+      [
+        "aider",
+        "l'aide"
+      ],
+      [
+        "respecter",
+        "le respect"
+      ],
+      [
+        "se fier",
+        "la confiance"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u02.e-caduca.p001",
+      "conceptId": "fr-b1.u02.e-caduca",
+      "sentence": "Je n(e) sais pas."
+    },
+    {
+      "id": "fr-b1.u02.e-caduca.p002",
+      "conceptId": "fr-b1.u02.e-caduca",
+      "sentence": "Un p(e)tit café, s'il te plaît."
+    },
+    {
+      "id": "fr-b1.u02.e-caduca.p003",
+      "conceptId": "fr-b1.u02.e-caduca",
+      "sentence": "On se voit sam(e)di ?"
+    },
+    {
+      "id": "fr-b1.u02.e-caduca.p004",
+      "conceptId": "fr-b1.u02.e-caduca",
+      "sentence": "Tu me l(e) donnes ?"
+    },
+    {
+      "id": "fr-b1.u02.e-caduca.p005",
+      "conceptId": "fr-b1.u02.e-caduca",
+      "sentence": "Vendredi, c'est mon anniversaire."
+    },
+    {
+      "id": "fr-b1.u02.caracter.p001",
+      "conceptId": "fr-b1.u02.caracter",
+      "sentence": "Mon frère est têtu mais très généreux."
+    },
+    {
+      "id": "fr-b1.u02.relativo-dont.p001",
+      "conceptId": "fr-b1.u02.relativo-dont",
+      "sentence": "C'est l'ami dont je t'ai parlé."
+    },
+    {
+      "id": "fr-b1.u02.relativos-compuestos.p001",
+      "conceptId": "fr-b1.u02.relativos-compuestos",
+      "sentence": "La raison pour laquelle je suis venu est simple."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u02.w01",
+      "prompt": "Haz el retrato de una persona importante para ti: físico, carácter y vuestra relación.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u02.caracter",
+        "fr-b1.u02.relativo-dont"
+      ]
+    },
+    {
+      "id": "fr-b1.u02.w02",
+      "prompt": "Escribe un mensaje a un amigo para presentarle a tu nueva pareja o a un nuevo amigo: cómo es y cómo os conocisteis.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u02.caracter",
+        "fr-b1.u02.relativos-compuestos"
+      ]
+    },
+    {
+      "id": "fr-b1.u02.w03",
+      "prompt": "Describe tu objeto preferido y la historia que tiene para ti (dónde lo compraste o quién te lo regaló).",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u02.relativo-dont",
+        "fr-b1.u02.concordancia-avoir"
+      ]
+    },
+    {
+      "id": "fr-b1.u02.w04",
+      "prompt": "Examen: escribe a una revista sobre una persona que admiras: cómo es, qué ha hecho y por qué es importante para ti.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u02.caracter",
+        "fr-b1.u02.relativo-dont",
+        "fr-b1.u02.relativos-compuestos",
+        "fr-b1.u02.concordancia-avoir"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u02.relativo-dont.g-pronombres-001",
