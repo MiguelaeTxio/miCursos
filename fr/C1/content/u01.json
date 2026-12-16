@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u01",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c1.u01.passe-simple.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-c1.u01.passe-simple.e011",
       "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de dire: ils ___",
+      "options": [
+        {
+          "text": "dirent",
+          "correct": true
+        },
+        {
+          "text": "dirèrent",
+          "why": "No existe."
+        },
+        {
+          "text": "disèrent",
+          "why": "No existe."
+        },
+        {
+          "text": "disaient",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e012",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de mettre: elle ___",
+      "options": [
+        {
+          "text": "mit",
+          "correct": true
+        },
+        {
+          "text": "metta",
+          "why": "No existe."
+        },
+        {
+          "text": "mettit",
+          "why": "No existe."
+        },
+        {
+          "text": "mettait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e013",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de pouvoir: nous ___",
+      "options": [
+        {
+          "text": "pûmes",
+          "correct": true
+        },
+        {
+          "text": "pouvâmes",
+          "why": "No existe."
+        },
+        {
+          "text": "pouvions",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "pûtes",
+          "why": "Es vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e014",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de savoir: il ___",
+      "options": [
+        {
+          "text": "sut",
+          "correct": true
+        },
+        {
+          "text": "savit",
+          "why": "No existe."
+        },
+        {
+          "text": "sait",
+          "why": "Es presente."
+        },
+        {
+          "text": "savait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e015",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de écrire: j'___",
+      "options": [
+        {
+          "text": "écrivis",
+          "correct": true
+        },
+        {
+          "text": "écrivai",
+          "why": "No existe."
+        },
+        {
+          "text": "écrivit",
+          "why": "Es il."
+        },
+        {
+          "text": "écrivais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e016",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de tenir: elles ___",
+      "options": [
+        {
+          "text": "tinrent",
+          "correct": true
+        },
+        {
+          "text": "tenirent",
+          "why": "No existe."
+        },
+        {
+          "text": "tinèrent",
+          "why": "No existe."
+        },
+        {
+          "text": "tenaient",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e017",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de répondre: il ___",
+      "options": [
+        {
+          "text": "répondit",
+          "correct": true
+        },
+        {
+          "text": "réponda",
+          "why": "No existe."
+        },
+        {
+          "text": "répondut",
+          "why": "No existe."
+        },
+        {
+          "text": "répondait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e018",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de croire: je ___",
+      "options": [
+        {
+          "text": "crus",
+          "correct": true
+        },
+        {
+          "text": "croyai",
+          "why": "No existe."
+        },
+        {
+          "text": "croyais",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "cris",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e019",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de commencer: il ___",
+      "options": [
+        {
+          "text": "commença",
+          "correct": true
+        },
+        {
+          "text": "commenca",
+          "why": "Lleva ç ante a."
+        },
+        {
+          "text": "commencit",
+          "why": "No existe."
+        },
+        {
+          "text": "commençait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e020",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de manger: elle ___",
+      "options": [
+        {
+          "text": "mangea",
+          "correct": true
+        },
+        {
+          "text": "manga",
+          "why": "Lleva e ante a."
+        },
+        {
+          "text": "mangeit",
+          "why": "No existe."
+        },
+        {
+          "text": "mangeait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e011",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Le soleil se couchait ; soudain, un cri ___ le silence.",
+      "options": [
+        {
+          "text": "déchira",
+          "correct": true
+        },
+        {
+          "text": "déchirait",
+          "why": "Soudain: hecho puntual."
+        },
+        {
+          "text": "déchire",
+          "why": "Rompe la concordancia."
+        },
+        {
+          "text": "déchirera",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e012",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "À peine ___-il sorti qu'il se mit à pleuvoir.",
+      "options": [
+        {
+          "text": "fut",
+          "correct": true
+        },
+        {
+          "text": "soit",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "fût",
+          "why": "Es subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e013",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Il ___ (vivre) dix ans à Rome, puis il revint.",
+      "options": [
+        {
+          "text": "vécut",
+          "correct": true
+        },
+        {
+          "text": "vivait",
+          "why": "Duración cerrada: passé simple."
+        },
+        {
+          "text": "vit",
+          "why": "Es presente."
+        },
+        {
+          "text": "vivra",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e014",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Chaque soir, la vieille femme ___ à la fenêtre.",
+      "options": [
+        {
+          "text": "s'asseyait",
+          "correct": true
+        },
+        {
+          "text": "s'assit",
+          "why": "Hábito: imparfait."
+        },
+        {
+          "text": "s'assied",
+          "why": "Rompe la concordancia."
+        },
+        {
+          "text": "s'assiéra",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e015",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "El imparfait «de ruptura» («Le lendemain, il mourait») sirve para…",
+      "options": [
+        {
+          "text": "dar relieve a un hecho puntual",
+          "correct": true
+        },
+        {
+          "text": "describir un hábito",
+          "why": "Es efecto de estilo."
+        },
+        {
+          "text": "expresar el futuro",
+          "why": "Es pasado."
+        },
+        {
+          "text": "dudar",
+          "why": "Es hecho."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e016",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Il comprit qu'il ___ trop tard.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "fut",
+          "why": "Estado: imparfait."
+        },
+        {
+          "text": "est",
+          "why": "Concordancia."
+        },
+        {
+          "text": "sera",
+          "why": "Concordancia: imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e017",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Elle savait qu'il ___ la veille.",
+      "options": [
+        {
+          "text": "était parti",
+          "correct": true
+        },
+        {
+          "text": "partit",
+          "why": "Anterior: plus-que-parfait."
+        },
+        {
+          "text": "est parti",
+          "why": "Concordancia."
+        },
+        {
+          "text": "partait",
+          "why": "Anterior: plus-que-parfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e018",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "El futuro en el pasado se expresa con…",
+      "options": [
+        {
+          "text": "el conditionnel",
+          "correct": true
+        },
+        {
+          "text": "el futur",
+          "why": "Concordancia: conditionnel."
+        },
+        {
+          "text": "el passé simple",
+          "why": "Conditionnel."
+        },
+        {
+          "text": "el subjuntivo",
+          "why": "Conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e019",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Il promit qu'il ___ le lendemain.",
+      "options": [
+        {
+          "text": "reviendrait",
+          "correct": true
+        },
+        {
+          "text": "reviendra",
+          "why": "Futuro en el pasado: conditionnel."
+        },
+        {
+          "text": "revint",
+          "why": "Es hecho pasado."
+        },
+        {
+          "text": "revenait",
+          "why": "Conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e020",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "«Quand il eut fini, il se leva» equivale oralmente a…",
+      "options": [
+        {
+          "text": "quand il a eu fini, il s'est levé",
+          "correct": true
+        },
+        {
+          "text": "quand il finit, il se lève",
+          "why": "Cambia el tiempo."
+        },
+        {
+          "text": "quand il finira",
+          "why": "Es futuro."
+        },
+        {
+          "text": "quand il finissait",
+          "why": "Es habitual."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e011",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "«Rien ne bougeait ; la ville dormait sous la neige.» Estilo:",
+      "options": [
+        {
+          "text": "descriptivo",
+          "correct": true
+        },
+        {
+          "text": "narrativo",
+          "why": "No hay acciones."
+        },
+        {
+          "text": "argumentativo",
+          "why": "No defiende."
+        },
+        {
+          "text": "lírico",
+          "why": "No hay yo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e012",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "«Je souffre, ô ma mère, loin de toi.» Estilo:",
+      "options": [
+        {
+          "text": "lírico",
+          "correct": true
+        },
+        {
+          "text": "descriptivo",
+          "why": "Expresa sentimientos."
+        },
+        {
+          "text": "narrativo",
+          "why": "No cuenta hechos."
+        },
+        {
+          "text": "burlesco",
+          "why": "No busca la risa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e013",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "La gradación consiste en…",
+      "options": [
+        {
+          "text": "enumerar con intensidad creciente",
+          "correct": true
+        },
+        {
+          "text": "repetir al inicio",
+          "why": "Es la anáfora."
+        },
+        {
+          "text": "oponer dos ideas",
+          "why": "Es la antítesis."
+        },
+        {
+          "text": "atenuar",
+          "why": "Es la litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e014",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "«Va, cours, vole» (Corneille) es…",
+      "options": [
+        {
+          "text": "una gradación",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Intensidad creciente."
+        },
+        {
+          "text": "una antítesis",
+          "why": "Intensidad creciente."
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Intensidad creciente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e015",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "La antítesis consiste en…",
+      "options": [
+        {
+          "text": "oponer dos ideas",
+          "correct": true
+        },
+        {
+          "text": "exagerar",
+          "why": "Es la hipérbole."
+        },
+        {
+          "text": "comparar con comme",
+          "why": "Es la comparación."
+        },
+        {
+          "text": "repetir",
+          "why": "Es la anáfora."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e016",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "«Il est petit, mais son cœur est immense» contiene…",
+      "options": [
+        {
+          "text": "una antítesis",
+          "correct": true
+        },
+        {
+          "text": "una metáfora",
+          "why": "Opone."
+        },
+        {
+          "text": "una anáfora",
+          "why": "Opone."
+        },
+        {
+          "text": "una litote",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e017",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "El ritmo ternario consiste en…",
+      "options": [
+        {
+          "text": "agrupar en tres elementos",
+          "correct": true
+        },
+        {
+          "text": "repetir tres veces la misma palabra",
+          "why": "Tres elementos distintos."
+        },
+        {
+          "text": "usar tres tiempos verbales",
+          "why": "Tres elementos."
+        },
+        {
+          "text": "escribir tres párrafos",
+          "why": "Tres elementos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e018",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "La ironía consiste en…",
+      "options": [
+        {
+          "text": "decir lo contrario de lo que se piensa",
+          "correct": true
+        },
+        {
+          "text": "exagerar",
+          "why": "Es la hipérbole."
+        },
+        {
+          "text": "atenuar",
+          "why": "Es la litote."
+        },
+        {
+          "text": "comparar",
+          "why": "Es la comparación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e019",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "Las frases largas y subordinadas dan un ritmo…",
+      "options": [
+        {
+          "text": "lento, amplio",
+          "correct": true
+        },
+        {
+          "text": "rápido",
+          "why": "Las cortas son rápidas."
+        },
+        {
+          "text": "cómico",
+          "why": "Es lento."
+        },
+        {
+          "text": "entrecortado",
+          "why": "Es lento."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e020",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "Las frases cortas y yuxtapuestas dan un ritmo…",
+      "options": [
+        {
+          "text": "rápido, tenso",
+          "correct": true
+        },
+        {
+          "text": "lento",
+          "why": "Es rápido."
+        },
+        {
+          "text": "lírico",
+          "why": "Es rápido."
+        },
+        {
+          "text": "solemne",
+          "why": "Es rápido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e021",
+      "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Il ___ (faire) froid ce jour-là.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "Il fit."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e012",
+      "id": "fr-c1.u01.passe-simple.e022",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Elle ___ (dire) non.",
@@ -744,7 +1464,7 @@
       "explanation": "Elle dit."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e013",
+      "id": "fr-c1.u01.passe-simple.e023",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Ils ___ (partir) à l'aube.",
@@ -754,7 +1474,7 @@
       "explanation": "Ils partirent."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e014",
+      "id": "fr-c1.u01.passe-simple.e024",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Je ___ (être) étonné.",
@@ -764,7 +1484,7 @@
       "explanation": "Je fus."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e015",
+      "id": "fr-c1.u01.passe-simple.e025",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Nous ___ (avoir) de la chance.",
@@ -774,7 +1494,7 @@
       "explanation": "Nous eûmes."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e016",
+      "id": "fr-c1.u01.passe-simple.e026",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Il ___ (mettre) son manteau.",
@@ -784,7 +1504,7 @@
       "explanation": "Il mit."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e017",
+      "id": "fr-c1.u01.passe-simple.e027",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Elles ___ (chanter) toute la nuit.",
@@ -794,7 +1514,7 @@
       "explanation": "Elles chantèrent."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e018",
+      "id": "fr-c1.u01.passe-simple.e028",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Il ___ (naître) en 1802.",
@@ -804,7 +1524,7 @@
       "explanation": "Il naquit."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e019",
+      "id": "fr-c1.u01.passe-simple.e029",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Il ___ (mourir) en 1885.",
@@ -814,7 +1534,7 @@
       "explanation": "Il mourut."
     },
     {
-      "id": "fr-c1.u01.passe-simple.e020",
+      "id": "fr-c1.u01.passe-simple.e030",
       "conceptId": "fr-c1.u01.passe-simple",
       "type": "gap",
       "prompt": "Tu ___ (pouvoir) partir.",
@@ -824,7 +1544,7 @@
       "explanation": "Tu pus."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e011",
+      "id": "fr-c1.u01.tiempos-narracion.e021",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Quand il ___ fini, il partit (passé antérieur).",
@@ -834,7 +1554,7 @@
       "explanation": "Il eut fini."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e012",
+      "id": "fr-c1.u01.tiempos-narracion.e022",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Il faisait nuit ; la ville ___ (dormir).",
@@ -844,7 +1564,7 @@
       "explanation": "Imparfait de fondo."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e013",
+      "id": "fr-c1.u01.tiempos-narracion.e023",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Elle ___ (lire) depuis une heure quand on frappa.",
@@ -854,7 +1574,7 @@
       "explanation": "Imparfait de fondo."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e014",
+      "id": "fr-c1.u01.tiempos-narracion.e024",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Après qu'elle ___ partie, il pleura (passé antérieur).",
@@ -864,7 +1584,7 @@
       "explanation": "Elle fut partie."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e015",
+      "id": "fr-c1.u01.tiempos-narracion.e025",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Dès qu'il ___ vu la lettre, il comprit (passé antérieur).",
@@ -874,7 +1594,7 @@
       "explanation": "Il eut vu."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e016",
+      "id": "fr-c1.u01.tiempos-narracion.e026",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Ils ___ marché longtemps avant d'arriver (plus-que-parfait).",
@@ -884,7 +1604,7 @@
       "explanation": "Ils avaient marché."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e017",
+      "id": "fr-c1.u01.tiempos-narracion.e027",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Il ___ (entrer) sans frapper (passé simple).",
@@ -894,7 +1614,7 @@
       "explanation": "Il entra."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e018",
+      "id": "fr-c1.u01.tiempos-narracion.e028",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "El tiempo del fondo es el ___.",
@@ -904,7 +1624,7 @@
       "explanation": "Imparfait."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e019",
+      "id": "fr-c1.u01.tiempos-narracion.e029",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "La anterioridad inmediata: el passé ___.",
@@ -914,7 +1634,7 @@
       "explanation": "Passé antérieur."
     },
     {
-      "id": "fr-c1.u01.tiempos-narracion.e020",
+      "id": "fr-c1.u01.tiempos-narracion.e030",
       "conceptId": "fr-c1.u01.tiempos-narracion",
       "type": "gap",
       "prompt": "Dar viveza: le présent de ___.",
@@ -924,7 +1644,7 @@
       "explanation": "Présent de narration."
     },
     {
-      "id": "fr-c1.u01.estilos.e011",
+      "id": "fr-c1.u01.estilos.e021",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Comparación: immobile ___ un miroir.",
@@ -934,7 +1654,7 @@
       "explanation": "Comme."
     },
     {
-      "id": "fr-c1.u01.estilos.e012",
+      "id": "fr-c1.u01.estilos.e022",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Exageración: l'___.",
@@ -944,7 +1664,7 @@
       "explanation": "L'hyperbole."
     },
     {
-      "id": "fr-c1.u01.estilos.e013",
+      "id": "fr-c1.u01.estilos.e023",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Estilo de los sentimientos: ___.",
@@ -954,7 +1674,7 @@
       "explanation": "Lyrique."
     },
     {
-      "id": "fr-c1.u01.estilos.e014",
+      "id": "fr-c1.u01.estilos.e024",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Estilo del contraste cómico: ___.",
@@ -964,7 +1684,7 @@
       "explanation": "Burlesque."
     },
     {
-      "id": "fr-c1.u01.estilos.e015",
+      "id": "fr-c1.u01.estilos.e025",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Metáfora: une ___.",
@@ -974,7 +1694,7 @@
       "explanation": "Une métaphore."
     },
     {
-      "id": "fr-c1.u01.estilos.e016",
+      "id": "fr-c1.u01.estilos.e026",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Repetición inicial: l'___.",
@@ -984,7 +1704,7 @@
       "explanation": "L'anaphore."
     },
     {
-      "id": "fr-c1.u01.estilos.e017",
+      "id": "fr-c1.u01.estilos.e027",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Estilo que pinta un lugar: ___.",
@@ -994,7 +1714,7 @@
       "explanation": "Descriptif."
     },
     {
-      "id": "fr-c1.u01.estilos.e018",
+      "id": "fr-c1.u01.estilos.e028",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Estilo que cuenta acciones: ___.",
@@ -1004,7 +1724,7 @@
       "explanation": "Narratif."
     },
     {
-      "id": "fr-c1.u01.estilos.e019",
+      "id": "fr-c1.u01.estilos.e029",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Figura que atenúa: la ___.",
@@ -1014,7 +1734,7 @@
       "explanation": "La litote."
     },
     {
-      "id": "fr-c1.u01.estilos.e020",
+      "id": "fr-c1.u01.estilos.e030",
       "conceptId": "fr-c1.u01.estilos",
       "type": "gap",
       "prompt": "Rasgos humanos a una cosa: la ___.",
@@ -1022,6 +1742,306 @@
         "personnification"
       ],
       "explanation": "La personnification."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e031",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de dire: ils ___.",
+      "answers": [
+        "dirent"
+      ],
+      "explanation": "Dirent."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e032",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de mettre: elle ___.",
+      "answers": [
+        "mit"
+      ],
+      "explanation": "Mit."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e033",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de pouvoir: nous ___.",
+      "answers": [
+        "pûmes"
+      ],
+      "explanation": "Pûmes."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e034",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de savoir: il ___.",
+      "answers": [
+        "sut"
+      ],
+      "explanation": "Sut."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e035",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de écrire: j'___.",
+      "answers": [
+        "écrivis"
+      ],
+      "explanation": "Écrivis."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e036",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de tenir: elles ___.",
+      "answers": [
+        "tinrent"
+      ],
+      "explanation": "Tinrent."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e037",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de répondre: il ___.",
+      "answers": [
+        "répondit"
+      ],
+      "explanation": "Répondit."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e038",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de commencer: il ___.",
+      "answers": [
+        "commença"
+      ],
+      "explanation": "Commença."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e039",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de manger: elle ___.",
+      "answers": [
+        "mangea"
+      ],
+      "explanation": "Mangea."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e040",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Passé simple de lire: ils ___.",
+      "answers": [
+        "lurent"
+      ],
+      "explanation": "Lurent."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e031",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Soudain, un cri ___ (déchirer) le silence.",
+      "answers": [
+        "déchira"
+      ],
+      "explanation": "Déchira."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e032",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "À peine ___-il sorti qu'il plut.",
+      "answers": [
+        "fut"
+      ],
+      "explanation": "Fut."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e033",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Chaque soir, elle ___ (s'asseoir) à la fenêtre.",
+      "answers": [
+        "s'asseyait"
+      ],
+      "explanation": "S'asseyait."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e034",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Il comprit qu'il ___ (être) trop tard.",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Était."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e035",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Elle savait qu'il ___ parti la veille.",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Était parti."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e036",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Il promit qu'il ___ (revenir).",
+      "answers": [
+        "reviendrait"
+      ],
+      "explanation": "Reviendrait."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e037",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Le lendemain, il ___ (mourir) [imparfait de ruptura].",
+      "answers": [
+        "mourait"
+      ],
+      "explanation": "Mourait."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e038",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Ils ___ (marcher) toute la nuit [passé simple].",
+      "answers": [
+        "marchèrent"
+      ],
+      "explanation": "Marchèrent."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e039",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Lorsqu'il ___ dîné, il sortit.",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Eut dîné."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e040",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "La pluie ___ (tomber) depuis des heures [imparfait].",
+      "answers": [
+        "tombait"
+      ],
+      "explanation": "Tombait."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e031",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "La ___ (gradación).",
+      "answers": [
+        "gradation"
+      ],
+      "explanation": "La gradation."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e032",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "L'___ (antítesis).",
+      "answers": [
+        "antithèse"
+      ],
+      "explanation": "L'antithèse."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e033",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "L'___ (ironía).",
+      "answers": [
+        "ironie"
+      ],
+      "explanation": "L'ironie."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e034",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Le rythme ___ (ternario).",
+      "answers": [
+        "ternaire"
+      ],
+      "explanation": "Ternaire."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e035",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Un style ___ (lírico).",
+      "answers": [
+        "lyrique"
+      ],
+      "explanation": "Lyrique."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e036",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Un registre ___ (épico).",
+      "answers": [
+        "épique"
+      ],
+      "explanation": "Épique."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e037",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Un registre ___ (trágico).",
+      "answers": [
+        "tragique"
+      ],
+      "explanation": "Tragique."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e038",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Un registre ___ (cómico).",
+      "answers": [
+        "comique"
+      ],
+      "explanation": "Comique."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e039",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Va, cours, ___ (vuela)…",
+      "answers": [
+        "vole"
+      ],
+      "explanation": "Vole."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e040",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Le ___ (narrador) omniscient.",
+      "answers": [
+        "narrateur"
+      ],
+      "explanation": "Narrateur."
     }
   ],
   "comprehension": [
