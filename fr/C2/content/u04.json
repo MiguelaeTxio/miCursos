@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u04",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u04.concesivas-c2.g-matices-001",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "prompt": "Pour riche qu'il ___, il n'est pas heureux.",
+      "options": [
+        "soit",
+        "est",
+        "était"
+      ],
+      "answer": "soit",
+      "why": "Pour… que + subjuntivo.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u04.concesivas-c2.g-matices-002",
+      "conceptId": "fr-c2.u04.concesivas-c2",
+      "prompt": "Quand bien même il ___, je n'y croirais pas.",
+      "options": [
+        "insisterait",
+        "insiste",
+        "insiste-t-il"
+      ],
+      "answer": "insisterait",
+      "why": "Quand bien même + conditionnel.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.g-matices-001",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "prompt": "Il est plus motivé que ___.",
+      "options": [
+        "jamais",
+        "toujours",
+        "rien"
+      ],
+      "answer": "jamais",
+      "why": "Plus… que jamais.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u04.comparacion-eliptica.g-matices-002",
+      "conceptId": "fr-c2.u04.comparacion-eliptica",
+      "prompt": "Ce n'est pas ___ à fait exact.",
+      "options": [
+        "tout",
+        "très",
+        "bien"
+      ],
+      "answer": "tout",
+      "why": "Pas tout à fait: no del todo.",
+      "game": "matices"
+    }
+  ]
+}

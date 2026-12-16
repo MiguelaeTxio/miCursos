@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-c2",
+  "language": "fr",
+  "instructionLanguage": "es",
+  "level": "C2",
+  "version": 1,
+  "title": "Francés C2 (MCER)",
+  "content": [
+    {
+      "unitId": "fr-c2.u01",
+      "path": "fr/C2/content/u01.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u02",
+      "path": "fr/C2/content/u02.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u03",
+      "path": "fr/C2/content/u03.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u04",
+      "path": "fr/C2/content/u04.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u05",
+      "path": "fr/C2/content/u05.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u06",
+      "path": "fr/C2/content/u06.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u07",
+      "path": "fr/C2/content/u07.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-c2.u09",
+      "path": "fr/C2/content/u09.json",
+      "version": 1
+    }
+  ],
+  "games": [
+    {
+      "id": "formas-literarias",
+      "title": "¿De qué verbo es?",
+      "icon": "📜",
+      "description": "Formas literarias (subjuntivo imperfecto, passé antérieur): eliges su infinitivo",
+      "pace": "quick"
+    },
+    {
+      "id": "figuras",
+      "title": "Figuras de estilo",
+      "icon": "🎭",
+      "description": "Lees una frase y eliges la figura",
+      "pace": "read"
+    },
+    {
+      "id": "variedades",
+      "title": "Argot, verlan y francofonía",
+      "icon": "🌍",
+      "description": "Sale una palabra y eliges su equivalente en francés estándar",
+      "pace": "quick"
+    },
+    {
+      "id": "matices",
+      "title": "Matices",
+      "icon": "🎯",
+      "description": "Eliges la construcción culta que completa la frase",
+      "pace": "read"
+    }
+  ],
+  "teaching": {
+    "languageName": "francés",
+    "voiceLocale": "fr-FR",
+    "examReference": "el DALF C2",
+    "comprehensionQuestionsIn": "target"
+  },
+  "sources": [
+    {
+      "id": "cefr-cv-2020",
+      "title": "Consejo de Europa, Common European Framework of Reference for Languages — Companion volume (2020)",
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "id": "eoi-talavera-2025",
+      "title": "EOI Talavera de la Reina (Castilla-La Mancha), Programación del departamento de francés 2025-2026",
+      "url": "https://eoi-talavera.centros.castillalamancha.es/sites/eoi-talavera.centros.castillalamancha.es/files/documentos/programacion_frances_25_26.pdf"
+    }
+  ],
+  "units": [
+    {
+      "id": "fr-c2.u01",
+      "number": 1,
+      "title": "Los modos en todos sus matices",
+      "canDo": [
+        {
+          "text": "Puedo expresarme con precisión, matizando con exactitud el sentido con una amplia gama de recursos.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u01.subjuntivo-c2",
+          "type": "grammar",
+          "title": "Subjuntivo culto",
+          "explanation": "Tras il est temps que, non que… mais, à moins que… ne, sans que, de crainte que; y el subjuntivo en relativas (le seul qui sache, je cherche quelqu'un qui puisse).",
+          "examples": [
+            "Non qu'il soit méchant, mais il est maladroit.",
+            "C'est le seul qui sache répondre."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u01.subjuntivo-literario",
+          "type": "grammar",
+          "title": "Imparfait y plus-que-parfait de subjonctif",
+          "explanation": "Propios de la lengua escrita literaria: reconocerlos (qu'il fût, qu'il eût, qu'il eût été) y entender el conditionnel passé 2e forme (il eût fallu = il aurait fallu).",
+          "examples": [
+            "Il fallait qu'il partît.",
+            "Il eût fallu le dire."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u01.oposicion-c2",
+          "type": "grammar",
+          "title": "Oposición avanzada",
+          "explanation": "non pas que… mais, ce n'est pas tant… que, plutôt que, là où, tandis que, certes… mais.",
+          "examples": [
+            "Ce n'est pas tant le prix que la qualité qui compte.",
+            "Là où l'on attendait un progrès, rien n'a changé."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u02",
+      "number": 2,
+      "title": "El relato literario",
+      "canDo": [
+        {
+          "text": "Puedo escribir relatos claros y fluidos con un estilo apropiado al género.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u02.passe-anterieur",
+          "type": "grammar",
+          "title": "Passé antérieur",
+          "explanation": "Passé simple de avoir o être + participio: anterioridad inmediata en el relato escrito, tras quand, lorsque, dès que, à peine… que.",
+          "examples": [
+            "Dès qu'il eut fini, il partit.",
+            "À peine fut-elle sortie qu'il se mit à pleuvoir."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u02.estilo-indirecto-libre",
+          "type": "grammar",
+          "title": "Estilo indirecto libre",
+          "explanation": "Las palabras o pensamientos de un personaje sin verbo introductor ni que, con los tiempos y personas del relato.",
+          "examples": [
+            "Elle regarda la mer. Demain, elle partirait ; plus rien ne la retiendrait."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u02.imparfait-passe-simple",
+          "type": "grammar",
+          "title": "Imparfait y passé simple; verdades generales",
+          "explanation": "El imparfait de fondo frente al passé simple de los hechos, y el presente o el imparfait para verdades generales.",
+          "examples": [
+            "Il faisait nuit quand il arriva.",
+            "Il savait que la terre tourne."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u03",
+      "number": 3,
+      "title": "Construcciones de estilo",
+      "canDo": [
+        {
+          "text": "Puedo usar estructuras complejas para dar énfasis y ritmo al texto.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u03.frase-nominal",
+          "type": "grammar",
+          "title": "Frases nominales y elipsis",
+          "explanation": "Frases sin verbo para titulares, notas y efectos de estilo: Grève générale demain. Silence total dans la salle.",
+          "examples": [
+            "Grève générale demain dans les transports.",
+            "Nuit noire. Pas un bruit."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u03.participio-desprendido",
+          "type": "grammar",
+          "title": "Gerundio y participio desprendidos",
+          "explanation": "Al principio de la frase, con valor de causa, tiempo o concesión; cuidado con que su sujeto sea el de la principal.",
+          "examples": [
+            "Arrivé à la gare, il comprit son erreur.",
+            "Tout en reconnaissant ses torts, il refusa de s'excuser."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u03.paralelismo-anafora",
+          "type": "communication",
+          "title": "Paralelismo y anáfora",
+          "explanation": "Repetir una estructura o una palabra al principio de varias frases para dar fuerza al discurso.",
+          "examples": [
+            "Nous voulons la justice, nous voulons la liberté, nous voulons la paix."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u03.pasiva-c2",
+          "type": "grammar",
+          "title": "Pasivas cultas",
+          "explanation": "se voir + infinitivo (il s'est vu refuser l'entrée) y pasiva con agente implícito.",
+          "examples": [
+            "Elle s'est vu proposer un poste à Paris.",
+            "La décision a été prise hier."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u04",
+      "number": 4,
+      "title": "Hipótesis y razonamiento",
+      "canDo": [
+        {
+          "text": "Puedo razonar sobre situaciones hipotéticas y valorar consecuencias éticas.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u04.condicional-c2",
+          "type": "grammar",
+          "title": "El conditionnel en el razonamiento",
+          "explanation": "Conditionnel passé en razonamientos contrafácticos, conditionnel de verdad general y futur antérieur de previsión crítica (on l'aura compris).",
+          "examples": [
+            "Sans cette découverte, la médecine n'aurait pas progressé.",
+            "On l'aura compris : rien n'est réglé."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u04.concesivas-c2",
+          "type": "grammar",
+          "title": "Subordinadas concesivas y relativas con valor lógico",
+          "explanation": "quand bien même, pour… que + subjuntivo (pour riche qu'il soit), relativas con valor causal o concesivo (lui qui était si prudent…).",
+          "examples": [
+            "Pour riche qu'il soit, il n'est pas heureux.",
+            "Lui qui était si prudent, il a tout risqué."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u04.comparacion-eliptica",
+          "type": "grammar",
+          "title": "Comparación elíptica y negación parcial",
+          "explanation": "plus… que jamais, moins que prévu, autant que faire se peut; pas tout à fait, pas vraiment, pas du tout.",
+          "examples": [
+            "Il est plus motivé que jamais.",
+            "Ce n'est pas tout à fait exact."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u05",
+      "number": 5,
+      "title": "Derecho, sociedad y ciudadanía",
+      "canDo": [
+        {
+          "text": "Puedo entender sin esfuerzo textos especializados y abstractos.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u05.derechos",
+          "type": "vocabulary",
+          "title": "Derechos, leyes y ciudadanía",
+          "explanation": "un décret, un recours, une jurisprudence, la liberté d'expression, un mouvement social, la participation citoyenne.",
+          "examples": [
+            "Un recours a été déposé contre le décret.",
+            "La liberté d'expression a des limites."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u05.du-fait",
+          "type": "grammar",
+          "title": "Du fait de / du fait que",
+          "explanation": "Causa formal: du fait de + sustantivo, du fait que + indicativo; también en raison de, eu égard à.",
+          "examples": [
+            "Du fait de la grève, le vol est annulé.",
+            "En raison des intempéries, la route est fermée."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06",
+      "number": 6,
+      "title": "Trabajo y economía digital",
+      "canDo": [
+        {
+          "text": "Puedo argumentar con autoridad sobre temas profesionales.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u06.trabajo-digital",
+          "type": "vocabulary",
+          "title": "Nuevas formas de trabajo",
+          "explanation": "le travail indépendant, une plateforme, l'économie collaborative, la reconversion, un tiers-lieu, l'automatisation.",
+          "examples": [
+            "Il a choisi une reconversion dans le numérique.",
+            "L'automatisation menace certains emplois."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u06.locuciones-prepositivas",
+          "type": "grammar",
+          "title": "Locuciones prepositivas",
+          "explanation": "à l'issue de, faute de, à l'égard de, au détriment de, en vertu de, à l'instar de.",
+          "examples": [
+            "À l'issue de la réunion, un accord a été trouvé.",
+            "À l'instar de ses concurrents, l'entreprise recrute."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u07",
+      "number": 7,
+      "title": "Literatura, cine y francofonía",
+      "canDo": [
+        {
+          "text": "Puedo apreciar sutilezas de estilo y el sentido implícito en textos literarios.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u07.figuras-estilo",
+          "type": "communication",
+          "title": "Figuras de estilo",
+          "explanation": "Metáfora, comparación, hipérbole, litote, antítesis, oxímoron, personificación, anáfora.",
+          "examples": [
+            "Cette obscure clarté qui tombe des étoiles (Corneille).",
+            "Je meurs de soif."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u07.francofonia",
+          "type": "vocabulary",
+          "title": "Francofonía",
+          "explanation": "Variantes del francés: belgicismos (septante, nonante), helvetismos (huitante), quebequismos (magasiner, char, courriel), africanismos (une essencerie).",
+          "examples": [
+            "Ça coûte septante euros.",
+            "Je vais magasiner cet après-midi."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u08",
+      "number": 8,
+      "title": "La ciudad, la salud y la ciencia",
+      "canDo": [
+        {
+          "text": "Puedo debatir sobre temas especializados con un registro adecuado.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u08.ciencia-etica",
+          "type": "vocabulary",
+          "title": "Ciencia, medio ambiente y ética",
+          "explanation": "la bioéthique, le principe de précaution, la transition énergétique, la santé mentale, un urbanisme durable.",
+          "examples": [
+            "Le principe de précaution s'applique ici.",
+            "La santé mentale des étudiants inquiète."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u08.adaptacion-registro",
+          "type": "communication",
+          "title": "Adaptar el registro",
+          "explanation": "Pasar con soltura de un registro a otro según el interlocutor, el canal y la intención.",
+          "examples": [
+            "(soutenu) Je vous saurais gré de me répondre.",
+            "(familier) Tu me dis, hein ?"
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u09",
+      "number": 9,
+      "title": "Acentos, argot y variedades",
+      "canDo": [
+        {
+          "text": "Puedo entender cualquier tipo de lengua hablada, en directo o grabada, incluso con acentos regionales.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-c2.u09.acentos",
+          "type": "phonetics",
+          "title": "Acentos de Francia y de la francofonía",
+          "explanation": "Rasgos de los acentos más frecuentes: el del sur pronuncia las e finales (une petiteu maisoneu), el de Quebec africa la t y la d ante i y u (tu suena «tsu»), y el belga y el suizo alargan algunas vocales.",
+          "examples": [
+            "Il a l'accent du Midi : « une bonneu journéeu »."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u09.argot-verlan",
+          "type": "vocabulary",
+          "title": "Argot y verlan",
+          "explanation": "Argot (fric, boulot, flic, bouffer) y verlan (meuf = femme, relou = lourd, chelou = louche, ouf = fou).",
+          "examples": [
+            "C'est un truc de ouf !",
+            "Il est trop relou."
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        },
+        {
+          "id": "fr-c2.u09.entonacion-c2",
+          "type": "phonetics",
+          "title": "Entonación según la función",
+          "explanation": "Melodías de la orden, la duda, la ironía, la insistencia y la enumeración en el discurso largo.",
+          "examples": [
+            "Sortez ! ↘",
+            "Ah oui ? ↗ Vraiment ? ↗"
+          ],
+          "sourceIds": [
+            "eoi-talavera-2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u03",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u03.pasiva-c2.g-matices-001",
+      "conceptId": "fr-c2.u03.pasiva-c2",
+      "prompt": "Elle s'est ___ proposer un poste.",
+      "options": [
+        "vu",
+        "vue",
+        "vus"
+      ],
+      "answer": "vu",
+      "why": "Se voir + infinitivo: el participio no concuerda aquí porque elle es complemento indirecto de proposer.",
+      "game": "matices"
+    }
+  ]
+}

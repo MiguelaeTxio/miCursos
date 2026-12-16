@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u02",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-001",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "prompt": "il eut fini",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "falloir",
+        "finir",
+        "fixer"
+      ],
+      "answer": "finir",
+      "why": "il eut fini: passé antérieur de finir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-002",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "prompt": "il fut parti",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "partir",
+        "paraître",
+        "parler"
+      ],
+      "answer": "partir",
+      "why": "il fut parti: passé antérieur de partir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-003",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "prompt": "elle eut compris",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "comparer",
+        "composer",
+        "comprendre"
+      ],
+      "answer": "comprendre",
+      "why": "elle eut compris: passé antérieur de comprendre.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-004",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "prompt": "ils furent arrivés",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "arrêter",
+        "avoir",
+        "arriver"
+      ],
+      "answer": "arriver",
+      "why": "ils furent arrivés: passé antérieur de arriver.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-005",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "prompt": "il eut dit",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "devoir",
+        "dire",
+        "durer"
+      ],
+      "answer": "dire",
+      "why": "il eut dit: passé antérieur de dire.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u02.passe-anterieur.g-formas-literarias-006",
+      "conceptId": "fr-c2.u02.passe-anterieur",
+      "prompt": "elle fut sortie",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "servir",
+        "sortir",
+        "souffrir"
+      ],
+      "answer": "sortir",
+      "why": "elle fut sortie: passé antérieur de sortir.",
+      "game": "formas-literarias"
+    }
+  ]
+}

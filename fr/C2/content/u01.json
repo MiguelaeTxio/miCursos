@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u01",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-001",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il fût",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "falloir",
+        "être",
+        "faire"
+      ],
+      "answer": "être",
+      "why": "qu'il fût: subjonctif imparfait de être.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-002",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il eût",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "avoir",
+        "être",
+        "user"
+      ],
+      "answer": "avoir",
+      "why": "qu'il eût: subjonctif imparfait de avoir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-003",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il fît",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "faire",
+        "falloir",
+        "finir"
+      ],
+      "answer": "faire",
+      "why": "qu'il fît: subjonctif imparfait de faire.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-004",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il vînt",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "vaincre",
+        "venir",
+        "vendre"
+      ],
+      "answer": "venir",
+      "why": "qu'il vînt: subjonctif imparfait de venir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-005",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il pût",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "pleuvoir",
+        "pouvoir",
+        "plaire"
+      ],
+      "answer": "pouvoir",
+      "why": "qu'il pût: subjonctif imparfait de pouvoir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-006",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il sût",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "suivre",
+        "servir",
+        "savoir"
+      ],
+      "answer": "savoir",
+      "why": "qu'il sût: subjonctif imparfait de savoir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-007",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il partît",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "partager",
+        "partir",
+        "parler"
+      ],
+      "answer": "partir",
+      "why": "qu'il partît: subjonctif imparfait de partir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-008",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il aimât",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "aider",
+        "aimer",
+        "amener"
+      ],
+      "answer": "aimer",
+      "why": "qu'il aimât: subjonctif imparfait de aimer.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-009",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'ils fussent",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "faire",
+        "être",
+        "fuir"
+      ],
+      "answer": "être",
+      "why": "qu'ils fussent: subjonctif imparfait de être.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-010",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il dût",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "durer",
+        "devoir",
+        "dire"
+      ],
+      "answer": "devoir",
+      "why": "qu'il dût: subjonctif imparfait de devoir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-011",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il prît",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "prier",
+        "prendre",
+        "priver"
+      ],
+      "answer": "prendre",
+      "why": "qu'il prît: subjonctif imparfait de prendre.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-literario.g-formas-literarias-012",
+      "conceptId": "fr-c2.u01.subjuntivo-literario",
+      "prompt": "qu'il vît",
+      "hint": "¿De qué verbo es?",
+      "options": [
+        "vivre",
+        "voir",
+        "venir"
+      ],
+      "answer": "voir",
+      "why": "qu'il vît: subjonctif imparfait de voir.",
+      "game": "formas-literarias"
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.g-matices-001",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "prompt": "Ce n'est pas ___ le prix que la qualité qui compte.",
+      "options": [
+        "tant",
+        "plus",
+        "si"
+      ],
+      "answer": "tant",
+      "why": "Ce n'est pas tant… que: no es tanto… como.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u01.oposicion-c2.g-matices-002",
+      "conceptId": "fr-c2.u01.oposicion-c2",
+      "prompt": "Non qu'il ___ méchant, mais il est maladroit.",
+      "options": [
+        "soit",
+        "est",
+        "serait"
+      ],
+      "answer": "soit",
+      "why": "Non que + subjuntivo.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.g-matices-001",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "prompt": "C'est le seul qui ___ répondre.",
+      "options": [
+        "sache",
+        "sait",
+        "saurait"
+      ],
+      "answer": "sache",
+      "why": "Le seul qui + subjuntivo.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.g-matices-002",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "prompt": "Il est temps que nous ___.",
+      "options": [
+        "partions",
+        "partons",
+        "partirons"
+      ],
+      "answer": "partions",
+      "why": "Il est temps que + subjuntivo.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u01.subjuntivo-c2.g-matices-003",
+      "conceptId": "fr-c2.u01.subjuntivo-c2",
+      "prompt": "Je cherche quelqu'un qui ___ m'aider.",
+      "options": [
+        "puisse",
+        "peut",
+        "pourra"
+      ],
+      "answer": "puisse",
+      "why": "Relativa con antecedente buscado: subjuntivo.",
+      "game": "matices"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u06",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.g-matices-001",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "prompt": "À l'___ de ses concurrents, l'entreprise recrute.",
+      "options": [
+        "instar",
+        "issue",
+        "égard"
+      ],
+      "answer": "instar",
+      "why": "À l'instar de: a ejemplo de.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.g-matices-002",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "prompt": "À l'___ de la réunion, un accord a été trouvé.",
+      "options": [
+        "issue",
+        "instar",
+        "égard"
+      ],
+      "answer": "issue",
+      "why": "À l'issue de: al término de.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.g-matices-003",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "prompt": "Il agit ___ détriment de sa santé.",
+      "options": [
+        "au",
+        "du",
+        "en"
+      ],
+      "answer": "au",
+      "why": "Au détriment de: en perjuicio de.",
+      "game": "matices"
+    }
+  ]
+}

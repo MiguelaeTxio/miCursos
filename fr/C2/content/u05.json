@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u05",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u05.du-fait.g-matices-001",
+      "conceptId": "fr-c2.u05.du-fait",
+      "prompt": "___ fait de la grève, le vol est annulé.",
+      "options": [
+        "Du",
+        "Au",
+        "En"
+      ],
+      "answer": "Du",
+      "why": "Du fait de: debido a.",
+      "game": "matices"
+    },
+    {
+      "id": "fr-c2.u05.du-fait.g-matices-002",
+      "conceptId": "fr-c2.u05.du-fait",
+      "prompt": "En ___ des intempéries, la route est fermée.",
+      "options": [
+        "raison",
+        "cause",
+        "vue"
+      ],
+      "answer": "raison",
+      "why": "En raison de: debido a.",
+      "game": "matices"
+    }
+  ]
+}

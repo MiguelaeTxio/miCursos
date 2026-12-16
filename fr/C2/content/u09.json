@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u09",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-001",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "meuf",
+      "options": [
+        "femme",
+        "fille",
+        "mère"
+      ],
+      "answer": "femme",
+      "why": "meuf = femme.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-002",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "relou",
+      "options": [
+        "fou",
+        "louche",
+        "lourd (pesado)"
+      ],
+      "answer": "lourd (pesado)",
+      "why": "relou = lourd (pesado).",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-003",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "chelou",
+      "options": [
+        "cher",
+        "louche (raro)",
+        "lourd"
+      ],
+      "answer": "louche (raro)",
+      "why": "chelou = louche (raro).",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-004",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "ouf",
+      "options": [
+        "femme",
+        "fou",
+        "oui"
+      ],
+      "answer": "fou",
+      "why": "ouf = fou.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-005",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "le fric",
+      "options": [
+        "l'argent",
+        "le froid",
+        "le travail"
+      ],
+      "answer": "l'argent",
+      "why": "le fric = l'argent.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-006",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "le boulot",
+      "options": [
+        "le bus",
+        "le pain",
+        "le travail"
+      ],
+      "answer": "le travail",
+      "why": "le boulot = le travail.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-007",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "un flic",
+      "options": [
+        "un ami",
+        "un policier",
+        "un voleur"
+      ],
+      "answer": "un policier",
+      "why": "un flic = un policier.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-008",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "bouffer",
+      "options": [
+        "boire",
+        "dormir",
+        "manger"
+      ],
+      "answer": "manger",
+      "why": "bouffer = manger.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-009",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "une bagnole",
+      "options": [
+        "un vélo",
+        "une maison",
+        "une voiture"
+      ],
+      "answer": "une voiture",
+      "why": "une bagnole = une voiture.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u09.argot-verlan.g-variedades-010",
+      "conceptId": "fr-c2.u09.argot-verlan",
+      "prompt": "un keum",
+      "options": [
+        "un flic",
+        "un mec (un homme)",
+        "une femme"
+      ],
+      "answer": "un mec (un homme)",
+      "why": "un keum = un mec (un homme).",
+      "game": "variedades"
+    }
+  ]
+}

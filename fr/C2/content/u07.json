@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c2.u07",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-001",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Je meurs de soif.",
+      "options": [
+        "antítesis",
+        "litote",
+        "personificación",
+        "hipérbole"
+      ],
+      "answer": "hipérbole",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-002",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Ce n'est pas mal du tout.",
+      "options": [
+        "antítesis",
+        "oxímoron",
+        "hipérbole",
+        "litote"
+      ],
+      "answer": "litote",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-003",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Cette obscure clarté qui tombe des étoiles.",
+      "options": [
+        "oxímoron",
+        "litote",
+        "metáfora",
+        "anáfora"
+      ],
+      "answer": "oxímoron",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-004",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Le temps est un voleur.",
+      "options": [
+        "hipérbole",
+        "comparación",
+        "metáfora",
+        "litote"
+      ],
+      "answer": "metáfora",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-005",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Il est rusé comme un renard.",
+      "options": [
+        "anáfora",
+        "litote",
+        "personificación",
+        "comparación"
+      ],
+      "answer": "comparación",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-006",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "La ville s'éveille doucement.",
+      "options": [
+        "hipérbole",
+        "personificación",
+        "oxímoron",
+        "antítesis"
+      ],
+      "answer": "personificación",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-007",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Il est riche en promesses et pauvre en actes.",
+      "options": [
+        "litote",
+        "comparación",
+        "antítesis",
+        "metáfora"
+      ],
+      "answer": "antítesis",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-008",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Rome, l'unique objet de mon ressentiment ! Rome, à qui vient ton bras d'immoler mon amant !",
+      "options": [
+        "anáfora",
+        "comparación",
+        "oxímoron",
+        "metáfora"
+      ],
+      "answer": "anáfora",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-009",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Va, je ne te hais point.",
+      "options": [
+        "metáfora",
+        "personificación",
+        "anáfora",
+        "litote"
+      ],
+      "answer": "litote",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-010",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Un silence assourdissant.",
+      "options": [
+        "comparación",
+        "litote",
+        "oxímoron",
+        "metáfora"
+      ],
+      "answer": "oxímoron",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-011",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Je te l'ai dit mille fois.",
+      "options": [
+        "hipérbole",
+        "oxímoron",
+        "personificación",
+        "metáfora"
+      ],
+      "answer": "hipérbole",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-012",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Ses yeux sont des étoiles.",
+      "options": [
+        "metáfora",
+        "comparación",
+        "personificación",
+        "litote"
+      ],
+      "answer": "metáfora",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-013",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Le vent hurlait dans la nuit.",
+      "options": [
+        "metáfora",
+        "hipérbole",
+        "personificación",
+        "anáfora"
+      ],
+      "answer": "personificación",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.figuras-estilo.g-figuras-014",
+      "conceptId": "fr-c2.u07.figuras-estilo",
+      "prompt": "Il est fort comme un bœuf.",
+      "options": [
+        "comparación",
+        "anáfora",
+        "litote",
+        "antítesis"
+      ],
+      "answer": "comparación",
+      "why": "Metáfora: identificación sin «como»; comparación: con comme; hipérbole: exageración; litote: decir menos para decir más; oxímoron: dos términos opuestos juntos; antítesis: ideas opuestas; personificación: rasgos humanos a una cosa; anáfora: repetición al inicio.",
+      "game": "figuras"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-001",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "septante",
+      "options": [
+        "quatre-vingts",
+        "soixante-dix",
+        "soixante-sept"
+      ],
+      "answer": "soixante-dix",
+      "why": "septante = soixante-dix.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-002",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "nonante",
+      "options": [
+        "neuf",
+        "quatre-vingt-dix",
+        "soixante-dix"
+      ],
+      "answer": "quatre-vingt-dix",
+      "why": "nonante = quatre-vingt-dix.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-003",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "huitante",
+      "options": [
+        "dix-huit",
+        "quatre-vingt-dix",
+        "quatre-vingts"
+      ],
+      "answer": "quatre-vingts",
+      "why": "huitante = quatre-vingts.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-004",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "magasiner",
+      "options": [
+        "cuisiner",
+        "faire du shopping",
+        "travailler"
+      ],
+      "answer": "faire du shopping",
+      "why": "magasiner = faire du shopping.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-005",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "un char (au Québec)",
+      "options": [
+        "un chariot",
+        "un tank",
+        "une voiture"
+      ],
+      "answer": "une voiture",
+      "why": "un char (au Québec) = une voiture.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-006",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "un courriel",
+      "options": [
+        "un coursier",
+        "un e-mail",
+        "une lettre"
+      ],
+      "answer": "un e-mail",
+      "why": "un courriel = un e-mail.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-007",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "le déjeuner (en Belgique)",
+      "options": [
+        "le dîner",
+        "le goûter",
+        "le petit-déjeuner"
+      ],
+      "answer": "le petit-déjeuner",
+      "why": "le déjeuner (en Belgique) = le petit-déjeuner.",
+      "game": "variedades"
+    },
+    {
+      "id": "fr-c2.u07.francofonia.g-variedades-008",
+      "conceptId": "fr-c2.u07.francofonia",
+      "prompt": "une essencerie (en Afrique)",
+      "options": [
+        "une parfumerie",
+        "une station-service",
+        "une épicerie"
+      ],
+      "answer": "une station-service",
+      "why": "une essencerie (en Afrique) = une station-service.",
+      "game": "variedades"
+    }
+  ]
+}
