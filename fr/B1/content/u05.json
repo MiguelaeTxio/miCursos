@@ -1,7 +1,1672 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u05",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e001",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de être: que tu ___",
+      "options": [
+        {
+          "text": "sois",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "soit",
+          "why": "Soit es de il."
+        },
+        {
+          "text": "serais",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e002",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de avoir: qu'il ___",
+      "options": [
+        {
+          "text": "ait",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "aie",
+          "why": "Aie es de je."
+        },
+        {
+          "text": "aurait",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e003",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de faire: que je ___",
+      "options": [
+        {
+          "text": "fasse",
+          "correct": true
+        },
+        {
+          "text": "fais",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "ferai",
+          "why": "Es futuro."
+        },
+        {
+          "text": "faisse",
+          "why": "La raíz es fass-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e004",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de aller: que nous ___",
+      "options": [
+        {
+          "text": "allions",
+          "correct": true
+        },
+        {
+          "text": "allons",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "aillions",
+          "why": "Con nous: allions."
+        },
+        {
+          "text": "irions",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e005",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de pouvoir: qu'ils ___",
+      "options": [
+        {
+          "text": "puissent",
+          "correct": true
+        },
+        {
+          "text": "peuvent",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "pouvent",
+          "why": "No existe."
+        },
+        {
+          "text": "pourraient",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e006",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de savoir: que tu ___",
+      "options": [
+        {
+          "text": "saches",
+          "correct": true
+        },
+        {
+          "text": "sais",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "saves",
+          "why": "No existe."
+        },
+        {
+          "text": "sauras",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e007",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de partir: que je ___",
+      "options": [
+        {
+          "text": "parte",
+          "correct": true
+        },
+        {
+          "text": "pars",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "partisse",
+          "why": "No existe."
+        },
+        {
+          "text": "partirai",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e008",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de finir: que vous ___",
+      "options": [
+        {
+          "text": "finissiez",
+          "correct": true
+        },
+        {
+          "text": "finissez",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "finiez",
+          "why": "La raíz es finiss-."
+        },
+        {
+          "text": "finirez",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e009",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de venir: qu'elle ___",
+      "options": [
+        {
+          "text": "vienne",
+          "correct": true
+        },
+        {
+          "text": "vient",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "venne",
+          "why": "La raíz es vienn-."
+        },
+        {
+          "text": "viendra",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e010",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "choice",
+      "prompt": "Subjonctif de prendre: que nous ___",
+      "options": [
+        {
+          "text": "prenions",
+          "correct": true
+        },
+        {
+          "text": "prenons",
+          "why": "Es el presente de indicativo."
+        },
+        {
+          "text": "prennions",
+          "why": "Con nous: prenions."
+        },
+        {
+          "text": "prendrions",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e001",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Il faut que tu ___ tes devoirs.",
+      "options": [
+        {
+          "text": "fasses",
+          "correct": true
+        },
+        {
+          "text": "fais",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "feras",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "faire",
+          "why": "Con que hace falta un verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e002",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Je suis content que tu ___ là.",
+      "options": [
+        {
+          "text": "sois",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "seras",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "être",
+          "why": "Sujetos distintos: que + subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e003",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Je suis content d'___ là.",
+      "options": [
+        {
+          "text": "être",
+          "correct": true
+        },
+        {
+          "text": "sois",
+          "why": "Mismo sujeto: de + infinitivo."
+        },
+        {
+          "text": "suis",
+          "why": "Mismo sujeto: infinitivo."
+        },
+        {
+          "text": "es",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e004",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Mes parents veulent que je ___ médecin.",
+      "options": [
+        {
+          "text": "devienne",
+          "correct": true
+        },
+        {
+          "text": "deviens",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "deviendrai",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "devenir",
+          "why": "Sujetos distintos: que + subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e005",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "J'ai peur qu'il ne ___ trop tard.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Aquí hace falta el subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e006",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Elle est triste que tu ___.",
+      "options": [
+        {
+          "text": "partes",
+          "correct": true
+        },
+        {
+          "text": "pars",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "partiras",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "partir",
+          "why": "Sujetos distintos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e007",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Je veux ___ ce film.",
+      "options": [
+        {
+          "text": "voir",
+          "correct": true
+        },
+        {
+          "text": "que je voie",
+          "why": "Mismo sujeto: infinitivo."
+        },
+        {
+          "text": "vois",
+          "why": "Tras vouloir, infinitivo."
+        },
+        {
+          "text": "voie",
+          "why": "Tras vouloir con el mismo sujeto: infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e008",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "C'est dommage que vous ne ___ pas venir.",
+      "options": [
+        {
+          "text": "puissiez",
+          "correct": true
+        },
+        {
+          "text": "pouvez",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "pourrez",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "pouvoir",
+          "why": "Hace falta verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e009",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "J'aimerais que tu m'___.",
+      "options": [
+        {
+          "text": "écoutes",
+          "correct": true
+        },
+        {
+          "text": "écoutais",
+          "why": "Aimer que + subjuntivo."
+        },
+        {
+          "text": "écouteras",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "écouter",
+          "why": "Sujetos distintos."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e010",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "choice",
+      "prompt": "Il est nécessaire que nous ___ à l'heure.",
+      "options": [
+        {
+          "text": "soyons",
+          "correct": true
+        },
+        {
+          "text": "sommes",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "serons",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "être",
+          "why": "Hace falta verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e001",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je pense qu'il ___ raison.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true
+        },
+        {
+          "text": "ait",
+          "why": "Opinión afirmativa: indicativo."
+        },
+        {
+          "text": "avoir",
+          "why": "Hace falta verbo conjugado."
+        },
+        {
+          "text": "aie",
+          "why": "Es subjuntivo de je."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e002",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je ne pense pas qu'il ___ raison.",
+      "options": [
+        {
+          "text": "ait",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Opinión negativa: subjuntivo."
+        },
+        {
+          "text": "aura",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "avait",
+          "why": "Aquí hace falta el subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e003",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je crois que tu ___ fatigué.",
+      "options": [
+        {
+          "text": "es",
+          "correct": true
+        },
+        {
+          "text": "sois",
+          "why": "Croire en afirmativo: indicativo."
+        },
+        {
+          "text": "être",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "soyez",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e004",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je doute qu'elle ___ venir.",
+      "options": [
+        {
+          "text": "puisse",
+          "correct": true
+        },
+        {
+          "text": "peut",
+          "why": "Douter: subjuntivo."
+        },
+        {
+          "text": "pourra",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "pouvait",
+          "why": "Aquí hace falta el subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e005",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il est sûr que nous ___.",
+      "options": [
+        {
+          "text": "gagnerons",
+          "correct": true
+        },
+        {
+          "text": "gagnions",
+          "why": "Certeza: indicativo."
+        },
+        {
+          "text": "gagner",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "gagnerions",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e006",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je ne crois pas que ce ___ une bonne idée.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Croire en negativo: subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Aquí hace falta el subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Aquí hace falta el subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e007",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il me semble qu'il ___ trop.",
+      "options": [
+        {
+          "text": "travaille",
+          "correct": true
+        },
+        {
+          "text": "travaillât",
+          "why": "Il me semble que: indicativo."
+        },
+        {
+          "text": "travailler",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "travaillions",
+          "why": "Persona equivocada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e008",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je trouve que tu ___ bien.",
+      "options": [
+        {
+          "text": "chantes",
+          "correct": true
+        },
+        {
+          "text": "chanter",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "chantiez",
+          "why": "Persona equivocada."
+        },
+        {
+          "text": "chantions",
+          "why": "Persona equivocada."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e009",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Je ne suis pas sûr qu'il ___.",
+      "options": [
+        {
+          "text": "vienne",
+          "correct": true
+        },
+        {
+          "text": "viendra",
+          "why": "Duda: subjuntivo."
+        },
+        {
+          "text": "venir",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "vient",
+          "why": "Duda: subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e010",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "choice",
+      "prompt": "Il est évident que tu ___ tort.",
+      "options": [
+        {
+          "text": "as",
+          "correct": true
+        },
+        {
+          "text": "aies",
+          "why": "Evidencia: indicativo."
+        },
+        {
+          "text": "avoir",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "aurais",
+          "why": "Es conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e011",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de parler: que je ___.",
+      "answers": [
+        "parle"
+      ],
+      "explanation": "Raíz de ils parlent + e."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e012",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de être: que nous ___.",
+      "answers": [
+        "soyons"
+      ],
+      "explanation": "Être: que nous soyons."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e013",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de avoir: que vous ___.",
+      "answers": [
+        "ayez"
+      ],
+      "explanation": "Avoir: que vous ayez."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e014",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de faire: qu'ils ___.",
+      "answers": [
+        "fassent"
+      ],
+      "explanation": "Faire: qu'ils fassent."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e015",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de aller: que j'___.",
+      "answers": [
+        "aille"
+      ],
+      "explanation": "Aller: que j'aille."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e016",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de vouloir: qu'il ___.",
+      "answers": [
+        "veuille"
+      ],
+      "explanation": "Vouloir: qu'il veuille."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e017",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de dire: que tu ___.",
+      "answers": [
+        "dises"
+      ],
+      "explanation": "Ils disent → que tu dises."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e018",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de lire: qu'elle ___.",
+      "answers": [
+        "lise"
+      ],
+      "explanation": "Ils lisent → qu'elle lise."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e019",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de boire: que nous ___.",
+      "answers": [
+        "buvions"
+      ],
+      "explanation": "Nous buvons → que nous buvions."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-formacion.e020",
+      "conceptId": "fr-b1.u05.subjuntivo-formacion",
+      "type": "gap",
+      "prompt": "Subjonctif de attendre: que j'___.",
+      "answers": [
+        "attende"
+      ],
+      "explanation": "Ils attendent → que j'attende."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e011",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il faut que vous ___ (partir).",
+      "answers": [
+        "partiez"
+      ],
+      "explanation": "Il faut que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e012",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je veux que tu ___ (venir).",
+      "answers": [
+        "viennes"
+      ],
+      "explanation": "Vouloir que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e013",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je suis surpris qu'il ___ (être) là.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Sentimiento + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e014",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Elle a peur que nous ___ (avoir) un accident.",
+      "answers": [
+        "ayons"
+      ],
+      "explanation": "Avoir peur que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e015",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il faut que je ___ (finir) ce rapport.",
+      "answers": [
+        "finisse"
+      ],
+      "explanation": "Il faut que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e016",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je suis heureux que vous ___ (pouvoir) venir.",
+      "answers": [
+        "puissiez"
+      ],
+      "explanation": "Sentimiento + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e017",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Il est important que tu ___ (savoir) la vérité.",
+      "answers": [
+        "saches"
+      ],
+      "explanation": "Il est important que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e018",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "J'aimerais que nous ___ (aller) au cinéma.",
+      "answers": [
+        "allions"
+      ],
+      "explanation": "Aimer que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e019",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "C'est dommage qu'elle ___ (partir).",
+      "answers": [
+        "parte"
+      ],
+      "explanation": "C'est dommage que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.e020",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "type": "gap",
+      "prompt": "Je préfère que tu ___ (faire) attention.",
+      "answers": [
+        "fasses"
+      ],
+      "explanation": "Préférer que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e011",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je pense qu'il ___ (pleuvoir) demain.",
+      "answers": [
+        "pleuvra"
+      ],
+      "explanation": "Penser que (afirmativo) + indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e012",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je ne pense pas qu'il ___ (pleuvoir) demain.",
+      "answers": [
+        "pleuve"
+      ],
+      "explanation": "Negativo: subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e013",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je crois que tu ___ (avoir) raison.",
+      "answers": [
+        "as"
+      ],
+      "explanation": "Croire que + indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e014",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je doute que tu ___ (avoir) raison.",
+      "answers": [
+        "aies"
+      ],
+      "explanation": "Douter que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e015",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il est clair qu'il ___ (être) content.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Certeza: indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e016",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il n'est pas sûr qu'il ___ (venir).",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "Duda: subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e017",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "J'espère qu'elle ___ (aller) mieux.",
+      "answers": [
+        "va"
+      ],
+      "explanation": "Espérer que + indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e018",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Je ne crois pas que ce ___ (être) vrai.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Negativo: subjuntivo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e019",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il me semble que tu ___ (avoir) maigri.",
+      "answers": [
+        "as"
+      ],
+      "explanation": "Il me semble que + indicativo."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.e020",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "type": "gap",
+      "prompt": "Il est possible qu'il ___ (être) malade.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Posibilidad: subjuntivo."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u05.l01",
+      "kind": "listening",
+      "title": "Avant le départ",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Il faut que tu fasses ta valise ce soir."
+        },
+        {
+          "speaker": "B",
+          "text": "Je sais, maman. Mais je ne pense pas que ce soit urgent."
+        },
+        {
+          "speaker": "A",
+          "text": "Le train part à six heures ! Je veux que tu sois prêt."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. Je suis content que tu viennes me chercher à la gare au retour."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u05.l01.q1",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Que doit faire B ce soir ?",
+          "options": [
+            {
+              "text": "Sa valise",
+              "correct": true
+            },
+            {
+              "text": "Ses devoirs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La cuisine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un gâteau",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.l01.q2",
+          "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+          "prompt": "Que pense B ?",
+          "options": [
+            {
+              "text": "Que ce n'est pas urgent",
+              "correct": true
+            },
+            {
+              "text": "Qu'il est en retard",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que le train est annulé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il a oublié son billet",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.l01.q3",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "À quelle heure part le train ?",
+          "options": [
+            {
+              "text": "À six heures",
+              "correct": true
+            },
+            {
+              "text": "À sept heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À seize heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À dix heures",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.l01.q4",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "De quoi B est-il content ?",
+          "options": [
+            {
+              "text": "Que sa mère vienne le chercher",
+              "correct": true
+            },
+            {
+              "text": "De partir seul",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De ne pas partir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'avoir un nouveau sac",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.l02",
+      "kind": "listening",
+      "title": "Une mauvaise nouvelle",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu sais que Marc quitte l'entreprise ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non ! Je suis surprise qu'il parte, il adorait son travail."
+        },
+        {
+          "speaker": "A",
+          "text": "Il a trouvé un poste à Montréal. Je crois qu'il sera heureux là-bas."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est dommage qu'il ne nous ait rien dit."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u05.l02.q1",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Quelle est la nouvelle ?",
+          "options": [
+            {
+              "text": "Marc quitte l'entreprise",
+              "correct": true
+            },
+            {
+              "text": "Marc se marie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Marc est malade",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Marc est promu",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.l02.q2",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Comment réagit B ?",
+          "options": [
+            {
+              "text": "Elle est surprise",
+              "correct": true
+            },
+            {
+              "text": "Elle est contente",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est indifférente",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Elle est en colère",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.l02.q3",
+          "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+          "prompt": "Où va-t-il travailler ?",
+          "options": [
+            {
+              "text": "À Montréal",
+              "correct": true
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Genève",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Bruxelles",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.l02.q4",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Qu'est-ce qui est dommage pour B ?",
+          "options": [
+            {
+              "text": "Qu'il n'ait rien dit",
+              "correct": true
+            },
+            {
+              "text": "Qu'il parte loin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il gagne moins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il ne revienne pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.r01",
+      "kind": "reading",
+      "title": "Le règlement de la piscine",
+      "text": "Pour le confort de tous, il faut que chaque nageur prenne une douche avant d'entrer dans l'eau. Il est obligatoire que les enfants de moins de dix ans soient accompagnés d'un adulte. Nous souhaitons que chacun respecte les horaires : la piscine ferme à vingt heures. Il est interdit de manger au bord du bassin. Nous sommes heureux que vous soyez nombreux à venir nager !",
+      "questions": [
+        {
+          "id": "fr-b1.u05.r01.q1",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Que faut-il faire avant d'entrer dans l'eau ?",
+          "options": [
+            {
+              "text": "Prendre une douche",
+              "correct": true
+            },
+            {
+              "text": "Mettre un bonnet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Payer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Manger",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.r01.q2",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Qui doit être accompagné ?",
+          "options": [
+            {
+              "text": "Les enfants de moins de dix ans",
+              "correct": true
+            },
+            {
+              "text": "Tous les enfants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les personnes âgées",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les débutants",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.r01.q3",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "À quelle heure ferme la piscine ?",
+          "options": [
+            {
+              "text": "À vingt heures",
+              "correct": true
+            },
+            {
+              "text": "À dix-huit heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À vingt-deux heures",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À midi",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.r01.q4",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Qu'est-ce qui est interdit ?",
+          "options": [
+            {
+              "text": "Manger au bord du bassin",
+              "correct": true
+            },
+            {
+              "text": "Nager le soir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Venir en groupe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Prendre une douche",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u05.r02",
+      "kind": "reading",
+      "title": "Opinions sur le télétravail",
+      "text": "Claire pense que le télétravail est une bonne idée : elle croit qu'on travaille mieux chez soi. Son collègue Hugo, lui, ne pense pas que ce soit possible tous les jours. Il a peur que l'équipe perde le contact. Leur directrice voudrait que chacun vienne au bureau au moins deux jours par semaine.",
+      "questions": [
+        {
+          "id": "fr-b1.u05.r02.q1",
+          "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+          "prompt": "Que pense Claire ?",
+          "options": [
+            {
+              "text": "Qu'on travaille mieux chez soi",
+              "correct": true
+            },
+            {
+              "text": "Que c'est impossible",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il faut venir au bureau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que l'équipe perd le contact",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.r02.q2",
+          "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+          "prompt": "Que ne pense pas Hugo ?",
+          "options": [
+            {
+              "text": "Que ce soit possible tous les jours",
+              "correct": true
+            },
+            {
+              "text": "Que ce soit utile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que Claire ait tort",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que la directrice ait raison",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.r02.q3",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "De quoi Hugo a-t-il peur ?",
+          "options": [
+            {
+              "text": "Que l'équipe perde le contact",
+              "correct": true
+            },
+            {
+              "text": "De perdre son travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De travailler trop",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que Claire parte",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u05.r02.q4",
+          "conceptId": "fr-b1.u05.subjuntivo-usos",
+          "prompt": "Que voudrait la directrice ?",
+          "options": [
+            {
+              "text": "Deux jours au bureau par semaine",
+              "correct": true
+            },
+            {
+              "text": "Le télétravail total",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq jours au bureau",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un jour par mois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "hace falta que",
+        "il faut que"
+      ],
+      [
+        "el miedo",
+        "la peur"
+      ],
+      [
+        "la sorpresa",
+        "la surprise"
+      ],
+      [
+        "la alegría",
+        "la joie"
+      ],
+      [
+        "la tristeza",
+        "la tristesse"
+      ],
+      [
+        "la vergüenza",
+        "la honte"
+      ],
+      [
+        "dudar",
+        "douter"
+      ],
+      [
+        "es una pena",
+        "c'est dommage"
+      ],
+      [
+        "obligatorio",
+        "obligatoire"
+      ],
+      [
+        "prohibido",
+        "interdit"
+      ],
+      [
+        "la norma",
+        "la règle"
+      ],
+      [
+        "sentir",
+        "ressentir"
+      ],
+      [
+        "preocuparse",
+        "s'inquiéter"
+      ],
+      [
+        "enfadarse",
+        "se fâcher"
+      ],
+      [
+        "alegrarse",
+        "se réjouir"
+      ],
+      [
+        "la noticia",
+        "la nouvelle"
+      ],
+      [
+        "la opinión",
+        "l'avis"
+      ],
+      [
+        "estar seguro",
+        "être sûr"
+      ],
+      [
+        "lamentar",
+        "regretter"
+      ],
+      [
+        "la emoción",
+        "l'émotion"
+      ]
+    ],
+    "related": [
+      [
+        "craindre",
+        "la crainte"
+      ],
+      [
+        "douter",
+        "le doute"
+      ],
+      [
+        "regretter",
+        "le regret"
+      ],
+      [
+        "s'inquiéter",
+        "l'inquiétude"
+      ],
+      [
+        "se réjouir",
+        "la joie"
+      ],
+      [
+        "surprendre",
+        "la surprise"
+      ],
+      [
+        "obliger",
+        "l'obligation"
+      ],
+      [
+        "interdire",
+        "l'interdiction"
+      ],
+      [
+        "exiger",
+        "l'exigence"
+      ],
+      [
+        "permettre",
+        "la permission"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u05.semiconsonantes.p001",
+      "conceptId": "fr-b1.u05.semiconsonantes",
+      "sentence": "Il est huit heures et demie."
+    },
+    {
+      "id": "fr-b1.u05.semiconsonantes.p002",
+      "conceptId": "fr-b1.u05.semiconsonantes",
+      "sentence": "Oui, c'est lui, pas Louis."
+    },
+    {
+      "id": "fr-b1.u05.semiconsonantes.p003",
+      "conceptId": "fr-b1.u05.semiconsonantes",
+      "sentence": "Je travaille avec ma fille."
+    },
+    {
+      "id": "fr-b1.u05.semiconsonantes.p004",
+      "conceptId": "fr-b1.u05.semiconsonantes",
+      "sentence": "La nuit, je bois de l'eau."
+    },
+    {
+      "id": "fr-b1.u05.semiconsonantes.p005",
+      "conceptId": "fr-b1.u05.semiconsonantes",
+      "sentence": "Il fait froid dehors, mets ton pull en laine."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-usos.p001",
+      "conceptId": "fr-b1.u05.subjuntivo-usos",
+      "sentence": "Il faut que tu fasses tes devoirs."
+    },
+    {
+      "id": "fr-b1.u05.subjuntivo-indicativo.p001",
+      "conceptId": "fr-b1.u05.subjuntivo-indicativo",
+      "sentence": "Je ne pense pas qu'il ait raison."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u05.w01",
+      "prompt": "Escribe las normas de convivencia de tu casa o de tu trabajo con il faut que y il est interdit de.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u05.subjuntivo-usos",
+        "fr-b1.u05.subjuntivo-formacion"
+      ]
+    },
+    {
+      "id": "fr-b1.u05.w02",
+      "prompt": "Escribe a un amigo que te ha dado una noticia (buena o mala) y expresa lo que sientes.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u05.subjuntivo-usos",
+        "fr-b1.u05.subjuntivo-indicativo"
+      ]
+    },
+    {
+      "id": "fr-b1.u05.w03",
+      "prompt": "Da tu opinión sobre un tema de actualidad: lo que piensas y lo que no crees.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u05.subjuntivo-indicativo",
+        "fr-b1.u05.subjuntivo-formacion"
+      ]
+    },
+    {
+      "id": "fr-b1.u05.w04",
+      "prompt": "Examen: escribe un correo a un compañero nuevo explicándole lo que hay que hacer en el trabajo y lo que te alegra o te preocupa.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u05.subjuntivo-formacion",
+        "fr-b1.u05.subjuntivo-usos",
+        "fr-b1.u05.subjuntivo-indicativo"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u05.subjuntivo-formacion.g-conjugue-001",
