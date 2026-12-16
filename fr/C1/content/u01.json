@@ -1,7 +1,1666 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u01",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c1.u01.passe-simple.e001",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de ouvrir: il ___ la porte.",
+      "options": [
+        {
+          "text": "ouvrit",
+          "correct": true
+        },
+        {
+          "text": "ouvra",
+          "why": "Ouvrir hace -it: il ouvrit."
+        },
+        {
+          "text": "ouvrait",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "ouvrut",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e002",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de vivre: ils ___ heureux.",
+      "options": [
+        {
+          "text": "vécurent",
+          "correct": true
+        },
+        {
+          "text": "vivèrent",
+          "why": "Vivre hace vécu-: ils vécurent."
+        },
+        {
+          "text": "vécèrent",
+          "why": "No existe."
+        },
+        {
+          "text": "vivaient",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e003",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de faire: elle ___ un geste.",
+      "options": [
+        {
+          "text": "fit",
+          "correct": true
+        },
+        {
+          "text": "faisa",
+          "why": "No existe."
+        },
+        {
+          "text": "fut",
+          "why": "Es de être."
+        },
+        {
+          "text": "faisait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e004",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de être: il ___ surpris.",
+      "options": [
+        {
+          "text": "fut",
+          "correct": true
+        },
+        {
+          "text": "fit",
+          "why": "Es de faire."
+        },
+        {
+          "text": "eut",
+          "why": "Es de avoir."
+        },
+        {
+          "text": "étut",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e005",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de aller: nous ___ à Paris.",
+      "options": [
+        {
+          "text": "allâmes",
+          "correct": true
+        },
+        {
+          "text": "allions",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "allûmes",
+          "why": "No existe."
+        },
+        {
+          "text": "allâtes",
+          "why": "Es vous."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e006",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de venir: ils ___.",
+      "options": [
+        {
+          "text": "vinrent",
+          "correct": true
+        },
+        {
+          "text": "venirent",
+          "why": "No existe."
+        },
+        {
+          "text": "venurent",
+          "why": "No existe."
+        },
+        {
+          "text": "vinèrent",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e007",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de avoir: elle ___ peur.",
+      "options": [
+        {
+          "text": "eut",
+          "correct": true
+        },
+        {
+          "text": "eût",
+          "why": "Es subjuntivo imperfecto."
+        },
+        {
+          "text": "avut",
+          "why": "No existe."
+        },
+        {
+          "text": "avait",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e008",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de parler: vous ___.",
+      "options": [
+        {
+          "text": "parlâtes",
+          "correct": true
+        },
+        {
+          "text": "parlâmes",
+          "why": "Es nous."
+        },
+        {
+          "text": "parlèrent",
+          "why": "Es ils."
+        },
+        {
+          "text": "parlites",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e009",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de prendre: je ___ le train.",
+      "options": [
+        {
+          "text": "pris",
+          "correct": true
+        },
+        {
+          "text": "prit",
+          "why": "Es il."
+        },
+        {
+          "text": "prenai",
+          "why": "No existe."
+        },
+        {
+          "text": "prenais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e010",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "choice",
+      "prompt": "Passé simple de voir: il ___ la mer.",
+      "options": [
+        {
+          "text": "vit",
+          "correct": true
+        },
+        {
+          "text": "voya",
+          "why": "No existe."
+        },
+        {
+          "text": "vut",
+          "why": "No existe."
+        },
+        {
+          "text": "voit",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e001",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "En el relato, el fondo y la descripción van en…",
+      "options": [
+        {
+          "text": "imparfait",
+          "correct": true
+        },
+        {
+          "text": "passé simple",
+          "why": "Ese es para los hechos."
+        },
+        {
+          "text": "futur",
+          "why": "No describe el pasado."
+        },
+        {
+          "text": "passé antérieur",
+          "why": "Marca anterioridad."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e002",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Quand il ___ terminé, il se leva.",
+      "options": [
+        {
+          "text": "eut",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "why": "Con passé simple: passé antérieur."
+        },
+        {
+          "text": "aura",
+          "why": "Es futuro anterior."
+        },
+        {
+          "text": "aurait",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e003",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "El passé antérieur se forma con…",
+      "options": [
+        {
+          "text": "el auxiliar en passé simple y el participio",
+          "correct": true
+        },
+        {
+          "text": "el auxiliar en imparfait",
+          "why": "Eso es el plus-que-parfait."
+        },
+        {
+          "text": "el auxiliar en presente",
+          "why": "Eso es el passé composé."
+        },
+        {
+          "text": "el infinitivo",
+          "why": "Lleva participio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e004",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "El présent de narration sirve para…",
+      "options": [
+        {
+          "text": "dar viveza al relato",
+          "correct": true
+        },
+        {
+          "text": "hablar del futuro",
+          "why": "Cuenta el pasado."
+        },
+        {
+          "text": "dar órdenes",
+          "why": "Es el imperativo."
+        },
+        {
+          "text": "expresar duda",
+          "why": "Da viveza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e005",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "El plus-que-parfait expresa…",
+      "options": [
+        {
+          "text": "una acción anterior a otra pasada",
+          "correct": true
+        },
+        {
+          "text": "una acción futura",
+          "why": "Es pasado."
+        },
+        {
+          "text": "el presente",
+          "why": "Es pasado."
+        },
+        {
+          "text": "una orden",
+          "why": "Es pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e006",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Dès qu'il ___ arrivé, il appela sa mère.",
+      "options": [
+        {
+          "text": "fut",
+          "correct": true
+        },
+        {
+          "text": "a été",
+          "why": "Con passé simple: passé antérieur."
+        },
+        {
+          "text": "sera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "serait",
+          "why": "Es condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e007",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Elle lisait quand le téléphone ___.",
+      "options": [
+        {
+          "text": "sonna",
+          "correct": true
+        },
+        {
+          "text": "sonnera",
+          "why": "Es futuro."
+        },
+        {
+          "text": "sonnerait",
+          "why": "Es condicional."
+        },
+        {
+          "text": "sonne",
+          "why": "Rompe la concordancia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e008",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "En el relato oral o la prensa, el passé simple suele sustituirse por…",
+      "options": [
+        {
+          "text": "el passé composé",
+          "correct": true
+        },
+        {
+          "text": "el futuro",
+          "why": "Es el passé composé."
+        },
+        {
+          "text": "el imperativo",
+          "why": "Es el passé composé."
+        },
+        {
+          "text": "el subjuntivo",
+          "why": "Es el passé composé."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e009",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "« Nous sommes en 1914. La guerre éclate. » ¿Qué tiempo es?",
+      "options": [
+        {
+          "text": "présent de narration",
+          "correct": true
+        },
+        {
+          "text": "présent habituel",
+          "why": "Cuenta un hecho pasado."
+        },
+        {
+          "text": "futur proche",
+          "why": "Es presente."
+        },
+        {
+          "text": "passé simple",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e010",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "choice",
+      "prompt": "Lorsqu'elle eut fini, elle ___.",
+      "options": [
+        {
+          "text": "partit",
+          "correct": true
+        },
+        {
+          "text": "partira",
+          "why": "Es futuro."
+        },
+        {
+          "text": "partirait",
+          "why": "Es condicional."
+        },
+        {
+          "text": "part",
+          "why": "Rompe la concordancia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e001",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "« La mer était d'un bleu profond, immobile comme un miroir. » Estilo:",
+      "options": [
+        {
+          "text": "descriptivo",
+          "correct": true
+        },
+        {
+          "text": "narrativo",
+          "why": "No hay acciones."
+        },
+        {
+          "text": "burlesco",
+          "why": "No busca la risa."
+        },
+        {
+          "text": "argumentativo",
+          "why": "No defiende nada."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e002",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "El estilo lírico se reconoce por…",
+      "options": [
+        {
+          "text": "la expresión de los sentimientos del yo",
+          "correct": true
+        },
+        {
+          "text": "las cifras",
+          "why": "Expresa sentimientos."
+        },
+        {
+          "text": "las acciones rápidas",
+          "why": "Eso es narrativo."
+        },
+        {
+          "text": "las leyes",
+          "why": "Expresa sentimientos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e003",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "El burlesco…",
+      "options": [
+        {
+          "text": "trata un tema noble en tono vulgar o al revés",
+          "correct": true
+        },
+        {
+          "text": "solo describe paisajes",
+          "why": "Juega con el contraste."
+        },
+        {
+          "text": "es siempre trágico",
+          "why": "Busca la risa."
+        },
+        {
+          "text": "evita el humor",
+          "why": "Busca la risa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e004",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "« Il entra, s'assit, alluma une cigarette. » Estilo:",
+      "options": [
+        {
+          "text": "narrativo",
+          "correct": true
+        },
+        {
+          "text": "descriptivo",
+          "why": "Encadena acciones."
+        },
+        {
+          "text": "lírico",
+          "why": "No hay sentimientos."
+        },
+        {
+          "text": "argumentativo",
+          "why": "Encadena acciones."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e005",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "En la descripción predomina el…",
+      "options": [
+        {
+          "text": "imparfait",
+          "correct": true
+        },
+        {
+          "text": "passé simple",
+          "why": "Ese es para los hechos."
+        },
+        {
+          "text": "imperativo",
+          "why": "Es el imparfait."
+        },
+        {
+          "text": "futur",
+          "why": "Es el imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e006",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "Una comparación lleva…",
+      "options": [
+        {
+          "text": "una palabra como «comme»",
+          "correct": true
+        },
+        {
+          "text": "siempre un verbo",
+          "why": "Lleva comme, tel, pareil à."
+        },
+        {
+          "text": "una negación",
+          "why": "Lleva comme."
+        },
+        {
+          "text": "una cifra",
+          "why": "Lleva comme."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e007",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "Una metáfora es…",
+      "options": [
+        {
+          "text": "una comparación sin «comme»",
+          "correct": true
+        },
+        {
+          "text": "una exageración",
+          "why": "Eso es la hipérbole."
+        },
+        {
+          "text": "una repetición",
+          "why": "Eso es la anáfora."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es una comparación implícita."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e008",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "La hipérbole es…",
+      "options": [
+        {
+          "text": "una exageración",
+          "correct": true
+        },
+        {
+          "text": "una atenuación",
+          "why": "Eso es la litote."
+        },
+        {
+          "text": "una repetición",
+          "why": "Eso es la anáfora."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es una exageración."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e009",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "La anáfora es…",
+      "options": [
+        {
+          "text": "la repetición al inicio de frases",
+          "correct": true
+        },
+        {
+          "text": "una exageración",
+          "why": "Es la hipérbole."
+        },
+        {
+          "text": "una comparación",
+          "why": "Lleva comme."
+        },
+        {
+          "text": "un eufemismo",
+          "why": "Atenúa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.estilos.e010",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "choice",
+      "prompt": "La personificación…",
+      "options": [
+        {
+          "text": "da rasgos humanos a una cosa",
+          "correct": true
+        },
+        {
+          "text": "exagera",
+          "why": "Es la hipérbole."
+        },
+        {
+          "text": "compara con comme",
+          "why": "Es la comparación."
+        },
+        {
+          "text": "atenúa",
+          "why": "Es la litote."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e011",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Il ___ (faire) froid ce jour-là.",
+      "answers": [
+        "fit"
+      ],
+      "explanation": "Il fit."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e012",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Elle ___ (dire) non.",
+      "answers": [
+        "dit"
+      ],
+      "explanation": "Elle dit."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e013",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Ils ___ (partir) à l'aube.",
+      "answers": [
+        "partirent"
+      ],
+      "explanation": "Ils partirent."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e014",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Je ___ (être) étonné.",
+      "answers": [
+        "fus"
+      ],
+      "explanation": "Je fus."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e015",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Nous ___ (avoir) de la chance.",
+      "answers": [
+        "eûmes"
+      ],
+      "explanation": "Nous eûmes."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e016",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Il ___ (mettre) son manteau.",
+      "answers": [
+        "mit"
+      ],
+      "explanation": "Il mit."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e017",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Elles ___ (chanter) toute la nuit.",
+      "answers": [
+        "chantèrent"
+      ],
+      "explanation": "Elles chantèrent."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e018",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Il ___ (naître) en 1802.",
+      "answers": [
+        "naquit"
+      ],
+      "explanation": "Il naquit."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e019",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Il ___ (mourir) en 1885.",
+      "answers": [
+        "mourut"
+      ],
+      "explanation": "Il mourut."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.e020",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "type": "gap",
+      "prompt": "Tu ___ (pouvoir) partir.",
+      "answers": [
+        "pus"
+      ],
+      "explanation": "Tu pus."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e011",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Quand il ___ fini, il partit (passé antérieur).",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Il eut fini."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e012",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Il faisait nuit ; la ville ___ (dormir).",
+      "answers": [
+        "dormait"
+      ],
+      "explanation": "Imparfait de fondo."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e013",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Elle ___ (lire) depuis une heure quand on frappa.",
+      "answers": [
+        "lisait"
+      ],
+      "explanation": "Imparfait de fondo."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e014",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Après qu'elle ___ partie, il pleura (passé antérieur).",
+      "answers": [
+        "fut"
+      ],
+      "explanation": "Elle fut partie."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e015",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Dès qu'il ___ vu la lettre, il comprit (passé antérieur).",
+      "answers": [
+        "eut"
+      ],
+      "explanation": "Il eut vu."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e016",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Ils ___ marché longtemps avant d'arriver (plus-que-parfait).",
+      "answers": [
+        "avaient"
+      ],
+      "explanation": "Ils avaient marché."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e017",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Il ___ (entrer) sans frapper (passé simple).",
+      "answers": [
+        "entra"
+      ],
+      "explanation": "Il entra."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e018",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "El tiempo del fondo es el ___.",
+      "answers": [
+        "imparfait"
+      ],
+      "explanation": "Imparfait."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e019",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "La anterioridad inmediata: el passé ___.",
+      "answers": [
+        "antérieur"
+      ],
+      "explanation": "Passé antérieur."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.e020",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "type": "gap",
+      "prompt": "Dar viveza: le présent de ___.",
+      "answers": [
+        "narration"
+      ],
+      "explanation": "Présent de narration."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e011",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Comparación: immobile ___ un miroir.",
+      "answers": [
+        "comme"
+      ],
+      "explanation": "Comme."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e012",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Exageración: l'___.",
+      "answers": [
+        "hyperbole"
+      ],
+      "explanation": "L'hyperbole."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e013",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Estilo de los sentimientos: ___.",
+      "answers": [
+        "lyrique"
+      ],
+      "explanation": "Lyrique."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e014",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Estilo del contraste cómico: ___.",
+      "answers": [
+        "burlesque"
+      ],
+      "explanation": "Burlesque."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e015",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Metáfora: une ___.",
+      "answers": [
+        "métaphore"
+      ],
+      "explanation": "Une métaphore."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e016",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Repetición inicial: l'___.",
+      "answers": [
+        "anaphore"
+      ],
+      "explanation": "L'anaphore."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e017",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Estilo que pinta un lugar: ___.",
+      "answers": [
+        "descriptif"
+      ],
+      "explanation": "Descriptif."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e018",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Estilo que cuenta acciones: ___.",
+      "answers": [
+        "narratif"
+      ],
+      "explanation": "Narratif."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e019",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Figura que atenúa: la ___.",
+      "answers": [
+        "litote"
+      ],
+      "explanation": "La litote."
+    },
+    {
+      "id": "fr-c1.u01.estilos.e020",
+      "conceptId": "fr-c1.u01.estilos",
+      "type": "gap",
+      "prompt": "Rasgos humanos a una cosa: la ___.",
+      "answers": [
+        "personnification"
+      ],
+      "explanation": "La personnification."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c1.u01.l01",
+      "kind": "listening",
+      "title": "Un roman qui divise",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tu as fini le roman de Claire Dumas ? Moi, j'ai été frappé par le style : tout est au passé simple, comme dans un classique."
+        },
+        {
+          "speaker": "B",
+          "text": "Oui, mais les descriptions sont interminables. Des pages entières sur la mer, à l'imparfait."
+        },
+        {
+          "speaker": "A",
+          "text": "C'est le parti pris : le décor compte autant que l'intrigue. Et la fin passe au présent, ce qui donne une impression d'urgence."
+        },
+        {
+          "speaker": "B",
+          "text": "J'avoue que la fin m'a plu. Le reste, beaucoup moins."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u01.l01.q1",
+          "conceptId": "fr-c1.u01.passe-simple",
+          "prompt": "Quel temps domine dans le roman ?",
+          "options": [
+            {
+              "text": "Le passé simple",
+              "correct": true
+            },
+            {
+              "text": "Le passé composé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le présent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.l01.q2",
+          "conceptId": "fr-c1.u01.estilos",
+          "prompt": "Que reproche B au roman ?",
+          "options": [
+            {
+              "text": "Des descriptions interminables",
+              "correct": true
+            },
+            {
+              "text": "Une fin trop rapide",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trop de dialogues",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un style familier",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.l01.q3",
+          "conceptId": "fr-c1.u01.tiempos-narracion",
+          "prompt": "Pourquoi la fin passe-t-elle au présent ?",
+          "options": [
+            {
+              "text": "Pour donner une impression d'urgence",
+              "correct": true
+            },
+            {
+              "text": "Par erreur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour parler du futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour décrire la mer",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.l01.q4",
+          "conceptId": "fr-c1.u01.estilos",
+          "prompt": "Qu'est-ce qui a plu à B ?",
+          "options": [
+            {
+              "text": "La fin",
+              "correct": true
+            },
+            {
+              "text": "Les descriptions",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le début",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.l02",
+      "kind": "listening",
+      "title": "Atelier d'écriture",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Pour votre nouvelle, n'oubliez pas : l'imparfait pour le décor, le passé simple pour les événements."
+        },
+        {
+          "speaker": "B",
+          "text": "Et si je veux raconter ce qui s'est passé juste avant ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Après « quand » ou « dès que », utilisez le passé antérieur : « dès qu'il eut fermé la porte, il respira »."
+        },
+        {
+          "speaker": "B",
+          "text": "Et pour un souvenir plus lointain, le plus-que-parfait, je suppose."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u01.l02.q1",
+          "conceptId": "fr-c1.u01.tiempos-narracion",
+          "prompt": "À quoi sert l'imparfait selon A ?",
+          "options": [
+            {
+              "text": "Au décor",
+              "correct": true
+            },
+            {
+              "text": "Aux événements",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux ordres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au futur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.l02.q2",
+          "conceptId": "fr-c1.u01.passe-simple",
+          "prompt": "À quoi sert le passé simple ?",
+          "options": [
+            {
+              "text": "Aux événements",
+              "correct": true
+            },
+            {
+              "text": "Au décor",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux sentiments",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux hypothèses",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.l02.q3",
+          "conceptId": "fr-c1.u01.tiempos-narracion",
+          "prompt": "Quel temps après « dès que » pour l'antériorité immédiate ?",
+          "options": [
+            {
+              "text": "Le passé antérieur",
+              "correct": true
+            },
+            {
+              "text": "L'imparfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le présent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.l02.q4",
+          "conceptId": "fr-c1.u01.tiempos-narracion",
+          "prompt": "Et pour un souvenir plus lointain ?",
+          "options": [
+            {
+              "text": "Le plus-que-parfait",
+              "correct": true
+            },
+            {
+              "text": "Le passé simple",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le conditionnel",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le subjonctif",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.r01",
+      "kind": "reading",
+      "title": "Le retour",
+      "text": "Il faisait déjà nuit lorsque Thomas arriva au village. Les maisons, serrées les unes contre les autres, semblaient dormir. Il posa sa valise, hésita un instant, puis frappa à la porte de son enfance. Personne ne répondit. Dès qu'il eut poussé le battant, une odeur de bois et de cire l'enveloppa : rien n'avait changé depuis vingt ans. Il s'assit dans le fauteuil de son père et, pour la première fois depuis longtemps, il pleura.",
+      "questions": [
+        {
+          "id": "fr-c1.u01.r01.q1",
+          "conceptId": "fr-c1.u01.estilos",
+          "prompt": "Comment est décrit le village ?",
+          "options": [
+            {
+              "text": "Les maisons semblent dormir",
+              "correct": true
+            },
+            {
+              "text": "Il est bruyant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est détruit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est en fête",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.r01.q2",
+          "conceptId": "fr-c1.u01.passe-simple",
+          "prompt": "Que fait Thomas après avoir posé sa valise ?",
+          "options": [
+            {
+              "text": "Il frappe à la porte",
+              "correct": true
+            },
+            {
+              "text": "Il repart",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il appelle un ami",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il dort",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.r01.q3",
+          "conceptId": "fr-c1.u01.tiempos-narracion",
+          "prompt": "Quel temps marque l'antériorité dans « dès qu'il eut poussé » ?",
+          "options": [
+            {
+              "text": "Le passé antérieur",
+              "correct": true
+            },
+            {
+              "text": "L'imparfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le présent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.r01.q4",
+          "conceptId": "fr-c1.u01.estilos",
+          "prompt": "Quelle figure est « les maisons semblaient dormir » ?",
+          "options": [
+            {
+              "text": "Une personnification",
+              "correct": true
+            },
+            {
+              "text": "Une hyperbole",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une anaphore",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une litote",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u01.r02",
+      "kind": "reading",
+      "title": "Le passé simple aujourd'hui",
+      "text": "On dit souvent que le passé simple est mort. C'est vrai à l'oral, où le passé composé l'a remplacé depuis longtemps. Mais à l'écrit, il reste le temps privilégié du roman et du conte. Les enfants le rencontrent dès leurs premières lectures : « Il était une fois… », puis « le loup mangea… ». Ils le comprennent sans difficulté, même s'ils ne l'emploient presque jamais.",
+      "questions": [
+        {
+          "id": "fr-c1.u01.r02.q1",
+          "conceptId": "fr-c1.u01.passe-simple",
+          "prompt": "Où le passé simple a-t-il disparu ?",
+          "options": [
+            {
+              "text": "À l'oral",
+              "correct": true
+            },
+            {
+              "text": "À l'écrit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans les contes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans les romans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.r02.q2",
+          "conceptId": "fr-c1.u01.tiempos-narracion",
+          "prompt": "Quel temps l'a remplacé à l'oral ?",
+          "options": [
+            {
+              "text": "Le passé composé",
+              "correct": true
+            },
+            {
+              "text": "L'imparfait",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le présent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le futur",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.r02.q3",
+          "conceptId": "fr-c1.u01.estilos",
+          "prompt": "Où reste-t-il privilégié ?",
+          "options": [
+            {
+              "text": "Dans le roman et le conte",
+              "correct": true
+            },
+            {
+              "text": "Dans la presse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans les SMS",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans les lois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u01.r02.q4",
+          "conceptId": "fr-c1.u01.passe-simple",
+          "prompt": "Que font les enfants avec le passé simple ?",
+          "options": [
+            {
+              "text": "Ils le comprennent sans l'employer",
+              "correct": true
+            },
+            {
+              "text": "Ils ne le comprennent pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils l'emploient souvent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils l'apprennent au lycée",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el relato",
+        "le récit"
+      ],
+      [
+        "la novela",
+        "le roman"
+      ],
+      [
+        "el cuento",
+        "le conte"
+      ],
+      [
+        "la nueva (relato corto)",
+        "la nouvelle"
+      ],
+      [
+        "el narrador",
+        "le narrateur"
+      ],
+      [
+        "el personaje",
+        "le personnage"
+      ],
+      [
+        "la trama",
+        "l'intrigue"
+      ],
+      [
+        "el decorado",
+        "le décor"
+      ],
+      [
+        "el desenlace",
+        "le dénouement"
+      ],
+      [
+        "el estilo",
+        "le style"
+      ],
+      [
+        "la metáfora",
+        "la métaphore"
+      ],
+      [
+        "la comparación",
+        "la comparaison"
+      ],
+      [
+        "la exageración",
+        "l'hyperbole"
+      ],
+      [
+        "la repetición inicial",
+        "l'anaphore"
+      ],
+      [
+        "el capítulo",
+        "le chapitre"
+      ],
+      [
+        "la escena",
+        "la scène"
+      ],
+      [
+        "el autor",
+        "l'auteur"
+      ],
+      [
+        "el lector",
+        "le lecteur"
+      ],
+      [
+        "la obra",
+        "l'œuvre"
+      ],
+      [
+        "el ritmo",
+        "le rythme"
+      ]
+    ],
+    "related": [
+      [
+        "faire",
+        "il fit"
+      ],
+      [
+        "être",
+        "il fut"
+      ],
+      [
+        "avoir",
+        "il eut"
+      ],
+      [
+        "venir",
+        "il vint"
+      ],
+      [
+        "voir",
+        "il vit"
+      ],
+      [
+        "prendre",
+        "il prit"
+      ],
+      [
+        "vivre",
+        "il vécut"
+      ],
+      [
+        "naître",
+        "il naquit"
+      ],
+      [
+        "mourir",
+        "il mourut"
+      ],
+      [
+        "mettre",
+        "il mit"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c1.u01.passe-simple.p001",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "sentence": "Il ouvrit la porte et sortit sans un mot."
+    },
+    {
+      "id": "fr-c1.u01.passe-simple.p002",
+      "conceptId": "fr-c1.u01.passe-simple",
+      "sentence": "Ils vécurent heureux et eurent beaucoup d'enfants."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.p001",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "sentence": "Quand il eut terminé, il se leva."
+    },
+    {
+      "id": "fr-c1.u01.tiempos-narracion.p002",
+      "conceptId": "fr-c1.u01.tiempos-narracion",
+      "sentence": "Nous sommes en 1914. La guerre éclate."
+    },
+    {
+      "id": "fr-c1.u01.estilos.p001",
+      "conceptId": "fr-c1.u01.estilos",
+      "sentence": "La mer était d'un bleu profond, immobile comme un miroir."
+    },
+    {
+      "id": "fr-c1.u01.estilos.p002",
+      "conceptId": "fr-c1.u01.estilos",
+      "sentence": "Il entra, s'assit, alluma une cigarette."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c1.u01.w01",
+      "prompt": "Escribe el comienzo de un relato al passé simple, con el decorado en imparfait.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u01.passe-simple",
+        "fr-c1.u01.tiempos-narracion"
+      ]
+    },
+    {
+      "id": "fr-c1.u01.w02",
+      "prompt": "Describe un lugar de tu infancia con al menos tres figuras de estilo.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u01.estilos"
+      ]
+    },
+    {
+      "id": "fr-c1.u01.w03",
+      "prompt": "Cuenta una escena de tensión pasando al présent de narration en el momento clave.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u01.tiempos-narracion",
+        "fr-c1.u01.passe-simple"
+      ]
+    },
+    {
+      "id": "fr-c1.u01.w04",
+      "prompt": "Examen: escribe una nueva corta con un decorado, un hecho que lo cambia todo y un final abierto, en tiempos literarios.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c1.u01.passe-simple",
+        "fr-c1.u01.tiempos-narracion",
+        "fr-c1.u01.estilos"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c1.u01.passe-simple.g-passe-simple-001",
