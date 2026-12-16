@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u06",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c2.u06.trabajo-digital.e001",
@@ -582,6 +582,390 @@
     {
       "id": "fr-c2.u06.trabajo-digital.e013",
       "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Le portage salarial» es…",
+      "options": [
+        {
+          "text": "un régimen para trabajar como autónomo con estatus de asalariado",
+          "correct": true
+        },
+        {
+          "text": "el transporte de salarios",
+          "why": "Es un régimen."
+        },
+        {
+          "text": "el portal web",
+          "why": "Es un régimen."
+        },
+        {
+          "text": "el teletrabajo",
+          "why": "Es un régimen."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e014",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Un livreur à vélo» es…",
+      "options": [
+        {
+          "text": "un repartidor en bici",
+          "correct": true
+        },
+        {
+          "text": "un ciclista profesional",
+          "why": "Es repartidor."
+        },
+        {
+          "text": "un librero",
+          "why": "Es un libraire."
+        },
+        {
+          "text": "un vendedor de bicis",
+          "why": "Es repartidor."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e015",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Une start-up» es…",
+      "options": [
+        {
+          "text": "una empresa emergente",
+          "correct": true
+        },
+        {
+          "text": "un arranque de coche",
+          "why": "Es empresa."
+        },
+        {
+          "text": "una tienda",
+          "why": "Es empresa."
+        },
+        {
+          "text": "un sindicato",
+          "why": "Es empresa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e016",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Le nomadisme numérique» es…",
+      "options": [
+        {
+          "text": "trabajar viajando con conexión",
+          "correct": true
+        },
+        {
+          "text": "la nómina digital",
+          "why": "Es viajar."
+        },
+        {
+          "text": "los números",
+          "why": "Es viajar."
+        },
+        {
+          "text": "la ciberdelincuencia",
+          "why": "Es viajar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e017",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«La gig economy» se llama en francés también…",
+      "options": [
+        {
+          "text": "l'économie des petits boulots",
+          "correct": true
+        },
+        {
+          "text": "l'économie sociale",
+          "why": "Son trabajos sueltos."
+        },
+        {
+          "text": "l'économie verte",
+          "why": "Son trabajos sueltos."
+        },
+        {
+          "text": "l'économie du savoir",
+          "why": "Son trabajos sueltos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e018",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Une montée en compétences» es…",
+      "options": [
+        {
+          "text": "una mejora de competencias",
+          "correct": true
+        },
+        {
+          "text": "un ascenso de puesto",
+          "why": "Es mejora de competencias."
+        },
+        {
+          "text": "una subida de sueldo",
+          "why": "Es competencias."
+        },
+        {
+          "text": "una competición",
+          "why": "Es competencias."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e019",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«La pénibilité» (trabajo) es…",
+      "options": [
+        {
+          "text": "la penosidad, dureza",
+          "correct": true
+        },
+        {
+          "text": "la penalización",
+          "why": "Es la pénalité."
+        },
+        {
+          "text": "la pena judicial",
+          "why": "Es la peine."
+        },
+        {
+          "text": "la penumbra",
+          "why": "Es la pénombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e020",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Un emploi précaire» es…",
+      "options": [
+        {
+          "text": "un empleo precario",
+          "correct": true
+        },
+        {
+          "text": "un empleo preciso",
+          "why": "Es precario."
+        },
+        {
+          "text": "un empleo previo",
+          "why": "Es precario."
+        },
+        {
+          "text": "un empleo fijo",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e013",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«À l'aide de» significa…",
+      "options": [
+        {
+          "text": "con ayuda de, mediante",
+          "correct": true
+        },
+        {
+          "text": "a pedir ayuda",
+          "why": "Es mediante."
+        },
+        {
+          "text": "al lado de",
+          "why": "Es à côté de."
+        },
+        {
+          "text": "a causa de",
+          "why": "Es à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e014",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Au moyen de» significa…",
+      "options": [
+        {
+          "text": "por medio de",
+          "correct": true
+        },
+        {
+          "text": "en medio de",
+          "why": "Es au milieu de."
+        },
+        {
+          "text": "a mitad de",
+          "why": "Es à mi-chemin."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e015",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Au sein de» significa…",
+      "options": [
+        {
+          "text": "en el seno de, dentro de",
+          "correct": true
+        },
+        {
+          "text": "al lado de",
+          "why": "Es dentro de."
+        },
+        {
+          "text": "encima de",
+          "why": "Es au-dessus de."
+        },
+        {
+          "text": "fuera de",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e016",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Au-delà de» significa…",
+      "options": [
+        {
+          "text": "más allá de",
+          "correct": true
+        },
+        {
+          "text": "antes de",
+          "why": "Es avant."
+        },
+        {
+          "text": "debajo de",
+          "why": "Es au-dessous de."
+        },
+        {
+          "text": "cerca de",
+          "why": "Es près de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e017",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Vis-à-vis de» significa…",
+      "options": [
+        {
+          "text": "respecto a, frente a",
+          "correct": true
+        },
+        {
+          "text": "de vez en cuando",
+          "why": "Es de temps en temps."
+        },
+        {
+          "text": "a la vista",
+          "why": "Es respecto a."
+        },
+        {
+          "text": "en vez de",
+          "why": "Es au lieu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e018",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«En dépit de» significa…",
+      "options": [
+        {
+          "text": "a pesar de",
+          "correct": true
+        },
+        {
+          "text": "en despecho",
+          "why": "Es a pesar de."
+        },
+        {
+          "text": "en función de",
+          "why": "Es en fonction de."
+        },
+        {
+          "text": "a causa de",
+          "why": "Es à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e019",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«En fonction de» significa…",
+      "options": [
+        {
+          "text": "en función de",
+          "correct": true
+        },
+        {
+          "text": "en funciones",
+          "why": "Es en función de."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "en lugar de",
+          "why": "Es au lieu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e020",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«À l'encontre de» significa…",
+      "options": [
+        {
+          "text": "en contra de",
+          "correct": true
+        },
+        {
+          "text": "al encuentro de",
+          "why": "Es en contra de."
+        },
+        {
+          "text": "a favor de",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "a la entrada de",
+          "why": "Es en contra de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e021",
+      "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Le travail ___ (independiente).",
       "answers": [
@@ -590,7 +974,7 @@
       "explanation": "Indépendant."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e014",
+      "id": "fr-c2.u06.trabajo-digital.e022",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Une ___ (plataforma) numérique.",
@@ -600,7 +984,7 @@
       "explanation": "Une plateforme."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e015",
+      "id": "fr-c2.u06.trabajo-digital.e023",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "L'économie ___ (colaborativa).",
@@ -610,7 +994,7 @@
       "explanation": "Collaborative."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e016",
+      "id": "fr-c2.u06.trabajo-digital.e024",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Une ___ (reconversión) professionnelle.",
@@ -620,7 +1004,7 @@
       "explanation": "Une reconversion."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e017",
+      "id": "fr-c2.u06.trabajo-digital.e025",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Un ___-lieu.",
@@ -630,7 +1014,7 @@
       "explanation": "Un tiers-lieu."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e018",
+      "id": "fr-c2.u06.trabajo-digital.e026",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "L'___ (automatización).",
@@ -640,7 +1024,7 @@
       "explanation": "L'automatisation."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e019",
+      "id": "fr-c2.u06.trabajo-digital.e027",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Un auto-___ (autónomo).",
@@ -650,7 +1034,7 @@
       "explanation": "Auto-entrepreneur."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e020",
+      "id": "fr-c2.u06.trabajo-digital.e028",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Le droit à la ___.",
@@ -660,7 +1044,7 @@
       "explanation": "Le droit à la déconnexion."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e021",
+      "id": "fr-c2.u06.trabajo-digital.e029",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "L'intelligence ___.",
@@ -670,7 +1054,7 @@
       "explanation": "L'intelligence artificielle."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e022",
+      "id": "fr-c2.u06.trabajo-digital.e030",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Un ___ (contrato indefinido).",
@@ -680,7 +1064,7 @@
       "explanation": "Un CDI."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e023",
+      "id": "fr-c2.u06.trabajo-digital.e031",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Un ___ (contrato temporal).",
@@ -690,7 +1074,7 @@
       "explanation": "Un CDD."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e024",
+      "id": "fr-c2.u06.trabajo-digital.e032",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Le ___ (espacio de coworking).",
@@ -700,7 +1084,7 @@
       "explanation": "Le coworking."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e025",
+      "id": "fr-c2.u06.trabajo-digital.e033",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Une ___ (start-up).",
@@ -711,7 +1095,7 @@
       "explanation": "Une start-up."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e026",
+      "id": "fr-c2.u06.trabajo-digital.e034",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "La ___ (formación) continue.",
@@ -721,7 +1105,7 @@
       "explanation": "La formation."
     },
     {
-      "id": "fr-c2.u06.trabajo-digital.e027",
+      "id": "fr-c2.u06.trabajo-digital.e035",
       "conceptId": "fr-c2.u06.trabajo-digital",
       "type": "gap",
       "prompt": "Les ___ (competencias) numériques.",
@@ -731,7 +1115,7 @@
       "explanation": "Les compétences."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e013",
+      "id": "fr-c2.u06.locuciones-prepositivas.e021",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "À l'___ de la réunion…",
@@ -741,7 +1125,7 @@
       "explanation": "À l'issue de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e014",
+      "id": "fr-c2.u06.locuciones-prepositivas.e022",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "À l'___ de ses concurrents…",
@@ -751,7 +1135,7 @@
       "explanation": "À l'instar de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e015",
+      "id": "fr-c2.u06.locuciones-prepositivas.e023",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "Au ___ de la qualité (perjuicio)…",
@@ -761,7 +1145,7 @@
       "explanation": "Au détriment de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e016",
+      "id": "fr-c2.u06.locuciones-prepositivas.e024",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "En ___ de l'article 12…",
@@ -771,7 +1155,7 @@
       "explanation": "En vertu de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e017",
+      "id": "fr-c2.u06.locuciones-prepositivas.e025",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "À l'___ de ses employés (respecto a)…",
@@ -781,7 +1165,7 @@
       "explanation": "À l'égard de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e018",
+      "id": "fr-c2.u06.locuciones-prepositivas.e026",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "Au ___ de (en beneficio de)…",
@@ -791,7 +1175,7 @@
       "explanation": "Au profit de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e019",
+      "id": "fr-c2.u06.locuciones-prepositivas.e027",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "Au ___ de (a la luz de)…",
@@ -801,7 +1185,7 @@
       "explanation": "Au regard de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e020",
+      "id": "fr-c2.u06.locuciones-prepositivas.e028",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "___ de temps (por falta de)…",
@@ -811,7 +1195,7 @@
       "explanation": "Faute de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e021",
+      "id": "fr-c2.u06.locuciones-prepositivas.e029",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "Au ___ de (en el transcurso de)…",
@@ -821,7 +1205,7 @@
       "explanation": "Au cours de."
     },
     {
-      "id": "fr-c2.u06.locuciones-prepositivas.e022",
+      "id": "fr-c2.u06.locuciones-prepositivas.e030",
       "conceptId": "fr-c2.u06.locuciones-prepositivas",
       "type": "gap",
       "prompt": "À la ___ de (a petición de)…",
@@ -829,6 +1213,156 @@
         "demande"
       ],
       "explanation": "À la demande de."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e036",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Le portage ___ (asalariado).",
+      "answers": [
+        "salarial"
+      ],
+      "explanation": "Portage salarial."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e037",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Un ___ à vélo (repartidor).",
+      "answers": [
+        "livreur"
+      ],
+      "explanation": "Livreur."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e038",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Le nomadisme ___ (digital).",
+      "answers": [
+        "numérique"
+      ],
+      "explanation": "Numérique."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e039",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Une montée en ___.",
+      "answers": [
+        "compétences"
+      ],
+      "explanation": "Montée en compétences."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e040",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Un emploi ___ (precario).",
+      "answers": [
+        "précaire"
+      ],
+      "explanation": "Précaire."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e031",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À l'___ de (con ayuda de)…",
+      "answers": [
+        "aide"
+      ],
+      "explanation": "À l'aide de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e032",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au ___ de (por medio de)…",
+      "answers": [
+        "moyen"
+      ],
+      "explanation": "Au moyen de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e033",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au ___ de l'équipe (en el seno de)…",
+      "answers": [
+        "sein"
+      ],
+      "explanation": "Au sein de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e034",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au-___ de (más allá de)…",
+      "answers": [
+        "delà"
+      ],
+      "explanation": "Au-delà de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e035",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Vis-à-___ de (respecto a)…",
+      "answers": [
+        "vis"
+      ],
+      "explanation": "Vis-à-vis de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e036",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "En ___ de (a pesar de)…",
+      "answers": [
+        "dépit"
+      ],
+      "explanation": "En dépit de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e037",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "En ___ de (en función de)…",
+      "answers": [
+        "fonction"
+      ],
+      "explanation": "En fonction de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e038",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À l'___ de (en contra de)…",
+      "answers": [
+        "encontre"
+      ],
+      "explanation": "À l'encontre de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e039",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Par l'___ de (por medio de, persona)…",
+      "answers": [
+        "intermédiaire"
+      ],
+      "explanation": "Par l'intermédiaire de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e040",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À la ___ de (a la cabeza de)…",
+      "answers": [
+        "tête"
+      ],
+      "explanation": "À la tête de."
     }
   ],
   "comprehension": [

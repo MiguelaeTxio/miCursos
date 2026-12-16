@@ -4,7 +4,7 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "C2",
-  "version": 16,
+  "version": 18,
   "title": "Francés C2 (MCER)",
   "content": [
     {
@@ -30,12 +30,12 @@
     {
       "unitId": "fr-c2.u05",
       "path": "fr/C2/content/u05.json",
-      "version": 2
+      "version": 3
     },
     {
       "unitId": "fr-c2.u06",
       "path": "fr/C2/content/u06.json",
-      "version": 2
+      "version": 3
     },
     {
       "unitId": "fr-c2.u07",
