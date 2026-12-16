@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b2.u09",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b2.u09.condicion-hipotesis.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b2.u09.condicion-hipotesis.e011",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "Même si tu ___, je n'irai pas.",
+      "options": [
+        {
+          "text": "insistes",
+          "correct": true
+        },
+        {
+          "text": "insistais",
+          "why": "Même si + presente para el futuro."
+        },
+        {
+          "text": "insisteras",
+          "why": "Tras si no va futuro."
+        },
+        {
+          "text": "insistes-tu",
+          "why": "Sin inversión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e012",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "«Sinon» significa…",
+      "options": [
+        {
+          "text": "si no, de lo contrario",
+          "correct": true
+        },
+        {
+          "text": "sin",
+          "why": "Es sans."
+        },
+        {
+          "text": "también",
+          "why": "Es aussi."
+        },
+        {
+          "text": "sino que",
+          "why": "Es mais."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e013",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "«À moins que» va con…",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "À moins que + subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "condicional",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e014",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "Nous partirons à moins qu'il ne ___.",
+      "options": [
+        {
+          "text": "neige",
+          "correct": true
+        },
+        {
+          "text": "neigera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "neigeait",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "neigerait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e015",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "«Au cas où» frente a «à condition que»:",
+      "options": [
+        {
+          "text": "condicional / subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo / condicional",
+          "why": "Al revés."
+        },
+        {
+          "text": "los dos indicativo",
+          "why": "Condicional y subjuntivo."
+        },
+        {
+          "text": "los dos subjuntivo",
+          "why": "Au cas où: condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e016",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "«Supposons que» va con…",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "Hipótesis: subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "futuro",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e017",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "Supposons qu'il ___ en retard.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e018",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "«Si jamais» significa…",
+      "options": [
+        {
+          "text": "si por casualidad",
+          "correct": true
+        },
+        {
+          "text": "si nunca",
+          "why": "Es si por casualidad."
+        },
+        {
+          "text": "siempre que",
+          "why": "Es chaque fois que."
+        },
+        {
+          "text": "aunque",
+          "why": "Es même si."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e019",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "Si jamais tu le ___, dis-lui bonjour.",
+      "options": [
+        {
+          "text": "vois",
+          "correct": true
+        },
+        {
+          "text": "verras",
+          "why": "Tras si: presente."
+        },
+        {
+          "text": "voies",
+          "why": "Indicativo."
+        },
+        {
+          "text": "verrais",
+          "why": "Tras si no va condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e020",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "choice",
+      "prompt": "«Avec ton aide, j'y arriverais» expresa…",
+      "options": [
+        {
+          "text": "una condición sin si",
+          "correct": true
+        },
+        {
+          "text": "una causa real",
+          "why": "Es condición."
+        },
+        {
+          "text": "una orden",
+          "why": "Es condición."
+        },
+        {
+          "text": "un pasado",
+          "why": "Es condición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e011",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "___ en avance, nous avons visité la ville.",
+      "options": [
+        {
+          "text": "Étant arrivés",
+          "correct": true
+        },
+        {
+          "text": "Étant arrivé",
+          "why": "Concuerda con nous."
+        },
+        {
+          "text": "Ayant arrivés",
+          "why": "Arriver va con être."
+        },
+        {
+          "text": "En arrivés",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e012",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "«Ayant + participio» expresa…",
+      "options": [
+        {
+          "text": "anterioridad (y a menudo causa)",
+          "correct": true
+        },
+        {
+          "text": "simultaneidad",
+          "why": "Ayant es anterior."
+        },
+        {
+          "text": "futuro",
+          "why": "Es anterior."
+        },
+        {
+          "text": "finalidad",
+          "why": "Es anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e013",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "___ le cours, il a réussi l'examen.",
+      "options": [
+        {
+          "text": "Ayant révisé",
+          "correct": true
+        },
+        {
+          "text": "Étant révisé",
+          "why": "Réviser va con avoir."
+        },
+        {
+          "text": "Révisant",
+          "why": "Es anterior."
+        },
+        {
+          "text": "En révisé",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e014",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "La neige ___, les routes sont fermées.",
+      "options": [
+        {
+          "text": "étant tombée",
+          "correct": true
+        },
+        {
+          "text": "ayant tombé",
+          "why": "Tomber va con être."
+        },
+        {
+          "text": "étant tombé",
+          "why": "Concuerda con neige."
+        },
+        {
+          "text": "tombant",
+          "why": "Es anterior."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e015",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "___ la fièvre, elle n'est pas allée travailler.",
+      "options": [
+        {
+          "text": "Ayant",
+          "correct": true
+        },
+        {
+          "text": "Étant",
+          "why": "Avoir la fièvre."
+        },
+        {
+          "text": "Eue",
+          "why": "Participio solo no."
+        },
+        {
+          "text": "Avant",
+          "why": "Es antes."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e016",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "El sujeto de la construcción participial (sin sujeto propio) debe ser…",
+      "options": [
+        {
+          "text": "el del verbo principal",
+          "correct": true
+        },
+        {
+          "text": "otro cualquiera",
+          "why": "El mismo."
+        },
+        {
+          "text": "on",
+          "why": "El mismo."
+        },
+        {
+          "text": "indiferente",
+          "why": "El mismo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e017",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "«Le directeur absent, la réunion a été reportée» es…",
+      "options": [
+        {
+          "text": "una construcción absoluta",
+          "correct": true
+        },
+        {
+          "text": "un error",
+          "why": "Es correcta."
+        },
+        {
+          "text": "una pregunta",
+          "why": "Es absoluta."
+        },
+        {
+          "text": "una pasiva sin verbo",
+          "why": "Es absoluta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e018",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "___ peur, l'enfant s'est caché.",
+      "options": [
+        {
+          "text": "Ayant",
+          "correct": true
+        },
+        {
+          "text": "Étant",
+          "why": "Avoir peur."
+        },
+        {
+          "text": "En",
+          "why": "Es gerundio."
+        },
+        {
+          "text": "Pour",
+          "why": "Es fin."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e019",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "___ pas compris, il a posé une question.",
+      "options": [
+        {
+          "text": "N'ayant",
+          "correct": true
+        },
+        {
+          "text": "Ne étant",
+          "why": "Comprendre va con avoir."
+        },
+        {
+          "text": "Ayant ne",
+          "why": "Orden: n'ayant pas."
+        },
+        {
+          "text": "Pas ayant",
+          "why": "Orden: n'ayant pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e020",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "choice",
+      "prompt": "Les résultats ___ positifs, le traitement continue.",
+      "options": [
+        {
+          "text": "étant",
+          "correct": true
+        },
+        {
+          "text": "ayant",
+          "why": "Être positif."
+        },
+        {
+          "text": "été",
+          "why": "Falta participio presente."
+        },
+        {
+          "text": "sont",
+          "why": "Construcción participial."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e011",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Une ordonnance» es…",
+      "options": [
+        {
+          "text": "una receta médica",
+          "correct": true
+        },
+        {
+          "text": "una orden municipal solo",
+          "why": "Aquí es receta."
+        },
+        {
+          "text": "una ordenanza",
+          "why": "Aquí es receta."
+        },
+        {
+          "text": "un orden",
+          "why": "Es un ordre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e012",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Un vaccin» es…",
+      "options": [
+        {
+          "text": "una vacuna",
+          "correct": true
+        },
+        {
+          "text": "una vaca",
+          "why": "Es une vache."
+        },
+        {
+          "text": "un vacío",
+          "why": "Es le vide."
+        },
+        {
+          "text": "un vecino",
+          "why": "Es un voisin."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e013",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Le dépistage» es…",
+      "options": [
+        {
+          "text": "el cribado, la detección precoz",
+          "correct": true
+        },
+        {
+          "text": "el despiste",
+          "why": "Es la distraction."
+        },
+        {
+          "text": "el despegue",
+          "why": "Es le décollage."
+        },
+        {
+          "text": "la depuración",
+          "why": "Es l'épuration."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e014",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Les urgences» son…",
+      "options": [
+        {
+          "text": "urgencias (hospital)",
+          "correct": true
+        },
+        {
+          "text": "las prisas",
+          "why": "Es la hâte."
+        },
+        {
+          "text": "las emergencias de casa",
+          "why": "Es el servicio."
+        },
+        {
+          "text": "la ambulancia",
+          "why": "Es l'ambulance."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e015",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Une intervention chirurgicale» es…",
+      "options": [
+        {
+          "text": "una operación",
+          "correct": true
+        },
+        {
+          "text": "una charla",
+          "why": "Es operación."
+        },
+        {
+          "text": "una consulta",
+          "why": "Es une consultation."
+        },
+        {
+          "text": "una cura",
+          "why": "Es un soin."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e016",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Le système immunitaire» es…",
+      "options": [
+        {
+          "text": "el sistema inmunitario",
+          "correct": true
+        },
+        {
+          "text": "el sistema impositivo",
+          "why": "Es fiscal."
+        },
+        {
+          "text": "el sistema nervioso",
+          "why": "Es nerveux."
+        },
+        {
+          "text": "la inmunidad política",
+          "why": "Es inmunitario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e017",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Une épidémie» es…",
+      "options": [
+        {
+          "text": "una epidemia",
+          "correct": true
+        },
+        {
+          "text": "una epidermis",
+          "why": "Es l'épiderme."
+        },
+        {
+          "text": "un episodio",
+          "why": "Es un épisode."
+        },
+        {
+          "text": "una epopeya",
+          "why": "Es une épopée."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e018",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Le sommeil» es…",
+      "options": [
+        {
+          "text": "el sueño (dormir)",
+          "correct": true
+        },
+        {
+          "text": "el sueño (deseo)",
+          "why": "Es le rêve."
+        },
+        {
+          "text": "el sombrero",
+          "why": "Es le chapeau."
+        },
+        {
+          "text": "la somnolencia",
+          "why": "Es la somnolence."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e019",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Un antidouleur» es…",
+      "options": [
+        {
+          "text": "un analgésico",
+          "correct": true
+        },
+        {
+          "text": "un antídoto",
+          "why": "Es un antidote."
+        },
+        {
+          "text": "un antibiótico",
+          "why": "Es un antibiotique."
+        },
+        {
+          "text": "un dolor",
+          "why": "Es une douleur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.medicina.e020",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "choice",
+      "prompt": "«Une hospitalisation» es…",
+      "options": [
+        {
+          "text": "un ingreso hospitalario",
+          "correct": true
+        },
+        {
+          "text": "la hospitalidad",
+          "why": "Es l'hospitalité."
+        },
+        {
+          "text": "un hospital",
+          "why": "Es un hôpital."
+        },
+        {
+          "text": "un hostal",
+          "why": "Es une auberge."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e021",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "Au cas où il ___ (neiger), restez chez vous.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "Au cas où + conditionnel."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e012",
+      "id": "fr-b2.u09.condicion-hipotesis.e022",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "À condition que vous ___ (venir) tôt.",
@@ -744,7 +1464,7 @@
       "explanation": "À condition que + subjuntivo."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e013",
+      "id": "fr-b2.u09.condicion-hipotesis.e023",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "À condition ___ réserver.",
@@ -754,7 +1474,7 @@
       "explanation": "À condition de."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e014",
+      "id": "fr-b2.u09.condicion-hipotesis.e024",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "En admettant qu'il ___ (être) d'accord…",
@@ -764,7 +1484,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e015",
+      "id": "fr-b2.u09.condicion-hipotesis.e025",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "Sans vous, nous ___ (perdre).",
@@ -774,7 +1494,7 @@
       "explanation": "Conditionnel passé."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e016",
+      "id": "fr-b2.u09.condicion-hipotesis.e026",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "Avec plus de temps, je ___ (finir).",
@@ -784,7 +1504,7 @@
       "explanation": "Conditionnel."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e017",
+      "id": "fr-b2.u09.condicion-hipotesis.e027",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "Mets un pull, ___ (si no) tu auras froid.",
@@ -794,7 +1514,7 @@
       "explanation": "Sinon."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e018",
+      "id": "fr-b2.u09.condicion-hipotesis.e028",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "En ___ de problème, appelez ce numéro.",
@@ -804,7 +1524,7 @@
       "explanation": "En cas de."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e019",
+      "id": "fr-b2.u09.condicion-hipotesis.e029",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "Pourvu qu'elle ___ (guérir) vite !",
@@ -814,7 +1534,7 @@
       "explanation": "Subjuntivo."
     },
     {
-      "id": "fr-b2.u09.condicion-hipotesis.e020",
+      "id": "fr-b2.u09.condicion-hipotesis.e030",
       "conceptId": "fr-b2.u09.condicion-hipotesis",
       "type": "gap",
       "prompt": "Au cas où vous ___ (avoir) des questions…",
@@ -824,7 +1544,7 @@
       "explanation": "Conditionnel."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e011",
+      "id": "fr-b2.u09.participio-causa.e021",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (être) malade, il est resté au lit.",
@@ -834,7 +1554,7 @@
       "explanation": "Participio presente: étant."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e012",
+      "id": "fr-b2.u09.participio-causa.e022",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "N'___ (avoir) pas d'argent, il a renoncé.",
@@ -844,7 +1564,7 @@
       "explanation": "Ayant."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e013",
+      "id": "fr-b2.u09.participio-causa.e023",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (fatigué), elle s'est couchée.",
@@ -854,7 +1574,7 @@
       "explanation": "Participio pasado con valor de causa."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e014",
+      "id": "fr-b2.u09.participio-causa.e024",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (avoir) fini, il est parti.",
@@ -864,7 +1584,7 @@
       "explanation": "Ayant fini."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e015",
+      "id": "fr-b2.u09.participio-causa.e025",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "La pharmacie ___ (être) fermée, je suis allé ailleurs.",
@@ -874,7 +1594,7 @@
       "explanation": "Construcción absoluta."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e016",
+      "id": "fr-b2.u09.participio-causa.e026",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (savoir) la vérité, elle a pleuré.",
@@ -884,7 +1604,7 @@
       "explanation": "Savoir → sachant."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e017",
+      "id": "fr-b2.u09.participio-causa.e027",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (voir) la pluie, nous avons annulé.",
@@ -894,7 +1614,7 @@
       "explanation": "Voir → voyant."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e018",
+      "id": "fr-b2.u09.participio-causa.e028",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (arriver) en retard, il s'est excusé.",
@@ -905,7 +1625,7 @@
       "explanation": "Arrivé / étant arrivé."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e019",
+      "id": "fr-b2.u09.participio-causa.e029",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "Ne ___ (pouvoir) pas venir, il a téléphoné.",
@@ -915,7 +1635,7 @@
       "explanation": "Pouvoir → pouvant."
     },
     {
-      "id": "fr-b2.u09.participio-causa.e020",
+      "id": "fr-b2.u09.participio-causa.e030",
       "conceptId": "fr-b2.u09.participio-causa",
       "type": "gap",
       "prompt": "___ (perdre) ses clés, elle a appelé un serrurier.",
@@ -925,7 +1645,7 @@
       "explanation": "Anterior: ayant perdu."
     },
     {
-      "id": "fr-b2.u09.medicina.e011",
+      "id": "fr-b2.u09.medicina.e021",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Diagnóstico: un ___.",
@@ -935,7 +1655,7 @@
       "explanation": "Un diagnostic."
     },
     {
-      "id": "fr-b2.u09.medicina.e012",
+      "id": "fr-b2.u09.medicina.e022",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Ensayo clínico: un ___ clinique.",
@@ -945,7 +1665,7 @@
       "explanation": "Un essai clinique."
     },
     {
-      "id": "fr-b2.u09.medicina.e013",
+      "id": "fr-b2.u09.medicina.e023",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Efecto secundario: un effet ___.",
@@ -955,7 +1675,7 @@
       "explanation": "Secondaire."
     },
     {
-      "id": "fr-b2.u09.medicina.e014",
+      "id": "fr-b2.u09.medicina.e024",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Enfermedad crónica: une maladie ___.",
@@ -965,7 +1685,7 @@
       "explanation": "Chronique."
     },
     {
-      "id": "fr-b2.u09.medicina.e015",
+      "id": "fr-b2.u09.medicina.e025",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Prevención: la ___.",
@@ -975,7 +1695,7 @@
       "explanation": "La prévention."
     },
     {
-      "id": "fr-b2.u09.medicina.e016",
+      "id": "fr-b2.u09.medicina.e026",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Investigador: un ___.",
@@ -985,7 +1705,7 @@
       "explanation": "Un chercheur."
     },
     {
-      "id": "fr-b2.u09.medicina.e017",
+      "id": "fr-b2.u09.medicina.e027",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Descubrimiento: une ___.",
@@ -995,7 +1715,7 @@
       "explanation": "Une découverte."
     },
     {
-      "id": "fr-b2.u09.medicina.e018",
+      "id": "fr-b2.u09.medicina.e028",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Síntoma: un ___.",
@@ -1005,7 +1725,7 @@
       "explanation": "Un symptôme."
     },
     {
-      "id": "fr-b2.u09.medicina.e019",
+      "id": "fr-b2.u09.medicina.e029",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Trasplante: une ___.",
@@ -1015,7 +1735,7 @@
       "explanation": "Une greffe."
     },
     {
-      "id": "fr-b2.u09.medicina.e020",
+      "id": "fr-b2.u09.medicina.e030",
       "conceptId": "fr-b2.u09.medicina",
       "type": "gap",
       "prompt": "Médico de cabecera: un ___.",
@@ -1023,6 +1743,307 @@
         "généraliste"
       ],
       "explanation": "Un généraliste."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e031",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Même si tu ___ (insister), je n'irai pas.",
+      "answers": [
+        "insistes"
+      ],
+      "explanation": "Insistes."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e032",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Viens, ___ (si no) on part sans toi.",
+      "answers": [
+        "sinon"
+      ],
+      "explanation": "Sinon."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e033",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "À moins qu'il ne ___ (neiger)…",
+      "answers": [
+        "neige"
+      ],
+      "explanation": "Neige."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e034",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Supposons qu'il ___ (être) en retard.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Soit."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e035",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Si ___ (por casualidad) tu le vois…",
+      "answers": [
+        "jamais"
+      ],
+      "explanation": "Si jamais."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e036",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Si jamais tu le ___ (voir)…",
+      "answers": [
+        "vois"
+      ],
+      "explanation": "Vois."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e037",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Avec ton aide, j'y ___ (arriver).",
+      "answers": [
+        "arriverais"
+      ],
+      "explanation": "Arriverais."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e038",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "En ___ (admitiendo) qu'il ait raison…",
+      "answers": [
+        "admettant"
+      ],
+      "explanation": "En admettant."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e039",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "À ___ que tu viennes (con tal de).",
+      "answers": [
+        "condition"
+      ],
+      "explanation": "À condition que."
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.e040",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "type": "gap",
+      "prompt": "Au cas ___ tu aurais froid…",
+      "answers": [
+        "où"
+      ],
+      "explanation": "Au cas où."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e031",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "Étant ___ (arriver) en avance, nous avons visité.",
+      "answers": [
+        "arrivés",
+        "arrivées"
+      ],
+      "explanation": "Arrivés."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e032",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "___ révisé, il a réussi.",
+      "answers": [
+        "Ayant"
+      ],
+      "explanation": "Ayant."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e033",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "La neige étant ___ (tomber)…",
+      "answers": [
+        "tombée"
+      ],
+      "explanation": "Tombée."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e034",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "___ la fièvre, elle est restée.",
+      "answers": [
+        "Ayant"
+      ],
+      "explanation": "Ayant."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e035",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "___ peur, l'enfant s'est caché. (escríbelo)",
+      "answers": [
+        "Ayant"
+      ],
+      "explanation": "Ayant."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e036",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "N'ayant pas ___ (comprendre)…",
+      "answers": [
+        "compris"
+      ],
+      "explanation": "Compris."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e037",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "Les résultats ___ positifs…",
+      "answers": [
+        "étant"
+      ],
+      "explanation": "Étant."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e038",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "Le directeur ___ (ausente), on a reporté.",
+      "answers": [
+        "absent"
+      ],
+      "explanation": "Absent."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e039",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "La décision ___ (prise), on est partis.",
+      "answers": [
+        "prise"
+      ],
+      "explanation": "Prise."
+    },
+    {
+      "id": "fr-b2.u09.participio-causa.e040",
+      "conceptId": "fr-b2.u09.participio-causa",
+      "type": "gap",
+      "prompt": "___ (habiendo) mangé, ils sont sortis.",
+      "answers": [
+        "Ayant"
+      ],
+      "explanation": "Ayant."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e031",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Une ___ (receta).",
+      "answers": [
+        "ordonnance"
+      ],
+      "explanation": "Une ordonnance."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e032",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Un ___ (vacuna).",
+      "answers": [
+        "vaccin"
+      ],
+      "explanation": "Un vaccin."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e033",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Le ___ (cribado).",
+      "answers": [
+        "dépistage"
+      ],
+      "explanation": "Le dépistage."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e034",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Les ___ (urgencias).",
+      "answers": [
+        "urgences"
+      ],
+      "explanation": "Les urgences."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e035",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Une intervention ___ (quirúrgica).",
+      "answers": [
+        "chirurgicale"
+      ],
+      "explanation": "Chirurgicale."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e036",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Le système ___ (inmunitario).",
+      "answers": [
+        "immunitaire"
+      ],
+      "explanation": "Immunitaire."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e037",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Une ___ (epidemia).",
+      "answers": [
+        "épidémie"
+      ],
+      "explanation": "Une épidémie."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e038",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Le ___ (sueño, dormir).",
+      "answers": [
+        "sommeil"
+      ],
+      "explanation": "Le sommeil."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e039",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Un ___ (analgésico).",
+      "answers": [
+        "antidouleur"
+      ],
+      "explanation": "Antidouleur."
+    },
+    {
+      "id": "fr-b2.u09.medicina.e040",
+      "conceptId": "fr-b2.u09.medicina",
+      "type": "gap",
+      "prompt": "Une ___ (ingreso hospitalario).",
+      "answers": [
+        "hospitalisation"
+      ],
+      "explanation": "Hospitalisation."
     }
   ],
   "comprehension": [
