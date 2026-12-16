@@ -1,7 +1,2015 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u04",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u04.conditionnel-present.e001",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Completa: J'___ voyager au Japon.",
+      "options": [
+        {
+          "text": "aimerais",
+          "correct": true
+        },
+        {
+          "text": "aimerai",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "aimais",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "aime",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e002",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Completa: Tu ___ te reposer.",
+      "options": [
+        {
+          "text": "devrais",
+          "correct": true
+        },
+        {
+          "text": "devras",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "devais",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "dois",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e003",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Completa: ___-vous m'aider ?",
+      "options": [
+        {
+          "text": "Pourriez",
+          "correct": true
+        },
+        {
+          "text": "Pourrez",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "Pouviez",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "Pourriiez",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e004",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Conditionnel de vouloir con je:",
+      "options": [
+        {
+          "text": "je voudrais",
+          "correct": true
+        },
+        {
+          "text": "je voudrai",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "je voulais",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "je vouloirais",
+          "why": "La raíz es voudr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e005",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Conditionnel de être con nous:",
+      "options": [
+        {
+          "text": "nous serions",
+          "correct": true
+        },
+        {
+          "text": "nous serons",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "nous étions",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "nous êtrions",
+          "why": "La raíz es ser-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e006",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Conditionnel de avoir con ils:",
+      "options": [
+        {
+          "text": "ils auraient",
+          "correct": true
+        },
+        {
+          "text": "ils auront",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "ils avaient",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "ils avoiraient",
+          "why": "La raíz es aur-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e007",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Conditionnel de faire con tu:",
+      "options": [
+        {
+          "text": "tu ferais",
+          "correct": true
+        },
+        {
+          "text": "tu feras",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "tu faisais",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "tu fairais",
+          "why": "La raíz es fer-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e008",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Conditionnel de falloir:",
+      "options": [
+        {
+          "text": "il faudrait",
+          "correct": true
+        },
+        {
+          "text": "il faudra",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "il fallait",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "il fallrait",
+          "why": "La raíz es faudr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e009",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "¿Para qué sirve «Je voudrais un café»?",
+      "options": [
+        {
+          "text": "Pedir con cortesía",
+          "correct": true
+        },
+        {
+          "text": "Dar una orden",
+          "why": "Es una petición cortés."
+        },
+        {
+          "text": "Hablar del futuro",
+          "why": "No es futuro."
+        },
+        {
+          "text": "Contar un hábito",
+          "why": "No es un hábito."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e010",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "choice",
+      "prompt": "Conditionnel de venir con elle:",
+      "options": [
+        {
+          "text": "elle viendrait",
+          "correct": true
+        },
+        {
+          "text": "elle viendra",
+          "why": "Esa forma es del futuro, no del conditionnel."
+        },
+        {
+          "text": "elle venait",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "elle venirait",
+          "why": "La raíz es viendr-."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e001",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si j'avais le temps, j'___ le piano.",
+      "options": [
+        {
+          "text": "apprendrais",
+          "correct": true
+        },
+        {
+          "text": "apprendrai",
+          "why": "Con si + imparfait: conditionnel."
+        },
+        {
+          "text": "apprenais",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "apprends",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e002",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si tu ___ plus tôt, tu serais moins fatigué.",
+      "options": [
+        {
+          "text": "te couchais",
+          "correct": true
+        },
+        {
+          "text": "te coucherais",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "te coucheras",
+          "why": "Es futuro."
+        },
+        {
+          "text": "te couches",
+          "why": "Con conditionnel: si + imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e003",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: S'il faisait beau, nous ___ à la plage.",
+      "options": [
+        {
+          "text": "irions",
+          "correct": true
+        },
+        {
+          "text": "irons",
+          "why": "Con si + imparfait: conditionnel."
+        },
+        {
+          "text": "allions",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "allons",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e004",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si j'___ riche, je voyagerais.",
+      "options": [
+        {
+          "text": "étais",
+          "correct": true
+        },
+        {
+          "text": "serais",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "suis",
+          "why": "Con conditionnel: imparfait."
+        },
+        {
+          "text": "serai",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e005",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si vous ___ ici, on se verrait souvent.",
+      "options": [
+        {
+          "text": "habitiez",
+          "correct": true
+        },
+        {
+          "text": "habiteriez",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "habitez",
+          "why": "Con conditionnel: imparfait."
+        },
+        {
+          "text": "habiterez",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e006",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "¿Qué expresa «Si j'étais toi, je partirais»?",
+      "options": [
+        {
+          "text": "Un consejo",
+          "correct": true
+        },
+        {
+          "text": "Un recuerdo",
+          "why": "No es pasado."
+        },
+        {
+          "text": "Una certeza",
+          "why": "Es una hipótesis."
+        },
+        {
+          "text": "Una orden",
+          "why": "Es un consejo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e007",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si elle avait une voiture, elle ___ moins de temps.",
+      "options": [
+        {
+          "text": "perdrait",
+          "correct": true
+        },
+        {
+          "text": "perdra",
+          "why": "Con si + imparfait: conditionnel."
+        },
+        {
+          "text": "perdait",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "perd",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e008",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si on ___ gagné au loto…",
+      "options": [
+        {
+          "text": "avait",
+          "correct": true
+        },
+        {
+          "text": "aurait",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "a",
+          "why": "Aquí hipótesis: imparfait."
+        },
+        {
+          "text": "aura",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e009",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Que ferais-tu si tu ___ ministre ?",
+      "options": [
+        {
+          "text": "étais",
+          "correct": true
+        },
+        {
+          "text": "serais",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "es",
+          "why": "Con conditionnel: imparfait."
+        },
+        {
+          "text": "seras",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e010",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "choice",
+      "prompt": "Completa: Si nous pouvions, nous ___ plus souvent.",
+      "options": [
+        {
+          "text": "viendrions",
+          "correct": true
+        },
+        {
+          "text": "viendrons",
+          "why": "Con si + imparfait: conditionnel."
+        },
+        {
+          "text": "venions",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "venons",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e001",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Para proponer: ___ on allait au cinéma ?",
+      "options": [
+        {
+          "text": "Et si",
+          "correct": true
+        },
+        {
+          "text": "Quand",
+          "why": "Para proponer: Et si…"
+        },
+        {
+          "text": "Pourquoi",
+          "why": "Pourquoi pregunta la causa."
+        },
+        {
+          "text": "Comme",
+          "why": "No sirve para proponer."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e002",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Respuesta positiva a una propuesta:",
+      "options": [
+        {
+          "text": "Bonne idée !",
+          "correct": true
+        },
+        {
+          "text": "Ça ne me dit rien.",
+          "why": "Es negativa."
+        },
+        {
+          "text": "Pas question !",
+          "why": "Es negativa."
+        },
+        {
+          "text": "Je n'ai pas envie.",
+          "why": "Es negativa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e003",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "«Ça me dit» significa…",
+      "options": [
+        {
+          "text": "me apetece",
+          "correct": true
+        },
+        {
+          "text": "me lo dice",
+          "why": "Es una expresión fija."
+        },
+        {
+          "text": "me da igual",
+          "why": "Eso es ça m'est égal."
+        },
+        {
+          "text": "no me apetece",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e004",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Completa: Si on ___ un pique-nique dimanche ?",
+      "options": [
+        {
+          "text": "faisait",
+          "correct": true
+        },
+        {
+          "text": "ferait",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "fait",
+          "why": "Para proponer: si + imparfait."
+        },
+        {
+          "text": "fera",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e005",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Rechazar con amabilidad:",
+      "options": [
+        {
+          "text": "Désolé, je ne peux pas, une autre fois ?",
+          "correct": true
+        },
+        {
+          "text": "Non.",
+          "why": "Es seco."
+        },
+        {
+          "text": "Jamais de la vie !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Ça ne m'intéresse pas du tout.",
+          "why": "Es brusco."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e006",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "«Pourquoi pas ?» expresa…",
+      "options": [
+        {
+          "text": "aceptación",
+          "correct": true
+        },
+        {
+          "text": "rechazo",
+          "why": "Es aceptar."
+        },
+        {
+          "text": "sorpresa",
+          "why": "Es aceptar."
+        },
+        {
+          "text": "enfado",
+          "why": "Es aceptar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e007",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Completa: Ça te ___ d'aller à la mer ?",
+      "options": [
+        {
+          "text": "dirait",
+          "correct": true
+        },
+        {
+          "text": "dira",
+          "why": "Para proponer: conditionnel."
+        },
+        {
+          "text": "disait",
+          "why": "Esa forma es del imparfait."
+        },
+        {
+          "text": "diras",
+          "why": "Diras es de tu; el sujeto es ça."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e008",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Completa: Et si nous ___ à la montagne ?",
+      "options": [
+        {
+          "text": "partions",
+          "correct": true
+        },
+        {
+          "text": "partirions",
+          "why": "Detrás de si nunca va el conditionnel."
+        },
+        {
+          "text": "partons",
+          "why": "Si + imparfait."
+        },
+        {
+          "text": "partirons",
+          "why": "Es futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e009",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "Para proponer algo:",
+      "options": [
+        {
+          "text": "Ça te dirait de venir ?",
+          "correct": true
+        },
+        {
+          "text": "Tu viens, c'est obligatoire.",
+          "why": "Es una orden."
+        },
+        {
+          "text": "Tu es venu ?",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Tu viendras ?",
+          "why": "Es una pregunta sobre el futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e010",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "choice",
+      "prompt": "«Ça ne me dit rien» significa…",
+      "options": [
+        {
+          "text": "no me apetece",
+          "correct": true
+        },
+        {
+          "text": "no me dice nada",
+          "why": "Es una expresión fija."
+        },
+        {
+          "text": "me apetece",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "no lo entiendo",
+          "why": "Eso es je ne comprends pas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e001",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: J'ai l'intention ___ changer de travail.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Avoir l'intention de."
+        },
+        {
+          "text": "pour",
+          "why": "Avoir l'intention de."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e002",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: J'espère que tu ___.",
+      "options": [
+        {
+          "text": "viendras",
+          "correct": true
+        },
+        {
+          "text": "viennes",
+          "why": "Espérer que va con indicativo."
+        },
+        {
+          "text": "viendrais",
+          "why": "Aquí futuro."
+        },
+        {
+          "text": "venir",
+          "why": "Hace falta un verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e003",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: Je rêve ___ voir Venise.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Rêver de."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        },
+        {
+          "text": "pour",
+          "why": "Rêver de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e004",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: Je souhaite que tu ___ heureux.",
+      "options": [
+        {
+          "text": "sois",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "Souhaiter que va con subjuntivo."
+        },
+        {
+          "text": "seras",
+          "why": "Souhaiter que + subjuntivo."
+        },
+        {
+          "text": "serais",
+          "why": "Souhaiter que + subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e005",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "«Je compte partir en mai» significa…",
+      "options": [
+        {
+          "text": "pienso irme en mayo",
+          "correct": true
+        },
+        {
+          "text": "cuento hasta mayo",
+          "why": "Compter + infinitivo: tener intención."
+        },
+        {
+          "text": "me fui en mayo",
+          "why": "Es futuro, no pasado."
+        },
+        {
+          "text": "no me iré en mayo",
+          "why": "Es afirmativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e006",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: J'envisage ___ reprendre mes études.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Envisager de."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        },
+        {
+          "text": "pour",
+          "why": "Envisager de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e007",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Expresar un deseo:",
+      "options": [
+        {
+          "text": "J'aimerais tellement partir !",
+          "correct": true
+        },
+        {
+          "text": "Je pars.",
+          "why": "Es un hecho."
+        },
+        {
+          "text": "Je suis parti.",
+          "why": "Es pasado."
+        },
+        {
+          "text": "Pars !",
+          "why": "Es una orden."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e008",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: Elle a ___ de devenir médecin.",
+      "options": [
+        {
+          "text": "envie",
+          "correct": true
+        },
+        {
+          "text": "besoin",
+          "why": "Besoin es necesidad."
+        },
+        {
+          "text": "peur",
+          "why": "Peur es miedo."
+        },
+        {
+          "text": "raison",
+          "why": "Raison es razón."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e009",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: Je voudrais que vous ___ attention.",
+      "options": [
+        {
+          "text": "fassiez",
+          "correct": true
+        },
+        {
+          "text": "faites",
+          "why": "Vouloir que + subjuntivo."
+        },
+        {
+          "text": "ferez",
+          "why": "Vouloir que + subjuntivo."
+        },
+        {
+          "text": "faisiez",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e010",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "choice",
+      "prompt": "Completa: Nous ___ de nous marier l'année prochaine.",
+      "options": [
+        {
+          "text": "projetons",
+          "correct": true
+        },
+        {
+          "text": "projettons",
+          "why": "Se escribe projetons."
+        },
+        {
+          "text": "projetions",
+          "why": "Es imparfait."
+        },
+        {
+          "text": "projetterons",
+          "why": "No es la forma."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e011",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de pouvoir: tu ___.",
+      "answers": [
+        "pourrais"
+      ],
+      "explanation": "Pourr- + ais."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e012",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de aimer: j'___.",
+      "answers": [
+        "aimerais"
+      ],
+      "explanation": "Aimer + ais."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e013",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de devoir: vous ___.",
+      "answers": [
+        "devriez"
+      ],
+      "explanation": "Devr- + iez."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e014",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de vouloir: nous ___.",
+      "answers": [
+        "voudrions"
+      ],
+      "explanation": "Voudr- + ions."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e015",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de être: ce ___ super.",
+      "answers": [
+        "serait"
+      ],
+      "explanation": "Ser- + ait."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e016",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de avoir: j'___ besoin d'aide.",
+      "answers": [
+        "aurais"
+      ],
+      "explanation": "Aur- + ais."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e017",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de savoir: ___-tu où est la gare ?",
+      "answers": [
+        "Saurais"
+      ],
+      "explanation": "Saur- + ais."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e018",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de aller: ils ___.",
+      "answers": [
+        "iraient"
+      ],
+      "explanation": "Ir- + aient."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e019",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de prendre: je ___ un thé.",
+      "answers": [
+        "prendrais"
+      ],
+      "explanation": "Prendr- + ais."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.e020",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "type": "gap",
+      "prompt": "Conditionnel de faire: on ___ mieux de partir.",
+      "answers": [
+        "ferait"
+      ],
+      "explanation": "Fer- + ait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e011",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si j'___ (avoir) le temps, je lirais plus.",
+      "answers": [
+        "avais"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e012",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si tu travaillais, tu ___ (réussir).",
+      "answers": [
+        "réussirais"
+      ],
+      "explanation": "Consecuencia: conditionnel."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e013",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "S'il ___ (pleuvoir), on resterait ici.",
+      "answers": [
+        "pleuvait"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e014",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si nous étions riches, nous ___ (acheter) une maison.",
+      "answers": [
+        "achèterions"
+      ],
+      "explanation": "Conditionnel: achèterions."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e015",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si vous ___ (venir), vous verriez.",
+      "answers": [
+        "veniez"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e016",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si elle ___ (savoir), elle serait furieuse.",
+      "answers": [
+        "savait"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e017",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si j'étais toi, je ___ (partir).",
+      "answers": [
+        "partirais"
+      ],
+      "explanation": "Consejo con si: conditionnel."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e018",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "S'ils ___ (être) là, ils nous aideraient.",
+      "answers": [
+        "étaient"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e019",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si on avait une voiture, on ___ (aller) à la mer.",
+      "answers": [
+        "irait"
+      ],
+      "explanation": "Conditionnel de aller: irait."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.e020",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "type": "gap",
+      "prompt": "Si tu ___ (pouvoir), tu viendrais ?",
+      "answers": [
+        "pouvais"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e011",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Et ___ on allait au restaurant ?",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Et si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e012",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Bonne ___ !",
+      "answers": [
+        "idée"
+      ],
+      "explanation": "Bonne idée: buena idea."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e013",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Ça te ___ (decir, conditionnel) de venir ?",
+      "answers": [
+        "dirait"
+      ],
+      "explanation": "Ça te dirait de."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e014",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Pourquoi ___ ?",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "Pourquoi pas: ¿por qué no?"
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e015",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Si on ___ (faire) une pause ?",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Si + imparfait para proponer."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e016",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Ça ne me dit ___ (nada).",
+      "answers": [
+        "rien"
+      ],
+      "explanation": "Ça ne me dit rien."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e017",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Une autre ___, peut-être ?",
+      "answers": [
+        "fois"
+      ],
+      "explanation": "Une autre fois: otra vez."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e018",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Si nous ___ (partir) demain ?",
+      "answers": [
+        "partions"
+      ],
+      "explanation": "Si + imparfait."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e019",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "D'___ ! (de acuerdo)",
+      "answers": [
+        "accord"
+      ],
+      "explanation": "D'accord."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.e020",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "type": "gap",
+      "prompt": "Avec ___ ! (con mucho gusto)",
+      "answers": [
+        "plaisir"
+      ],
+      "explanation": "Avec plaisir."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e011",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "J'ai l'___ de partir (intención).",
+      "answers": [
+        "intention"
+      ],
+      "explanation": "Avoir l'intention de."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e012",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "J'espère que tu ___ (aller) bien.",
+      "answers": [
+        "vas"
+      ],
+      "explanation": "Espérer que + indicativo."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e013",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "Je souhaite que vous ___ (être) heureux.",
+      "answers": [
+        "soyez"
+      ],
+      "explanation": "Souhaiter que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e014",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "Je ___ (soñar) de voyager.",
+      "answers": [
+        "rêve"
+      ],
+      "explanation": "Rêver de."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e015",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "J'ai ___ (ganas) de dormir.",
+      "answers": [
+        "envie"
+      ],
+      "explanation": "Avoir envie de."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e016",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "Je ___ (contar, pensar) finir en juin.",
+      "answers": [
+        "compte"
+      ],
+      "explanation": "Compter + infinitivo."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e017",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "J'___ (envisager) de déménager.",
+      "answers": [
+        "envisage"
+      ],
+      "explanation": "Envisager de."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e018",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "Mon ___ (sueño), c'est d'avoir un chien.",
+      "answers": [
+        "rêve"
+      ],
+      "explanation": "Le rêve."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e019",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "Je voudrais ___ tu viennes.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Vouloir que + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.e020",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "type": "gap",
+      "prompt": "J'aimerais ___ (devenir) pilote.",
+      "answers": [
+        "devenir"
+      ],
+      "explanation": "Aimer + infinitivo."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u04.l01",
+      "kind": "listening",
+      "title": "Projets de week-end",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Et si on partait à la montagne ce week-end ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bonne idée, mais il va pleuvoir samedi."
+        },
+        {
+          "speaker": "A",
+          "text": "Si on y allait dimanche alors ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pourquoi pas. Ça te dirait de faire une randonnée ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Avec plaisir ! On pourrait pique-niquer au lac."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u04.l01.q1",
+          "conceptId": "fr-b1.u04.propuesta-si",
+          "prompt": "Que propose A au début ?",
+          "options": [
+            {
+              "text": "D'aller à la montagne",
+              "correct": true
+            },
+            {
+              "text": "D'aller à la mer",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De rester à la maison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'aller au cinéma",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.l01.q2",
+          "conceptId": "fr-b1.u04.propuesta-si",
+          "prompt": "Pourquoi pas samedi ?",
+          "options": [
+            {
+              "text": "Il va pleuvoir",
+              "correct": true
+            },
+            {
+              "text": "B travaille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est trop loin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il fait trop chaud",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.l01.q3",
+          "conceptId": "fr-b1.u04.propuesta-si",
+          "prompt": "Quelle activité propose B ?",
+          "options": [
+            {
+              "text": "Une randonnée",
+              "correct": true
+            },
+            {
+              "text": "Du ski",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une visite de musée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du vélo",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.l01.q4",
+          "conceptId": "fr-b1.u04.conditionnel-present",
+          "prompt": "Où pourraient-ils pique-niquer ?",
+          "options": [
+            {
+              "text": "Au lac",
+              "correct": true
+            },
+            {
+              "text": "À la plage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Au sommet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un parc",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.l02",
+      "kind": "listening",
+      "title": "Si j'étais toi…",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Je suis épuisé, je travaille trop."
+        },
+        {
+          "speaker": "B",
+          "text": "Si j'étais toi, je prendrais des vacances."
+        },
+        {
+          "speaker": "A",
+          "text": "J'aimerais bien, mais j'ai un projet important."
+        },
+        {
+          "speaker": "B",
+          "text": "Tu devrais en parler à ta cheffe. Elle comprendrait."
+        },
+        {
+          "speaker": "A",
+          "text": "Tu as raison. J'ai l'intention de lui en parler demain."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u04.l02.q1",
+          "conceptId": "fr-b1.u04.hipotesis-imparfait",
+          "prompt": "Que ferait B à la place de A ?",
+          "options": [
+            {
+              "text": "Il prendrait des vacances",
+              "correct": true
+            },
+            {
+              "text": "Il changerait de travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il travaillerait plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il partirait",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.l02.q2",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "Pourquoi A ne part pas ?",
+          "options": [
+            {
+              "text": "Il a un projet important",
+              "correct": true
+            },
+            {
+              "text": "Il n'a pas d'argent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sa cheffe refuse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il n'aime pas voyager",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.l02.q3",
+          "conceptId": "fr-b1.u04.conditionnel-present",
+          "prompt": "Que conseille B ?",
+          "options": [
+            {
+              "text": "D'en parler à sa cheffe",
+              "correct": true
+            },
+            {
+              "text": "De démissionner",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De dormir plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De voir un médecin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.l02.q4",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "Quand A va-t-il parler à sa cheffe ?",
+          "options": [
+            {
+              "text": "Demain",
+              "correct": true
+            },
+            {
+              "text": "Aujourd'hui",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La semaine prochaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.r01",
+      "kind": "reading",
+      "title": "Courrier : je veux tout changer",
+      "text": "J'ai trente ans et j'aimerais changer de vie. Je travaille dans une banque mais je rêve d'ouvrir une boulangerie. Si j'avais assez d'argent, je quitterais mon travail demain. Ma famille pense que je devrais attendre. Qu'est-ce que vous feriez à ma place ? — Réponse : À votre place, je commencerais par une formation le week-end. Vous pourriez ainsi tester votre projet sans prendre trop de risques.",
+      "questions": [
+        {
+          "id": "fr-b1.u04.r01.q1",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "De quoi rêve l'auteur ?",
+          "options": [
+            {
+              "text": "D'ouvrir une boulangerie",
+              "correct": true
+            },
+            {
+              "text": "De travailler dans une banque",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De voyager",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'avoir une famille",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.r01.q2",
+          "conceptId": "fr-b1.u04.hipotesis-imparfait",
+          "prompt": "Que ferait-il s'il avait assez d'argent ?",
+          "options": [
+            {
+              "text": "Il quitterait son travail",
+              "correct": true
+            },
+            {
+              "text": "Il achèterait une maison",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il partirait en voyage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il aiderait sa famille",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.r01.q3",
+          "conceptId": "fr-b1.u04.conditionnel-present",
+          "prompt": "Que pense sa famille ?",
+          "options": [
+            {
+              "text": "Qu'il devrait attendre",
+              "correct": true
+            },
+            {
+              "text": "Qu'il devrait partir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que c'est une bonne idée",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il est trop vieux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.r01.q4",
+          "conceptId": "fr-b1.u04.conditionnel-present",
+          "prompt": "Que lui conseille-t-on ?",
+          "options": [
+            {
+              "text": "Une formation le week-end",
+              "correct": true
+            },
+            {
+              "text": "De démissionner tout de suite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'oublier son projet",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De demander un crédit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u04.r02",
+      "kind": "reading",
+      "title": "Le club des envies",
+      "text": "Dans notre association, chaque membre écrit une envie sur un papier. Ce mois-ci, Paul a l'intention d'apprendre la guitare, Léa envisage de courir un marathon et Omar compte écrire un roman. Nous espérons que chacun réalisera son projet avant l'été. Et vous, si vous pouviez réaliser une envie, laquelle choisiriez-vous ?",
+      "questions": [
+        {
+          "id": "fr-b1.u04.r02.q1",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "Que veut apprendre Paul ?",
+          "options": [
+            {
+              "text": "La guitare",
+              "correct": true
+            },
+            {
+              "text": "Le piano",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La course",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'écriture",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.r02.q2",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "Que veut faire Léa ?",
+          "options": [
+            {
+              "text": "Courir un marathon",
+              "correct": true
+            },
+            {
+              "text": "Écrire un roman",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Apprendre la guitare",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Voyager",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.r02.q3",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "Qui veut écrire un roman ?",
+          "options": [
+            {
+              "text": "Omar",
+              "correct": true
+            },
+            {
+              "text": "Paul",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Léa",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u04.r02.q4",
+          "conceptId": "fr-b1.u04.deseos-intenciones",
+          "prompt": "Quand espèrent-ils réaliser leurs projets ?",
+          "options": [
+            {
+              "text": "Avant l'été",
+              "correct": true
+            },
+            {
+              "text": "Avant Noël",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cette semaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'année prochaine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el deseo",
+        "le souhait"
+      ],
+      [
+        "el sueño",
+        "le rêve"
+      ],
+      [
+        "la intención",
+        "l'intention"
+      ],
+      [
+        "el consejo",
+        "le conseil"
+      ],
+      [
+        "aconsejar",
+        "conseiller"
+      ],
+      [
+        "proponer",
+        "proposer"
+      ],
+      [
+        "la propuesta",
+        "la proposition"
+      ],
+      [
+        "aceptar",
+        "accepter"
+      ],
+      [
+        "rechazar",
+        "refuser"
+      ],
+      [
+        "esperar (desear)",
+        "espérer"
+      ],
+      [
+        "las ganas",
+        "l'envie"
+      ],
+      [
+        "el proyecto",
+        "le projet"
+      ],
+      [
+        "con mucho gusto",
+        "avec plaisir"
+      ],
+      [
+        "¿por qué no?",
+        "pourquoi pas ?"
+      ],
+      [
+        "de acuerdo",
+        "d'accord"
+      ],
+      [
+        "otra vez",
+        "une autre fois"
+      ],
+      [
+        "la lotería",
+        "le loto"
+      ],
+      [
+        "descansar",
+        "se reposer"
+      ],
+      [
+        "la excursión",
+        "la randonnée"
+      ],
+      [
+        "el pícnic",
+        "le pique-nique"
+      ]
+    ],
+    "related": [
+      [
+        "souhaiter",
+        "un souhait"
+      ],
+      [
+        "rêver",
+        "un rêve"
+      ],
+      [
+        "conseiller",
+        "un conseil"
+      ],
+      [
+        "proposer",
+        "une proposition"
+      ],
+      [
+        "espérer",
+        "l'espoir"
+      ],
+      [
+        "projeter",
+        "un projet"
+      ],
+      [
+        "désirer",
+        "un désir"
+      ],
+      [
+        "choisir",
+        "un choix"
+      ],
+      [
+        "décider",
+        "une décision"
+      ],
+      [
+        "refuser",
+        "un refus"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u04.conditionnel-present.p001",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "sentence": "Je voudrais un café, s'il vous plaît."
+    },
+    {
+      "id": "fr-b1.u04.conditionnel-present.p002",
+      "conceptId": "fr-b1.u04.conditionnel-present",
+      "sentence": "Tu devrais te reposer un peu."
+    },
+    {
+      "id": "fr-b1.u04.hipotesis-imparfait.p001",
+      "conceptId": "fr-b1.u04.hipotesis-imparfait",
+      "sentence": "Si j'avais le temps, j'apprendrais le piano."
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.p001",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "sentence": "Et si on allait au cinéma ce soir ?"
+    },
+    {
+      "id": "fr-b1.u04.propuesta-si.p002",
+      "conceptId": "fr-b1.u04.propuesta-si",
+      "sentence": "Ça te dirait de venir avec nous ?"
+    },
+    {
+      "id": "fr-b1.u04.deseos-intenciones.p001",
+      "conceptId": "fr-b1.u04.deseos-intenciones",
+      "sentence": "J'ai l'intention de changer de travail."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u04.w01",
+      "prompt": "Escribe a un amigo que tiene un problema y dale tres consejos.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u04.conditionnel-present",
+        "fr-b1.u04.hipotesis-imparfait"
+      ]
+    },
+    {
+      "id": "fr-b1.u04.w02",
+      "prompt": "Escribe un mensaje para proponer un plan de fin de semana a unos amigos y responde a una propuesta suya.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u04.propuesta-si",
+        "fr-b1.u04.conditionnel-present"
+      ]
+    },
+    {
+      "id": "fr-b1.u04.w03",
+      "prompt": "¿Qué harías si te tocara la lotería? Explícalo.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u04.hipotesis-imparfait",
+        "fr-b1.u04.deseos-intenciones"
+      ]
+    },
+    {
+      "id": "fr-b1.u04.w04",
+      "prompt": "Examen: escribe sobre tus planes y deseos para los próximos años y qué cambiarías de tu vida si pudieras.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u04.conditionnel-present",
+        "fr-b1.u04.hipotesis-imparfait",
+        "fr-b1.u04.deseos-intenciones"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u04.conditionnel-present.g-conjugue-001",
