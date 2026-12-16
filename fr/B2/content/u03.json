@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u03",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e001",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Je viendrai à condition que tu m'___.",
+      "options": [
+        {
+          "text": "invites",
+          "correct": true
+        },
+        {
+          "text": "invites-tu",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "inviteras",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "invitais",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e002",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Attends jusqu'à ce qu'il ___.",
+      "options": [
+        {
+          "text": "revienne",
+          "correct": true
+        },
+        {
+          "text": "revient",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "reviendra",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "revenir",
+          "why": "Verbo conjugado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e003",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Partons avant qu'il ___ trop tard.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e004",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Il est parti sans que je le ___.",
+      "options": [
+        {
+          "text": "voie",
+          "correct": true
+        },
+        {
+          "text": "vois",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "verrai",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "voyais",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e005",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Tu peux sortir pourvu que tu ___ prudent.",
+      "options": [
+        {
+          "text": "sois",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "seras",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "serais",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e006",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Nous irons à la plage à moins qu'il ne ___.",
+      "options": [
+        {
+          "text": "pleuve",
+          "correct": true
+        },
+        {
+          "text": "pleut",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "pleuvra",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "pleuvait",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e007",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Après qu'il ___ parti, nous avons fermé.",
+      "options": [
+        {
+          "text": "était",
+          "correct": true
+        },
+        {
+          "text": "soit",
+          "why": "Après que lleva indicativo."
+        },
+        {
+          "text": "serait",
+          "why": "Indicativo, no conditionnel."
+        },
+        {
+          "text": "sera",
+          "why": "Anterior a un pasado: plus-que-parfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e008",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Je parle bas de peur qu'il ne ___.",
+      "options": [
+        {
+          "text": "se réveille",
+          "correct": true
+        },
+        {
+          "text": "se réveille-t-il",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "se réveillera",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "se réveillait",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e009",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "Bien qu'il ___ tard, la réunion continue.",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Esa conjunción lleva subjuntivo."
+        },
+        {
+          "text": "était",
+          "why": "Esa conjunción lleva subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e010",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "choice",
+      "prompt": "«À moins que» significa…",
+      "options": [
+        {
+          "text": "a menos que",
+          "correct": true
+        },
+        {
+          "text": "con tal de que",
+          "why": "Eso es pourvu que."
+        },
+        {
+          "text": "hasta que",
+          "why": "Eso es jusqu'à ce que."
+        },
+        {
+          "text": "para que",
+          "why": "Eso es pour que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e001",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Ce travail est ___ (cansado).",
+      "options": [
+        {
+          "text": "fatigant",
+          "correct": true
+        },
+        {
+          "text": "fatiguant",
+          "why": "El adjetivo es fatigant, sin u."
+        },
+        {
+          "text": "fatigué",
+          "why": "Fatigué es cansado (persona)."
+        },
+        {
+          "text": "fatigants",
+          "why": "Travail es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e002",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "En ___ (cansando) les clients, on les perd.",
+      "options": [
+        {
+          "text": "fatiguant",
+          "correct": true
+        },
+        {
+          "text": "fatigant",
+          "why": "El participio (gérondif) lleva u: fatiguant."
+        },
+        {
+          "text": "fatigués",
+          "why": "Es gérondif."
+        },
+        {
+          "text": "fatigante",
+          "why": "Es gérondif."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e003",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Ce sont des arguments ___.",
+      "options": [
+        {
+          "text": "convaincants",
+          "correct": true
+        },
+        {
+          "text": "convainquants",
+          "why": "El adjetivo: convaincant."
+        },
+        {
+          "text": "convaincant",
+          "why": "Arguments es plural."
+        },
+        {
+          "text": "convaincus",
+          "why": "Convaincu es convencido."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e004",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Les étudiants ___ français peuvent s'inscrire.",
+      "options": [
+        {
+          "text": "parlant",
+          "correct": true
+        },
+        {
+          "text": "parlants",
+          "why": "El participio presente es invariable."
+        },
+        {
+          "text": "parlantes",
+          "why": "Invariable."
+        },
+        {
+          "text": "parlés",
+          "why": "Es participio pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e005",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Une femme ___ (que precede).",
+      "options": [
+        {
+          "text": "précédente",
+          "correct": true
+        },
+        {
+          "text": "précédant",
+          "why": "Adjetivo: précédent(e)."
+        },
+        {
+          "text": "précédent",
+          "why": "Femme es femenino."
+        },
+        {
+          "text": "précédée",
+          "why": "Es participio pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e006",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Une histoire ___ (emocionante).",
+      "options": [
+        {
+          "text": "passionnante",
+          "correct": true
+        },
+        {
+          "text": "passionnant",
+          "why": "Histoire es femenino."
+        },
+        {
+          "text": "passionnée",
+          "why": "Es apasionada (persona)."
+        },
+        {
+          "text": "passionnants",
+          "why": "Singular femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e007",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Le jour ___ (siguiente).",
+      "options": [
+        {
+          "text": "suivant",
+          "correct": true
+        },
+        {
+          "text": "suivants",
+          "why": "Singular."
+        },
+        {
+          "text": "suivi",
+          "why": "Es participio pasado."
+        },
+        {
+          "text": "suivante",
+          "why": "Jour es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e008",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Un dirigeant ___ (negligente) les règles…",
+      "options": [
+        {
+          "text": "négligeant",
+          "correct": true
+        },
+        {
+          "text": "négligent",
+          "why": "Con complemento (les règles): participio négligeant."
+        },
+        {
+          "text": "négligeants",
+          "why": "Invariable."
+        },
+        {
+          "text": "négligé",
+          "why": "Es participio pasado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e009",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "¿Cuál es invariable?",
+      "options": [
+        {
+          "text": "El participio presente",
+          "correct": true
+        },
+        {
+          "text": "El adjetivo verbal",
+          "why": "Concuerda."
+        },
+        {
+          "text": "Ambos",
+          "why": "El adjetivo concuerda."
+        },
+        {
+          "text": "Ninguno",
+          "why": "El participio es invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e010",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "choice",
+      "prompt": "Des chiffres ___ (que difieren) selon les sources.",
+      "options": [
+        {
+          "text": "différant",
+          "correct": true
+        },
+        {
+          "text": "différents",
+          "why": "Con complemento (selon…): participio différant."
+        },
+        {
+          "text": "différent",
+          "why": "Es adjetivo."
+        },
+        {
+          "text": "différants",
+          "why": "Invariable."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e001",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Le chiffre d'affaires» es…",
+      "options": [
+        {
+          "text": "la facturación",
+          "correct": true
+        },
+        {
+          "text": "la cifra de negocios clandestinos",
+          "why": "Es facturación."
+        },
+        {
+          "text": "el beneficio",
+          "why": "Es le bénéfice."
+        },
+        {
+          "text": "la deuda",
+          "why": "Es la dette."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e002",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Un bénéfice» es…",
+      "options": [
+        {
+          "text": "un beneficio",
+          "correct": true
+        },
+        {
+          "text": "un subsidio",
+          "why": "Es une allocation."
+        },
+        {
+          "text": "una pérdida",
+          "why": "Es une perte."
+        },
+        {
+          "text": "una deuda",
+          "why": "Es une dette."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e003",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Délocaliser» significa…",
+      "options": [
+        {
+          "text": "deslocalizar",
+          "correct": true
+        },
+        {
+          "text": "dislocar",
+          "why": "Es deslocalizar."
+        },
+        {
+          "text": "localizar",
+          "why": "Es localiser."
+        },
+        {
+          "text": "trasladar a un empleado",
+          "why": "Es muter."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e004",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Une PME» es…",
+      "options": [
+        {
+          "text": "una pyme",
+          "correct": true
+        },
+        {
+          "text": "una multinacional",
+          "why": "Es une multinationale."
+        },
+        {
+          "text": "una ONG",
+          "why": "Es une ONG."
+        },
+        {
+          "text": "un ministerio",
+          "why": "Es un ministère."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e005",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Un fournisseur» es…",
+      "options": [
+        {
+          "text": "un proveedor",
+          "correct": true
+        },
+        {
+          "text": "un fornido",
+          "why": "Es proveedor."
+        },
+        {
+          "text": "un cliente",
+          "why": "Es un client."
+        },
+        {
+          "text": "un fundador",
+          "why": "Es un fondateur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e006",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«La concurrence» es…",
+      "options": [
+        {
+          "text": "la competencia",
+          "correct": true
+        },
+        {
+          "text": "la concurrencia de gente",
+          "why": "En empresa: competencia."
+        },
+        {
+          "text": "la colaboración",
+          "why": "Es la collaboration."
+        },
+        {
+          "text": "la coincidencia",
+          "why": "Es la coïncidence."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e007",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Un actionnaire» es…",
+      "options": [
+        {
+          "text": "un accionista",
+          "correct": true
+        },
+        {
+          "text": "un activista",
+          "why": "Es un militant."
+        },
+        {
+          "text": "un actor",
+          "why": "Es un acteur."
+        },
+        {
+          "text": "un director",
+          "why": "Es un directeur."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e008",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Le déficit» es…",
+      "options": [
+        {
+          "text": "el déficit",
+          "correct": true
+        },
+        {
+          "text": "el excedente",
+          "why": "Es l'excédent."
+        },
+        {
+          "text": "la falta de personal",
+          "why": "Es el déficit."
+        },
+        {
+          "text": "el beneficio",
+          "why": "Es le bénéfice."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e009",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Licencier» significa…",
+      "options": [
+        {
+          "text": "despedir",
+          "correct": true
+        },
+        {
+          "text": "licenciarse",
+          "why": "Es obtener un título."
+        },
+        {
+          "text": "contratar",
+          "why": "Es embaucher."
+        },
+        {
+          "text": "dar permiso",
+          "why": "Es permettre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.empresa.e010",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "choice",
+      "prompt": "«Un salarié» es…",
+      "options": [
+        {
+          "text": "un asalariado",
+          "correct": true
+        },
+        {
+          "text": "un salado",
+          "why": "Es asalariado."
+        },
+        {
+          "text": "un salario",
+          "why": "Es le salaire."
+        },
+        {
+          "text": "un jefe",
+          "why": "Es un patron."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e001",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "Para tomar la palabra con cortesía:",
+      "options": [
+        {
+          "text": "Si je peux me permettre, …",
+          "correct": true
+        },
+        {
+          "text": "Tais-toi, je parle.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Bon, moi d'abord.",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Écoutez-moi !",
+          "why": "Es brusco."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e002",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "Para invitar a opinar:",
+      "options": [
+        {
+          "text": "Qu'en pensez-vous ?",
+          "correct": true
+        },
+        {
+          "text": "Vous pensez quoi, vous ?",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Pensez !",
+          "why": "No invita."
+        },
+        {
+          "text": "C'est clair.",
+          "why": "No invita."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e003",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "«Faire le point» significa…",
+      "options": [
+        {
+          "text": "hacer balance",
+          "correct": true
+        },
+        {
+          "text": "poner el punto final",
+          "why": "Es hacer balance."
+        },
+        {
+          "text": "señalar",
+          "why": "Es hacer balance."
+        },
+        {
+          "text": "dar un punto",
+          "why": "Es hacer balance."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e004",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "Para pasar al siguiente punto:",
+      "options": [
+        {
+          "text": "Passons au point suivant.",
+          "correct": true
+        },
+        {
+          "text": "Point final.",
+          "why": "Cierra."
+        },
+        {
+          "text": "Revenons au début.",
+          "why": "Vuelve atrás."
+        },
+        {
+          "text": "C'est fini.",
+          "why": "Cierra."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e005",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "«L'ordre du jour» es…",
+      "options": [
+        {
+          "text": "el orden del día",
+          "correct": true
+        },
+        {
+          "text": "la orden del día militar",
+          "why": "Es el orden del día."
+        },
+        {
+          "text": "el horario",
+          "why": "Es l'horaire."
+        },
+        {
+          "text": "el acta",
+          "why": "Es le compte rendu."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e006",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "Para añadir algo:",
+      "options": [
+        {
+          "text": "J'aimerais ajouter que…",
+          "correct": true
+        },
+        {
+          "text": "J'aimerais enlever que…",
+          "why": "No existe."
+        },
+        {
+          "text": "Ajoutez !",
+          "why": "Es una orden."
+        },
+        {
+          "text": "Pas d'ajout.",
+          "why": "Cierra."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e007",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "«Le compte rendu» de una reunión es…",
+      "options": [
+        {
+          "text": "el acta",
+          "correct": true
+        },
+        {
+          "text": "la cuenta",
+          "why": "Es el acta."
+        },
+        {
+          "text": "el presupuesto",
+          "why": "Es le budget."
+        },
+        {
+          "text": "el orden del día",
+          "why": "Es l'ordre du jour."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e008",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "Para interrumpir con cortesía:",
+      "options": [
+        {
+          "text": "Pardon de vous interrompre, mais…",
+          "correct": true
+        },
+        {
+          "text": "Stop !",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Arrêtez de parler.",
+          "why": "Es brusco."
+        },
+        {
+          "text": "Chut !",
+          "why": "Es grosero."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e009",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "Para dar la palabra:",
+      "options": [
+        {
+          "text": "Je vous laisse la parole.",
+          "correct": true
+        },
+        {
+          "text": "Je prends la parole.",
+          "why": "Es tomarla."
+        },
+        {
+          "text": "Je garde la parole.",
+          "why": "Es quedársela."
+        },
+        {
+          "text": "Parole !",
+          "why": "No es una frase."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.reunion.e010",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "choice",
+      "prompt": "«Être d'accord sur le principe» significa…",
+      "options": [
+        {
+          "text": "estar de acuerdo en principio",
+          "correct": true
+        },
+        {
+          "text": "estar de acuerdo con el director",
+          "why": "Es en principio."
+        },
+        {
+          "text": "estar en desacuerdo",
+          "why": "Es acuerdo."
+        },
+        {
+          "text": "empezar de acuerdo",
+          "why": "Es en principio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e011",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Je t'aide à condition que tu ___ (faire) un effort.",
+      "answers": [
+        "fasses"
+      ],
+      "explanation": "À condition que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e012",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Reste jusqu'à ce que je ___ (revenir).",
+      "answers": [
+        "revienne"
+      ],
+      "explanation": "Jusqu'à ce que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e013",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Finissons avant qu'ils ___ (arriver).",
+      "answers": [
+        "arrivent"
+      ],
+      "explanation": "Avant que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e014",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Il est sorti sans que nous le ___ (savoir).",
+      "answers": [
+        "sachions"
+      ],
+      "explanation": "Sans que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e015",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Pourvu qu'il ___ (faire) beau !",
+      "answers": [
+        "fasse"
+      ],
+      "explanation": "Pourvu que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e016",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "À moins que vous ne ___ (avoir) une idée…",
+      "answers": [
+        "ayez"
+      ],
+      "explanation": "À moins que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e017",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "De peur qu'elle ne ___ (partir), je l'appelle.",
+      "answers": [
+        "parte"
+      ],
+      "explanation": "De peur que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e018",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Bien que nous ___ (être) en retard, entrez.",
+      "answers": [
+        "soyons"
+      ],
+      "explanation": "Bien que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e019",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "Après qu'il ___ (partir), on a dîné.",
+      "answers": [
+        "était parti"
+      ],
+      "explanation": "Après que + indicativo (plus-que-parfait)."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.e020",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "type": "gap",
+      "prompt": "En attendant qu'il ___ (venir), lis.",
+      "answers": [
+        "vienne"
+      ],
+      "explanation": "En attendant que + subjuntivo."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e011",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Un travail ___ (fatigar, adjetivo).",
+      "answers": [
+        "fatigant"
+      ],
+      "explanation": "Adjetivo: fatigant."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e012",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Des arguments ___ (convencer, adjetivo).",
+      "answers": [
+        "convaincants"
+      ],
+      "explanation": "Adjetivo plural: convaincants."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e013",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Les candidats ___ (avoir) un diplôme…",
+      "answers": [
+        "ayant"
+      ],
+      "explanation": "Participio presente invariable."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e014",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Une soirée ___ (aburrir, adjetivo).",
+      "answers": [
+        "ennuyeuse"
+      ],
+      "explanation": "Adjetivo: ennuyeuse."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e015",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Les clients ___ (habitar) loin paient la livraison.",
+      "answers": [
+        "habitant"
+      ],
+      "explanation": "Participio presente invariable."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e016",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Une remarque ___ (sorprender, adjetivo).",
+      "answers": [
+        "surprenante"
+      ],
+      "explanation": "Adjetivo femenino."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e017",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Les jours ___ (seguir).",
+      "answers": [
+        "suivants"
+      ],
+      "explanation": "Adjetivo plural."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e018",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "En ___ (fatigar) l'équipe, on perd en qualité.",
+      "answers": [
+        "fatiguant"
+      ],
+      "explanation": "Gérondif: fatiguant."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e019",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Une personne ___ (negligente).",
+      "answers": [
+        "négligente"
+      ],
+      "explanation": "Adjetivo: négligente."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.e020",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "type": "gap",
+      "prompt": "Des collègues ___ (trabajar) le week-end…",
+      "answers": [
+        "travaillant"
+      ],
+      "explanation": "Participio invariable."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e011",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Facturación: le chiffre d'___.",
+      "answers": [
+        "affaires"
+      ],
+      "explanation": "Le chiffre d'affaires."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e012",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Beneficio: le ___.",
+      "answers": [
+        "bénéfice"
+      ],
+      "explanation": "Le bénéfice."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e013",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Proveedor: le ___.",
+      "answers": [
+        "fournisseur"
+      ],
+      "explanation": "Le fournisseur."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e014",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Competencia: la ___.",
+      "answers": [
+        "concurrence"
+      ],
+      "explanation": "La concurrence."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e015",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Accionista: l'___.",
+      "answers": [
+        "actionnaire"
+      ],
+      "explanation": "L'actionnaire."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e016",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Despedir: ___.",
+      "answers": [
+        "licencier"
+      ],
+      "explanation": "Licencier."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e017",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Deslocalizar: ___.",
+      "answers": [
+        "délocaliser"
+      ],
+      "explanation": "Délocaliser."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e018",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Asalariado: le ___.",
+      "answers": [
+        "salarié"
+      ],
+      "explanation": "Le salarié."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e019",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Pérdida: la ___.",
+      "answers": [
+        "perte"
+      ],
+      "explanation": "La perte."
+    },
+    {
+      "id": "fr-b2.u03.empresa.e020",
+      "conceptId": "fr-b2.u03.empresa",
+      "type": "gap",
+      "prompt": "Sede central: le ___ social.",
+      "answers": [
+        "siège"
+      ],
+      "explanation": "Le siège social."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e011",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Si je peux me ___…",
+      "answers": [
+        "permettre"
+      ],
+      "explanation": "Si je peux me permettre."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e012",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Qu'en ___-vous ?",
+      "answers": [
+        "pensez"
+      ],
+      "explanation": "Qu'en pensez-vous."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e013",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Faisons le ___.",
+      "answers": [
+        "point"
+      ],
+      "explanation": "Faire le point."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e014",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Passons au point ___.",
+      "answers": [
+        "suivant"
+      ],
+      "explanation": "Le point suivant."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e015",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "L'ordre du ___.",
+      "answers": [
+        "jour"
+      ],
+      "explanation": "L'ordre du jour."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e016",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Le compte ___ (acta).",
+      "answers": [
+        "rendu"
+      ],
+      "explanation": "Le compte rendu."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e017",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Pardon de vous ___ (interrumpir).",
+      "answers": [
+        "interrompre"
+      ],
+      "explanation": "Interrompre."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e018",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Je vous laisse la ___.",
+      "answers": [
+        "parole"
+      ],
+      "explanation": "La parole."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e019",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "J'aimerais ___ (añadir) un point.",
+      "answers": [
+        "ajouter"
+      ],
+      "explanation": "Ajouter."
+    },
+    {
+      "id": "fr-b2.u03.reunion.e020",
+      "conceptId": "fr-b2.u03.reunion",
+      "type": "gap",
+      "prompt": "Nous sommes d'accord sur le ___.",
+      "answers": [
+        "principe"
+      ],
+      "explanation": "Sur le principe."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b2.u03.l01",
+      "kind": "listening",
+      "title": "Réunion d'équipe",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour à tous. Faisons le point sur les ventes du trimestre."
+        },
+        {
+          "speaker": "B",
+          "text": "Le chiffre d'affaires a augmenté de cinq pour cent, malgré la concurrence."
+        },
+        {
+          "speaker": "A",
+          "text": "Très bien. Si je peux me permettre, il faudrait embaucher avant que les commandes n'augmentent encore."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord, à condition que le budget le permette. Passons au point suivant."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u03.l01.q1",
+          "conceptId": "fr-b2.u03.reunion",
+          "prompt": "De quoi font-ils le point ?",
+          "options": [
+            {
+              "text": "Des ventes du trimestre",
+              "correct": true
+            },
+            {
+              "text": "Des salaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des vacances",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "D'un nouveau produit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.l01.q2",
+          "conceptId": "fr-b2.u03.empresa",
+          "prompt": "De combien le chiffre d'affaires a-t-il augmenté ?",
+          "options": [
+            {
+              "text": "Cinq pour cent",
+              "correct": true
+            },
+            {
+              "text": "Quinze pour cent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux pour cent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a baissé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.l01.q3",
+          "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+          "prompt": "Quand faudrait-il embaucher ?",
+          "options": [
+            {
+              "text": "Avant que les commandes n'augmentent",
+              "correct": true
+            },
+            {
+              "text": "Après les vacances",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'année prochaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.l01.q4",
+          "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+          "prompt": "À quelle condition B est-il d'accord ?",
+          "options": [
+            {
+              "text": "Que le budget le permette",
+              "correct": true
+            },
+            {
+              "text": "Que la direction accepte",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que les ventes baissent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que A s'en occupe",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.l02",
+      "kind": "listening",
+      "title": "Un fournisseur en retard",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Notre fournisseur a encore trois semaines de retard."
+        },
+        {
+          "speaker": "B",
+          "text": "C'est fatigant. On devrait en chercher un autre, à moins qu'il ne baisse ses prix."
+        },
+        {
+          "speaker": "A",
+          "text": "J'ai trouvé une PME locale proposant des délais plus courts."
+        },
+        {
+          "speaker": "B",
+          "text": "Parfait. Contactez-la avant qu'on perde des clients."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b2.u03.l02.q1",
+          "conceptId": "fr-b2.u03.empresa",
+          "prompt": "Combien de retard a le fournisseur ?",
+          "options": [
+            {
+              "text": "Trois semaines",
+              "correct": true
+            },
+            {
+              "text": "Trois jours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un mois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux semaines",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.l02.q2",
+          "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+          "prompt": "Que propose B ?",
+          "options": [
+            {
+              "text": "Chercher un autre fournisseur",
+              "correct": true
+            },
+            {
+              "text": "Payer plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Attendre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Annuler les commandes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.l02.q3",
+          "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+          "prompt": "Qu'a trouvé A ?",
+          "options": [
+            {
+              "text": "Une PME locale",
+              "correct": true
+            },
+            {
+              "text": "Une multinationale",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un nouveau client",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un avocat",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.l02.q4",
+          "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+          "prompt": "Pourquoi faut-il la contacter vite ?",
+          "options": [
+            {
+              "text": "Pour ne pas perdre de clients",
+              "correct": true
+            },
+            {
+              "text": "Pour baisser les prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour embaucher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Pour délocaliser",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.r01",
+      "kind": "reading",
+      "title": "Compte rendu de réunion",
+      "text": "Présents : la direction et les chefs de service. Ordre du jour : résultats annuels et plan de recrutement. Le chiffre d'affaires atteint deux millions d'euros, mais le bénéfice baisse à cause de la hausse des coûts. La direction propose d'embaucher trois salariés, à condition que les ventes progressent au premier trimestre. Les chefs de service, trouvant ce plan prudent, l'ont approuvé. Prochaine réunion : le 12 mars.",
+      "questions": [
+        {
+          "id": "fr-b2.u03.r01.q1",
+          "conceptId": "fr-b2.u03.reunion",
+          "prompt": "Qu'est-ce qui était à l'ordre du jour ?",
+          "options": [
+            {
+              "text": "Les résultats et le recrutement",
+              "correct": true
+            },
+            {
+              "text": "Les vacances",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un déménagement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les salaires",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.r01.q2",
+          "conceptId": "fr-b2.u03.empresa",
+          "prompt": "Pourquoi le bénéfice baisse-t-il ?",
+          "options": [
+            {
+              "text": "La hausse des coûts",
+              "correct": true
+            },
+            {
+              "text": "La concurrence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les grèves",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La baisse des ventes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.r01.q3",
+          "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+          "prompt": "À quelle condition embauchera-t-on ?",
+          "options": [
+            {
+              "text": "Que les ventes progressent",
+              "correct": true
+            },
+            {
+              "text": "Que les coûts baissent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que les actionnaires acceptent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'on délocalise",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.r01.q4",
+          "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+          "prompt": "Comment les chefs de service ont-ils trouvé le plan ?",
+          "options": [
+            {
+              "text": "Prudent",
+              "correct": true
+            },
+            {
+              "text": "Risqué",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trop cher",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03.r02",
+      "kind": "reading",
+      "title": "Délocaliser ou rester ?",
+      "text": "Face à la concurrence internationale, de nombreuses PME hésitent : faut-il délocaliser ? Délocaliser permet de réduire les coûts, mais l'entreprise risque de perdre son savoir-faire. Certaines choisissent de rester, pourvu que leurs clients acceptent de payer un peu plus pour un produit local. Les arguments les plus convaincants restent la qualité et la proximité.",
+      "questions": [
+        {
+          "id": "fr-b2.u03.r02.q1",
+          "conceptId": "fr-b2.u03.empresa",
+          "prompt": "Face à quoi les PME hésitent-elles ?",
+          "options": [
+            {
+              "text": "La concurrence internationale",
+              "correct": true
+            },
+            {
+              "text": "Les impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les grèves",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le manque de clients",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.r02.q2",
+          "conceptId": "fr-b2.u03.empresa",
+          "prompt": "Quel avantage a la délocalisation ?",
+          "options": [
+            {
+              "text": "Réduire les coûts",
+              "correct": true
+            },
+            {
+              "text": "Garder le savoir-faire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Améliorer la qualité",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Créer des emplois",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.r02.q3",
+          "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+          "prompt": "À quelle condition certaines restent ?",
+          "options": [
+            {
+              "text": "Que les clients paient un peu plus",
+              "correct": true
+            },
+            {
+              "text": "Que l'État les aide",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que les salariés gagnent moins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'elles délocalisent après",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b2.u03.r02.q4",
+          "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+          "prompt": "Quels sont les arguments les plus convaincants ?",
+          "options": [
+            {
+              "text": "La qualité et la proximité",
+              "correct": true
+            },
+            {
+              "text": "Le prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La vitesse",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La publicité",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "la facturación",
+        "le chiffre d'affaires"
+      ],
+      [
+        "el beneficio",
+        "le bénéfice"
+      ],
+      [
+        "la pérdida",
+        "la perte"
+      ],
+      [
+        "el proveedor",
+        "le fournisseur"
+      ],
+      [
+        "la competencia",
+        "la concurrence"
+      ],
+      [
+        "el accionista",
+        "l'actionnaire"
+      ],
+      [
+        "deslocalizar",
+        "délocaliser"
+      ],
+      [
+        "la pyme",
+        "la PME"
+      ],
+      [
+        "el asalariado",
+        "le salarié"
+      ],
+      [
+        "la sede",
+        "le siège"
+      ],
+      [
+        "el orden del día",
+        "l'ordre du jour"
+      ],
+      [
+        "el acta",
+        "le compte rendu"
+      ],
+      [
+        "hacer balance",
+        "faire le point"
+      ],
+      [
+        "a condición de que",
+        "à condition que"
+      ],
+      [
+        "con tal de que",
+        "pourvu que"
+      ],
+      [
+        "a menos que",
+        "à moins que"
+      ],
+      [
+        "hasta que",
+        "jusqu'à ce que"
+      ],
+      [
+        "convincente",
+        "convaincant"
+      ],
+      [
+        "cansado (que cansa)",
+        "fatigant"
+      ],
+      [
+        "el plazo",
+        "le délai"
+      ]
+    ],
+    "related": [
+      [
+        "fournir",
+        "le fournisseur"
+      ],
+      [
+        "vendre",
+        "le vendeur"
+      ],
+      [
+        "acheter",
+        "l'acheteur"
+      ],
+      [
+        "produire",
+        "la production"
+      ],
+      [
+        "investir",
+        "l'investissement"
+      ],
+      [
+        "gérer",
+        "la gestion"
+      ],
+      [
+        "diriger",
+        "le dirigeant"
+      ],
+      [
+        "négocier",
+        "la négociation"
+      ],
+      [
+        "livrer",
+        "la livraison"
+      ],
+      [
+        "commander",
+        "la commande"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.p001",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "sentence": "Je viendrai à condition que tu m'invites."
+    },
+    {
+      "id": "fr-b2.u03.subjuntivo-conjunciones.p002",
+      "conceptId": "fr-b2.u03.subjuntivo-conjunciones",
+      "sentence": "Attends jusqu'à ce qu'il revienne."
+    },
+    {
+      "id": "fr-b2.u03.participio-adjetivo-verbal.p001",
+      "conceptId": "fr-b2.u03.participio-adjetivo-verbal",
+      "sentence": "Ce sont des arguments convaincants."
+    },
+    {
+      "id": "fr-b2.u03.empresa.p001",
+      "conceptId": "fr-b2.u03.empresa",
+      "sentence": "Le chiffre d'affaires a augmenté de cinq pour cent."
+    },
+    {
+      "id": "fr-b2.u03.reunion.p001",
+      "conceptId": "fr-b2.u03.reunion",
+      "sentence": "Si je peux me permettre, j'aimerais ajouter un point."
+    },
+    {
+      "id": "fr-b2.u03.reunion.p002",
+      "conceptId": "fr-b2.u03.reunion",
+      "sentence": "Pour faire le point, nous avons trois options."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b2.u03.w01",
+      "prompt": "Redacta el acta de una reunión de trabajo o de vecinos.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u03.reunion",
+        "fr-b2.u03.empresa"
+      ]
+    },
+    {
+      "id": "fr-b2.u03.w02",
+      "prompt": "Escribe un correo a tu jefe para proponer un cambio, con las condiciones necesarias.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u03.subjuntivo-conjunciones",
+        "fr-b2.u03.reunion"
+      ]
+    },
+    {
+      "id": "fr-b2.u03.w03",
+      "prompt": "Presenta una empresa que conozcas: sector, resultados y retos.",
+      "minWords": 160,
+      "maxWords": 200,
+      "conceptIds": [
+        "fr-b2.u03.empresa",
+        "fr-b2.u03.participio-adjetivo-verbal"
+      ]
+    },
+    {
+      "id": "fr-b2.u03.w04",
+      "prompt": "Examen: escribe un informe para la dirección sobre si conviene deslocalizar una producción, con argumentos y condiciones.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-b2.u03.empresa",
+        "fr-b2.u03.subjuntivo-conjunciones",
+        "fr-b2.u03.participio-adjetivo-verbal",
+        "fr-b2.u03.reunion"
+      ],
+      "exam": true
+    }
+  ]
+}
