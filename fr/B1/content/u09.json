@@ -1,0 +1,2011 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b1.u09",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-b1.u09.voz-pasiva.e001",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Pasiva de «Le médecin soigne le patient»:",
+      "options": [
+        {
+          "text": "Le patient est soigné par le médecin.",
+          "correct": true
+        },
+        {
+          "text": "Le patient a soigné le médecin.",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "Le patient soigne par le médecin.",
+          "why": "Falta être."
+        },
+        {
+          "text": "Le médecin est soigné par le patient.",
+          "why": "Cambia el sentido."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e002",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Completa: Les résultats ___ envoyés demain.",
+      "options": [
+        {
+          "text": "seront",
+          "correct": true
+        },
+        {
+          "text": "sont",
+          "why": "Demain: futuro."
+        },
+        {
+          "text": "ont",
+          "why": "La pasiva va con être."
+        },
+        {
+          "text": "auront",
+          "why": "La pasiva va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e003",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Completa: La patiente a été ___ hier.",
+      "options": [
+        {
+          "text": "opérée",
+          "correct": true
+        },
+        {
+          "text": "opéré",
+          "why": "Concuerda con la patiente."
+        },
+        {
+          "text": "opérer",
+          "why": "Hace falta el participio."
+        },
+        {
+          "text": "opérés",
+          "why": "Singular femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e004",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "El agente en la pasiva va con…",
+      "options": [
+        {
+          "text": "par",
+          "correct": true
+        },
+        {
+          "text": "pour",
+          "why": "El agente: par."
+        },
+        {
+          "text": "de",
+          "why": "Normalmente par."
+        },
+        {
+          "text": "avec",
+          "why": "El agente: par."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e005",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Completa: Ce vaccin ___ par tous les médecins.",
+      "options": [
+        {
+          "text": "est recommandé",
+          "correct": true
+        },
+        {
+          "text": "recommande",
+          "why": "Falta être."
+        },
+        {
+          "text": "a recommandé",
+          "why": "Es activa."
+        },
+        {
+          "text": "est recommandée",
+          "why": "Vaccin es masculino."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e006",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Pasiva en passé composé: «On a fermé l'hôpital»:",
+      "options": [
+        {
+          "text": "L'hôpital a été fermé.",
+          "correct": true
+        },
+        {
+          "text": "L'hôpital est été fermé.",
+          "why": "Passé composé de être: a été."
+        },
+        {
+          "text": "L'hôpital a fermé.",
+          "why": "Es activa."
+        },
+        {
+          "text": "L'hôpital était fermé.",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e007",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Completa: Les dossiers ___ par la secrétaire.",
+      "options": [
+        {
+          "text": "sont classés",
+          "correct": true
+        },
+        {
+          "text": "classent",
+          "why": "Falta être."
+        },
+        {
+          "text": "sont classé",
+          "why": "Concuerda: classés."
+        },
+        {
+          "text": "ont classés",
+          "why": "La pasiva va con être."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e008",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Completa: Cette maladie a été ___ en 1980.",
+      "options": [
+        {
+          "text": "découverte",
+          "correct": true
+        },
+        {
+          "text": "découvert",
+          "why": "Maladie es femenino."
+        },
+        {
+          "text": "découvrir",
+          "why": "Participio."
+        },
+        {
+          "text": "découvertes",
+          "why": "Singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e009",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "¿Qué frase es pasiva?",
+      "options": [
+        {
+          "text": "La salle est nettoyée chaque jour.",
+          "correct": true
+        },
+        {
+          "text": "Il nettoie la salle.",
+          "why": "Es activa."
+        },
+        {
+          "text": "Elle s'est nettoyée.",
+          "why": "Es pronominal."
+        },
+        {
+          "text": "Ils ont nettoyé.",
+          "why": "Es activa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e010",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "choice",
+      "prompt": "Completa: Les médicaments ___ remboursés à 65 %.",
+      "options": [
+        {
+          "text": "sont",
+          "correct": true
+        },
+        {
+          "text": "ont",
+          "why": "La pasiva va con être."
+        },
+        {
+          "text": "est",
+          "why": "Plural."
+        },
+        {
+          "text": "seraient",
+          "why": "No hay condición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e001",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «lent»:",
+      "options": [
+        {
+          "text": "lentement",
+          "correct": true
+        },
+        {
+          "text": "lentment",
+          "why": "Femenino + ment: lentement."
+        },
+        {
+          "text": "lentamment",
+          "why": "No existe."
+        },
+        {
+          "text": "lent",
+          "why": "Es adjetivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e002",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «courant»:",
+      "options": [
+        {
+          "text": "couramment",
+          "correct": true
+        },
+        {
+          "text": "courantement",
+          "why": "-ant → -amment."
+        },
+        {
+          "text": "couremment",
+          "why": "-ant → -amment."
+        },
+        {
+          "text": "courrement",
+          "why": "No existe."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e003",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «récent»:",
+      "options": [
+        {
+          "text": "récemment",
+          "correct": true
+        },
+        {
+          "text": "récentement",
+          "why": "-ent → -emment."
+        },
+        {
+          "text": "récamment",
+          "why": "-ent → -emment."
+        },
+        {
+          "text": "récent",
+          "why": "Es adjetivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e004",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «heureux»:",
+      "options": [
+        {
+          "text": "heureusement",
+          "correct": true
+        },
+        {
+          "text": "heureuxment",
+          "why": "Femenino + ment."
+        },
+        {
+          "text": "heureusment",
+          "why": "Hace falta la e."
+        },
+        {
+          "text": "heureuxement",
+          "why": "Femenino: heureuse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e005",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «doux»:",
+      "options": [
+        {
+          "text": "doucement",
+          "correct": true
+        },
+        {
+          "text": "douxment",
+          "why": "Femenino douce + ment."
+        },
+        {
+          "text": "doussement",
+          "why": "Femenino: douce."
+        },
+        {
+          "text": "doucemment",
+          "why": "Una m."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e006",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «vrai»:",
+      "options": [
+        {
+          "text": "vraiment",
+          "correct": true
+        },
+        {
+          "text": "vraiement",
+          "why": "Tras vocal: sin e."
+        },
+        {
+          "text": "vraimment",
+          "why": "Una m."
+        },
+        {
+          "text": "vrai",
+          "why": "Es adjetivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e007",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «évident»:",
+      "options": [
+        {
+          "text": "évidemment",
+          "correct": true
+        },
+        {
+          "text": "évidentement",
+          "why": "-ent → -emment."
+        },
+        {
+          "text": "évidamment",
+          "why": "-ent → -emment."
+        },
+        {
+          "text": "évidentment",
+          "why": "-ent → -emment."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e008",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «bon»:",
+      "options": [
+        {
+          "text": "bien",
+          "correct": true
+        },
+        {
+          "text": "bonnement",
+          "why": "Irregular: bien."
+        },
+        {
+          "text": "bonment",
+          "why": "Irregular."
+        },
+        {
+          "text": "bonnemment",
+          "why": "Irregular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e009",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Adverbio de «régulier»:",
+      "options": [
+        {
+          "text": "régulièrement",
+          "correct": true
+        },
+        {
+          "text": "régulierment",
+          "why": "Femenino régulière + ment."
+        },
+        {
+          "text": "régulièrment",
+          "why": "Hace falta la e."
+        },
+        {
+          "text": "régulièremment",
+          "why": "Una m."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e010",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "choice",
+      "prompt": "Completa: Respirez ___ (profundamente).",
+      "options": [
+        {
+          "text": "profondément",
+          "correct": true
+        },
+        {
+          "text": "profondement",
+          "why": "Lleva é: profondément."
+        },
+        {
+          "text": "profondamment",
+          "why": "No existe."
+        },
+        {
+          "text": "profond",
+          "why": "Es adjetivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e001",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Une ordonnance» es…",
+      "options": [
+        {
+          "text": "una receta médica",
+          "correct": true
+        },
+        {
+          "text": "una ordenanza",
+          "why": "En medicina: receta."
+        },
+        {
+          "text": "una orden",
+          "why": "Es receta."
+        },
+        {
+          "text": "un orden",
+          "why": "Es receta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e002",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Guérir» significa…",
+      "options": [
+        {
+          "text": "curarse",
+          "correct": true
+        },
+        {
+          "text": "guiar",
+          "why": "Guiar es guider."
+        },
+        {
+          "text": "cuidar",
+          "why": "Cuidar es soigner."
+        },
+        {
+          "text": "enfermar",
+          "why": "Enfermar es tomber malade."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e003",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "Pedir cita con el médico:",
+      "options": [
+        {
+          "text": "prendre rendez-vous",
+          "correct": true
+        },
+        {
+          "text": "prendre une date",
+          "why": "Se dice rendez-vous."
+        },
+        {
+          "text": "faire un rendez-vous chez",
+          "why": "Se dice prendre."
+        },
+        {
+          "text": "demander une cita",
+          "why": "No es francés."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e004",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Avoir de la fièvre» significa…",
+      "options": [
+        {
+          "text": "tener fiebre",
+          "correct": true
+        },
+        {
+          "text": "tener frío",
+          "why": "Eso es avoir froid."
+        },
+        {
+          "text": "tener fe",
+          "why": "Es fiebre."
+        },
+        {
+          "text": "estar fuerte",
+          "why": "Es fiebre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e005",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Un traitement» es…",
+      "options": [
+        {
+          "text": "un tratamiento",
+          "correct": true
+        },
+        {
+          "text": "un tratado",
+          "why": "Es tratamiento."
+        },
+        {
+          "text": "una traición",
+          "why": "Es trahison."
+        },
+        {
+          "text": "un trato",
+          "why": "Es tratamiento."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e006",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Se faire vacciner» significa…",
+      "options": [
+        {
+          "text": "vacunarse",
+          "correct": true
+        },
+        {
+          "text": "vaciarse",
+          "why": "Es vacunarse."
+        },
+        {
+          "text": "vacilar",
+          "why": "Es vacunarse."
+        },
+        {
+          "text": "hacer una vacuna",
+          "why": "Es vacunarse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e007",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "Estar en forma:",
+      "options": [
+        {
+          "text": "être en forme",
+          "correct": true
+        },
+        {
+          "text": "être en ligne",
+          "why": "Es estar delgado/conectado."
+        },
+        {
+          "text": "avoir la forme physique",
+          "why": "Se dice être en forme."
+        },
+        {
+          "text": "être formé",
+          "why": "Es estar formado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e008",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "«Se soigner» significa…",
+      "options": [
+        {
+          "text": "cuidarse / curarse",
+          "correct": true
+        },
+        {
+          "text": "soñar",
+          "why": "Soñar es rêver."
+        },
+        {
+          "text": "sonar",
+          "why": "Es cuidarse."
+        },
+        {
+          "text": "asustarse",
+          "why": "Es cuidarse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e009",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "La farmacia:",
+      "options": [
+        {
+          "text": "la pharmacie",
+          "correct": true
+        },
+        {
+          "text": "la farmacie",
+          "why": "Se escribe pharmacie."
+        },
+        {
+          "text": "le pharmacien",
+          "why": "Es el farmacéutico."
+        },
+        {
+          "text": "la drogue",
+          "why": "La drogue es la droga."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.salud.e010",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "choice",
+      "prompt": "Un resfriado:",
+      "options": [
+        {
+          "text": "un rhume",
+          "correct": true
+        },
+        {
+          "text": "un rhum",
+          "why": "Un rhum es un ron."
+        },
+        {
+          "text": "une grippe",
+          "why": "Une grippe es gripe."
+        },
+        {
+          "text": "un froid",
+          "why": "No es un resfriado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e001",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Para advertir de un peligro:",
+      "options": [
+        {
+          "text": "Attention à la marche !",
+          "correct": true
+        },
+        {
+          "text": "Bonne marche !",
+          "why": "No advierte."
+        },
+        {
+          "text": "Marchez !",
+          "why": "Es una orden."
+        },
+        {
+          "text": "La marche est jolie.",
+          "why": "No advierte."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e002",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Il vaut mieux» significa…",
+      "options": [
+        {
+          "text": "es mejor",
+          "correct": true
+        },
+        {
+          "text": "vale más caro",
+          "why": "Es es mejor."
+        },
+        {
+          "text": "tiene valor",
+          "why": "Es es mejor."
+        },
+        {
+          "text": "vale la pena",
+          "why": "Eso es ça vaut la peine."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e003",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Completa: Il vaut mieux ___ un médecin.",
+      "options": [
+        {
+          "text": "consulter",
+          "correct": true
+        },
+        {
+          "text": "consultes",
+          "why": "Il vaut mieux + infinitivo."
+        },
+        {
+          "text": "de consulter",
+          "why": "Sin de."
+        },
+        {
+          "text": "que consulter",
+          "why": "Sin que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e004",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Completa: Évite ___ manger trop de sucre.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Éviter de."
+        },
+        {
+          "text": "que",
+          "why": "Éviter de."
+        },
+        {
+          "text": "pour",
+          "why": "Éviter de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e005",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Completa: Je te conseille ___ dormir plus.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Conseiller de."
+        },
+        {
+          "text": "que",
+          "why": "Con infinitivo: de."
+        },
+        {
+          "text": "pour",
+          "why": "Conseiller de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e006",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Completa: Fais attention ___ ne pas tomber.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Faire attention de + infinitivo."
+        },
+        {
+          "text": "que",
+          "why": "De."
+        },
+        {
+          "text": "pour",
+          "why": "De."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e007",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Una advertencia fuerte:",
+      "options": [
+        {
+          "text": "Surtout, ne touche pas !",
+          "correct": true
+        },
+        {
+          "text": "Touche un peu.",
+          "why": "Anima a tocar."
+        },
+        {
+          "text": "Tu peux toucher.",
+          "why": "Permite."
+        },
+        {
+          "text": "Touche, si tu veux.",
+          "why": "Permite."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e008",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "«Méfie-toi de…» significa…",
+      "options": [
+        {
+          "text": "desconfía de…",
+          "correct": true
+        },
+        {
+          "text": "confía en…",
+          "why": "Es al revés."
+        },
+        {
+          "text": "mezcla…",
+          "why": "Es desconfía."
+        },
+        {
+          "text": "olvida…",
+          "why": "Es desconfía."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e009",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Completa: N'oublie pas ___ prendre tes médicaments.",
+      "options": [
+        {
+          "text": "de",
+          "correct": true
+        },
+        {
+          "text": "à",
+          "why": "Oublier de."
+        },
+        {
+          "text": "que",
+          "why": "De."
+        },
+        {
+          "text": "pour",
+          "why": "De."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.advertir.e010",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "choice",
+      "prompt": "Recomendación cortés:",
+      "options": [
+        {
+          "text": "Je vous recommande de vous reposer.",
+          "correct": true
+        },
+        {
+          "text": "Reposez !",
+          "why": "Es brusco y no es pronominal."
+        },
+        {
+          "text": "Repose-toi, vite.",
+          "why": "Tutea y es brusco."
+        },
+        {
+          "text": "Vous reposez.",
+          "why": "Es una constatación."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e011",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Le patient ___ (être, presente) soigné par le docteur.",
+      "answers": [
+        "est"
+      ],
+      "explanation": "Presente de être."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e012",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "La lettre a été ___ (écrire) par Marie.",
+      "answers": [
+        "écrite"
+      ],
+      "explanation": "Concuerda con la lettre."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e013",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Les vaccins ___ (être, futuro) livrés lundi.",
+      "answers": [
+        "seront"
+      ],
+      "explanation": "Futuro de être."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e014",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Le musée est visité ___ des milliers de touristes.",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Agente: par."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e015",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "La décision a ___ prise hier.",
+      "answers": [
+        "été"
+      ],
+      "explanation": "Passé composé pasivo: a été."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e016",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Les enfants sont ___ (vacciner) à l'école.",
+      "answers": [
+        "vaccinés"
+      ],
+      "explanation": "Concuerda: vaccinés."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e017",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Cette maison a été ___ (construire) en 1900.",
+      "answers": [
+        "construite"
+      ],
+      "explanation": "Concuerda: construite."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e018",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Le repas ___ (être, imparfait) servi à midi.",
+      "answers": [
+        "était"
+      ],
+      "explanation": "Imparfait de être."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e019",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "Les patients seront ___ (informer).",
+      "answers": [
+        "informés"
+      ],
+      "explanation": "Concuerda: informés."
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.e020",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "type": "gap",
+      "prompt": "La route est ___ (fermer) à cause de la neige.",
+      "answers": [
+        "fermée"
+      ],
+      "explanation": "Concuerda: fermée."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e011",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de facile: ___.",
+      "answers": [
+        "facilement"
+      ],
+      "explanation": "Facile + ment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e012",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de rapide: ___.",
+      "answers": [
+        "rapidement"
+      ],
+      "explanation": "Rapide + ment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e013",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de prudent: ___.",
+      "answers": [
+        "prudemment"
+      ],
+      "explanation": "-ent → -emment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e014",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de constant: ___.",
+      "answers": [
+        "constamment"
+      ],
+      "explanation": "-ant → -amment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e015",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de sérieux: ___.",
+      "answers": [
+        "sérieusement"
+      ],
+      "explanation": "Sérieuse + ment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e016",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de mauvais: ___.",
+      "answers": [
+        "mal"
+      ],
+      "explanation": "Irregular: mal."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e017",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de absolu: ___.",
+      "answers": [
+        "absolument"
+      ],
+      "explanation": "Tras vocal: absolument."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e018",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de général: ___.",
+      "answers": [
+        "généralement"
+      ],
+      "explanation": "Générale + ment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e019",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de patient: ___.",
+      "answers": [
+        "patiemment"
+      ],
+      "explanation": "-ent → -emment."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.e020",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "type": "gap",
+      "prompt": "Adverbio de complet: ___.",
+      "answers": [
+        "complètement"
+      ],
+      "explanation": "Complète + ment."
+    },
+    {
+      "id": "fr-b1.u09.salud.e011",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Receta médica: une ___.",
+      "answers": [
+        "ordonnance"
+      ],
+      "explanation": "Une ordonnance."
+    },
+    {
+      "id": "fr-b1.u09.salud.e012",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Curarse: ___.",
+      "answers": [
+        "guérir"
+      ],
+      "explanation": "Guérir."
+    },
+    {
+      "id": "fr-b1.u09.salud.e013",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Cita: un ___-vous.",
+      "answers": [
+        "rendez"
+      ],
+      "explanation": "Un rendez-vous."
+    },
+    {
+      "id": "fr-b1.u09.salud.e014",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Fiebre: la ___.",
+      "answers": [
+        "fièvre"
+      ],
+      "explanation": "La fièvre."
+    },
+    {
+      "id": "fr-b1.u09.salud.e015",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Resfriado: un ___.",
+      "answers": [
+        "rhume"
+      ],
+      "explanation": "Un rhume."
+    },
+    {
+      "id": "fr-b1.u09.salud.e016",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Tratamiento: un ___.",
+      "answers": [
+        "traitement"
+      ],
+      "explanation": "Un traitement."
+    },
+    {
+      "id": "fr-b1.u09.salud.e017",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Vacunarse: se faire ___.",
+      "answers": [
+        "vacciner"
+      ],
+      "explanation": "Se faire vacciner."
+    },
+    {
+      "id": "fr-b1.u09.salud.e018",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Dolor de cabeza: avoir mal à la ___.",
+      "answers": [
+        "tête"
+      ],
+      "explanation": "Avoir mal à la tête."
+    },
+    {
+      "id": "fr-b1.u09.salud.e019",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "Urgencias: les ___.",
+      "answers": [
+        "urgences"
+      ],
+      "explanation": "Les urgences."
+    },
+    {
+      "id": "fr-b1.u09.salud.e020",
+      "conceptId": "fr-b1.u09.salud",
+      "type": "gap",
+      "prompt": "El farmacéutico: le ___.",
+      "answers": [
+        "pharmacien"
+      ],
+      "explanation": "Le pharmacien."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e011",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "___ (cuidado) à la marche !",
+      "answers": [
+        "Attention"
+      ],
+      "explanation": "Attention à."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e012",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Il vaut ___ partir tôt.",
+      "answers": [
+        "mieux"
+      ],
+      "explanation": "Il vaut mieux."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e013",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Évite ___ fumer.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Éviter de."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e014",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Je te conseille ___ boire de l'eau.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Conseiller de."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e015",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Fais attention ___ ne pas glisser.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Faire attention de."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e016",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "N'oublie ___ ton écharpe.",
+      "answers": [
+        "pas"
+      ],
+      "explanation": "N'oublie pas."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e017",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "___ (sobre todo), ne cours pas après manger.",
+      "answers": [
+        "Surtout"
+      ],
+      "explanation": "Surtout."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e018",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Méfie-___ (desconfía) des produits miracles.",
+      "answers": [
+        "toi"
+      ],
+      "explanation": "Se méfier: méfie-toi."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e019",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Je vous ___ (recomiendo) de marcher.",
+      "answers": [
+        "recommande"
+      ],
+      "explanation": "Recommander de."
+    },
+    {
+      "id": "fr-b1.u09.advertir.e020",
+      "conceptId": "fr-b1.u09.advertir",
+      "type": "gap",
+      "prompt": "Ne ___ (toques) pas, c'est chaud !",
+      "answers": [
+        "touche"
+      ],
+      "explanation": "Imperativo negativo."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u09.l01",
+      "kind": "listening",
+      "title": "Chez le médecin",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour docteur. J'ai de la fièvre depuis deux jours et j'ai mal à la gorge."
+        },
+        {
+          "speaker": "B",
+          "text": "Je vais vous examiner. C'est une angine. Je vous fais une ordonnance pour des antibiotiques."
+        },
+        {
+          "speaker": "A",
+          "text": "Je dois les prendre combien de temps ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Six jours, régulièrement, matin et soir. Et il vaut mieux rester à la maison jusqu'à vendredi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u09.l01.q1",
+          "conceptId": "fr-b1.u09.salud",
+          "prompt": "Depuis quand a-t-il de la fièvre ?",
+          "options": [
+            {
+              "text": "Deux jours",
+              "correct": true
+            },
+            {
+              "text": "Une semaine",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Hier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Six jours",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.l01.q2",
+          "conceptId": "fr-b1.u09.salud",
+          "prompt": "Qu'a-t-il diagnostiqué ?",
+          "options": [
+            {
+              "text": "Une angine",
+              "correct": true
+            },
+            {
+              "text": "Une grippe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un rhume",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une allergie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.l01.q3",
+          "conceptId": "fr-b1.u09.adverbios-ment",
+          "prompt": "Comment faut-il prendre les médicaments ?",
+          "options": [
+            {
+              "text": "Matin et soir",
+              "correct": true
+            },
+            {
+              "text": "Une fois par jour",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le midi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quand il a mal",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.l01.q4",
+          "conceptId": "fr-b1.u09.advertir",
+          "prompt": "Que conseille le médecin ?",
+          "options": [
+            {
+              "text": "Rester à la maison",
+              "correct": true
+            },
+            {
+              "text": "Faire du sport",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aller à l'hôpital",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Boire du café",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.l02",
+      "kind": "listening",
+      "title": "À la pharmacie",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour, j'ai un rhume. Qu'est-ce que vous me conseillez ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ce sirop est très efficace. Attention, il ne faut pas conduire après l'avoir pris."
+        },
+        {
+          "speaker": "A",
+          "text": "Il est remboursé ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, il n'est pas remboursé sans ordonnance. Il coûte huit euros."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u09.l02.q1",
+          "conceptId": "fr-b1.u09.salud",
+          "prompt": "Qu'a la cliente ?",
+          "options": [
+            {
+              "text": "Un rhume",
+              "correct": true
+            },
+            {
+              "text": "De la fièvre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Mal au dos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une allergie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.l02.q2",
+          "conceptId": "fr-b1.u09.advertir",
+          "prompt": "De quoi le pharmacien prévient-il ?",
+          "options": [
+            {
+              "text": "Ne pas conduire",
+              "correct": true
+            },
+            {
+              "text": "Ne pas manger",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne pas dormir",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ne pas boire d'eau",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.l02.q3",
+          "conceptId": "fr-b1.u09.voz-pasiva",
+          "prompt": "Le sirop est-il remboursé ?",
+          "options": [
+            {
+              "text": "Non, pas sans ordonnance",
+              "correct": true
+            },
+            {
+              "text": "Oui, toujours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Oui, à moitié",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On ne sait pas",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.l02.q4",
+          "conceptId": "fr-b1.u09.salud",
+          "prompt": "Combien coûte-t-il ?",
+          "options": [
+            {
+              "text": "Huit euros",
+              "correct": true
+            },
+            {
+              "text": "Dix-huit euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Six euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatre euros",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.r01",
+      "kind": "reading",
+      "title": "Bien dormir en hiver",
+      "text": "Le sommeil est souvent perturbé en hiver. Selon une étude récemment publiée, un adulte sur trois dort mal. Pour mieux dormir, il vaut mieux se coucher régulièrement à la même heure et éviter les écrans le soir. Il est aussi conseillé de faire du sport, mais pas juste avant de dormir. Attention aux somnifères : ils ne doivent être pris que sur ordonnance.",
+      "questions": [
+        {
+          "id": "fr-b1.u09.r01.q1",
+          "conceptId": "fr-b1.u09.salud",
+          "prompt": "Combien d'adultes dorment mal ?",
+          "options": [
+            {
+              "text": "Un sur trois",
+              "correct": true
+            },
+            {
+              "text": "Un sur deux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un sur dix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.r01.q2",
+          "conceptId": "fr-b1.u09.advertir",
+          "prompt": "Que vaut-il mieux faire ?",
+          "options": [
+            {
+              "text": "Se coucher à la même heure",
+              "correct": true
+            },
+            {
+              "text": "Dormir l'après-midi",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Boire du café",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Regarder la télé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.r01.q3",
+          "conceptId": "fr-b1.u09.advertir",
+          "prompt": "Quand ne faut-il pas faire de sport ?",
+          "options": [
+            {
+              "text": "Juste avant de dormir",
+              "correct": true
+            },
+            {
+              "text": "Le matin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le week-end",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En hiver",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.r01.q4",
+          "conceptId": "fr-b1.u09.voz-pasiva",
+          "prompt": "Comment les somnifères doivent-ils être pris ?",
+          "options": [
+            {
+              "text": "Sur ordonnance",
+              "correct": true
+            },
+            {
+              "text": "Librement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avec de l'alcool",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Tous les soirs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u09.r02",
+      "kind": "reading",
+      "title": "Campagne de vaccination",
+      "text": "La campagne de vaccination contre la grippe commence le 15 octobre. Le vaccin est recommandé aux personnes de plus de 65 ans et aux malades chroniques. Il est entièrement remboursé pour eux. Les vaccins peuvent être faits par les pharmaciens, les médecins et les infirmiers. N'attendez pas : l'épidémie arrive généralement en décembre.",
+      "questions": [
+        {
+          "id": "fr-b1.u09.r02.q1",
+          "conceptId": "fr-b1.u09.salud",
+          "prompt": "Quand commence la campagne ?",
+          "options": [
+            {
+              "text": "Le 15 octobre",
+              "correct": true
+            },
+            {
+              "text": "Le 5 octobre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En décembre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le 15 novembre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.r02.q2",
+          "conceptId": "fr-b1.u09.voz-pasiva",
+          "prompt": "À qui est-il recommandé ?",
+          "options": [
+            {
+              "text": "Aux plus de 65 ans",
+              "correct": true
+            },
+            {
+              "text": "Aux enfants",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À tout le monde",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux sportifs",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.r02.q3",
+          "conceptId": "fr-b1.u09.voz-pasiva",
+          "prompt": "Qui peut faire le vaccin ?",
+          "options": [
+            {
+              "text": "Pharmaciens, médecins et infirmiers",
+              "correct": true
+            },
+            {
+              "text": "Seulement les médecins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seulement les hôpitaux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les patients eux-mêmes",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u09.r02.q4",
+          "conceptId": "fr-b1.u09.adverbios-ment",
+          "prompt": "Quand arrive généralement l'épidémie ?",
+          "options": [
+            {
+              "text": "En décembre",
+              "correct": true
+            },
+            {
+              "text": "En octobre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En été",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "En mars",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "la receta médica",
+        "l'ordonnance"
+      ],
+      [
+        "curarse",
+        "guérir"
+      ],
+      [
+        "la fiebre",
+        "la fièvre"
+      ],
+      [
+        "el resfriado",
+        "le rhume"
+      ],
+      [
+        "la gripe",
+        "la grippe"
+      ],
+      [
+        "vacunarse",
+        "se faire vacciner"
+      ],
+      [
+        "la cita",
+        "le rendez-vous"
+      ],
+      [
+        "el tratamiento",
+        "le traitement"
+      ],
+      [
+        "la farmacia",
+        "la pharmacie"
+      ],
+      [
+        "urgencias",
+        "les urgences"
+      ],
+      [
+        "el jarabe",
+        "le sirop"
+      ],
+      [
+        "la pastilla",
+        "le comprimé"
+      ],
+      [
+        "enfermo",
+        "malade"
+      ],
+      [
+        "la herida",
+        "la blessure"
+      ],
+      [
+        "dormir mal",
+        "mal dormir"
+      ],
+      [
+        "el sueño (dormir)",
+        "le sommeil"
+      ],
+      [
+        "en forma",
+        "en forme"
+      ],
+      [
+        "la salud",
+        "la santé"
+      ],
+      [
+        "el enfermero",
+        "l'infirmier"
+      ],
+      [
+        "la tos",
+        "la toux"
+      ]
+    ],
+    "related": [
+      [
+        "guérir",
+        "la guérison"
+      ],
+      [
+        "soigner",
+        "les soins"
+      ],
+      [
+        "traiter",
+        "le traitement"
+      ],
+      [
+        "vacciner",
+        "le vaccin"
+      ],
+      [
+        "opérer",
+        "l'opération"
+      ],
+      [
+        "dormir",
+        "le sommeil"
+      ],
+      [
+        "blesser",
+        "la blessure"
+      ],
+      [
+        "tousser",
+        "la toux"
+      ],
+      [
+        "respirer",
+        "la respiration"
+      ],
+      [
+        "prévenir",
+        "la prévention"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u09.b-v.p001",
+      "conceptId": "fr-b1.u09.b-v",
+      "sentence": "Je voudrais boire un verre de vin."
+    },
+    {
+      "id": "fr-b1.u09.b-v.p002",
+      "conceptId": "fr-b1.u09.b-v",
+      "sentence": "Il va bien, il va voir un bon vétérinaire."
+    },
+    {
+      "id": "fr-b1.u09.b-v.p003",
+      "conceptId": "fr-b1.u09.b-v",
+      "sentence": "Vous avez vu le beau bateau ?"
+    },
+    {
+      "id": "fr-b1.u09.b-v.p004",
+      "conceptId": "fr-b1.u09.b-v",
+      "sentence": "Bravo, vous avez bien travaillé !"
+    },
+    {
+      "id": "fr-b1.u09.voz-pasiva.p001",
+      "conceptId": "fr-b1.u09.voz-pasiva",
+      "sentence": "Le patient a été opéré hier."
+    },
+    {
+      "id": "fr-b1.u09.adverbios-ment.p001",
+      "conceptId": "fr-b1.u09.adverbios-ment",
+      "sentence": "Respirez lentement et profondément."
+    },
+    {
+      "id": "fr-b1.u09.advertir.p001",
+      "conceptId": "fr-b1.u09.advertir",
+      "sentence": "Il vaut mieux consulter un médecin."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u09.w01",
+      "prompt": "Cuenta la última vez que estuviste enfermo: qué te pasó, qué te dijo el médico y cómo te curaste.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u09.salud",
+        "fr-b1.u09.voz-pasiva"
+      ]
+    },
+    {
+      "id": "fr-b1.u09.w02",
+      "prompt": "Escribe consejos para llevar una vida sana, con advertencias.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u09.advertir",
+        "fr-b1.u09.adverbios-ment"
+      ]
+    },
+    {
+      "id": "fr-b1.u09.w03",
+      "prompt": "Escribe un artículo corto para informar sobre una campaña de salud usando la voz pasiva.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u09.voz-pasiva",
+        "fr-b1.u09.salud"
+      ]
+    },
+    {
+      "id": "fr-b1.u09.w04",
+      "prompt": "Examen: escribe a un amigo que quiere cambiar sus hábitos: explícale qué hacer, qué evitar y por qué.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u09.salud",
+        "fr-b1.u09.advertir",
+        "fr-b1.u09.adverbios-ment",
+        "fr-b1.u09.voz-pasiva"
+      ],
+      "exam": true
+    }
+  ]
+}
