@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u03",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u03.passe-compose-avoir.e001",
@@ -7220,6 +7220,118 @@
       "answer": "presente",
       "why": "Presente: el verbo solo, conjugado.",
       "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-001",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "ils ont",
+      "options": [
+        "ils ont",
+        "ils sont"
+      ],
+      "answer": "ils ont",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-002",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "ils sont",
+      "options": [
+        "ils ont",
+        "ils sont"
+      ],
+      "answer": "ils sont",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-003",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "elles ont",
+      "options": [
+        "elles ont",
+        "elles sont"
+      ],
+      "answer": "elles ont",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-004",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "elles sont",
+      "options": [
+        "elles ont",
+        "elles sont"
+      ],
+      "answer": "elles sont",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-005",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "ils ont vu",
+      "options": [
+        "ils ont vu",
+        "ils sont venus"
+      ],
+      "answer": "ils ont vu",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-006",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "ils sont venus",
+      "options": [
+        "ils ont vu",
+        "ils sont venus"
+      ],
+      "answer": "ils sont venus",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-007",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "elles ont fini",
+      "options": [
+        "elles ont fini",
+        "elles sont parties"
+      ],
+      "answer": "elles ont fini",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u03.ils-ont-ils-sont.g-oido-008",
+      "conceptId": "fr-a2.u03.ils-ont-ils-sont",
+      "prompt": "___",
+      "hint": "avoir o être",
+      "say": "elles sont parties",
+      "options": [
+        "elles ont fini",
+        "elles sont parties"
+      ],
+      "answer": "elles sont parties",
+      "why": "ils ont suena /z/ (il-zon); ils sont suena /s/ (il-son).",
+      "game": "oido"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u07",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u07.imperativo.e001",
@@ -4117,6 +4117,232 @@
         "fr-a2.u07.vivienda"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-001",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "poisson",
+      "options": [
+        "poisson",
+        "poison"
+      ],
+      "answer": "poisson",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-002",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "poison",
+      "options": [
+        "poisson",
+        "poison"
+      ],
+      "answer": "poison",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-003",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "dessert",
+      "options": [
+        "dessert",
+        "désert"
+      ],
+      "answer": "dessert",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-004",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "désert",
+      "options": [
+        "dessert",
+        "désert"
+      ],
+      "answer": "désert",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-005",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "coussin",
+      "options": [
+        "coussin",
+        "cousin"
+      ],
+      "answer": "coussin",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-006",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "cousin",
+      "options": [
+        "coussin",
+        "cousin"
+      ],
+      "answer": "cousin",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-007",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "basse",
+      "options": [
+        "basse",
+        "base"
+      ],
+      "answer": "basse",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-008",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "base",
+      "options": [
+        "basse",
+        "base"
+      ],
+      "answer": "base",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-009",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "russe",
+      "options": [
+        "russe",
+        "ruse"
+      ],
+      "answer": "russe",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-010",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[s] o [z]",
+      "say": "ruse",
+      "options": [
+        "russe",
+        "ruse"
+      ],
+      "answer": "ruse",
+      "why": "s entre vocales suena [z] (poison); ss suena [s] (poisson).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-011",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[ʃ] o [ʒ]",
+      "say": "chou",
+      "options": [
+        "chou",
+        "joue"
+      ],
+      "answer": "chou",
+      "why": "ch suena [ʃ]; j suena [ʒ], una ch con vibración.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-012",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[ʃ] o [ʒ]",
+      "say": "joue",
+      "options": [
+        "chou",
+        "joue"
+      ],
+      "answer": "joue",
+      "why": "ch suena [ʃ]; j suena [ʒ], una ch con vibración.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-013",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[ʃ] o [ʒ]",
+      "say": "cache",
+      "options": [
+        "cache",
+        "cage"
+      ],
+      "answer": "cache",
+      "why": "ch suena [ʃ]; g ante e suena [ʒ], una ch con vibración.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-014",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[ʃ] o [ʒ]",
+      "say": "cage",
+      "options": [
+        "cache",
+        "cage"
+      ],
+      "answer": "cage",
+      "why": "ch suena [ʃ]; g ante e suena [ʒ], una ch con vibración.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-015",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[ʃ] o [ʒ]",
+      "say": "bouche",
+      "options": [
+        "bouche",
+        "bouge"
+      ],
+      "answer": "bouche",
+      "why": "ch suena [ʃ]; g ante e suena [ʒ], una ch con vibración.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u07.s-z-ch-j.g-oido-016",
+      "conceptId": "fr-a2.u07.s-z-ch-j",
+      "prompt": "___",
+      "hint": "[ʃ] o [ʒ]",
+      "say": "bouge",
+      "options": [
+        "bouche",
+        "bouge"
+      ],
+      "answer": "bouge",
+      "why": "ch suena [ʃ]; g ante e suena [ʒ], una ch con vibración.",
+      "game": "oido"
     }
   ]
 }

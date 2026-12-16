@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u06",
-  "version": 3,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-a2.u06.partitivos.e001",
@@ -5838,6 +5838,276 @@
       "answer": "d'",
       "why": "Tras una cantidad o una negación, solo de (d' delante de vocal).",
       "game": "partitivos"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-001",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "vin",
+      "options": [
+        "vin",
+        "vent",
+        "vont"
+      ],
+      "answer": "vin",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-002",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "vent",
+      "options": [
+        "vin",
+        "vent",
+        "vont"
+      ],
+      "answer": "vent",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-003",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "vont",
+      "options": [
+        "vin",
+        "vent",
+        "vont"
+      ],
+      "answer": "vont",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-004",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "bain",
+      "options": [
+        "bain",
+        "banc",
+        "bon"
+      ],
+      "answer": "bain",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-005",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "banc",
+      "options": [
+        "bain",
+        "banc",
+        "bon"
+      ],
+      "answer": "banc",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-006",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "bon",
+      "options": [
+        "bain",
+        "banc",
+        "bon"
+      ],
+      "answer": "bon",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-007",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "lin",
+      "options": [
+        "lin",
+        "lent",
+        "long"
+      ],
+      "answer": "lin",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-008",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "lent",
+      "options": [
+        "lin",
+        "lent",
+        "long"
+      ],
+      "answer": "lent",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-009",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "long",
+      "options": [
+        "lin",
+        "lent",
+        "long"
+      ],
+      "answer": "long",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-010",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "sain",
+      "options": [
+        "sain",
+        "sans",
+        "son"
+      ],
+      "answer": "sain",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-011",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "sans",
+      "options": [
+        "sain",
+        "sans",
+        "son"
+      ],
+      "answer": "sans",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-012",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "son",
+      "options": [
+        "sain",
+        "sans",
+        "son"
+      ],
+      "answer": "son",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-013",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "teint",
+      "options": [
+        "teint",
+        "temps",
+        "ton"
+      ],
+      "answer": "teint",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-014",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "temps",
+      "options": [
+        "teint",
+        "temps",
+        "ton"
+      ],
+      "answer": "temps",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-015",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "ton",
+      "options": [
+        "teint",
+        "temps",
+        "ton"
+      ],
+      "answer": "ton",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-016",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "pain",
+      "options": [
+        "pain",
+        "pan",
+        "pont"
+      ],
+      "answer": "pain",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-017",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "pan",
+      "options": [
+        "pain",
+        "pan",
+        "pont"
+      ],
+      "answer": "pan",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u06.vocales-nasales.g-oido-018",
+      "conceptId": "fr-a2.u06.vocales-nasales",
+      "prompt": "___",
+      "hint": "in, an u on",
+      "say": "pont",
+      "options": [
+        "pain",
+        "pan",
+        "pont"
+      ],
+      "answer": "pont",
+      "why": "in suena [ɛ̃] (vin), an / en [ɑ̃] (vent), on [ɔ̃] (vont); la n no se pronuncia.",
+      "game": "oido"
     }
   ]
 }

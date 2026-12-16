@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u02",
-  "version": 3,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-a2.u02.verbos-irregulares.e001",
@@ -6479,6 +6479,342 @@
       "answer": "midi moins dix",
       "why": "Pasada la media se cuenta hacia la hora siguiente: «moins» (midi moins dix).",
       "game": "hora"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-001",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "tu",
+      "options": [
+        "tu",
+        "tout"
+      ],
+      "answer": "tu",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-002",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "tout",
+      "options": [
+        "tu",
+        "tout"
+      ],
+      "answer": "tout",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-003",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "vu",
+      "options": [
+        "vu",
+        "vous"
+      ],
+      "answer": "vu",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-004",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "vous",
+      "options": [
+        "vu",
+        "vous"
+      ],
+      "answer": "vous",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-005",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "rue",
+      "options": [
+        "rue",
+        "roue"
+      ],
+      "answer": "rue",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-006",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "roue",
+      "options": [
+        "rue",
+        "roue"
+      ],
+      "answer": "roue",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-007",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "dessus",
+      "options": [
+        "dessus",
+        "dessous"
+      ],
+      "answer": "dessus",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-008",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "dessous",
+      "options": [
+        "dessus",
+        "dessous"
+      ],
+      "answer": "dessous",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-009",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "bu",
+      "options": [
+        "bu",
+        "bout"
+      ],
+      "answer": "bu",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-010",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "bout",
+      "options": [
+        "bu",
+        "bout"
+      ],
+      "answer": "bout",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-011",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "lu",
+      "options": [
+        "lu",
+        "loup"
+      ],
+      "answer": "lu",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-012",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "loup",
+      "options": [
+        "lu",
+        "loup"
+      ],
+      "answer": "loup",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-013",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "su",
+      "options": [
+        "su",
+        "sous"
+      ],
+      "answer": "su",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-014",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "sous",
+      "options": [
+        "su",
+        "sous"
+      ],
+      "answer": "sous",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-015",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "du",
+      "options": [
+        "du",
+        "doux"
+      ],
+      "answer": "du",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-016",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "doux",
+      "options": [
+        "du",
+        "doux"
+      ],
+      "answer": "doux",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-017",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "pur",
+      "options": [
+        "pur",
+        "pour"
+      ],
+      "answer": "pur",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-018",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "pour",
+      "options": [
+        "pur",
+        "pour"
+      ],
+      "answer": "pour",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-019",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "russe",
+      "options": [
+        "russe",
+        "rousse"
+      ],
+      "answer": "russe",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-020",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "rousse",
+      "options": [
+        "russe",
+        "rousse"
+      ],
+      "answer": "rousse",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-021",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "jus",
+      "options": [
+        "jus",
+        "joue"
+      ],
+      "answer": "jus",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-022",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "joue",
+      "options": [
+        "jus",
+        "joue"
+      ],
+      "answer": "joue",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-023",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "nu",
+      "options": [
+        "nu",
+        "nous"
+      ],
+      "answer": "nu",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u02.vocales-y-u.g-oido-024",
+      "conceptId": "fr-a2.u02.vocales-y-u",
+      "prompt": "___",
+      "hint": "[y] o [u]",
+      "say": "nous",
+      "options": [
+        "nu",
+        "nous"
+      ],
+      "answer": "nous",
+      "why": "u suena [y], labios redondeados y lengua delante; ou suena [u], como la u castellana.",
+      "game": "oido"
     }
   ]
 }

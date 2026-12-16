@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u04",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u04.imperfecto-etre-avoir.e001",
@@ -3612,6 +3612,230 @@
       "answer": "presente",
       "why": "Presente: el verbo solo, conjugado.",
       "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-001",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai mangé",
+      "options": [
+        "j'ai mangé",
+        "je mangeais"
+      ],
+      "answer": "j'ai mangé",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-002",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je mangeais",
+      "options": [
+        "j'ai mangé",
+        "je mangeais"
+      ],
+      "answer": "je mangeais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-003",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai parlé",
+      "options": [
+        "j'ai parlé",
+        "je parlais"
+      ],
+      "answer": "j'ai parlé",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-004",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je parlais",
+      "options": [
+        "j'ai parlé",
+        "je parlais"
+      ],
+      "answer": "je parlais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-005",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai chanté",
+      "options": [
+        "j'ai chanté",
+        "je chantais"
+      ],
+      "answer": "j'ai chanté",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-006",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je chantais",
+      "options": [
+        "j'ai chanté",
+        "je chantais"
+      ],
+      "answer": "je chantais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-007",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai dansé",
+      "options": [
+        "j'ai dansé",
+        "je dansais"
+      ],
+      "answer": "j'ai dansé",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-008",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je dansais",
+      "options": [
+        "j'ai dansé",
+        "je dansais"
+      ],
+      "answer": "je dansais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-009",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai joué",
+      "options": [
+        "j'ai joué",
+        "je jouais"
+      ],
+      "answer": "j'ai joué",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-010",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je jouais",
+      "options": [
+        "j'ai joué",
+        "je jouais"
+      ],
+      "answer": "je jouais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-011",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai regardé",
+      "options": [
+        "j'ai regardé",
+        "je regardais"
+      ],
+      "answer": "j'ai regardé",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-012",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je regardais",
+      "options": [
+        "j'ai regardé",
+        "je regardais"
+      ],
+      "answer": "je regardais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-013",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai travaillé",
+      "options": [
+        "j'ai travaillé",
+        "je travaillais"
+      ],
+      "answer": "j'ai travaillé",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-014",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "je travaillais",
+      "options": [
+        "j'ai travaillé",
+        "je travaillais"
+      ],
+      "answer": "je travaillais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-015",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'ai écouté",
+      "options": [
+        "j'ai écouté",
+        "j'écoutais"
+      ],
+      "answer": "j'ai écouté",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
+    },
+    {
+      "id": "fr-a2.u04.e-cerrada-abierta.g-oido-016",
+      "conceptId": "fr-a2.u04.e-cerrada-abierta",
+      "prompt": "___",
+      "hint": "passé composé o imparfait",
+      "say": "j'écoutais",
+      "options": [
+        "j'ai écouté",
+        "j'écoutais"
+      ],
+      "answer": "j'écoutais",
+      "why": "-é suena [e], cerrada (j'ai mangé); -ais suena [ɛ], abierta (je mangeais).",
+      "game": "oido"
     }
   ]
 }
