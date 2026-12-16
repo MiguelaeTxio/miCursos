@@ -1,7 +1,1472 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c2.u06",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c2.u06.trabajo-digital.e001",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Le travail indépendant» es…",
+      "options": [
+        {
+          "text": "el trabajo por cuenta propia",
+          "correct": true
+        },
+        {
+          "text": "el trabajo independiente de la empresa pública",
+          "why": "Es autónomo."
+        },
+        {
+          "text": "el paro",
+          "why": "Es le chômage."
+        },
+        {
+          "text": "el trabajo en equipo",
+          "why": "Es autónomo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e002",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Une plateforme» (economía digital) es…",
+      "options": [
+        {
+          "text": "un servicio en línea que pone en contacto oferta y demanda",
+          "correct": true
+        },
+        {
+          "text": "un andén",
+          "why": "Aquí es digital."
+        },
+        {
+          "text": "una oficina",
+          "why": "Es digital."
+        },
+        {
+          "text": "un sindicato",
+          "why": "Es digital."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e003",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«L'économie collaborative» es…",
+      "options": [
+        {
+          "text": "la economía colaborativa",
+          "correct": true
+        },
+        {
+          "text": "la economía sumergida",
+          "why": "Es l'économie souterraine."
+        },
+        {
+          "text": "la economía pública",
+          "why": "Es colaborativa."
+        },
+        {
+          "text": "la cooperación internacional",
+          "why": "Es colaborativa."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e004",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Une reconversion» es…",
+      "options": [
+        {
+          "text": "un cambio de profesión",
+          "correct": true
+        },
+        {
+          "text": "una reconversión de deuda",
+          "why": "Es profesional."
+        },
+        {
+          "text": "una conversación",
+          "why": "Es une conversation."
+        },
+        {
+          "text": "una promoción",
+          "why": "Es une promotion."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e005",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Un tiers-lieu» es…",
+      "options": [
+        {
+          "text": "un espacio compartido de trabajo y encuentro",
+          "correct": true
+        },
+        {
+          "text": "un tercer piso",
+          "why": "Es un concepto."
+        },
+        {
+          "text": "un lugar desconocido",
+          "why": "Es compartido."
+        },
+        {
+          "text": "una oficina de correos",
+          "why": "Es compartido."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e006",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«L'automatisation» es…",
+      "options": [
+        {
+          "text": "la automatización",
+          "correct": true
+        },
+        {
+          "text": "la autonomía",
+          "why": "Es l'autonomie."
+        },
+        {
+          "text": "el automóvil",
+          "why": "Es l'automobile."
+        },
+        {
+          "text": "la autoestima",
+          "why": "Es l'estime de soi."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e007",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Un auto-entrepreneur» es…",
+      "options": [
+        {
+          "text": "un autónomo con régimen simplificado",
+          "correct": true
+        },
+        {
+          "text": "un fabricante de coches",
+          "why": "Es autónomo."
+        },
+        {
+          "text": "un empresario grande",
+          "why": "Es autónomo."
+        },
+        {
+          "text": "un robot",
+          "why": "Es autónomo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e008",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Le travail à distance» es…",
+      "options": [
+        {
+          "text": "el trabajo a distancia",
+          "correct": true
+        },
+        {
+          "text": "el trabajo lejos de casa",
+          "why": "Es a distancia."
+        },
+        {
+          "text": "el trabajo nocturno",
+          "why": "Es le travail de nuit."
+        },
+        {
+          "text": "el trabajo temporal",
+          "why": "Es l'intérim."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e009",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Un freelance» trabaja…",
+      "options": [
+        {
+          "text": "por encargos, sin contrato fijo",
+          "correct": true
+        },
+        {
+          "text": "con contrato indefinido",
+          "why": "Es por encargos."
+        },
+        {
+          "text": "gratis",
+          "why": "Es por encargos."
+        },
+        {
+          "text": "solo de noche",
+          "why": "Es por encargos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e010",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«L'intelligence artificielle» es…",
+      "options": [
+        {
+          "text": "la inteligencia artificial",
+          "correct": true
+        },
+        {
+          "text": "la inteligencia emocional",
+          "why": "Es artificial."
+        },
+        {
+          "text": "el arte inteligente",
+          "why": "Es artificial."
+        },
+        {
+          "text": "la informática",
+          "why": "Es l'informatique."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e011",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Le droit à la déconnexion» es…",
+      "options": [
+        {
+          "text": "el derecho a la desconexión digital",
+          "correct": true
+        },
+        {
+          "text": "el derecho a internet",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "el derecho de despido",
+          "why": "Es desconexión."
+        },
+        {
+          "text": "el derecho a vacaciones",
+          "why": "Es desconexión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e012",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "choice",
+      "prompt": "«Un CDI» es…",
+      "options": [
+        {
+          "text": "un contrato indefinido",
+          "correct": true
+        },
+        {
+          "text": "un contrato temporal",
+          "why": "Es un CDD."
+        },
+        {
+          "text": "un currículum",
+          "why": "Es un CV."
+        },
+        {
+          "text": "un despido",
+          "why": "Es un licenciement."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e001",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "___ la réunion, un accord a été trouvé.",
+      "options": [
+        {
+          "text": "À l'issue de",
+          "correct": true
+        },
+        {
+          "text": "À l'égard de",
+          "why": "Es respecto a."
+        },
+        {
+          "text": "En vertu de",
+          "why": "Es en virtud."
+        },
+        {
+          "text": "Au détriment de",
+          "why": "Es en perjuicio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e002",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "___ ses concurrents, l'entreprise recrute.",
+      "options": [
+        {
+          "text": "À l'instar de",
+          "correct": true
+        },
+        {
+          "text": "Au détriment de",
+          "why": "Es en perjuicio."
+        },
+        {
+          "text": "Faute de",
+          "why": "Es por falta."
+        },
+        {
+          "text": "À l'issue de",
+          "why": "Es al final de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e003",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Au détriment de» significa…",
+      "options": [
+        {
+          "text": "en perjuicio de",
+          "correct": true
+        },
+        {
+          "text": "en beneficio de",
+          "why": "Es au profit de."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "en lugar de",
+          "why": "Es au lieu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e004",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«En vertu de» significa…",
+      "options": [
+        {
+          "text": "en virtud de",
+          "correct": true
+        },
+        {
+          "text": "en contra de",
+          "why": "Es contre."
+        },
+        {
+          "text": "a falta de",
+          "why": "Es faute de."
+        },
+        {
+          "text": "al final de",
+          "why": "Es à l'issue de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e005",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«À l'égard de» significa…",
+      "options": [
+        {
+          "text": "respecto a, para con",
+          "correct": true
+        },
+        {
+          "text": "a la mirada de",
+          "why": "Es respecto a."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "al lado de",
+          "why": "Es à côté de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e006",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«À l'instar de» significa…",
+      "options": [
+        {
+          "text": "a ejemplo de, como",
+          "correct": true
+        },
+        {
+          "text": "al instante",
+          "why": "Es a ejemplo de."
+        },
+        {
+          "text": "en contra de",
+          "why": "Es a ejemplo de."
+        },
+        {
+          "text": "en lugar de",
+          "why": "Es a ejemplo de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e007",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«À l'issue de» significa…",
+      "options": [
+        {
+          "text": "al término de",
+          "correct": true
+        },
+        {
+          "text": "a la salida física",
+          "why": "Es al término."
+        },
+        {
+          "text": "al principio de",
+          "why": "Es al término."
+        },
+        {
+          "text": "a causa de",
+          "why": "Es al término."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e008",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "Le profit a augmenté ___ la qualité.",
+      "options": [
+        {
+          "text": "au détriment de",
+          "correct": true
+        },
+        {
+          "text": "à l'instar de",
+          "why": "Es a ejemplo."
+        },
+        {
+          "text": "en vertu de",
+          "why": "Es en virtud."
+        },
+        {
+          "text": "à l'issue de",
+          "why": "Es al término."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e009",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "___ l'article 12, vous avez droit à un congé.",
+      "options": [
+        {
+          "text": "En vertu de",
+          "correct": true
+        },
+        {
+          "text": "À l'instar de",
+          "why": "Es a ejemplo."
+        },
+        {
+          "text": "Au détriment de",
+          "why": "Es en perjuicio."
+        },
+        {
+          "text": "Faute de",
+          "why": "Es por falta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e010",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "Il est très exigeant ___ ses employés.",
+      "options": [
+        {
+          "text": "à l'égard de",
+          "correct": true
+        },
+        {
+          "text": "à l'issue de",
+          "why": "Es al término."
+        },
+        {
+          "text": "en vertu de",
+          "why": "Es en virtud."
+        },
+        {
+          "text": "à l'instar de",
+          "why": "Es a ejemplo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e011",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Au profit de» significa…",
+      "options": [
+        {
+          "text": "en beneficio de",
+          "correct": true
+        },
+        {
+          "text": "en perjuicio de",
+          "why": "Es au détriment de."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        },
+        {
+          "text": "en vez de",
+          "why": "Es au lieu de."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e012",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "choice",
+      "prompt": "«Au regard de» significa…",
+      "options": [
+        {
+          "text": "en relación con, a la luz de",
+          "correct": true
+        },
+        {
+          "text": "a la vista de todos",
+          "why": "Es en relación con."
+        },
+        {
+          "text": "en contra de",
+          "why": "Es en relación con."
+        },
+        {
+          "text": "al lado de",
+          "why": "Es en relación con."
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e013",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Le travail ___ (independiente).",
+      "answers": [
+        "indépendant"
+      ],
+      "explanation": "Indépendant."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e014",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Une ___ (plataforma) numérique.",
+      "answers": [
+        "plateforme"
+      ],
+      "explanation": "Une plateforme."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e015",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "L'économie ___ (colaborativa).",
+      "answers": [
+        "collaborative"
+      ],
+      "explanation": "Collaborative."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e016",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Une ___ (reconversión) professionnelle.",
+      "answers": [
+        "reconversion"
+      ],
+      "explanation": "Une reconversion."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e017",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Un ___-lieu.",
+      "answers": [
+        "tiers"
+      ],
+      "explanation": "Un tiers-lieu."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e018",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "L'___ (automatización).",
+      "answers": [
+        "automatisation"
+      ],
+      "explanation": "L'automatisation."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e019",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Un auto-___ (autónomo).",
+      "answers": [
+        "entrepreneur"
+      ],
+      "explanation": "Auto-entrepreneur."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e020",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Le droit à la ___.",
+      "answers": [
+        "déconnexion"
+      ],
+      "explanation": "Le droit à la déconnexion."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e021",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "L'intelligence ___.",
+      "answers": [
+        "artificielle"
+      ],
+      "explanation": "L'intelligence artificielle."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e022",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Un ___ (contrato indefinido).",
+      "answers": [
+        "CDI"
+      ],
+      "explanation": "Un CDI."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e023",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Un ___ (contrato temporal).",
+      "answers": [
+        "CDD"
+      ],
+      "explanation": "Un CDD."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e024",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Le ___ (espacio de coworking).",
+      "answers": [
+        "coworking"
+      ],
+      "explanation": "Le coworking."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e025",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Une ___ (start-up).",
+      "answers": [
+        "start-up",
+        "jeune pousse"
+      ],
+      "explanation": "Une start-up."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e026",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "La ___ (formación) continue.",
+      "answers": [
+        "formation"
+      ],
+      "explanation": "La formation."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.e027",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "type": "gap",
+      "prompt": "Les ___ (competencias) numériques.",
+      "answers": [
+        "compétences"
+      ],
+      "explanation": "Les compétences."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e013",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À l'___ de la réunion…",
+      "answers": [
+        "issue"
+      ],
+      "explanation": "À l'issue de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e014",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À l'___ de ses concurrents…",
+      "answers": [
+        "instar"
+      ],
+      "explanation": "À l'instar de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e015",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au ___ de la qualité (perjuicio)…",
+      "answers": [
+        "détriment"
+      ],
+      "explanation": "Au détriment de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e016",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "En ___ de l'article 12…",
+      "answers": [
+        "vertu"
+      ],
+      "explanation": "En vertu de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e017",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À l'___ de ses employés (respecto a)…",
+      "answers": [
+        "égard"
+      ],
+      "explanation": "À l'égard de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e018",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au ___ de (en beneficio de)…",
+      "answers": [
+        "profit"
+      ],
+      "explanation": "Au profit de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e019",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au ___ de (a la luz de)…",
+      "answers": [
+        "regard"
+      ],
+      "explanation": "Au regard de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e020",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "___ de temps (por falta de)…",
+      "answers": [
+        "Faute"
+      ],
+      "explanation": "Faute de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e021",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "Au ___ de (en el transcurso de)…",
+      "answers": [
+        "cours"
+      ],
+      "explanation": "Au cours de."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.e022",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "type": "gap",
+      "prompt": "À la ___ de (a petición de)…",
+      "answers": [
+        "demande"
+      ],
+      "explanation": "À la demande de."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c2.u06.l01",
+      "kind": "listening",
+      "title": "Reconversion",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "À l'issue de quinze ans dans la banque, j'ai choisi une reconversion dans le numérique."
+        },
+        {
+          "speaker": "B",
+          "text": "Tu es devenu indépendant ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, je travaille via une plateforme et dans un tiers-lieu près de chez moi, à l'instar de beaucoup d'anciens cadres."
+        },
+        {
+          "speaker": "B",
+          "text": "Et tu ne regrettes pas la sécurité d'un CDI ?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u06.l01.q1",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Où travaillait A avant ?",
+          "options": [
+            {
+              "text": "Dans la banque",
+              "correct": true
+            },
+            {
+              "text": "Dans une école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un hôpital",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une usine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.l01.q2",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "Après combien de temps a-t-il changé ?",
+          "options": [
+            {
+              "text": "Quinze ans",
+              "correct": true
+            },
+            {
+              "text": "Cinq ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trente ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.l01.q3",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Où travaille-t-il aujourd'hui ?",
+          "options": [
+            {
+              "text": "Dans un tiers-lieu",
+              "correct": true
+            },
+            {
+              "text": "Dans un bureau de banque",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'étranger",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une usine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.l01.q4",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Que lui demande B ?",
+          "options": [
+            {
+              "text": "S'il regrette la sécurité d'un CDI",
+              "correct": true
+            },
+            {
+              "text": "S'il gagne plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "S'il est heureux",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "S'il cherche du travail",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.l02",
+      "kind": "listening",
+      "title": "L'automatisation",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "L'automatisation menace certains emplois, au détriment des moins qualifiés."
+        },
+        {
+          "speaker": "B",
+          "text": "Mais elle en crée d'autres, à condition de former les salariés."
+        },
+        {
+          "speaker": "A",
+          "text": "En vertu de la loi, les entreprises doivent financer la formation continue."
+        },
+        {
+          "speaker": "B",
+          "text": "Encore faut-il qu'elles le fassent vraiment."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c2.u06.l02.q1",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Qui l'automatisation menace-t-elle ?",
+          "options": [
+            {
+              "text": "Les moins qualifiés",
+              "correct": true
+            },
+            {
+              "text": "Les cadres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les patrons",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les retraités",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.l02.q2",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "À quelle condition crée-t-elle des emplois ?",
+          "options": [
+            {
+              "text": "Former les salariés",
+              "correct": true
+            },
+            {
+              "text": "Baisser les salaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Fermer les usines",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Interdire les robots",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.l02.q3",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "Que doivent faire les entreprises en vertu de la loi ?",
+          "options": [
+            {
+              "text": "Financer la formation continue",
+              "correct": true
+            },
+            {
+              "text": "Embaucher plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Payer plus d'impôts",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Fermer le dimanche",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.l02.q4",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "Quel doute exprime B ?",
+          "options": [
+            {
+              "text": "Qu'elles le fassent vraiment",
+              "correct": true
+            },
+            {
+              "text": "Que la loi existe",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que les robots marchent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que A ait raison",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.r01",
+      "kind": "reading",
+      "title": "Le tiers-lieu",
+      "text": "Ni bureau ni domicile, le tiers-lieu s'est imposé dans les villes moyennes. À l'instar des cafés d'autrefois, il offre un espace de rencontre ; à la différence de ceux-ci, il propose des postes de travail, une connexion et parfois des ateliers. Les indépendants y trouvent ce que le travail à distance leur avait ôté : des collègues. Faute de politique publique claire, beaucoup survivent toutefois grâce au bénévolat.",
+      "questions": [
+        {
+          "id": "fr-c2.u06.r01.q1",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Qu'est-ce que le tiers-lieu ?",
+          "options": [
+            {
+              "text": "Ni bureau ni domicile",
+              "correct": true
+            },
+            {
+              "text": "Un bureau classique",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un appartement",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une usine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.r01.q2",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "À quoi est-il comparé ?",
+          "options": [
+            {
+              "text": "Aux cafés d'autrefois",
+              "correct": true
+            },
+            {
+              "text": "Aux écoles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux banques",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Aux gares",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.r01.q3",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Qu'y trouvent les indépendants ?",
+          "options": [
+            {
+              "text": "Des collègues",
+              "correct": true
+            },
+            {
+              "text": "Un salaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un CDI",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un logement",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.r01.q4",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "Pourquoi beaucoup dépendent-ils du bénévolat ?",
+          "options": [
+            {
+              "text": "Faute de politique publique claire",
+              "correct": true
+            },
+            {
+              "text": "Grâce aux subventions",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À cause des loyers",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Par choix",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c2.u06.r02",
+      "kind": "reading",
+      "title": "Plateformes et précarité",
+      "text": "Les plateformes ont transformé le travail : un clic suffit pour trouver un chauffeur, un livreur, un traducteur. Mais cette souplesse s'exerce souvent au détriment des travailleurs, privés des protections du salariat. En vertu de récentes décisions de justice, certains ont été requalifiés en salariés. Le débat reste vif : liberté pour les uns, précarité pour les autres.",
+      "questions": [
+        {
+          "id": "fr-c2.u06.r02.q1",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Qu'ont transformé les plateformes ?",
+          "options": [
+            {
+              "text": "Le travail",
+              "correct": true
+            },
+            {
+              "text": "Les vacances",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "L'école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La santé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.r02.q2",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "Au détriment de qui s'exerce la souplesse ?",
+          "options": [
+            {
+              "text": "Des travailleurs",
+              "correct": true
+            },
+            {
+              "text": "Des clients",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des plateformes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "De l'État",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.r02.q3",
+          "conceptId": "fr-c2.u06.locuciones-prepositivas",
+          "prompt": "Qu'ont permis certaines décisions de justice ?",
+          "options": [
+            {
+              "text": "La requalification en salariés",
+              "correct": true
+            },
+            {
+              "text": "La fermeture des plateformes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La baisse des prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c2.u06.r02.q4",
+          "conceptId": "fr-c2.u06.trabajo-digital",
+          "prompt": "Comment le débat est-il résumé ?",
+          "options": [
+            {
+              "text": "Liberté pour les uns, précarité pour les autres",
+              "correct": true
+            },
+            {
+              "text": "Tout le monde est d'accord",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le débat est clos",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Personne n'en parle",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el trabajo autónomo",
+        "le travail indépendant"
+      ],
+      [
+        "la plataforma",
+        "la plateforme"
+      ],
+      [
+        "la economía colaborativa",
+        "l'économie collaborative"
+      ],
+      [
+        "el cambio de profesión",
+        "la reconversion"
+      ],
+      [
+        "el espacio compartido",
+        "le tiers-lieu"
+      ],
+      [
+        "la automatización",
+        "l'automatisation"
+      ],
+      [
+        "el autónomo",
+        "l'auto-entrepreneur"
+      ],
+      [
+        "el derecho a la desconexión",
+        "le droit à la déconnexion"
+      ],
+      [
+        "el contrato indefinido",
+        "le CDI"
+      ],
+      [
+        "el contrato temporal",
+        "le CDD"
+      ],
+      [
+        "la formación continua",
+        "la formation continue"
+      ],
+      [
+        "las competencias",
+        "les compétences"
+      ],
+      [
+        "al término de",
+        "à l'issue de"
+      ],
+      [
+        "a ejemplo de",
+        "à l'instar de"
+      ],
+      [
+        "en perjuicio de",
+        "au détriment de"
+      ],
+      [
+        "en virtud de",
+        "en vertu de"
+      ],
+      [
+        "respecto a",
+        "à l'égard de"
+      ],
+      [
+        "en beneficio de",
+        "au profit de"
+      ],
+      [
+        "a la luz de",
+        "au regard de"
+      ],
+      [
+        "por falta de",
+        "faute de"
+      ]
+    ],
+    "related": [
+      [
+        "automatiser",
+        "l'automatisation"
+      ],
+      [
+        "reconvertir",
+        "la reconversion"
+      ],
+      [
+        "collaborer",
+        "la collaboration"
+      ],
+      [
+        "se déconnecter",
+        "la déconnexion"
+      ],
+      [
+        "former",
+        "la formation"
+      ],
+      [
+        "recruter",
+        "le recrutement"
+      ],
+      [
+        "embaucher",
+        "l'embauche"
+      ],
+      [
+        "licencier",
+        "le licenciement"
+      ],
+      [
+        "entreprendre",
+        "l'entrepreneur"
+      ],
+      [
+        "numériser",
+        "le numérique"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c2.u06.trabajo-digital.p001",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "sentence": "Il a choisi une reconversion dans le numérique."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.p002",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "sentence": "L'automatisation menace certains emplois."
+    },
+    {
+      "id": "fr-c2.u06.trabajo-digital.p003",
+      "conceptId": "fr-c2.u06.trabajo-digital",
+      "sentence": "Elle travaille dans un tiers-lieu."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.p001",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "sentence": "À l'issue de la réunion, un accord a été trouvé."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.p002",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "sentence": "À l'instar de ses concurrents, l'entreprise recrute."
+    },
+    {
+      "id": "fr-c2.u06.locuciones-prepositivas.p003",
+      "conceptId": "fr-c2.u06.locuciones-prepositivas",
+      "sentence": "En vertu de l'article douze, vous avez droit à un congé."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c2.u06.w01",
+      "prompt": "Cuenta una reconversión profesional real o imaginada y sus razones.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u06.trabajo-digital"
+      ]
+    },
+    {
+      "id": "fr-c2.u06.w02",
+      "prompt": "Escribe un informe sobre el teletrabajo en una empresa con locuciones preposicionales formales.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u06.locuciones-prepositivas",
+        "fr-c2.u06.trabajo-digital"
+      ]
+    },
+    {
+      "id": "fr-c2.u06.w03",
+      "prompt": "Analiza las ventajas e inconvenientes de las plataformas para los trabajadores.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c2.u06.trabajo-digital",
+        "fr-c2.u06.locuciones-prepositivas"
+      ]
+    },
+    {
+      "id": "fr-c2.u06.w04",
+      "prompt": "Examen (DALF C2): ensayo sobre el futuro del trabajo ante la automatización y la inteligencia artificial.",
+      "minWords": 600,
+      "maxWords": 700,
+      "conceptIds": [
+        "fr-c2.u06.trabajo-digital",
+        "fr-c2.u06.locuciones-prepositivas"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c2.u06.locuciones-prepositivas.g-matices-001",
