@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u06",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-b1.u06.estilo-indirecto.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-b1.u06.estilo-indirecto.e011",
       "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Tu aimes le jazz ?» → Il me demande ___ j'aime le jazz.",
+      "options": [
+        {
+          "text": "si",
+          "correct": true
+        },
+        {
+          "text": "que",
+          "why": "Pregunta de sí o no: si."
+        },
+        {
+          "text": "ce que",
+          "why": "Es para qu'est-ce que."
+        },
+        {
+          "text": "est-ce que",
+          "why": "Desaparece en indirecto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e012",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Qu'est-ce que vous mangez ?» → Il demande ___ nous mangeons.",
+      "options": [
+        {
+          "text": "ce que",
+          "correct": true
+        },
+        {
+          "text": "qu'est-ce que",
+          "why": "En indirecto: ce que."
+        },
+        {
+          "text": "que",
+          "why": "Lleva ce."
+        },
+        {
+          "text": "si",
+          "why": "Es pregunta abierta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e013",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Combien ça coûte ?» → Elle demande combien ça ___.",
+      "options": [
+        {
+          "text": "coûte",
+          "correct": true
+        },
+        {
+          "text": "coûtait",
+          "why": "Verbo introductor en presente: no cambia."
+        },
+        {
+          "text": "coûtera",
+          "why": "No cambia."
+        },
+        {
+          "text": "coûte-t-il",
+          "why": "Sin inversión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e014",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Je t'aime.» → Il lui dit qu'il ___ aime.",
+      "options": [
+        {
+          "text": "l'",
+          "correct": true
+        },
+        {
+          "text": "t'",
+          "why": "Cambia la persona: l'."
+        },
+        {
+          "text": "m'",
+          "why": "Cambia: l'."
+        },
+        {
+          "text": "s'",
+          "why": "Cambia: l'."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e015",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Ne parlez pas !» → Il nous dit ___ parler.",
+      "options": [
+        {
+          "text": "de ne pas",
+          "correct": true
+        },
+        {
+          "text": "ne pas de",
+          "why": "Orden: de ne pas."
+        },
+        {
+          "text": "de pas",
+          "why": "Falta ne."
+        },
+        {
+          "text": "que ne pas",
+          "why": "Imperativo: de + infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e016",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Nous partons demain.» → Ils disent qu'___ partent demain.",
+      "options": [
+        {
+          "text": "ils",
+          "correct": true
+        },
+        {
+          "text": "nous",
+          "why": "Cambia la persona."
+        },
+        {
+          "text": "vous",
+          "why": "Cambia la persona."
+        },
+        {
+          "text": "on",
+          "why": "Es ils."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e017",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Est-ce qu'il pleut ?» → Je me demande s'il ___.",
+      "options": [
+        {
+          "text": "pleut",
+          "correct": true
+        },
+        {
+          "text": "pleuve",
+          "why": "Indicativo."
+        },
+        {
+          "text": "pleut-il",
+          "why": "Sin inversión."
+        },
+        {
+          "text": "est-ce qu'il pleut",
+          "why": "Desaparece est-ce que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e018",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "En estilo indirecto, la pregunta…",
+      "options": [
+        {
+          "text": "pierde la inversión y el signo de interrogación",
+          "correct": true
+        },
+        {
+          "text": "mantiene la inversión",
+          "why": "La pierde."
+        },
+        {
+          "text": "lleva siempre est-ce que",
+          "why": "Lo pierde."
+        },
+        {
+          "text": "va entre comillas",
+          "why": "Sin comillas."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e019",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Vous êtes d'où ?» → Il nous demande d'où nous ___.",
+      "options": [
+        {
+          "text": "sommes",
+          "correct": true
+        },
+        {
+          "text": "êtes",
+          "why": "Cambia la persona."
+        },
+        {
+          "text": "soyons",
+          "why": "Indicativo."
+        },
+        {
+          "text": "serons",
+          "why": "No cambia el tiempo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e020",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "choice",
+      "prompt": "«Range ta chambre !» → Sa mère lui dit de ranger ___ chambre.",
+      "options": [
+        {
+          "text": "sa",
+          "correct": true
+        },
+        {
+          "text": "ta",
+          "why": "Cambia el posesivo."
+        },
+        {
+          "text": "ma",
+          "why": "Cambia: sa."
+        },
+        {
+          "text": "leur",
+          "why": "Es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e011",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Avouer» significa…",
+      "options": [
+        {
+          "text": "confesar",
+          "correct": true
+        },
+        {
+          "text": "avisar",
+          "why": "Es prévenir."
+        },
+        {
+          "text": "abogar",
+          "why": "Es plaider."
+        },
+        {
+          "text": "evitar",
+          "why": "Es éviter."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e012",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Prévenir» significa…",
+      "options": [
+        {
+          "text": "avisar",
+          "correct": true
+        },
+        {
+          "text": "prevenir una enfermedad",
+          "why": "Aquí es avisar."
+        },
+        {
+          "text": "prever",
+          "why": "Es prévoir."
+        },
+        {
+          "text": "preferir",
+          "why": "Es préférer."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e013",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Répéter» significa…",
+      "options": [
+        {
+          "text": "repetir",
+          "correct": true
+        },
+        {
+          "text": "ensayar solo",
+          "why": "Es repetir (también ensayar)."
+        },
+        {
+          "text": "reparar",
+          "why": "Es réparer."
+        },
+        {
+          "text": "responder",
+          "why": "Es répondre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e014",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Insister» significa…",
+      "options": [
+        {
+          "text": "insistir",
+          "correct": true
+        },
+        {
+          "text": "instalar",
+          "why": "Es installer."
+        },
+        {
+          "text": "asistir",
+          "why": "Es assister."
+        },
+        {
+          "text": "insultar",
+          "why": "Es insulter."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e015",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Reconnaître» significa…",
+      "options": [
+        {
+          "text": "reconocer, admitir",
+          "correct": true
+        },
+        {
+          "text": "recorrer",
+          "why": "Es parcourir."
+        },
+        {
+          "text": "recordar",
+          "why": "Es se souvenir."
+        },
+        {
+          "text": "conocer de nuevo una ciudad",
+          "why": "Aquí es admitir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e016",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "Il me ___ de l'aider (pedir).",
+      "options": [
+        {
+          "text": "demande",
+          "correct": true
+        },
+        {
+          "text": "dit",
+          "why": "Pedir ayuda: demander de."
+        },
+        {
+          "text": "raconte",
+          "why": "Es contar."
+        },
+        {
+          "text": "répond",
+          "why": "Es contestar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e017",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "Elle ___ qu'elle a menti (confesar).",
+      "options": [
+        {
+          "text": "avoue",
+          "correct": true
+        },
+        {
+          "text": "promet",
+          "why": "Es prometer."
+        },
+        {
+          "text": "annonce",
+          "why": "Es anunciar."
+        },
+        {
+          "text": "ajoute",
+          "why": "Es añadir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e018",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "Il nous ___ qu'il y aura une grève (avisar).",
+      "options": [
+        {
+          "text": "prévient",
+          "correct": true
+        },
+        {
+          "text": "prévoit",
+          "why": "Es prever."
+        },
+        {
+          "text": "préfère",
+          "why": "Es preferir."
+        },
+        {
+          "text": "prend",
+          "why": "Es tomar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e019",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Il refuse de venir» significa…",
+      "options": [
+        {
+          "text": "se niega a venir",
+          "correct": true
+        },
+        {
+          "text": "refunfuña al venir",
+          "why": "Es negarse."
+        },
+        {
+          "text": "viene de nuevo",
+          "why": "Es negarse."
+        },
+        {
+          "text": "repite que viene",
+          "why": "Es negarse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e020",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "choice",
+      "prompt": "«Il propose de partir» significa…",
+      "options": [
+        {
+          "text": "propone irse",
+          "correct": true
+        },
+        {
+          "text": "se propone irse",
+          "why": "Es propone."
+        },
+        {
+          "text": "prohíbe irse",
+          "why": "Es interdire."
+        },
+        {
+          "text": "promete irse",
+          "why": "Es promettre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e011",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«Bref» sirve para…",
+      "options": [
+        {
+          "text": "resumir y cerrar",
+          "correct": true
+        },
+        {
+          "text": "empezar",
+          "why": "Cierra."
+        },
+        {
+          "text": "preguntar",
+          "why": "Cierra."
+        },
+        {
+          "text": "contradecir",
+          "why": "Cierra."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e012",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«Il s'agit de…» significa…",
+      "options": [
+        {
+          "text": "se trata de…",
+          "correct": true
+        },
+        {
+          "text": "se agita",
+          "why": "Es se trata de."
+        },
+        {
+          "text": "hay que…",
+          "why": "Es il faut."
+        },
+        {
+          "text": "acaba de…",
+          "why": "Es venir de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e013",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«L'article parle de…» sirve para…",
+      "options": [
+        {
+          "text": "presentar el tema",
+          "correct": true
+        },
+        {
+          "text": "dar tu opinión",
+          "why": "Presenta el tema."
+        },
+        {
+          "text": "concluir",
+          "why": "Presenta."
+        },
+        {
+          "text": "citar",
+          "why": "Presenta."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e014",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«Selon l'auteur» significa…",
+      "options": [
+        {
+          "text": "según el autor",
+          "correct": true
+        },
+        {
+          "text": "sin el autor",
+          "why": "Es según."
+        },
+        {
+          "text": "contra el autor",
+          "why": "Es según."
+        },
+        {
+          "text": "con el autor",
+          "why": "Es según."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e015",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«Pour résumer» significa…",
+      "options": [
+        {
+          "text": "para resumir",
+          "correct": true
+        },
+        {
+          "text": "para repetir",
+          "why": "Es resumir."
+        },
+        {
+          "text": "para empezar",
+          "why": "Es resumir."
+        },
+        {
+          "text": "para reanudar",
+          "why": "Es reprendre."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e016",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«D'après le journal» significa…",
+      "options": [
+        {
+          "text": "según el periódico",
+          "correct": true
+        },
+        {
+          "text": "después del periódico",
+          "why": "Aquí es según."
+        },
+        {
+          "text": "antes del periódico",
+          "why": "Es según."
+        },
+        {
+          "text": "para el periódico",
+          "why": "Es según."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e017",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«Je n'ai pas bien compris» sirve para…",
+      "options": [
+        {
+          "text": "pedir una aclaración",
+          "correct": true
+        },
+        {
+          "text": "dar la razón",
+          "why": "Pide aclaración."
+        },
+        {
+          "text": "despedirse",
+          "why": "Pide aclaración."
+        },
+        {
+          "text": "resumir",
+          "why": "Pide aclaración."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e018",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«L'essentiel, c'est que…» sirve para…",
+      "options": [
+        {
+          "text": "destacar lo principal",
+          "correct": true
+        },
+        {
+          "text": "añadir un detalle",
+          "why": "Destaca."
+        },
+        {
+          "text": "contar un chiste",
+          "why": "Destaca."
+        },
+        {
+          "text": "dudar",
+          "why": "Destaca."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e019",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«En deux mots» significa…",
+      "options": [
+        {
+          "text": "en pocas palabras",
+          "correct": true
+        },
+        {
+          "text": "con dos palabras exactas",
+          "why": "Es en pocas palabras."
+        },
+        {
+          "text": "en dos idiomas",
+          "why": "Es en pocas palabras."
+        },
+        {
+          "text": "dos veces",
+          "why": "Es en pocas palabras."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.resumir.e020",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "choice",
+      "prompt": "«Ça veut dire que…» significa…",
+      "options": [
+        {
+          "text": "eso quiere decir que…",
+          "correct": true
+        },
+        {
+          "text": "eso quiere hablar",
+          "why": "Es significa."
+        },
+        {
+          "text": "ya lo dije",
+          "why": "Es significa."
+        },
+        {
+          "text": "se dice que…",
+          "why": "Es on dit que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e021",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Tu as faim ?» → Il me demande ___ j'ai faim.",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "Pregunta cerrada: si."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e012",
+      "id": "fr-b1.u06.estilo-indirecto.e022",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Je pars.» → Elle dit ___ elle part.",
@@ -744,7 +1464,7 @@
       "explanation": "Afirmación: que (qu' ante vocal)."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e013",
+      "id": "fr-b1.u06.estilo-indirecto.e023",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Qu'est-ce que tu veux ?» → Il demande ___ je veux.",
@@ -754,7 +1474,7 @@
       "explanation": "Qu'est-ce que → ce que."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e014",
+      "id": "fr-b1.u06.estilo-indirecto.e024",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Sortez !» → Il nous dit ___ sortir.",
@@ -764,7 +1484,7 @@
       "explanation": "Orden: de + infinitivo."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e015",
+      "id": "fr-b1.u06.estilo-indirecto.e025",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Qui est là ?» → Elle demande ___ est là.",
@@ -774,7 +1494,7 @@
       "explanation": "Se conserva qui."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e016",
+      "id": "fr-b1.u06.estilo-indirecto.e026",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Comment tu t'appelles ?» → Il me demande ___ je m'appelle.",
@@ -784,7 +1504,7 @@
       "explanation": "Se conserva comment."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e017",
+      "id": "fr-b1.u06.estilo-indirecto.e027",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Qu'est-ce qui t'arrive ?» → Il me demande ___ m'arrive.",
@@ -794,7 +1514,7 @@
       "explanation": "Qu'est-ce qui → ce qui."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e018",
+      "id": "fr-b1.u06.estilo-indirecto.e028",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«J'aime ton pull.» → Elle dit qu'elle aime ___ pull.",
@@ -804,7 +1524,7 @@
       "explanation": "Ton → mon."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e019",
+      "id": "fr-b1.u06.estilo-indirecto.e029",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Pourquoi tu ris ?» → Il me demande ___ je ris.",
@@ -814,7 +1534,7 @@
       "explanation": "Se conserva pourquoi."
     },
     {
-      "id": "fr-b1.u06.estilo-indirecto.e020",
+      "id": "fr-b1.u06.estilo-indirecto.e030",
       "conceptId": "fr-b1.u06.estilo-indirecto",
       "type": "gap",
       "prompt": "«Ne fume pas !» → Il me dit de ne pas ___.",
@@ -824,7 +1544,7 @@
       "explanation": "De ne pas + infinitivo."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e011",
+      "id": "fr-b1.u06.verbos-introductores.e021",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Preguntar: ___.",
@@ -834,7 +1554,7 @@
       "explanation": "Demander."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e012",
+      "id": "fr-b1.u06.verbos-introductores.e022",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Añadir: ___.",
@@ -844,7 +1564,7 @@
       "explanation": "Ajouter."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e013",
+      "id": "fr-b1.u06.verbos-introductores.e023",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Contar (una historia): ___.",
@@ -854,7 +1574,7 @@
       "explanation": "Raconter."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e014",
+      "id": "fr-b1.u06.verbos-introductores.e024",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Prometer: ___.",
@@ -864,7 +1584,7 @@
       "explanation": "Promettre."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e015",
+      "id": "fr-b1.u06.verbos-introductores.e025",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Quejarse: se ___.",
@@ -874,7 +1594,7 @@
       "explanation": "Se plaindre."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e016",
+      "id": "fr-b1.u06.verbos-introductores.e026",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Explicar: ___.",
@@ -884,7 +1604,7 @@
       "explanation": "Expliquer."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e017",
+      "id": "fr-b1.u06.verbos-introductores.e027",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Anunciar: ___.",
@@ -894,7 +1614,7 @@
       "explanation": "Annoncer."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e018",
+      "id": "fr-b1.u06.verbos-introductores.e028",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Contestar: ___.",
@@ -904,7 +1624,7 @@
       "explanation": "Répondre."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e019",
+      "id": "fr-b1.u06.verbos-introductores.e029",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Aconsejar: ___.",
@@ -914,7 +1634,7 @@
       "explanation": "Conseiller."
     },
     {
-      "id": "fr-b1.u06.verbos-introductores.e020",
+      "id": "fr-b1.u06.verbos-introductores.e030",
       "conceptId": "fr-b1.u06.verbos-introductores",
       "type": "gap",
       "prompt": "Afirmar: ___.",
@@ -924,7 +1644,7 @@
       "explanation": "Affirmer."
     },
     {
-      "id": "fr-b1.u06.resumir.e011",
+      "id": "fr-b1.u06.resumir.e021",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "Autrement ___ (dicho de otro modo).",
@@ -934,7 +1654,7 @@
       "explanation": "Autrement dit."
     },
     {
-      "id": "fr-b1.u06.resumir.e012",
+      "id": "fr-b1.u06.resumir.e022",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "C'est-à-___ (es decir).",
@@ -944,7 +1664,7 @@
       "explanation": "C'est-à-dire."
     },
     {
-      "id": "fr-b1.u06.resumir.e013",
+      "id": "fr-b1.u06.resumir.e023",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "En ___ (en resumen).",
@@ -954,7 +1674,7 @@
       "explanation": "En résumé."
     },
     {
-      "id": "fr-b1.u06.resumir.e014",
+      "id": "fr-b1.u06.resumir.e024",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "Si je comprends ___ …",
@@ -964,7 +1684,7 @@
       "explanation": "Si je comprends bien."
     },
     {
-      "id": "fr-b1.u06.resumir.e015",
+      "id": "fr-b1.u06.resumir.e025",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "___ (en una palabra), tout va bien.",
@@ -974,7 +1694,7 @@
       "explanation": "Bref."
     },
     {
-      "id": "fr-b1.u06.resumir.e016",
+      "id": "fr-b1.u06.resumir.e026",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "À mon ___ (en mi opinión).",
@@ -984,7 +1704,7 @@
       "explanation": "À mon avis."
     },
     {
-      "id": "fr-b1.u06.resumir.e017",
+      "id": "fr-b1.u06.resumir.e027",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "En ___ (a grandes rasgos).",
@@ -994,7 +1714,7 @@
       "explanation": "En gros."
     },
     {
-      "id": "fr-b1.u06.resumir.e018",
+      "id": "fr-b1.u06.resumir.e028",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "L'article ___ de l'environnement.",
@@ -1004,7 +1724,7 @@
       "explanation": "Parler de."
     },
     {
-      "id": "fr-b1.u06.resumir.e019",
+      "id": "fr-b1.u06.resumir.e029",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "Ce que je veux ___, c'est que…",
@@ -1014,7 +1734,7 @@
       "explanation": "Ce que je veux dire."
     },
     {
-      "id": "fr-b1.u06.resumir.e020",
+      "id": "fr-b1.u06.resumir.e030",
       "conceptId": "fr-b1.u06.resumir",
       "type": "gap",
       "prompt": "Vous pouvez ___ (repetir) ?",
@@ -1022,6 +1742,306 @@
         "répéter"
       ],
       "explanation": "Répéter."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e031",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Tu aimes le rock ?» → Elle me demande ___ j'aime le rock.",
+      "answers": [
+        "si"
+      ],
+      "explanation": "Si."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e032",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Qu'est-ce que vous lisez ?» → Il demande ___ nous lisons.",
+      "answers": [
+        "ce que"
+      ],
+      "explanation": "Ce que."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e033",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Je t'aime.» → Il lui dit qu'il l'___.",
+      "answers": [
+        "aime"
+      ],
+      "explanation": "Aime."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e034",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Ne parlez pas !» → Il nous dit de ne pas ___.",
+      "answers": [
+        "parler"
+      ],
+      "explanation": "Parler."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e035",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Nous partons.» → Ils disent qu'ils ___.",
+      "answers": [
+        "partent"
+      ],
+      "explanation": "Partent."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e036",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Vous êtes prêts ?» → Il nous demande si nous ___ prêts.",
+      "answers": [
+        "sommes"
+      ],
+      "explanation": "Sommes."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e037",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Range ta chambre !» → Elle lui dit de ranger ___ chambre.",
+      "answers": [
+        "sa"
+      ],
+      "explanation": "Sa."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e038",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Quand est-ce que tu arrives ?» → Il demande ___ j'arrive.",
+      "answers": [
+        "quand"
+      ],
+      "explanation": "Quand."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e039",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Qu'est-ce qui ne va pas ?» → Elle demande ___ ne va pas.",
+      "answers": [
+        "ce qui"
+      ],
+      "explanation": "Ce qui."
+    },
+    {
+      "id": "fr-b1.u06.estilo-indirecto.e040",
+      "conceptId": "fr-b1.u06.estilo-indirecto",
+      "type": "gap",
+      "prompt": "«Viens !» → Il me dit de ___.",
+      "answers": [
+        "venir"
+      ],
+      "explanation": "Venir."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e031",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Confesar: ___.",
+      "answers": [
+        "avouer"
+      ],
+      "explanation": "Avouer."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e032",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Avisar: ___.",
+      "answers": [
+        "prévenir"
+      ],
+      "explanation": "Prévenir."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e033",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Repetir: ___.",
+      "answers": [
+        "répéter"
+      ],
+      "explanation": "Répéter."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e034",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Insistir: ___.",
+      "answers": [
+        "insister"
+      ],
+      "explanation": "Insister."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e035",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Reconocer: ___.",
+      "answers": [
+        "reconnaître"
+      ],
+      "explanation": "Reconnaître."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e036",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Negarse: ___.",
+      "answers": [
+        "refuser"
+      ],
+      "explanation": "Refuser."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e037",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Proponer: ___.",
+      "answers": [
+        "proposer"
+      ],
+      "explanation": "Proposer."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e038",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Elle ___ (confiesa) qu'elle a menti.",
+      "answers": [
+        "avoue"
+      ],
+      "explanation": "Avoue."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e039",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Il nous ___ (avisa) qu'il y a une grève.",
+      "answers": [
+        "prévient"
+      ],
+      "explanation": "Prévient."
+    },
+    {
+      "id": "fr-b1.u06.verbos-introductores.e040",
+      "conceptId": "fr-b1.u06.verbos-introductores",
+      "type": "gap",
+      "prompt": "Il me ___ (pide) de l'aider.",
+      "answers": [
+        "demande"
+      ],
+      "explanation": "Demande."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e031",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "___ (en resumen), c'était bien.",
+      "answers": [
+        "Bref"
+      ],
+      "explanation": "Bref."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e032",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "Il s'___ de (se trata de)…",
+      "answers": [
+        "agit"
+      ],
+      "explanation": "Il s'agit de."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e033",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "Selon l'___ (autor)…",
+      "answers": [
+        "auteur"
+      ],
+      "explanation": "Selon l'auteur."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e034",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "Pour ___ (resumir)…",
+      "answers": [
+        "résumer"
+      ],
+      "explanation": "Pour résumer."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e035",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "D'___ (según) le journal…",
+      "answers": [
+        "après"
+      ],
+      "explanation": "D'après."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e036",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "L'___ (lo esencial), c'est que…",
+      "answers": [
+        "essentiel"
+      ],
+      "explanation": "L'essentiel."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e037",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "En deux ___ (en pocas palabras)…",
+      "answers": [
+        "mots"
+      ],
+      "explanation": "En deux mots."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e038",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "Ça ___ dire que…",
+      "answers": [
+        "veut"
+      ],
+      "explanation": "Ça veut dire."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e039",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "Je n'ai pas bien ___ (entendido).",
+      "answers": [
+        "compris"
+      ],
+      "explanation": "Compris."
+    },
+    {
+      "id": "fr-b1.u06.resumir.e040",
+      "conceptId": "fr-b1.u06.resumir",
+      "type": "gap",
+      "prompt": "L'article ___ (trata de, parle de) la pollution.",
+      "answers": [
+        "parle"
+      ],
+      "explanation": "Parle de."
     }
   ],
   "comprehension": [
