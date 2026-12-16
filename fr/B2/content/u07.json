@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u07",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-001",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Il a dit : « Je viendrai. » → Il a dit qu'il ___.",
+      "options": [
+        "viendrait",
+        "viendra",
+        "vienne"
+      ],
+      "answer": "viendrait",
+      "why": "Futur → conditionnel.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-002",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Elle a dit : « Je suis fatiguée. » → Elle a dit qu'elle ___ fatiguée.",
+      "options": [
+        "était",
+        "est",
+        "avait été"
+      ],
+      "answer": "était",
+      "why": "Présent → imparfait.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-003",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Il a dit : « J'ai raté le bus. » → Il a dit qu'il ___ le bus.",
+      "options": [
+        "avait raté",
+        "a raté",
+        "raterait"
+      ],
+      "answer": "avait raté",
+      "why": "Passé composé → plus-que-parfait.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-004",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Ils ont annoncé : « Nous partons demain. » → Ils ont annoncé qu'ils partaient ___.",
+      "options": [
+        "le lendemain",
+        "demain",
+        "la veille"
+      ],
+      "answer": "le lendemain",
+      "why": "Demain → le lendemain.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-005",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Elle m'a demandé : « Tu viens ? » → Elle m'a demandé ___ je venais.",
+      "options": [
+        "si",
+        "que",
+        "ce que"
+      ],
+      "answer": "si",
+      "why": "Pregunta sin palabra interrogativa → si.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-006",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Il m'a demandé : « Qu'est-ce que tu fais ? » → Il m'a demandé ___ je faisais.",
+      "options": [
+        "ce que",
+        "qu'est-ce que",
+        "si"
+      ],
+      "answer": "ce que",
+      "why": "Qu'est-ce que → ce que.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-007",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Il m'a demandé : « Qu'est-ce qui se passe ? » → Il m'a demandé ___ se passait.",
+      "options": [
+        "ce qui",
+        "ce que",
+        "qu'est-ce qui"
+      ],
+      "answer": "ce qui",
+      "why": "Qu'est-ce qui → ce qui.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-008",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.",
+      "options": [
+        "la veille",
+        "hier",
+        "le lendemain"
+      ],
+      "answer": "la veille",
+      "why": "Hier → la veille.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-009",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Le prof nous a dit : « Fermez vos livres. » → Il nous a dit ___ fermer nos livres.",
+      "options": [
+        "de",
+        "que",
+        "à"
+      ],
+      "answer": "de",
+      "why": "Orden → de + infinitivo.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-010",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Il a demandé : « Où est la gare ? » → Il a demandé où ___ la gare.",
+      "options": [
+        "était",
+        "est",
+        "serait"
+      ],
+      "answer": "était",
+      "why": "Présent → imparfait.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-011",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Tu m'as promis : « Je t'appellerai. » → Tu m'as promis que tu m'___.",
+      "options": [
+        "appellerais",
+        "appelleras",
+        "appelles"
+      ],
+      "answer": "appellerais",
+      "why": "Futur → conditionnel.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-012",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Elle a répondu : « Je n'ai rien compris. » → Elle a répondu qu'elle n'___ rien compris.",
+      "options": [
+        "avait",
+        "a",
+        "aurait"
+      ],
+      "answer": "avait",
+      "why": "Passé composé → plus-que-parfait.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-013",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Il a dit : « Je travaille ici depuis un an. » → Il a dit qu'il travaillait ___ depuis un an.",
+      "options": [
+        "là",
+        "ici",
+        "là-bas"
+      ],
+      "answer": "là",
+      "why": "Ici → là.",
+      "game": "indirecto"
+    },
+    {
+      "id": "fr-b2.u07.estilo-indirecto-pasado.g-indirecto-014",
+      "conceptId": "fr-b2.u07.estilo-indirecto-pasado",
+      "prompt": "Ils m'ont demandé : « Quand partez-vous ? » → Ils m'ont demandé quand je ___.",
+      "options": [
+        "partais",
+        "pars",
+        "partirais"
+      ],
+      "answer": "partais",
+      "why": "Présent → imparfait.",
+      "game": "indirecto"
+    }
+  ]
+}

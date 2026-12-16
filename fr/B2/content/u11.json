@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u11",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u11.registros.g-registros-001",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "J'sais pas, moi.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-002",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Je ne sais pas.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-003",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Je l'ignore.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-004",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Il bosse comme un fou.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-005",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Il travaille beaucoup.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-006",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Ce bouquin est super.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-007",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Ce livre est très bien.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-008",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Cet ouvrage est remarquable.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-009",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "T'as vu ma bagnole ?",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-010",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Tu as vu ma voiture ?",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-011",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Je vous prie de bien vouloir patienter.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-012",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Attendez un moment, s'il vous plaît.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-013",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Ouais, c'est clair.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-014",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Je partage entièrement votre avis.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-015",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Ça me plaît.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-016",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Cela me sied.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "cuidado",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-017",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Il est crevé.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "familiar",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    },
+    {
+      "id": "fr-b2.u11.registros.g-registros-018",
+      "conceptId": "fr-b2.u11.registros",
+      "prompt": "Il est épuisé.",
+      "options": [
+        "familiar",
+        "corriente",
+        "cuidado"
+      ],
+      "answer": "corriente",
+      "why": "Marcas del familiar: ça, j'sais pas, palabras como bosser o bouquin; del cuidado: cela, je vous prie, vocabulario escogido.",
+      "game": "registros"
+    }
+  ]
+}

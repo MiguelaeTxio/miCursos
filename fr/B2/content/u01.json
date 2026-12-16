@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u01",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-001",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "J'___",
+      "hint": "finir · futur antérieur",
+      "options": [
+        "auras fini",
+        "aurons fini",
+        "aurai fini"
+      ],
+      "answer": "aurai fini",
+      "why": "futur antérieur de finir: j'aurai fini, tu auras fini, il aura fini, nous aurons fini, vous aurez fini, ils auront fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-002",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Tu ___",
+      "hint": "finir · futur antérieur",
+      "options": [
+        "auras fini",
+        "aura fini",
+        "aurai fini"
+      ],
+      "answer": "auras fini",
+      "why": "futur antérieur de finir: j'aurai fini, tu auras fini, il aura fini, nous aurons fini, vous aurez fini, ils auront fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-003",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "On ___",
+      "hint": "finir · futur antérieur",
+      "options": [
+        "auront fini",
+        "auras fini",
+        "aura fini"
+      ],
+      "answer": "aura fini",
+      "why": "futur antérieur de finir: j'aurai fini, tu auras fini, il aura fini, nous aurons fini, vous aurez fini, ils auront fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-004",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Elles ___",
+      "hint": "finir · futur antérieur",
+      "options": [
+        "aura fini",
+        "aurons fini",
+        "auront fini"
+      ],
+      "answer": "auront fini",
+      "why": "futur antérieur de finir: j'aurai fini, tu auras fini, il aura fini, nous aurons fini, vous aurez fini, ils auront fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-005",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Je ___",
+      "hint": "partir · futur antérieur",
+      "options": [
+        "seront partis",
+        "sera parti",
+        "serai parti"
+      ],
+      "answer": "serai parti",
+      "why": "futur antérieur de partir: je serai parti, tu seras parti, il sera parti, nous serons partis, vous serez partis, ils seront partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-006",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Tu ___",
+      "hint": "partir · futur antérieur",
+      "options": [
+        "serez partis",
+        "seras parti",
+        "serai parti"
+      ],
+      "answer": "seras parti",
+      "why": "futur antérieur de partir: je serai parti, tu seras parti, il sera parti, nous serons partis, vous serez partis, ils seront partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-007",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Nous ___",
+      "hint": "partir · futur antérieur",
+      "options": [
+        "seront partis",
+        "seras parti",
+        "serons partis"
+      ],
+      "answer": "serons partis",
+      "why": "futur antérieur de partir: je serai parti, tu seras parti, il sera parti, nous serons partis, vous serez partis, ils seront partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-008",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Vous ___",
+      "hint": "partir · futur antérieur",
+      "options": [
+        "seras parti",
+        "sera parti",
+        "serez partis"
+      ],
+      "answer": "serez partis",
+      "why": "futur antérieur de partir: je serai parti, tu seras parti, il sera parti, nous serons partis, vous serez partis, ils seront partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-009",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Elle ___",
+      "hint": "lire · futur antérieur",
+      "options": [
+        "auront lu",
+        "aurons lu",
+        "aura lu"
+      ],
+      "answer": "aura lu",
+      "why": "futur antérieur de lire: j'aurai lu, tu auras lu, il aura lu, nous aurons lu, vous aurez lu, ils auront lu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-010",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Nous ___",
+      "hint": "lire · futur antérieur",
+      "options": [
+        "aurons lu",
+        "auront lu",
+        "auras lu"
+      ],
+      "answer": "aurons lu",
+      "why": "futur antérieur de lire: j'aurai lu, tu auras lu, il aura lu, nous aurons lu, vous aurez lu, ils auront lu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-011",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Vous ___",
+      "hint": "lire · futur antérieur",
+      "options": [
+        "auront lu",
+        "aurons lu",
+        "aurez lu"
+      ],
+      "answer": "aurez lu",
+      "why": "futur antérieur de lire: j'aurai lu, tu auras lu, il aura lu, nous aurons lu, vous aurez lu, ils auront lu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-012",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Elles ___",
+      "hint": "lire · futur antérieur",
+      "options": [
+        "auront lu",
+        "aura lu",
+        "aurez lu"
+      ],
+      "answer": "auront lu",
+      "why": "futur antérieur de lire: j'aurai lu, tu auras lu, il aura lu, nous aurons lu, vous aurez lu, ils auront lu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-013",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Je ___",
+      "hint": "arriver · futur antérieur",
+      "options": [
+        "serons arrivés",
+        "serai arrivé",
+        "seras arrivé"
+      ],
+      "answer": "serai arrivé",
+      "why": "futur antérieur de arriver: je serai arrivé, tu seras arrivé, il sera arrivé, nous serons arrivés, vous serez arrivés, ils seront arrivés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-014",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Tu ___",
+      "hint": "arriver · futur antérieur",
+      "options": [
+        "seras arrivé",
+        "seront arrivés",
+        "serai arrivé"
+      ],
+      "answer": "seras arrivé",
+      "why": "futur antérieur de arriver: je serai arrivé, tu seras arrivé, il sera arrivé, nous serons arrivés, vous serez arrivés, ils seront arrivés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-015",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Elle ___",
+      "hint": "arriver · futur antérieur",
+      "options": [
+        "sera arrivé",
+        "seras arrivé",
+        "serez arrivés"
+      ],
+      "answer": "sera arrivé",
+      "why": "futur antérieur de arriver: je serai arrivé, tu seras arrivé, il sera arrivé, nous serons arrivés, vous serez arrivés, ils seront arrivés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-016",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Nous ___",
+      "hint": "arriver · futur antérieur",
+      "options": [
+        "seront arrivés",
+        "sera arrivé",
+        "serons arrivés"
+      ],
+      "answer": "serons arrivés",
+      "why": "futur antérieur de arriver: je serai arrivé, tu seras arrivé, il sera arrivé, nous serons arrivés, vous serez arrivés, ils seront arrivés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-017",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "J'___",
+      "hint": "faire · futur antérieur",
+      "options": [
+        "aurai fait",
+        "aura fait",
+        "aurons fait"
+      ],
+      "answer": "aurai fait",
+      "why": "futur antérieur de faire: j'aurai fait, tu auras fait, il aura fait, nous aurons fait, vous aurez fait, ils auront fait.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-018",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Nous ___",
+      "hint": "faire · futur antérieur",
+      "options": [
+        "aurez fait",
+        "aura fait",
+        "aurons fait"
+      ],
+      "answer": "aurons fait",
+      "why": "futur antérieur de faire: j'aurai fait, tu auras fait, il aura fait, nous aurons fait, vous aurez fait, ils auront fait.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-019",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Vous ___",
+      "hint": "faire · futur antérieur",
+      "options": [
+        "auront fait",
+        "aurons fait",
+        "aurez fait"
+      ],
+      "answer": "aurez fait",
+      "why": "futur antérieur de faire: j'aurai fait, tu auras fait, il aura fait, nous aurons fait, vous aurez fait, ils auront fait.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-020",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Ils ___",
+      "hint": "faire · futur antérieur",
+      "options": [
+        "auras fait",
+        "auront fait",
+        "aura fait"
+      ],
+      "answer": "auront fait",
+      "why": "futur antérieur de faire: j'aurai fait, tu auras fait, il aura fait, nous aurons fait, vous aurez fait, ils auront fait.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-021",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "J'___",
+      "hint": "prendre · futur antérieur",
+      "options": [
+        "aura pris",
+        "auras pris",
+        "aurai pris"
+      ],
+      "answer": "aurai pris",
+      "why": "futur antérieur de prendre: j'aurai pris, tu auras pris, il aura pris, nous aurons pris, vous aurez pris, ils auront pris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-022",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Tu ___",
+      "hint": "prendre · futur antérieur",
+      "options": [
+        "aura pris",
+        "auras pris",
+        "aurai pris"
+      ],
+      "answer": "auras pris",
+      "why": "futur antérieur de prendre: j'aurai pris, tu auras pris, il aura pris, nous aurons pris, vous aurez pris, ils auront pris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-023",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Elle ___",
+      "hint": "prendre · futur antérieur",
+      "options": [
+        "aurai pris",
+        "auras pris",
+        "aura pris"
+      ],
+      "answer": "aura pris",
+      "why": "futur antérieur de prendre: j'aurai pris, tu auras pris, il aura pris, nous aurons pris, vous aurez pris, ils auront pris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u01.futur-anterieur.g-conjugue-024",
+      "conceptId": "fr-b2.u01.futur-anterieur",
+      "prompt": "Vous ___",
+      "hint": "prendre · futur antérieur",
+      "options": [
+        "aurez pris",
+        "aurai pris",
+        "aura pris"
+      ],
+      "answer": "aurez pris",
+      "why": "futur antérieur de prendre: j'aurai pris, tu auras pris, il aura pris, nous aurons pris, vous aurez pris, ils auront pris.",
+      "game": "conjugue"
+    }
+  ]
+}

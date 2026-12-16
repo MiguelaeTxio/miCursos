@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u08",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-001",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "L'acteur avec ___ j'ai parlé était charmant.",
+      "options": [
+        "qui",
+        "lequel",
+        "que"
+      ],
+      "answer": "qui",
+      "why": "Persona tras preposición: qui.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-002",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "La table sur ___ j'ai posé le livre est cassée.",
+      "options": [
+        "laquelle",
+        "qui",
+        "lequel"
+      ],
+      "answer": "laquelle",
+      "why": "Cosa femenina tras preposición: laquelle.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-003",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "C'est un festival au cours ___ on découvre des talents.",
+      "options": [
+        "duquel",
+        "auquel",
+        "dont"
+      ],
+      "answer": "duquel",
+      "why": "Locución con de (au cours de) + lequel = duquel.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-004",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Le collègue à ___ j'ai écrit ne m'a pas répondu.",
+      "options": [
+        "qui",
+        "que",
+        "lequel"
+      ],
+      "answer": "qui",
+      "why": "Persona tras preposición: qui.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-005",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Les raisons pour ___ il est parti restent obscures.",
+      "options": [
+        "lesquelles",
+        "lesquels",
+        "qui"
+      ],
+      "answer": "lesquelles",
+      "why": "Cosas femeninas en plural: lesquelles.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-006",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "C'est un outil grâce ___ je gagne du temps.",
+      "options": [
+        "auquel",
+        "duquel",
+        "à qui"
+      ],
+      "answer": "auquel",
+      "why": "Grâce à + lequel = auquel.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-007",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "La maison à côté ___ nous habitons est à vendre.",
+      "options": [
+        "de laquelle",
+        "à laquelle",
+        "dont"
+      ],
+      "answer": "de laquelle",
+      "why": "Locución con de (à côté de): de laquelle.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-008",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Le stylo avec ___ j'écris ne marche plus.",
+      "options": [
+        "lequel",
+        "qui",
+        "laquelle"
+      ],
+      "answer": "lequel",
+      "why": "Cosa masculina tras preposición: lequel.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-009",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Les amis chez ___ nous dormons sont adorables.",
+      "options": [
+        "qui",
+        "lesquelles",
+        "que"
+      ],
+      "answer": "qui",
+      "why": "Personas tras preposición: qui (también chez lesquels).",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-010",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Le concours ___ je participe est difficile.",
+      "options": [
+        "auquel",
+        "duquel",
+        "dont"
+      ],
+      "answer": "auquel",
+      "why": "Participer à + lequel = auquel.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-011",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Le sujet ___ nous avons discuté était délicat.",
+      "options": [
+        "dont",
+        "duquel",
+        "auquel"
+      ],
+      "answer": "dont",
+      "why": "Discuter de + relativo: dont.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-012",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "La ville près ___ je suis né est petite.",
+      "options": [
+        "de laquelle",
+        "dont",
+        "à laquelle"
+      ],
+      "answer": "de laquelle",
+      "why": "Près de: de laquelle (dont no va tras una locución).",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-013",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "Les problèmes ___ il pense sont graves.",
+      "options": [
+        "auxquels",
+        "auxquelles",
+        "desquels"
+      ],
+      "answer": "auxquels",
+      "why": "Penser à + lesquels = auxquels.",
+      "game": "relativos"
+    },
+    {
+      "id": "fr-b2.u08.relativos-preposicion.g-relativos-014",
+      "conceptId": "fr-b2.u08.relativos-preposicion",
+      "prompt": "C'est une période pendant ___ j'ai beaucoup voyagé.",
+      "options": [
+        "laquelle",
+        "lequel",
+        "qui"
+      ],
+      "answer": "laquelle",
+      "why": "Cosa femenina tras preposición: laquelle.",
+      "game": "relativos"
+    }
+  ]
+}

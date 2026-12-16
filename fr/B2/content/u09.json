@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u09",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.g-hipotesis-001",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "prompt": "Prends un parapluie au cas où il ___.",
+      "options": [
+        "pleuvrait",
+        "pleut",
+        "pleuve"
+      ],
+      "answer": "pleuvrait",
+      "why": "Au cas où + conditionnel.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.g-hipotesis-002",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "prompt": "Je viendrai à condition que tu ___ là.",
+      "options": [
+        "sois",
+        "es",
+        "serais"
+      ],
+      "answer": "sois",
+      "why": "À condition que / pourvu que / à moins que + subjuntivo.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.g-hipotesis-003",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "prompt": "Au cas où tu ___ besoin, appelle-moi.",
+      "options": [
+        "aurais",
+        "as",
+        "aies"
+      ],
+      "answer": "aurais",
+      "why": "Au cas où + conditionnel.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.g-hipotesis-004",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "prompt": "Nous partirons à moins qu'il ne ___.",
+      "options": [
+        "pleuve",
+        "pleut",
+        "pleuvrait"
+      ],
+      "answer": "pleuve",
+      "why": "À condition que / pourvu que / à moins que + subjuntivo.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.g-hipotesis-005",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "prompt": "Tu peux sortir pourvu que tu ___ rentré avant minuit.",
+      "options": [
+        "sois",
+        "es",
+        "seras"
+      ],
+      "answer": "sois",
+      "why": "À condition que / pourvu que / à moins que + subjuntivo.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u09.condicion-hipotesis.g-hipotesis-006",
+      "conceptId": "fr-b2.u09.condicion-hipotesis",
+      "prompt": "En admettant qu'il ___ raison, que faire ?",
+      "options": [
+        "ait",
+        "a",
+        "aurait"
+      ],
+      "answer": "ait",
+      "why": "En admettant que + subjuntivo.",
+      "game": "hipotesis"
+    }
+  ]
+}

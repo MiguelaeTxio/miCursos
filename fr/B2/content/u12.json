@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u12",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u12.concluir.g-conectores-001",
+      "conceptId": "fr-b2.u12.concluir",
+      "prompt": "___ qu'il en soit, la décision est prise.",
+      "options": [
+        "Quoi",
+        "Quel",
+        "Tout"
+      ],
+      "answer": "Quoi",
+      "why": "Quoi qu'il en soit: sea como sea.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u12.concluir.g-conectores-002",
+      "conceptId": "fr-b2.u12.concluir",
+      "prompt": "Tout ___ fait, je préfère rester.",
+      "options": [
+        "compte",
+        "bien",
+        "court"
+      ],
+      "answer": "compte",
+      "why": "Tout compte fait: pensándolo bien.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u12.restriccion.g-conectores-001",
+      "conceptId": "fr-b2.u12.restriccion",
+      "prompt": "Je viendrai, ___ s'il pleut.",
+      "options": [
+        "sauf",
+        "malgré",
+        "même"
+      ],
+      "answer": "sauf",
+      "why": "Sauf si + indicativo: excepto si.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u12.restriccion.g-conectores-002",
+      "conceptId": "fr-b2.u12.restriccion",
+      "prompt": "Tout le monde est venu, ___ Paul.",
+      "options": [
+        "excepté",
+        "sauf si",
+        "à moins de"
+      ],
+      "answer": "excepté",
+      "why": "Excepté: excepto.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u12.restriccion.g-conectores-003",
+      "conceptId": "fr-b2.u12.restriccion",
+      "prompt": "Je ne partirai pas, à moins ___ être obligé.",
+      "options": [
+        "d'",
+        "qu'",
+        "que"
+      ],
+      "answer": "d'",
+      "why": "À moins de + infinitivo.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u12.concluir.g-conectores-003",
+      "conceptId": "fr-b2.u12.concluir",
+      "prompt": "De toute ___, il est trop tard.",
+      "options": [
+        "façon",
+        "manière",
+        "sorte"
+      ],
+      "answer": "façon",
+      "why": "De toute façon: de todos modos.",
+      "game": "conectores"
+    }
+  ]
+}

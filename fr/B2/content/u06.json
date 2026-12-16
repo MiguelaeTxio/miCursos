@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u06",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u06.consecuencia-b2.g-conectores-001",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "prompt": "Il a tellement plu ___ la rivière a débordé.",
+      "options": [
+        "que",
+        "si",
+        "dont"
+      ],
+      "answer": "que",
+      "why": "Tellement… que: consecuencia.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.g-conectores-002",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "prompt": "Les prix ont augmenté, ___ la colère des clients.",
+      "options": [
+        "d'où",
+        "dont",
+        "car"
+      ],
+      "answer": "d'où",
+      "why": "D'où + sustantivo: consecuencia.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.g-conectores-003",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "prompt": "Il parlait vite, ___ personne ne comprenait.",
+      "options": [
+        "si bien que",
+        "bien que",
+        "afin que"
+      ],
+      "answer": "si bien que",
+      "why": "Si bien que + indicativo: consecuencia.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.g-conectores-004",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "prompt": "Il y avait ___ monde qu'on ne pouvait pas entrer.",
+      "options": [
+        "tant de",
+        "tellement",
+        "si"
+      ],
+      "answer": "tant de",
+      "why": "Tant de + sustantivo… que.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.g-conectores-005",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "prompt": "Il est ___ fatigué qu'il s'est endormi au bureau.",
+      "options": [
+        "si",
+        "tant",
+        "tant de"
+      ],
+      "answer": "si",
+      "why": "Si + adjetivo… que.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u06.consecuencia-b2.g-conectores-006",
+      "conceptId": "fr-b2.u06.consecuencia-b2",
+      "prompt": "Elle a crié ___ tout le monde l'a entendue.",
+      "options": [
+        "de sorte que",
+        "pour que",
+        "malgré que"
+      ],
+      "answer": "de sorte que",
+      "why": "De sorte que + indicativo: consecuencia real.",
+      "game": "conectores"
+    }
+  ]
+}

@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-b2",
+  "language": "fr",
+  "instructionLanguage": "es",
+  "level": "B2",
+  "version": 1,
+  "title": "Francés B2 (MCER)",
+  "content": [
+    {
+      "unitId": "fr-b2.u01",
+      "path": "fr/B2/content/u01.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u02",
+      "path": "fr/B2/content/u02.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u04",
+      "path": "fr/B2/content/u04.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u05",
+      "path": "fr/B2/content/u05.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u06",
+      "path": "fr/B2/content/u06.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u07",
+      "path": "fr/B2/content/u07.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u08",
+      "path": "fr/B2/content/u08.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u09",
+      "path": "fr/B2/content/u09.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u11",
+      "path": "fr/B2/content/u11.json",
+      "version": 1
+    },
+    {
+      "unitId": "fr-b2.u12",
+      "path": "fr/B2/content/u12.json",
+      "version": 1
+    }
+  ],
+  "games": [
+    {
+      "id": "conjugue",
+      "title": "Conjuga al vuelo",
+      "icon": "🔁",
+      "description": "Formas compuestas: futur antérieur, conditionnel passé y subjonctif passé",
+      "pace": "quick"
+    },
+    {
+      "id": "hipotesis",
+      "title": "Si j'avais su…",
+      "icon": "🔮",
+      "description": "Eliges el tiempo que pide la hipótesis o la condición",
+      "pace": "read"
+    },
+    {
+      "id": "indirecto",
+      "title": "Il a dit que…",
+      "icon": "🗣️",
+      "description": "Pasas al estilo indirecto en pasado",
+      "pace": "read"
+    },
+    {
+      "id": "conectores",
+      "title": "Conectores",
+      "icon": "🔗",
+      "description": "Eliges el conector que da sentido a la frase",
+      "pace": "read"
+    },
+    {
+      "id": "relativos",
+      "title": "Avec qui, sur lequel…",
+      "icon": "👉",
+      "description": "Eliges el relativo con preposición",
+      "pace": "read"
+    },
+    {
+      "id": "registros",
+      "title": "¿Familiar, corriente o cuidado?",
+      "icon": "🎩",
+      "description": "Lees una frase y eliges su registro",
+      "pace": "read"
+    }
+  ],
+  "teaching": {
+    "languageName": "francés",
+    "voiceLocale": "fr-FR",
+    "examReference": "el DELF B2",
+    "comprehensionQuestionsIn": "target"
+  },
+  "sources": [
+    {
+      "id": "cefr-cv-2020",
+      "title": "Consejo de Europa, Common European Framework of Reference for Languages — Companion volume (2020)",
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "id": "eaquals-ciep-2015",
+      "title": "Eaquals y CIEP, Inventaire linguistique des contenus clés des niveaux du CECRL (2015), anexo E",
+      "url": "https://www.eaquals.org/wp-content/uploads/Inventaire_ONLINE_full.pdf"
+    },
+    {
+      "id": "tomatti-unlp",
+      "title": "Teresa Tomatti, Écrire comme on parle. Précis d'initiation à la transcription phonétique (UNLP, Libros de Cátedra)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2796/7889/12401-1"
+    }
+  ],
+  "units": [
+    {
+      "id": "fr-b2.u01",
+      "number": 1,
+      "title": "Medios y actualidad",
+      "canDo": [
+        {
+          "text": "Puedo entender artículos e informes sobre temas actuales en los que el autor adopta una postura concreta.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo resumir y sintetizar información de varias fuentes.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u01.futur-anterieur",
+          "type": "grammar",
+          "title": "Futur antérieur",
+          "explanation": "Futuro de avoir o être + participio: una acción terminada antes de otra futura o de un momento futuro; también una suposición sobre el pasado.",
+          "examples": [
+            "Quand tu arriveras, j'aurai fini.",
+            "Il n'est pas là ? Il aura oublié."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u01.interrogativo-lequel",
+          "type": "grammar",
+          "title": "El interrogativo lequel",
+          "explanation": "Lequel, laquelle, lesquels, lesquelles para elegir entre varios; con à y de se contraen (auquel, duquel).",
+          "examples": [
+            "Lequel de ces journaux lis-tu ?",
+            "Auquel de tes amis as-tu écrit ?"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u01.medios",
+          "type": "vocabulary",
+          "title": "Medios de comunicación",
+          "explanation": "la presse écrite, un quotidien, un hebdomadaire, la une, un éditorial, une rubrique, une source, une fausse information, les réseaux sociaux.",
+          "examples": [
+            "L'affaire fait la une de tous les quotidiens.",
+            "Il faut toujours vérifier ses sources."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u01.sintetizar",
+          "type": "communication",
+          "title": "Resumir y sintetizar",
+          "explanation": "En résumé, somme toute, il ressort que, l'essentiel est que, d'une part… d'autre part, en revanche.",
+          "examples": [
+            "Il ressort de ces articles que les prix augmentent.",
+            "D'une part c'est utile, d'autre part c'est cher."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u02",
+      "number": 2,
+      "title": "Arrepentimientos e hipótesis",
+      "canDo": [
+        {
+          "text": "Puedo expresar con matices arrepentimiento, reproche y posibilidad.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo especular sobre causas, consecuencias y situaciones hipotéticas.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u02.conditionnel-passe",
+          "type": "grammar",
+          "title": "Conditionnel passé",
+          "explanation": "Conditionnel de avoir o être + participio: arrepentimiento (j'aurais dû), reproche (tu aurais pu prévenir) y lo que habría pasado.",
+          "examples": [
+            "J'aurais dû t'écouter.",
+            "Tu aurais pu me prévenir !"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u02.hipotesis-irreal",
+          "type": "grammar",
+          "title": "Si + plus-que-parfait",
+          "explanation": "Hipótesis no realizada en el pasado: si + plus-que-parfait, consecuencia en conditionnel passé (o présent si dura hasta hoy).",
+          "examples": [
+            "Si j'avais su, je serais venu.",
+            "Si tu avais pris le train, tu serais déjà là."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u02.infinitivo-pasado",
+          "type": "grammar",
+          "title": "Infinitivo pasado",
+          "explanation": "avoir / être + participio: acción anterior con el mismo sujeto, sobre todo tras après, sans y verbos de sentimiento.",
+          "examples": [
+            "Après avoir mangé, nous sommes sortis.",
+            "Je regrette d'être parti si tôt."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u02.encadenamiento-discurso",
+          "type": "phonetics",
+          "title": "Encadenamientos y liaisons en el habla continua",
+          "explanation": "En el habla seguida las palabras se unen en grupos rítmicos: consonante final + vocal siguiente (encadenamiento) y liaisons obligatorias; la pausa solo cae al final del grupo.",
+          "examples": [
+            "Il‿a‿eu‿un‿accident.",
+            "Elles‿ont‿attendu‿une heure."
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u03",
+      "number": 3,
+      "title": "La empresa y las reuniones",
+      "canDo": [
+        {
+          "text": "Puedo participar activamente en una reunión o una discusión formal sobre temas de mi especialidad.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo exponer y defender un punto de vista con argumentos.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u03.subjuntivo-conjunciones",
+          "type": "grammar",
+          "title": "Subjuntivo tras conjunciones",
+          "explanation": "à condition que, pourvu que, à moins que, avant que, jusqu'à ce que, sans que, de peur que + subjuntivo.",
+          "examples": [
+            "Je viendrai à condition que tu m'invites.",
+            "Attends jusqu'à ce qu'il revienne."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u03.participio-adjetivo-verbal",
+          "type": "grammar",
+          "title": "Participio presente y adjetivo verbal",
+          "explanation": "El participio presente (-ant) es invariable y lleva complementos; el adjetivo verbal concuerda y a veces se escribe distinto: fatiguant / fatigant, convainquant / convaincant.",
+          "examples": [
+            "Les étudiants parlant français…",
+            "Ce sont des arguments convaincants."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u03.empresa",
+          "type": "vocabulary",
+          "title": "La empresa y la economía",
+          "explanation": "le chiffre d'affaires, un bénéfice, un déficit, la concurrence, un fournisseur, un actionnaire, licencier, délocaliser, une PME.",
+          "examples": [
+            "Le chiffre d'affaires a augmenté de 5 %.",
+            "Cette PME a perdu un gros fournisseur."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u03.reunion",
+          "type": "communication",
+          "title": "Conducir una reunión",
+          "explanation": "Tomar e invitar a tomar la palabra: si je peux me permettre, j'aimerais ajouter que, qu'en pensez-vous ?, pour faire le point, passons au point suivant.",
+          "examples": [
+            "Si je peux me permettre, j'aimerais ajouter un point.",
+            "Pour faire le point, nous avons trois options."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u04",
+      "number": 4,
+      "title": "Argumentar y debatir",
+      "canDo": [
+        {
+          "text": "Puedo desarrollar una argumentación clara, con ideas secundarias y ejemplos.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo presentar las ventajas y los inconvenientes de distintas opciones.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u04.conectores-aditivos",
+          "type": "grammar",
+          "title": "Añadir argumentos",
+          "explanation": "de plus, en outre, d'ailleurs, par ailleurs, non seulement… mais encore, sans compter que.",
+          "examples": [
+            "Non seulement c'est cher, mais encore c'est inutile.",
+            "En outre, le projet manque de financement."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u04.concesion-b2",
+          "type": "grammar",
+          "title": "Concesión avanzada",
+          "explanation": "quoique / bien que + subjuntivo, avoir beau + infinitivo, certes… mais, quand bien même + conditionnel, tout en + participio.",
+          "examples": [
+            "J'ai beau chercher, je ne trouve pas.",
+            "Certes, c'est difficile, mais c'est possible."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u04.organizar-discurso",
+          "type": "communication",
+          "title": "Organizar un texto argumentativo",
+          "explanation": "Introducción, tesis, antítesis y conclusión: tout d'abord, il est vrai que… cependant, en définitive, pour conclure.",
+          "examples": [
+            "Il est vrai que le télétravail a des avantages ; cependant…",
+            "En définitive, les deux solutions se valent."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u04.acento-insistencia",
+          "type": "phonetics",
+          "title": "Acento de insistencia",
+          "explanation": "Además del acento final, para insistir o contrastar se refuerza la primera sílaba de una palabra: c'est ABsolument faux, c'est INcroyable.",
+          "examples": [
+            "C'est ABsolument inacceptable !",
+            "C'est FORmidable !"
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u05",
+      "number": 5,
+      "title": "Sociedad, opinión y certeza",
+      "canDo": [
+        {
+          "text": "Puedo expresar grados de certeza, duda y probabilidad.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo comentar las tendencias y los problemas de la sociedad.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u05.subjuntivo-impersonal",
+          "type": "grammar",
+          "title": "Subjuntivo tras expresiones impersonales",
+          "explanation": "il est essentiel / normal / dommage / temps que, il se peut que, il semble que + subjuntivo; il est certain / clair / probable que + indicativo.",
+          "examples": [
+            "Il est temps que nous agissions.",
+            "Il est clair que la situation a changé."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u05.subjuntivo-pasado",
+          "type": "grammar",
+          "title": "Subjonctif passé",
+          "explanation": "Subjuntivo de avoir o être + participio: acción anterior a la del verbo principal.",
+          "examples": [
+            "Je suis contente que tu aies réussi.",
+            "Je doute qu'il soit déjà parti."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u05.sociedad",
+          "type": "vocabulary",
+          "title": "Sociedad y tendencias",
+          "explanation": "les inégalités, le chômage, la précarité, le vieillissement, l'égalité des chances, un phénomène de société, la mixité.",
+          "examples": [
+            "Le vieillissement de la population pose des problèmes.",
+            "L'égalité des chances reste un défi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u05.certeza-duda",
+          "type": "communication",
+          "title": "Expresar certeza, duda y probabilidad",
+          "explanation": "Il est fort probable que, sans doute (= probablemente), il n'est pas exclu que + subjuntivo, je doute fort que, il va de soi que.",
+          "examples": [
+            "Il viendra sans doute demain.",
+            "Il n'est pas exclu qu'il pleuve."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u06",
+      "number": 6,
+      "title": "Medio ambiente y consecuencias",
+      "canDo": [
+        {
+          "text": "Puedo explicar un problema medioambiental, sus causas y sus consecuencias.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo proponer soluciones y valorarlas.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u06.consecuencia-b2",
+          "type": "grammar",
+          "title": "Expresar la consecuencia",
+          "explanation": "si bien que, de sorte que, au point que, tellement / si… que, tant de… que, d'où + sustantivo.",
+          "examples": [
+            "Il a tellement plu que la rivière a débordé.",
+            "Les prix ont augmenté, d'où la colère des clients."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u06.pasiva-se-faire",
+          "type": "grammar",
+          "title": "Pasiva y se faire + infinitivo",
+          "explanation": "Además de la pasiva con être: se faire + infinitivo cuando el sujeto sufre algo (il s'est fait voler) y se + verbo con sentido pasivo (ça se recycle).",
+          "examples": [
+            "Il s'est fait voler son vélo.",
+            "Le verre se recycle facilement."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u06.medio-ambiente",
+          "type": "vocabulary",
+          "title": "Medio ambiente y clima",
+          "explanation": "le réchauffement climatique, les émissions, les énergies renouvelables, la biodiversité, le gaspillage, trier, recycler, la sécheresse.",
+          "examples": [
+            "Il faut réduire les émissions de CO2.",
+            "La sécheresse menace les récoltes."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u07",
+      "number": 7,
+      "title": "Ciencia, tecnología y discurso indirecto",
+      "canDo": [
+        {
+          "text": "Puedo transmitir con precisión lo que se dijo en una conversación o un texto.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo hablar de los avances técnicos y de sus efectos.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u07.estilo-indirecto-pasado",
+          "type": "grammar",
+          "title": "Discurso indirecto en pasado",
+          "explanation": "Con el verbo introductor en pasado: presente → imparfait, passé composé → plus-que-parfait, futur → conditionnel; demain → le lendemain, hier → la veille.",
+          "examples": [
+            "Il a dit qu'il viendrait le lendemain.",
+            "Elle m'a expliqué qu'elle avait raté le train."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u07.tic",
+          "type": "vocabulary",
+          "title": "Tecnología e informática",
+          "explanation": "un logiciel, une application, télécharger, une mise à jour, les données personnelles, l'intelligence artificielle, pirater, sauvegarder.",
+          "examples": [
+            "Pense à sauvegarder tes données.",
+            "La mise à jour a corrigé le problème."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u07.reformular",
+          "type": "communication",
+          "title": "Reformular",
+          "explanation": "autrement dit, c'est-à-dire, en d'autres termes, ce que je veux dire, c'est que, soit (= es decir).",
+          "examples": [
+            "En d'autres termes, le projet est abandonné.",
+            "Ce que je veux dire, c'est que c'est trop tôt."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u07.e-caduca-rapida",
+          "type": "phonetics",
+          "title": "La e caduca en el habla rápida",
+          "explanation": "En el registro familiar caen muchas e (j'sais pas, t'as vu, p'tit) y je se ensordece ante consonante sorda: [ʃsɛpa]. En el registro cuidado se mantienen.",
+          "examples": [
+            "J'sais pas.",
+            "Qu'est-c'que tu fais ?"
+          ],
+          "sourceIds": [
+            "tomatti-unlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u08",
+      "number": 8,
+      "title": "Arte y cultura",
+      "canDo": [
+        {
+          "text": "Puedo hacer la reseña de una película, un libro o una obra de teatro.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo expresar con precisión mis reacciones ante una obra.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u08.relativos-preposicion",
+          "type": "grammar",
+          "title": "Relativos con preposición",
+          "explanation": "Para personas, preposición + qui (avec qui, à qui); para cosas, preposición + lequel (sur lequel, grâce auquel); con locuciones con de, duquel (au cours duquel, à côté duquel).",
+          "examples": [
+            "L'acteur avec qui j'ai parlé était charmant.",
+            "C'est un festival au cours duquel on découvre des talents."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u08.puesta-relieve-b2",
+          "type": "grammar",
+          "title": "Puesta de relieve avanzada",
+          "explanation": "Dislocación (Ce film, je l'ai adoré), c'est… que con complementos (c'est à Paris que…, c'est pour ça que…) y ce à quoi… c'est.",
+          "examples": [
+            "Ce roman, je l'ai lu deux fois.",
+            "Ce à quoi je pense, c'est la mise en scène."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u08.artes",
+          "type": "vocabulary",
+          "title": "Las artes",
+          "explanation": "une exposition, une œuvre, un tableau, un vernissage, un metteur en scène, le scénario, la bande originale, un personnage, une critique élogieuse.",
+          "examples": [
+            "Le vernissage de l'exposition aura lieu jeudi.",
+            "La bande originale est magnifique."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u08.resena",
+          "type": "communication",
+          "title": "Hacer una reseña",
+          "explanation": "Il s'agit de…, l'histoire se déroule…, ce qui m'a frappé, c'est…, le point fort / faible, je le conseille vivement.",
+          "examples": [
+            "L'histoire se déroule à Marseille dans les années 60.",
+            "Le point faible, c'est la fin, trop rapide."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u09",
+      "number": 9,
+      "title": "Salud, ciencia y condiciones",
+      "canDo": [
+        {
+          "text": "Puedo entender y explicar información médica o científica general.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo plantear condiciones e hipótesis con precisión.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u09.condicion-hipotesis",
+          "type": "grammar",
+          "title": "Condición e hipótesis",
+          "explanation": "au cas où + conditionnel, à condition de / que, en admettant que + subjuntivo, avec / sans + sustantivo (con valor de si), sinon.",
+          "examples": [
+            "Prends un parapluie au cas où il pleuvrait.",
+            "Sans ton aide, je n'aurais pas réussi."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u09.participio-causa",
+          "type": "grammar",
+          "title": "El participio para la causa",
+          "explanation": "El participio presente o pasado al principio de la frase puede expresar la causa, sobre todo por escrito.",
+          "examples": [
+            "Étant malade, il n'est pas venu.",
+            "Fatigués, nous sommes rentrés tôt."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u09.medicina",
+          "type": "vocabulary",
+          "title": "Medicina y ciencia",
+          "explanation": "un diagnostic, un essai clinique, un effet secondaire, une maladie chronique, la prévention, un chercheur, une découverte.",
+          "examples": [
+            "Ce médicament a peu d'effets secondaires.",
+            "La prévention coûte moins cher que le traitement."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u10",
+      "number": 10,
+      "title": "Política y valores",
+      "canDo": [
+        {
+          "text": "Puedo seguir un debate o un discurso político e identificar las posturas.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo explicar y defender valores y convicciones.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u10.concordancia-excepciones",
+          "type": "grammar",
+          "title": "Concordancia del participio: casos difíciles",
+          "explanation": "Pronominales: concuerdan con el complemento directo si va delante (elles se sont lavées) y no si va detrás (elles se sont lavé les mains) o si el pronombre es indirecto (ils se sont parlé).",
+          "examples": [
+            "Elles se sont lavé les mains.",
+            "Ils se sont téléphoné hier."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u10.politica",
+          "type": "vocabulary",
+          "title": "Política e instituciones",
+          "explanation": "une élection, un député, le gouvernement, un projet de loi, voter, une manifestation, la laïcité, les droits, la citoyenneté.",
+          "examples": [
+            "Le projet de loi a été voté hier.",
+            "Des milliers de personnes ont manifesté."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u10.analizar-discurso",
+          "type": "communication",
+          "title": "Analizar un discurso o un artículo polémico",
+          "explanation": "L'auteur soutient que, il dénonce, il met en avant, il s'appuie sur, on peut lui reprocher de…",
+          "examples": [
+            "L'auteur soutient que la réforme est injuste.",
+            "On peut lui reprocher de généraliser."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u11",
+      "number": 11,
+      "title": "Educación y registros de lengua",
+      "canDo": [
+        {
+          "text": "Puedo adaptar lo que digo y escribo al registro de la situación.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo escribir textos académicos y profesionales claros y detallados.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u11.registros",
+          "type": "communication",
+          "title": "Registros de lengua",
+          "explanation": "Familiar (bouquin, bosser, j'sais pas, ça), corriente (livre, travailler, je ne sais pas) y cuidado (ouvrage, œuvrer, je l'ignore, cela).",
+          "examples": [
+            "Je bosse demain. / Je travaille demain.",
+            "Cela me paraît pertinent."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u11.escritos-academicos",
+          "type": "communication",
+          "title": "Escritos académicos y profesionales",
+          "explanation": "Informe, acta, síntesis: frases impersonales y nominales, conectores, nous de modestia, nada de familiaridades.",
+          "examples": [
+            "Nous avons constaté une baisse des inscriptions.",
+            "Il convient de souligner que…"
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u11.educacion-b2",
+          "type": "vocabulary",
+          "title": "Sistema educativo",
+          "explanation": "l'enseignement supérieur, une grande école, le baccalauréat, un concours, l'échec scolaire, l'orientation, les frais d'inscription.",
+          "examples": [
+            "Elle prépare un concours d'entrée.",
+            "L'échec scolaire touche surtout les plus pauvres."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b2.u12",
+      "number": 12,
+      "title": "Consumo, economía y conclusiones",
+      "canDo": [
+        {
+          "text": "Puedo hacer una reclamación por teléfono o por escrito y negociar una solución.",
+          "sourceId": "cefr-cv-2020"
+        },
+        {
+          "text": "Puedo concluir una argumentación.",
+          "sourceId": "cefr-cv-2020"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "fr-b2.u12.restriccion",
+          "type": "grammar",
+          "title": "Restricción y excepción",
+          "explanation": "sauf, excepté, hormis, sauf si + indicativo, à moins de + infinitivo, à moins que + subjuntivo.",
+          "examples": [
+            "Je viendrai, sauf s'il pleut.",
+            "Tout le monde est venu, excepté Paul."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u12.concluir",
+          "type": "communication",
+          "title": "Concluir",
+          "explanation": "De toute façon, quoi qu'il en soit, en somme, après tout, tout compte fait, en fin de compte.",
+          "examples": [
+            "Quoi qu'il en soit, la décision est prise.",
+            "Tout compte fait, je préfère rester."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u12.reclamacion",
+          "type": "communication",
+          "title": "Reclamar y negociar",
+          "explanation": "Je me vois dans l'obligation de…, je vous serais reconnaissant de…, à défaut de…, je souhaiterais obtenir un dédommagement.",
+          "examples": [
+            "Je vous serais reconnaissant de me rembourser.",
+            "À défaut de réponse, je saisirai le service client."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        },
+        {
+          "id": "fr-b2.u12.economia",
+          "type": "vocabulary",
+          "title": "Consumo y economía",
+          "explanation": "le pouvoir d'achat, l'inflation, un crédit, un remboursement, une facture, un devis, les soldes, une arnaque.",
+          "examples": [
+            "L'inflation réduit le pouvoir d'achat.",
+            "Demandez un devis avant les travaux."
+          ],
+          "sourceIds": [
+            "eaquals-ciep-2015"
+          ]
+        }
+      ]
+    }
+  ]
+}

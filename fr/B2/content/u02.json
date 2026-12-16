@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u02",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-001",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Tu ___",
+      "hint": "devoir · conditionnel passé",
+      "options": [
+        "auraient dû",
+        "auriez dû",
+        "aurais dû"
+      ],
+      "answer": "aurais dû",
+      "why": "conditionnel passé de devoir: j'aurais dû, tu aurais dû, il aurait dû, nous aurions dû, vous auriez dû, ils auraient dû.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-002",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Nous ___",
+      "hint": "devoir · conditionnel passé",
+      "options": [
+        "auriez dû",
+        "aurais dû",
+        "aurions dû"
+      ],
+      "answer": "aurions dû",
+      "why": "conditionnel passé de devoir: j'aurais dû, tu aurais dû, il aurait dû, nous aurions dû, vous auriez dû, ils auraient dû.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-003",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Vous ___",
+      "hint": "devoir · conditionnel passé",
+      "options": [
+        "aurais dû",
+        "aurions dû",
+        "auriez dû"
+      ],
+      "answer": "auriez dû",
+      "why": "conditionnel passé de devoir: j'aurais dû, tu aurais dû, il aurait dû, nous aurions dû, vous auriez dû, ils auraient dû.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-004",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Ils ___",
+      "hint": "devoir · conditionnel passé",
+      "options": [
+        "auraient dû",
+        "aurions dû",
+        "aurait dû"
+      ],
+      "answer": "auraient dû",
+      "why": "conditionnel passé de devoir: j'aurais dû, tu aurais dû, il aurait dû, nous aurions dû, vous auriez dû, ils auraient dû.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-005",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "J'___",
+      "hint": "pouvoir · conditionnel passé",
+      "options": [
+        "aurait pu",
+        "auraient pu",
+        "aurais pu"
+      ],
+      "answer": "aurais pu",
+      "why": "conditionnel passé de pouvoir: j'aurais pu, tu aurais pu, il aurait pu, nous aurions pu, vous auriez pu, ils auraient pu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-006",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Il ___",
+      "hint": "pouvoir · conditionnel passé",
+      "options": [
+        "aurait pu",
+        "aurais pu",
+        "auraient pu"
+      ],
+      "answer": "aurait pu",
+      "why": "conditionnel passé de pouvoir: j'aurais pu, tu aurais pu, il aurait pu, nous aurions pu, vous auriez pu, ils auraient pu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-007",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Vous ___",
+      "hint": "pouvoir · conditionnel passé",
+      "options": [
+        "auriez pu",
+        "aurait pu",
+        "aurions pu"
+      ],
+      "answer": "auriez pu",
+      "why": "conditionnel passé de pouvoir: j'aurais pu, tu aurais pu, il aurait pu, nous aurions pu, vous auriez pu, ils auraient pu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-008",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Elles ___",
+      "hint": "pouvoir · conditionnel passé",
+      "options": [
+        "auraient pu",
+        "aurait pu",
+        "auriez pu"
+      ],
+      "answer": "auraient pu",
+      "why": "conditionnel passé de pouvoir: j'aurais pu, tu aurais pu, il aurait pu, nous aurions pu, vous auriez pu, ils auraient pu.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-009",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Tu ___",
+      "hint": "venir · conditionnel passé",
+      "options": [
+        "serait venu",
+        "seriez venus",
+        "serais venu"
+      ],
+      "answer": "serais venu",
+      "why": "conditionnel passé de venir: je serais venu, tu serais venu, il serait venu, nous serions venus, vous seriez venus, ils seraient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-010",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Nous ___",
+      "hint": "venir · conditionnel passé",
+      "options": [
+        "seraient venus",
+        "seriez venus",
+        "serions venus"
+      ],
+      "answer": "serions venus",
+      "why": "conditionnel passé de venir: je serais venu, tu serais venu, il serait venu, nous serions venus, vous seriez venus, ils seraient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-011",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Vous ___",
+      "hint": "venir · conditionnel passé",
+      "options": [
+        "serait venu",
+        "seriez venus",
+        "seraient venus"
+      ],
+      "answer": "seriez venus",
+      "why": "conditionnel passé de venir: je serais venu, tu serais venu, il serait venu, nous serions venus, vous seriez venus, ils seraient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-012",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Ils ___",
+      "hint": "venir · conditionnel passé",
+      "options": [
+        "seriez venus",
+        "seraient venus",
+        "serions venus"
+      ],
+      "answer": "seraient venus",
+      "why": "conditionnel passé de venir: je serais venu, tu serais venu, il serait venu, nous serions venus, vous seriez venus, ils seraient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-013",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Tu ___",
+      "hint": "aimer · conditionnel passé",
+      "options": [
+        "aurais aimé",
+        "auriez aimé",
+        "auraient aimé"
+      ],
+      "answer": "aurais aimé",
+      "why": "conditionnel passé de aimer: j'aurais aimé, tu aurais aimé, il aurait aimé, nous aurions aimé, vous auriez aimé, ils auraient aimé.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-014",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Nous ___",
+      "hint": "aimer · conditionnel passé",
+      "options": [
+        "auraient aimé",
+        "aurions aimé",
+        "auriez aimé"
+      ],
+      "answer": "aurions aimé",
+      "why": "conditionnel passé de aimer: j'aurais aimé, tu aurais aimé, il aurait aimé, nous aurions aimé, vous auriez aimé, ils auraient aimé.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-015",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Vous ___",
+      "hint": "aimer · conditionnel passé",
+      "options": [
+        "aurait aimé",
+        "auraient aimé",
+        "auriez aimé"
+      ],
+      "answer": "auriez aimé",
+      "why": "conditionnel passé de aimer: j'aurais aimé, tu aurais aimé, il aurait aimé, nous aurions aimé, vous auriez aimé, ils auraient aimé.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-016",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Ils ___",
+      "hint": "aimer · conditionnel passé",
+      "options": [
+        "auraient aimé",
+        "aurions aimé",
+        "auriez aimé"
+      ],
+      "answer": "auraient aimé",
+      "why": "conditionnel passé de aimer: j'aurais aimé, tu aurais aimé, il aurait aimé, nous aurions aimé, vous auriez aimé, ils auraient aimé.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-017",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Je ___",
+      "hint": "rester · conditionnel passé",
+      "options": [
+        "serions restés",
+        "seraient restés",
+        "serais resté"
+      ],
+      "answer": "serais resté",
+      "why": "conditionnel passé de rester: je serais resté, tu serais resté, il serait resté, nous serions restés, vous seriez restés, ils seraient restés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-018",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Elle ___",
+      "hint": "rester · conditionnel passé",
+      "options": [
+        "seriez restés",
+        "serait resté",
+        "serions restés"
+      ],
+      "answer": "serait resté",
+      "why": "conditionnel passé de rester: je serais resté, tu serais resté, il serait resté, nous serions restés, vous seriez restés, ils seraient restés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-019",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Vous ___",
+      "hint": "rester · conditionnel passé",
+      "options": [
+        "serais resté",
+        "serait resté",
+        "seriez restés"
+      ],
+      "answer": "seriez restés",
+      "why": "conditionnel passé de rester: je serais resté, tu serais resté, il serait resté, nous serions restés, vous seriez restés, ils seraient restés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-020",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Ils ___",
+      "hint": "rester · conditionnel passé",
+      "options": [
+        "seraient restés",
+        "seriez restés",
+        "serions restés"
+      ],
+      "answer": "seraient restés",
+      "why": "conditionnel passé de rester: je serais resté, tu serais resté, il serait resté, nous serions restés, vous seriez restés, ils seraient restés.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-021",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "J'___",
+      "hint": "savoir · conditionnel passé",
+      "options": [
+        "aurais su",
+        "auriez su",
+        "auraient su"
+      ],
+      "answer": "aurais su",
+      "why": "conditionnel passé de savoir: j'aurais su, tu aurais su, il aurait su, nous aurions su, vous auriez su, ils auraient su.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-022",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Tu ___",
+      "hint": "savoir · conditionnel passé",
+      "options": [
+        "aurait su",
+        "aurais su",
+        "aurions su"
+      ],
+      "answer": "aurais su",
+      "why": "conditionnel passé de savoir: j'aurais su, tu aurais su, il aurait su, nous aurions su, vous auriez su, ils auraient su.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-023",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Vous ___",
+      "hint": "savoir · conditionnel passé",
+      "options": [
+        "aurait su",
+        "auriez su",
+        "aurais su"
+      ],
+      "answer": "auriez su",
+      "why": "conditionnel passé de savoir: j'aurais su, tu aurais su, il aurait su, nous aurions su, vous auriez su, ils auraient su.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.conditionnel-passe.g-conjugue-024",
+      "conceptId": "fr-b2.u02.conditionnel-passe",
+      "prompt": "Elles ___",
+      "hint": "savoir · conditionnel passé",
+      "options": [
+        "aurait su",
+        "auraient su",
+        "aurions su"
+      ],
+      "answer": "auraient su",
+      "why": "conditionnel passé de savoir: j'aurais su, tu aurais su, il aurait su, nous aurions su, vous auriez su, ils auraient su.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-001",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si j'avais su, je ___ venu.",
+      "options": [
+        "serais",
+        "serai",
+        "suis"
+      ],
+      "answer": "serais",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-002",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si tu ___ plus tôt, tu aurais vu le début.",
+      "options": [
+        "étais arrivé",
+        "arrivais",
+        "serais arrivé"
+      ],
+      "answer": "étais arrivé",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-003",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si nous avions gagné, nous ___ fêté ça.",
+      "options": [
+        "aurions",
+        "avions",
+        "aurons"
+      ],
+      "answer": "aurions",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-004",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "S'il avait plu, le match ___ annulé.",
+      "options": [
+        "aurait été",
+        "avait été",
+        "serait"
+      ],
+      "answer": "aurait été",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-005",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si j'avais le temps, je ___ plus.",
+      "options": [
+        "lirais",
+        "lirai",
+        "aurais lu"
+      ],
+      "answer": "lirais",
+      "why": "Si + imparfait → conditionnel présent.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-006",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si tu viens, je te ___ la ville.",
+      "options": [
+        "montrerai",
+        "montrerais",
+        "aurais montré"
+      ],
+      "answer": "montrerai",
+      "why": "Si + présent → futur o présent.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-007",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si elle ___ ce poste, elle serait ravie.",
+      "options": [
+        "obtenait",
+        "obtiendrait",
+        "obtient"
+      ],
+      "answer": "obtenait",
+      "why": "Si + imparfait → conditionnel présent.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-008",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si vous ___ mon conseil, vous n'auriez pas eu ce problème.",
+      "options": [
+        "aviez suivi",
+        "suiviez",
+        "auriez suivi"
+      ],
+      "answer": "aviez suivi",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-009",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si je n'avais pas raté le train, je ___ là depuis une heure.",
+      "options": [
+        "serais",
+        "suis",
+        "étais"
+      ],
+      "answer": "serais",
+      "why": "Si + plus-que-parfait → conditionnel présent cuando la consecuencia es en el presente.",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-010",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "S'ils étaient partis à l'heure, ils ne ___ pas en retard.",
+      "options": [
+        "seraient",
+        "seront",
+        "étaient"
+      ],
+      "answer": "seraient",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-011",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si on ___ le bus, on serait déjà arrivés.",
+      "options": [
+        "avait pris",
+        "prenait",
+        "aurait pris"
+      ],
+      "answer": "avait pris",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    },
+    {
+      "id": "fr-b2.u02.hipotesis-irreal.g-hipotesis-012",
+      "conceptId": "fr-b2.u02.hipotesis-irreal",
+      "prompt": "Si tu m'avais prévenu, je t'___ attendu.",
+      "options": [
+        "aurais",
+        "aurai",
+        "avais"
+      ],
+      "answer": "aurais",
+      "why": "Si + plus-que-parfait → conditionnel passé (hipótesis no realizada en el pasado).",
+      "game": "hipotesis"
+    }
+  ]
+}

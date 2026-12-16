@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u04",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u04.conectores-aditivos.g-conectores-001",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "prompt": "Ce projet est cher ; ___, il est inutile.",
+      "options": [
+        "de plus",
+        "pourtant",
+        "donc"
+      ],
+      "answer": "de plus",
+      "why": "Añadir: de plus.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.g-conectores-002",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "prompt": "___ c'est cher, mais encore c'est inutile.",
+      "options": [
+        "Non seulement",
+        "Bien que",
+        "Puisque"
+      ],
+      "answer": "Non seulement",
+      "why": "Non seulement… mais encore.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.g-conectores-001",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "prompt": "J'ai ___ chercher, je ne trouve pas mes clés.",
+      "options": [
+        "beau",
+        "bien",
+        "tant"
+      ],
+      "answer": "beau",
+      "why": "Avoir beau + infinitivo: por mucho que.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.g-conectores-002",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "prompt": "___, c'est difficile, mais ce n'est pas impossible.",
+      "options": [
+        "Certes",
+        "Donc",
+        "D'ailleurs"
+      ],
+      "answer": "Certes",
+      "why": "Certes… mais: concesión.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u04.conectores-aditivos.g-conectores-003",
+      "conceptId": "fr-b2.u04.conectores-aditivos",
+      "prompt": "Il est compétent ; ___, tout le monde le dit.",
+      "options": [
+        "d'ailleurs",
+        "pourtant",
+        "sinon"
+      ],
+      "answer": "d'ailleurs",
+      "why": "D'ailleurs aporta un argumento de apoyo.",
+      "game": "conectores"
+    },
+    {
+      "id": "fr-b2.u04.concesion-b2.g-conectores-003",
+      "conceptId": "fr-b2.u04.concesion-b2",
+      "prompt": "___ il soit riche, il vit simplement.",
+      "options": [
+        "Quoiqu'",
+        "Puisqu'",
+        "Parce qu'"
+      ],
+      "answer": "Quoiqu'",
+      "why": "Quoique + subjuntivo: concesión.",
+      "game": "conectores"
+    }
+  ]
+}

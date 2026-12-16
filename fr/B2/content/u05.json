@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-b2.u05",
+  "version": 1,
+  "games": [
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-001",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que j'___",
+      "hint": "réussir · subjonctif passé",
+      "options": [
+        "aies réussi",
+        "aie réussi",
+        "ayons réussi"
+      ],
+      "answer": "aie réussi",
+      "why": "subjonctif passé de réussir: j'aie réussi, tu aies réussi, il ait réussi, nous ayons réussi, vous ayez réussi, ils aient réussi.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-002",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content qu'elle ___",
+      "hint": "réussir · subjonctif passé",
+      "options": [
+        "ait réussi",
+        "aies réussi",
+        "aient réussi"
+      ],
+      "answer": "ait réussi",
+      "why": "subjonctif passé de réussir: j'aie réussi, tu aies réussi, il ait réussi, nous ayons réussi, vous ayez réussi, ils aient réussi.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-003",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que nous ___",
+      "hint": "réussir · subjonctif passé",
+      "options": [
+        "ayons réussi",
+        "ayez réussi",
+        "aient réussi"
+      ],
+      "answer": "ayons réussi",
+      "why": "subjonctif passé de réussir: j'aie réussi, tu aies réussi, il ait réussi, nous ayons réussi, vous ayez réussi, ils aient réussi.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-004",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que vous ___",
+      "hint": "réussir · subjonctif passé",
+      "options": [
+        "ayez réussi",
+        "ait réussi",
+        "aient réussi"
+      ],
+      "answer": "ayez réussi",
+      "why": "subjonctif passé de réussir: j'aie réussi, tu aies réussi, il ait réussi, nous ayons réussi, vous ayez réussi, ils aient réussi.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-005",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que tu ___",
+      "hint": "partir · subjonctif passé",
+      "options": [
+        "soient partis",
+        "soit parti",
+        "sois parti"
+      ],
+      "answer": "sois parti",
+      "why": "subjonctif passé de partir: je sois parti, tu sois parti, il soit parti, nous soyons partis, vous soyez partis, ils soient partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-006",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que nous ___",
+      "hint": "partir · subjonctif passé",
+      "options": [
+        "soyons partis",
+        "soit parti",
+        "soient partis"
+      ],
+      "answer": "soyons partis",
+      "why": "subjonctif passé de partir: je sois parti, tu sois parti, il soit parti, nous soyons partis, vous soyez partis, ils soient partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-007",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que vous ___",
+      "hint": "partir · subjonctif passé",
+      "options": [
+        "soyez partis",
+        "soient partis",
+        "soyons partis"
+      ],
+      "answer": "soyez partis",
+      "why": "subjonctif passé de partir: je sois parti, tu sois parti, il soit parti, nous soyons partis, vous soyez partis, ils soient partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-008",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content qu'ils ___",
+      "hint": "partir · subjonctif passé",
+      "options": [
+        "soient partis",
+        "soyons partis",
+        "soyez partis"
+      ],
+      "answer": "soient partis",
+      "why": "subjonctif passé de partir: je sois parti, tu sois parti, il soit parti, nous soyons partis, vous soyez partis, ils soient partis.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-009",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que tu ___",
+      "hint": "comprendre · subjonctif passé",
+      "options": [
+        "aient compris",
+        "aies compris",
+        "ayons compris"
+      ],
+      "answer": "aies compris",
+      "why": "subjonctif passé de comprendre: j'aie compris, tu aies compris, il ait compris, nous ayons compris, vous ayez compris, ils aient compris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-010",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content qu'on ___",
+      "hint": "comprendre · subjonctif passé",
+      "options": [
+        "ayons compris",
+        "ait compris",
+        "aient compris"
+      ],
+      "answer": "ait compris",
+      "why": "subjonctif passé de comprendre: j'aie compris, tu aies compris, il ait compris, nous ayons compris, vous ayez compris, ils aient compris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-011",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que nous ___",
+      "hint": "comprendre · subjonctif passé",
+      "options": [
+        "aies compris",
+        "ayons compris",
+        "ait compris"
+      ],
+      "answer": "ayons compris",
+      "why": "subjonctif passé de comprendre: j'aie compris, tu aies compris, il ait compris, nous ayons compris, vous ayez compris, ils aient compris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-012",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que vous ___",
+      "hint": "comprendre · subjonctif passé",
+      "options": [
+        "ayons compris",
+        "aies compris",
+        "ayez compris"
+      ],
+      "answer": "ayez compris",
+      "why": "subjonctif passé de comprendre: j'aie compris, tu aies compris, il ait compris, nous ayons compris, vous ayez compris, ils aient compris.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-013",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que tu ___",
+      "hint": "venir · subjonctif passé",
+      "options": [
+        "soit venu",
+        "sois venu",
+        "soyons venus"
+      ],
+      "answer": "sois venu",
+      "why": "subjonctif passé de venir: je sois venu, tu sois venu, il soit venu, nous soyons venus, vous soyez venus, ils soient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-014",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que nous ___",
+      "hint": "venir · subjonctif passé",
+      "options": [
+        "sois venu",
+        "soyons venus",
+        "soyez venus"
+      ],
+      "answer": "soyons venus",
+      "why": "subjonctif passé de venir: je sois venu, tu sois venu, il soit venu, nous soyons venus, vous soyez venus, ils soient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-015",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que vous ___",
+      "hint": "venir · subjonctif passé",
+      "options": [
+        "soyons venus",
+        "soyez venus",
+        "soit venu"
+      ],
+      "answer": "soyez venus",
+      "why": "subjonctif passé de venir: je sois venu, tu sois venu, il soit venu, nous soyons venus, vous soyez venus, ils soient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-016",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content qu'elles ___",
+      "hint": "venir · subjonctif passé",
+      "options": [
+        "soient venus",
+        "sois venu",
+        "soyons venus"
+      ],
+      "answer": "soient venus",
+      "why": "subjonctif passé de venir: je sois venu, tu sois venu, il soit venu, nous soyons venus, vous soyez venus, ils soient venus.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-017",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que j'___",
+      "hint": "finir · subjonctif passé",
+      "options": [
+        "aie fini",
+        "ait fini",
+        "aies fini"
+      ],
+      "answer": "aie fini",
+      "why": "subjonctif passé de finir: j'aie fini, tu aies fini, il ait fini, nous ayons fini, vous ayez fini, ils aient fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-018",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que tu ___",
+      "hint": "finir · subjonctif passé",
+      "options": [
+        "aies fini",
+        "aie fini",
+        "ait fini"
+      ],
+      "answer": "aies fini",
+      "why": "subjonctif passé de finir: j'aie fini, tu aies fini, il ait fini, nous ayons fini, vous ayez fini, ils aient fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-019",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que nous ___",
+      "hint": "finir · subjonctif passé",
+      "options": [
+        "ayez fini",
+        "aient fini",
+        "ayons fini"
+      ],
+      "answer": "ayons fini",
+      "why": "subjonctif passé de finir: j'aie fini, tu aies fini, il ait fini, nous ayons fini, vous ayez fini, ils aient fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-020",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content qu'ils ___",
+      "hint": "finir · subjonctif passé",
+      "options": [
+        "ayez fini",
+        "aient fini",
+        "ayons fini"
+      ],
+      "answer": "aient fini",
+      "why": "subjonctif passé de finir: j'aie fini, tu aies fini, il ait fini, nous ayons fini, vous ayez fini, ils aient fini.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-021",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que j'___",
+      "hint": "oublier · subjonctif passé",
+      "options": [
+        "aient oublié",
+        "ayons oublié",
+        "aie oublié"
+      ],
+      "answer": "aie oublié",
+      "why": "subjonctif passé de oublier: j'aie oublié, tu aies oublié, il ait oublié, nous ayons oublié, vous ayez oublié, ils aient oublié.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-022",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que tu ___",
+      "hint": "oublier · subjonctif passé",
+      "options": [
+        "aies oublié",
+        "aie oublié",
+        "ayez oublié"
+      ],
+      "answer": "aies oublié",
+      "why": "subjonctif passé de oublier: j'aie oublié, tu aies oublié, il ait oublié, nous ayons oublié, vous ayez oublié, ils aient oublié.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-023",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content que vous ___",
+      "hint": "oublier · subjonctif passé",
+      "options": [
+        "aie oublié",
+        "aies oublié",
+        "ayez oublié"
+      ],
+      "answer": "ayez oublié",
+      "why": "subjonctif passé de oublier: j'aie oublié, tu aies oublié, il ait oublié, nous ayons oublié, vous ayez oublié, ils aient oublié.",
+      "game": "conjugue"
+    },
+    {
+      "id": "fr-b2.u05.subjuntivo-pasado.g-conjugue-024",
+      "conceptId": "fr-b2.u05.subjuntivo-pasado",
+      "prompt": "Je suis content qu'ils ___",
+      "hint": "oublier · subjonctif passé",
+      "options": [
+        "ayez oublié",
+        "ait oublié",
+        "aient oublié"
+      ],
+      "answer": "aient oublié",
+      "why": "subjonctif passé de oublier: j'aie oublié, tu aies oublié, il ait oublié, nous ayons oublié, vous ayez oublié, ils aient oublié.",
+      "game": "conjugue"
+    }
+  ]
+}
