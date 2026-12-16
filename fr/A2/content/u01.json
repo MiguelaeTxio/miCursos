@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u01",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-a2.u01.presente-etre-avoir.e001",
@@ -6358,6 +6358,580 @@
       "answer": "mangent",
       "why": "manger: je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent.",
       "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-001",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ père",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mon",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-002",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ mère",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "sa",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-003",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ frère",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "son",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-004",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ sœur",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "ma",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-005",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ fils",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "ton",
+      "why": "El posesivo concuerda con lo poseído: ton, ta, tes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-006",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ fille",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "sa",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-007",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ oncle",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "ton",
+      "why": "El posesivo concuerda con lo poseído: ton, ta, tes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-008",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ tante",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "sa",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-009",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ cousin",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "son",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-010",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ cousine",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "ma",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-011",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ ami",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "son",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-012",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ amie",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mon",
+      "why": "amie es femenino pero empieza por vocal: mon amie.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-013",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ école",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "ton",
+      "why": "école es femenino pero empieza por vocal: ton école.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-014",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ adresse",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "ton",
+      "why": "adresse es femenino pero empieza por vocal: ton adresse.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-015",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ voiture",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "sa",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-016",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ livre",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mon",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-017",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ maison",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "ma",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-018",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ chien",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "son",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-019",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ chat",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "ton",
+      "why": "El posesivo concuerda con lo poseído: ton, ta, tes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-020",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ téléphone",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "son",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-021",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ parents",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "ses",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-022",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ enfants",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "tes",
+      "why": "El posesivo concuerda con lo poseído: ton, ta, tes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-023",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ amis",
+      "hint": "tu",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "tes",
+      "why": "El posesivo concuerda con lo poseído: ton, ta, tes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-024",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ grands-parents",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "ses",
+      "why": "El posesivo concuerda con lo poseído: son, sa, ses. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-025",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ clés",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mes",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-026",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ chaussures",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mes",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-027",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ histoire",
+      "hint": "su (de él / de ella)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "son",
+      "why": "histoire es femenino pero empieza por vocal: son histoire.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-028",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ travail",
+      "hint": "mi",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mon",
+      "why": "El posesivo concuerda con lo poseído: mon, ma, mes. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-029",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ travail",
+      "hint": "su (de ellos)",
+      "options": [
+        "leur",
+        "leurs"
+      ],
+      "answer": "leur",
+      "why": "El posesivo concuerda con lo poseído: leur, leurs. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-030",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ maison",
+      "hint": "su (de ellos)",
+      "options": [
+        "leur",
+        "leurs"
+      ],
+      "answer": "leur",
+      "why": "El posesivo concuerda con lo poseído: leur, leurs. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-031",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ école",
+      "hint": "vuestro / de usted",
+      "options": [
+        "votre",
+        "vos"
+      ],
+      "answer": "votre",
+      "why": "El posesivo concuerda con lo poseído: votre, vos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-032",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ grands-parents",
+      "hint": "su (de ellos)",
+      "options": [
+        "leur",
+        "leurs"
+      ],
+      "answer": "leurs",
+      "why": "El posesivo concuerda con lo poseído: leur, leurs. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-033",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ père",
+      "hint": "vuestro / de usted",
+      "options": [
+        "votre",
+        "vos"
+      ],
+      "answer": "votre",
+      "why": "El posesivo concuerda con lo poseído: votre, vos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-034",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ enfants",
+      "hint": "vuestro / de usted",
+      "options": [
+        "votre",
+        "vos"
+      ],
+      "answer": "vos",
+      "why": "El posesivo concuerda con lo poseído: votre, vos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-035",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ frère",
+      "hint": "su (de ellos)",
+      "options": [
+        "leur",
+        "leurs"
+      ],
+      "answer": "leur",
+      "why": "El posesivo concuerda con lo poseído: leur, leurs. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-036",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ fille",
+      "hint": "su (de ellos)",
+      "options": [
+        "leur",
+        "leurs"
+      ],
+      "answer": "leur",
+      "why": "El posesivo concuerda con lo poseído: leur, leurs. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-037",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ chat",
+      "hint": "vuestro / de usted",
+      "options": [
+        "votre",
+        "vos"
+      ],
+      "answer": "votre",
+      "why": "El posesivo concuerda con lo poseído: votre, vos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-038",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ mère",
+      "hint": "nuestro",
+      "options": [
+        "notre",
+        "nos"
+      ],
+      "answer": "notre",
+      "why": "El posesivo concuerda con lo poseído: notre, nos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-039",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ cousine",
+      "hint": "vuestro / de usted",
+      "options": [
+        "votre",
+        "vos"
+      ],
+      "answer": "votre",
+      "why": "El posesivo concuerda con lo poseído: votre, vos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-040",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ clés",
+      "hint": "nuestro",
+      "options": [
+        "notre",
+        "nos"
+      ],
+      "answer": "nos",
+      "why": "El posesivo concuerda con lo poseído: notre, nos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-041",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ cousin",
+      "hint": "nuestro",
+      "options": [
+        "notre",
+        "nos"
+      ],
+      "answer": "notre",
+      "why": "El posesivo concuerda con lo poseído: notre, nos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u01.posesivos.g-determinantes-042",
+      "conceptId": "fr-a2.u01.posesivos",
+      "prompt": "___ tante",
+      "hint": "nuestro",
+      "options": [
+        "notre",
+        "nos"
+      ],
+      "answer": "notre",
+      "why": "El posesivo concuerda con lo poseído: notre, nos. Delante de vocal o h muda se usa la forma masculina aunque sea femenino (mon amie).",
+      "game": "determinantes"
     }
   ]
 }

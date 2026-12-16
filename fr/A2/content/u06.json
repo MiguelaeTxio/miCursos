@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u06",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u06.partitivos.e001",
@@ -4800,6 +4800,456 @@
         "fr-a2.u06.demostrativos"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-001",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ pain",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-002",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ fromage",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-003",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ gâteau",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-004",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ livre",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-005",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ restaurant",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-006",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ magasin",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-007",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ vin",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-008",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ pull",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ce",
+      "why": "Masculino delante de consonante: ce.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-009",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ hôtel",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-010",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ homme",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-011",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ ami",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-012",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ arbre",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-013",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ appartement",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-014",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ enfant",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-015",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ étudiant",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-016",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ ordinateur",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cet",
+      "why": "Masculino delante de vocal o h muda: cet (cet hôtel).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-017",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ tarte",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-018",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ robe",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-019",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ pomme",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-020",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ bouteille",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-021",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ chemise",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-022",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ salade",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-023",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ école",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-024",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ eau",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-025",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ orange",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-026",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ idée",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "cette",
+      "why": "Femenino singular: cette, también delante de vocal (cette école).",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-027",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ pommes",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ces",
+      "why": "Plural, masculino o femenino: ces.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-028",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ chaussures",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ces",
+      "why": "Plural, masculino o femenino: ces.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-029",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ croissants",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ces",
+      "why": "Plural, masculino o femenino: ces.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-030",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ fruits",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ces",
+      "why": "Plural, masculino o femenino: ces.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-031",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ enfants",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ces",
+      "why": "Plural, masculino o femenino: ces.",
+      "game": "determinantes"
+    },
+    {
+      "id": "fr-a2.u06.demostrativos.g-determinantes-032",
+      "conceptId": "fr-a2.u06.demostrativos",
+      "prompt": "___ oranges",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": "ces",
+      "why": "Plural, masculino o femenino: ces.",
+      "game": "determinantes"
     }
   ]
 }
