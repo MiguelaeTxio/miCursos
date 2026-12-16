@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u05",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-c1.u05.implicitos.e001",
@@ -726,6 +726,726 @@
     {
       "id": "fr-c1.u05.implicitos.e011",
       "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Il n'est pas très doué pour la cuisine» quiere decir…",
+      "options": [
+        {
+          "text": "cocina mal",
+          "correct": true
+        },
+        {
+          "text": "cocina muy bien",
+          "why": "Es atenuación."
+        },
+        {
+          "text": "no cocina nunca",
+          "why": "Cocina mal."
+        },
+        {
+          "text": "estudia cocina",
+          "why": "Cocina mal."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e012",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Un plan social» (empresa) es un eufemismo de…",
+      "options": [
+        {
+          "text": "despidos colectivos",
+          "correct": true
+        },
+        {
+          "text": "un plan de ocio",
+          "why": "Son despidos."
+        },
+        {
+          "text": "una fiesta",
+          "why": "Son despidos."
+        },
+        {
+          "text": "una subida de sueldo",
+          "why": "Son despidos."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e013",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Les personnes âgées» frente a «les vieux»:",
+      "options": [
+        {
+          "text": "más respetuoso / más familiar",
+          "correct": true
+        },
+        {
+          "text": "más familiar / más respetuoso",
+          "why": "Al revés."
+        },
+        {
+          "text": "iguales",
+          "why": "Cambia la connotación."
+        },
+        {
+          "text": "los dos ofensivos",
+          "why": "Âgées es respetuoso."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e014",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Elle est un peu forte» (persona) es…",
+      "options": [
+        {
+          "text": "un eufemismo",
+          "correct": true
+        },
+        {
+          "text": "un elogio",
+          "why": "Suaviza."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Suaviza."
+        },
+        {
+          "text": "una ironía",
+          "why": "Suaviza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e015",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Ce n'est pas gagné» significa…",
+      "options": [
+        {
+          "text": "va a ser difícil",
+          "correct": true
+        },
+        {
+          "text": "no se ha ganado dinero",
+          "why": "Es va a ser difícil."
+        },
+        {
+          "text": "está ganado",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "no se juega",
+          "why": "Es va a ser difícil."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e016",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Tu as vu l'heure ?» puede implicar…",
+      "options": [
+        {
+          "text": "que es muy tarde",
+          "correct": true
+        },
+        {
+          "text": "una pregunta sobre el reloj",
+          "why": "Es implícito."
+        },
+        {
+          "text": "que es temprano",
+          "why": "Es tarde."
+        },
+        {
+          "text": "una cita",
+          "why": "Es tarde."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e017",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Je ne dis pas non» significa…",
+      "options": [
+        {
+          "text": "acepto, me apetece",
+          "correct": true
+        },
+        {
+          "text": "me niego",
+          "why": "Es litote: acepto."
+        },
+        {
+          "text": "no digo nada",
+          "why": "Acepta."
+        },
+        {
+          "text": "dudo mucho",
+          "why": "Acepta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e018",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Il a disparu» por «il est mort» es…",
+      "options": [
+        {
+          "text": "un eufemismo",
+          "correct": true
+        },
+        {
+          "text": "una litote",
+          "why": "Suaviza la muerte."
+        },
+        {
+          "text": "una ironía",
+          "why": "Suaviza."
+        },
+        {
+          "text": "una hipérbole",
+          "why": "Suaviza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e019",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "Un sobreentendido es…",
+      "options": [
+        {
+          "text": "lo que se comunica sin decirlo",
+          "correct": true
+        },
+        {
+          "text": "lo que se dice dos veces",
+          "why": "Es implícito."
+        },
+        {
+          "text": "un malentendido",
+          "why": "Es un malentendu."
+        },
+        {
+          "text": "una cita",
+          "why": "Es implícito."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e020",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "choice",
+      "prompt": "«Il manque de tact» significa…",
+      "options": [
+        {
+          "text": "es poco delicado",
+          "correct": true
+        },
+        {
+          "text": "no tiene tacto en los dedos",
+          "why": "Es figurado."
+        },
+        {
+          "text": "es muy amable",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "es tímido",
+          "why": "Es poco delicado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e011",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Merci du cadeau !» dicho con fastidio ante un problema es…",
+      "options": [
+        {
+          "text": "ironía",
+          "correct": true
+        },
+        {
+          "text": "agradecimiento",
+          "why": "Es ironía."
+        },
+        {
+          "text": "alegría",
+          "why": "Es ironía."
+        },
+        {
+          "text": "sorpresa agradable",
+          "why": "Es ironía."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e012",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Il ne manquait plus que ça !» expresa…",
+      "options": [
+        {
+          "text": "exasperación",
+          "correct": true
+        },
+        {
+          "text": "alegría",
+          "why": "Es exasperación."
+        },
+        {
+          "text": "indiferencia",
+          "why": "Es exasperación."
+        },
+        {
+          "text": "curiosidad",
+          "why": "Es exasperación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e013",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Je n'en ai rien à faire» expresa…",
+      "options": [
+        {
+          "text": "desinterés",
+          "correct": true
+        },
+        {
+          "text": "ocupación",
+          "why": "Es desinterés."
+        },
+        {
+          "text": "entusiasmo",
+          "why": "Es desinterés."
+        },
+        {
+          "text": "tristeza",
+          "why": "Es desinterés."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e014",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«C'est du joli !» puede expresar…",
+      "options": [
+        {
+          "text": "reproche irónico",
+          "correct": true
+        },
+        {
+          "text": "admiración",
+          "why": "Es reproche."
+        },
+        {
+          "text": "indiferencia",
+          "why": "Es reproche."
+        },
+        {
+          "text": "miedo",
+          "why": "Es reproche."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e015",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«À quoi bon ?» expresa…",
+      "options": [
+        {
+          "text": "desánimo, inutilidad",
+          "correct": true
+        },
+        {
+          "text": "entusiasmo",
+          "why": "Es desánimo."
+        },
+        {
+          "text": "una pregunta de lugar",
+          "why": "Es desánimo."
+        },
+        {
+          "text": "alegría",
+          "why": "Es desánimo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e016",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Quelle horreur !» expresa…",
+      "options": [
+        {
+          "text": "rechazo fuerte",
+          "correct": true
+        },
+        {
+          "text": "alegría",
+          "why": "Es rechazo."
+        },
+        {
+          "text": "indiferencia",
+          "why": "Es rechazo."
+        },
+        {
+          "text": "duda",
+          "why": "Es rechazo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e017",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Tant mieux !» expresa…",
+      "options": [
+        {
+          "text": "satisfacción",
+          "correct": true
+        },
+        {
+          "text": "decepción",
+          "why": "Es tant pis."
+        },
+        {
+          "text": "enfado",
+          "why": "Es satisfacción."
+        },
+        {
+          "text": "ironía siempre",
+          "why": "Es satisfacción."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e018",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Tant pis !» expresa…",
+      "options": [
+        {
+          "text": "resignación",
+          "correct": true
+        },
+        {
+          "text": "alegría",
+          "why": "Es tant mieux."
+        },
+        {
+          "text": "enfado violento",
+          "why": "Es resignación."
+        },
+        {
+          "text": "sorpresa",
+          "why": "Es resignación."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e019",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«C'est le bouquet !» significa…",
+      "options": [
+        {
+          "text": "¡es el colmo!",
+          "correct": true
+        },
+        {
+          "text": "¡es un ramo!",
+          "why": "Es figurado."
+        },
+        {
+          "text": "¡qué bonito!",
+          "why": "Es el colmo."
+        },
+        {
+          "text": "¡qué suerte!",
+          "why": "Es el colmo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.tono.e020",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "choice",
+      "prompt": "«Ça me fait une belle jambe» significa…",
+      "options": [
+        {
+          "text": "me da igual, no me sirve de nada",
+          "correct": true
+        },
+        {
+          "text": "tengo bonitas piernas",
+          "why": "Es figurado."
+        },
+        {
+          "text": "me alegra mucho",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "me duele la pierna",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e011",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Avoir la tête dans les nuages» significa…",
+      "options": [
+        {
+          "text": "estar en las nubes",
+          "correct": true
+        },
+        {
+          "text": "tener jaqueca",
+          "why": "Es distraído."
+        },
+        {
+          "text": "ser alto",
+          "why": "Es distraído."
+        },
+        {
+          "text": "volar en avión",
+          "why": "Es distraído."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e012",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Couper la poire en deux» significa…",
+      "options": [
+        {
+          "text": "partir la diferencia",
+          "correct": true
+        },
+        {
+          "text": "cortar fruta",
+          "why": "Es figurado."
+        },
+        {
+          "text": "separarse",
+          "why": "Es pactar."
+        },
+        {
+          "text": "pelearse",
+          "why": "Es pactar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e013",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Donner sa langue au chat» significa…",
+      "options": [
+        {
+          "text": "rendirse (en una adivinanza)",
+          "correct": true
+        },
+        {
+          "text": "callarse por miedo",
+          "why": "Es rendirse."
+        },
+        {
+          "text": "hablar mucho",
+          "why": "Es rendirse."
+        },
+        {
+          "text": "dar de comer al gato",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e014",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Être dans de beaux draps» significa…",
+      "options": [
+        {
+          "text": "estar en un buen lío",
+          "correct": true
+        },
+        {
+          "text": "dormir bien",
+          "why": "Es estar en un lío."
+        },
+        {
+          "text": "ser rico",
+          "why": "Es lío."
+        },
+        {
+          "text": "estar limpio",
+          "why": "Es lío."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e015",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Avoir le bras long» significa…",
+      "options": [
+        {
+          "text": "tener influencias",
+          "correct": true
+        },
+        {
+          "text": "ser alto",
+          "why": "Es figurado."
+        },
+        {
+          "text": "ser ladrón",
+          "why": "Es influencias."
+        },
+        {
+          "text": "ser perezoso",
+          "why": "Es influencias."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e016",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Tirer les vers du nez» significa…",
+      "options": [
+        {
+          "text": "sonsacar",
+          "correct": true
+        },
+        {
+          "text": "sonarse",
+          "why": "Es figurado."
+        },
+        {
+          "text": "mentir",
+          "why": "Es sonsacar."
+        },
+        {
+          "text": "pescar",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e017",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Jeter l'éponge» significa…",
+      "options": [
+        {
+          "text": "tirar la toalla",
+          "correct": true
+        },
+        {
+          "text": "limpiar",
+          "why": "Es figurado."
+        },
+        {
+          "text": "enfadarse",
+          "why": "Es rendirse."
+        },
+        {
+          "text": "empezar",
+          "why": "Es rendirse."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e018",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Il pleut des cordes» significa…",
+      "options": [
+        {
+          "text": "llueve a cántaros",
+          "correct": true
+        },
+        {
+          "text": "llueve un poco",
+          "why": "Es mucho."
+        },
+        {
+          "text": "hay cuerdas",
+          "why": "Es figurado."
+        },
+        {
+          "text": "hace viento",
+          "why": "Es lluvia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e019",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Faire la grasse matinée» significa…",
+      "options": [
+        {
+          "text": "levantarse tarde",
+          "correct": true
+        },
+        {
+          "text": "desayunar mucho",
+          "why": "Es dormir hasta tarde."
+        },
+        {
+          "text": "engordar",
+          "why": "Es dormir."
+        },
+        {
+          "text": "madrugar",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e020",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "choice",
+      "prompt": "«Ne pas être dans son assiette» significa…",
+      "options": [
+        {
+          "text": "no encontrarse bien",
+          "correct": true
+        },
+        {
+          "text": "no tener hambre",
+          "why": "Es no estar bien."
+        },
+        {
+          "text": "estar sentado",
+          "why": "Es figurado."
+        },
+        {
+          "text": "estar de viaje",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e021",
+      "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "La ___ (atenuación que dice más): «pas mal».",
       "answers": [
@@ -734,7 +1454,7 @@
       "explanation": "La litote."
     },
     {
-      "id": "fr-c1.u05.implicitos.e012",
+      "id": "fr-c1.u05.implicitos.e022",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "L'___ suaviza: «il nous a quittés».",
@@ -744,7 +1464,7 @@
       "explanation": "L'euphémisme."
     },
     {
-      "id": "fr-c1.u05.implicitos.e013",
+      "id": "fr-c1.u05.implicitos.e023",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "Ce n'est pas ___ du tout !",
@@ -754,7 +1474,7 @@
       "explanation": "Pas mal du tout."
     },
     {
-      "id": "fr-c1.u05.implicitos.e014",
+      "id": "fr-c1.u05.implicitos.e024",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "Il nous a ___ (dejado = murió).",
@@ -764,7 +1484,7 @@
       "explanation": "Il nous a quittés."
     },
     {
-      "id": "fr-c1.u05.implicitos.e015",
+      "id": "fr-c1.u05.implicitos.e025",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "Lo no dicho: l'___.",
@@ -774,7 +1494,7 @@
       "explanation": "L'implicite."
     },
     {
-      "id": "fr-c1.u05.implicitos.e016",
+      "id": "fr-c1.u05.implicitos.e026",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "La ___ (connotación) d'un mot.",
@@ -784,7 +1504,7 @@
       "explanation": "La connotation."
     },
     {
-      "id": "fr-c1.u05.implicitos.e017",
+      "id": "fr-c1.u05.implicitos.e027",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "«Mince» o «___» (flaco, negativo).",
@@ -794,7 +1514,7 @@
       "explanation": "Maigre."
     },
     {
-      "id": "fr-c1.u05.implicitos.e018",
+      "id": "fr-c1.u05.implicitos.e028",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "Un demandeur d'___ (parado).",
@@ -804,7 +1524,7 @@
       "explanation": "Demandeur d'emploi."
     },
     {
-      "id": "fr-c1.u05.implicitos.e019",
+      "id": "fr-c1.u05.implicitos.e029",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "Sous-___ (sobreentender).",
@@ -814,7 +1534,7 @@
       "explanation": "Sous-entendre."
     },
     {
-      "id": "fr-c1.u05.implicitos.e020",
+      "id": "fr-c1.u05.implicitos.e030",
       "conceptId": "fr-c1.u05.implicitos",
       "type": "gap",
       "prompt": "Il ___ (insinúa) que je mens.",
@@ -824,7 +1544,7 @@
       "explanation": "Insinuer."
     },
     {
-      "id": "fr-c1.u05.tono.e011",
+      "id": "fr-c1.u05.tono.e021",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Bravo, c'est vraiment ___ ! (irónico)",
@@ -834,7 +1554,7 @@
       "explanation": "Réussi."
     },
     {
-      "id": "fr-c1.u05.tono.e012",
+      "id": "fr-c1.u05.tono.e022",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Ça commence à bien ___ !",
@@ -844,7 +1564,7 @@
       "explanation": "Ça commence à bien faire."
     },
     {
-      "id": "fr-c1.u05.tono.e013",
+      "id": "fr-c1.u05.tono.e023",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Ça ___ maintenant !",
@@ -854,7 +1574,7 @@
       "explanation": "Ça suffit."
     },
     {
-      "id": "fr-c1.u05.tono.e014",
+      "id": "fr-c1.u05.tono.e024",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "J'en ai ___ ! (estoy harto)",
@@ -864,7 +1584,7 @@
       "explanation": "J'en ai marre."
     },
     {
-      "id": "fr-c1.u05.tono.e015",
+      "id": "fr-c1.u05.tono.e025",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "C'est le ___ ! (el colmo)",
@@ -874,7 +1594,7 @@
       "explanation": "Le comble."
     },
     {
-      "id": "fr-c1.u05.tono.e016",
+      "id": "fr-c1.u05.tono.e026",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "L'___ (ironía).",
@@ -884,7 +1604,7 @@
       "explanation": "L'ironie."
     },
     {
-      "id": "fr-c1.u05.tono.e017",
+      "id": "fr-c1.u05.tono.e027",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Le ___ (cinismo).",
@@ -894,7 +1614,7 @@
       "explanation": "Le cynisme."
     },
     {
-      "id": "fr-c1.u05.tono.e018",
+      "id": "fr-c1.u05.tono.e028",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Je ne suis pas ___ (descontento).",
@@ -904,7 +1624,7 @@
       "explanation": "Mécontent."
     },
     {
-      "id": "fr-c1.u05.tono.e019",
+      "id": "fr-c1.u05.tono.e029",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Sur un ton ___ (irónico).",
@@ -914,7 +1634,7 @@
       "explanation": "Ironique."
     },
     {
-      "id": "fr-c1.u05.tono.e020",
+      "id": "fr-c1.u05.tono.e030",
       "conceptId": "fr-c1.u05.tono",
       "type": "gap",
       "prompt": "Quel ___ ! (¡qué rollo!)",
@@ -924,7 +1644,7 @@
       "explanation": "Quel ennui."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e011",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e021",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Poser un ___ (plantón).",
@@ -934,7 +1654,7 @@
       "explanation": "Poser un lapin."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e012",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e022",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Avoir le ___ (estar depre).",
@@ -944,7 +1664,7 @@
       "explanation": "Avoir le cafard."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e013",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e023",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Coûter les yeux de la ___.",
@@ -954,7 +1674,7 @@
       "explanation": "Les yeux de la tête."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e014",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e024",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Mettre les pieds dans le ___.",
@@ -964,7 +1684,7 @@
       "explanation": "Dans le plat."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e015",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e025",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Tomber des ___ (atónito).",
@@ -974,7 +1694,7 @@
       "explanation": "Tomber des nues."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e016",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e026",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Avoir du pain sur la ___.",
@@ -984,7 +1704,7 @@
       "explanation": "Sur la planche."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e017",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e027",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Avoir un ___ dans la main (vago).",
@@ -994,7 +1714,7 @@
       "explanation": "Un poil dans la main."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e018",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e028",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Casser les ___ (fastidiar).",
@@ -1004,7 +1724,7 @@
       "explanation": "Casser les pieds."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e019",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e029",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Prendre la ___ (enfadarse).",
@@ -1014,7 +1734,7 @@
       "explanation": "Prendre la mouche."
     },
     {
-      "id": "fr-c1.u05.expresiones-idiomaticas.e020",
+      "id": "fr-c1.u05.expresiones-idiomaticas.e030",
       "conceptId": "fr-c1.u05.expresiones-idiomaticas",
       "type": "gap",
       "prompt": "Raconter des ___ (mentiras).",
@@ -1022,6 +1742,306 @@
         "salades"
       ],
       "explanation": "Raconter des salades."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e031",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Il n'est pas très ___ (dotado) pour la cuisine.",
+      "answers": [
+        "doué"
+      ],
+      "explanation": "Doué."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e032",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Un plan ___ (despidos, eufemismo).",
+      "answers": [
+        "social"
+      ],
+      "explanation": "Plan social."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e033",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Les personnes ___ (mayores).",
+      "answers": [
+        "âgées"
+      ],
+      "explanation": "Âgées."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e034",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Ce n'est pas ___ (va a costar).",
+      "answers": [
+        "gagné"
+      ],
+      "explanation": "Pas gagné."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e035",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Je ne dis pas ___ (acepto, litote).",
+      "answers": [
+        "non"
+      ],
+      "explanation": "Je ne dis pas non."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e036",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Un ___ (sobreentendido).",
+      "answers": [
+        "sous-entendu"
+      ],
+      "explanation": "Un sous-entendu."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e037",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Il manque de ___ (tacto).",
+      "answers": [
+        "tact"
+      ],
+      "explanation": "Tact."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e038",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Un ___ (malentendido).",
+      "answers": [
+        "malentendu"
+      ],
+      "explanation": "Malentendu."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e039",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Il l'a dit à ___-mot (a medias).",
+      "answers": [
+        "demi"
+      ],
+      "explanation": "À demi-mot."
+    },
+    {
+      "id": "fr-c1.u05.implicitos.e040",
+      "conceptId": "fr-c1.u05.implicitos",
+      "type": "gap",
+      "prompt": "Lire entre les ___ (líneas).",
+      "answers": [
+        "lignes"
+      ],
+      "explanation": "Entre les lignes."
+    },
+    {
+      "id": "fr-c1.u05.tono.e031",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Il ne manquait plus que ___ !",
+      "answers": [
+        "ça"
+      ],
+      "explanation": "Il ne manquait plus que ça."
+    },
+    {
+      "id": "fr-c1.u05.tono.e032",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Je n'en ai rien à ___ (me da igual).",
+      "answers": [
+        "faire"
+      ],
+      "explanation": "Rien à faire."
+    },
+    {
+      "id": "fr-c1.u05.tono.e033",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "C'est du ___ ! (irónico)",
+      "answers": [
+        "joli"
+      ],
+      "explanation": "Du joli."
+    },
+    {
+      "id": "fr-c1.u05.tono.e034",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "À quoi ___ ?",
+      "answers": [
+        "bon"
+      ],
+      "explanation": "À quoi bon."
+    },
+    {
+      "id": "fr-c1.u05.tono.e035",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Quelle ___ ! (qué horror)",
+      "answers": [
+        "horreur"
+      ],
+      "explanation": "Horreur."
+    },
+    {
+      "id": "fr-c1.u05.tono.e036",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Tant ___ ! (me alegro)",
+      "answers": [
+        "mieux"
+      ],
+      "explanation": "Tant mieux."
+    },
+    {
+      "id": "fr-c1.u05.tono.e037",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Tant ___ ! (qué le vamos a hacer)",
+      "answers": [
+        "pis"
+      ],
+      "explanation": "Tant pis."
+    },
+    {
+      "id": "fr-c1.u05.tono.e038",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "C'est le ___ ! (el colmo) (escríbelo)",
+      "answers": [
+        "bouquet"
+      ],
+      "explanation": "Le bouquet."
+    },
+    {
+      "id": "fr-c1.u05.tono.e039",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Ça me fait une belle ___.",
+      "answers": [
+        "jambe"
+      ],
+      "explanation": "Une belle jambe."
+    },
+    {
+      "id": "fr-c1.u05.tono.e040",
+      "conceptId": "fr-c1.u05.tono",
+      "type": "gap",
+      "prompt": "Sur un ton ___ (sarcástico).",
+      "answers": [
+        "sarcastique"
+      ],
+      "explanation": "Sarcastique."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e031",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Avoir la tête dans les ___.",
+      "answers": [
+        "nuages"
+      ],
+      "explanation": "Les nuages."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e032",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Couper la ___ en deux.",
+      "answers": [
+        "poire"
+      ],
+      "explanation": "La poire."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e033",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Donner sa langue au ___.",
+      "answers": [
+        "chat"
+      ],
+      "explanation": "Au chat."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e034",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Être dans de beaux ___.",
+      "answers": [
+        "draps"
+      ],
+      "explanation": "De beaux draps."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e035",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Avoir le bras ___.",
+      "answers": [
+        "long"
+      ],
+      "explanation": "Le bras long."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e036",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Tirer les vers du ___.",
+      "answers": [
+        "nez"
+      ],
+      "explanation": "Du nez."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e037",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Jeter l'___.",
+      "answers": [
+        "éponge"
+      ],
+      "explanation": "L'éponge."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e038",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Il pleut des ___.",
+      "answers": [
+        "cordes"
+      ],
+      "explanation": "Des cordes."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e039",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Faire la grasse ___.",
+      "answers": [
+        "matinée"
+      ],
+      "explanation": "Grasse matinée."
+    },
+    {
+      "id": "fr-c1.u05.expresiones-idiomaticas.e040",
+      "conceptId": "fr-c1.u05.expresiones-idiomaticas",
+      "type": "gap",
+      "prompt": "Ne pas être dans son ___.",
+      "answers": [
+        "assiette"
+      ],
+      "explanation": "Son assiette."
     }
   ],
   "comprehension": [
