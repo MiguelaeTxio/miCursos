@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u05",
-  "version": 3,
+  "version": 4,
   "exercises": [
     {
       "id": "fr-a2.u05.futur-proche.e001",
@@ -4455,6 +4455,244 @@
       "answer": "feront",
       "why": "futur de faire: je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront.",
       "game": "conjugue"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-001",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Je vais partir demain.",
+      "options": [
+        "passé composé",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur proche",
+      "why": "Futur proche: aller en presente + infinitivo.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-002",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Nous allons manger au restaurant.",
+      "options": [
+        "presente",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur proche",
+      "why": "Futur proche: aller en presente + infinitivo.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-003",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Il va pleuvoir.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait",
+        "futur proche"
+      ],
+      "answer": "futur proche",
+      "why": "Futur proche: aller en presente + infinitivo.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-004",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Tu vas voir !",
+      "options": [
+        "passé composé",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur proche",
+      "why": "Futur proche: aller en presente + infinitivo.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-001",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "J'irai à Paris l'année prochaine.",
+      "options": [
+        "presente",
+        "passé composé",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-002",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Elle sera contente.",
+      "options": [
+        "passé composé",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-003",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Nous aurons le temps.",
+      "options": [
+        "presente",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-004",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Ils feront la fête samedi.",
+      "options": [
+        "presente",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-005",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Vous serez là ce soir ?",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-005",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Je vais à Paris.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait",
+        "futur proche"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-006",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "On va faire du sport.",
+      "options": [
+        "passé composé",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur proche",
+      "why": "Futur proche: aller en presente + infinitivo.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-006",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Il fera beau demain.",
+      "options": [
+        "presente",
+        "passé composé",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-007",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Tu auras ton cadeau.",
+      "options": [
+        "presente",
+        "imparfait",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futuro-simple.g-tiempos-008",
+      "conceptId": "fr-a2.u05.futuro-simple",
+      "prompt": "Je ferai mes devoirs ce soir.",
+      "options": [
+        "presente",
+        "passé composé",
+        "futur proche",
+        "futur simple"
+      ],
+      "answer": "futur simple",
+      "why": "Futur simple: infinitivo (o raíz irregular) + -ai, -as, -a, -ons, -ez, -ont.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-007",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Elle va au cinéma ce soir.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait",
+        "futur simple"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-008",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Je suis allé à Paris.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait",
+        "futur proche"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u05.futur-proche.g-tiempos-009",
+      "conceptId": "fr-a2.u05.futur-proche",
+      "prompt": "Nous allions à Paris.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait",
+        "futur simple"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
     }
   ]
 }

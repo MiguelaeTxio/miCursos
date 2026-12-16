@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u03",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u03.passe-compose-avoir.e001",
@@ -6978,6 +6978,248 @@
         "fr-a2.u03.marcadores-pasado"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-001",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "J'ai mangé une pizza.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-002",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "Je mange une pizza.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-001",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "Elle est partie hier.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-002",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "Nous sommes allés au cinéma.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-003",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "Il regarde la télé.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-004",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "Ils ont fini leurs devoirs.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-005",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "Tu prends le bus.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-006",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "Vous avez vu le film ?",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-003",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "On est arrivés tard.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.g-tiempos-001",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "prompt": "Je me suis levé à sept heures.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-pronominales.g-tiempos-002",
+      "conceptId": "fr-a2.u03.passe-compose-pronominales",
+      "prompt": "Elle se lève tôt.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.g-tiempos-001",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "prompt": "Il a plu toute la journée.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-007",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "Nous parlons français.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-004",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "Je suis né en 1990.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-005",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "Ils vont au travail.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-006",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "Elle est tombée dans la rue.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.g-tiempos-002",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "prompt": "Tu as bu un café ?",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.participios-irregulares.g-tiempos-003",
+      "conceptId": "fr-a2.u03.participios-irregulares",
+      "prompt": "Je bois un café.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-etre.g-tiempos-007",
+      "conceptId": "fr-a2.u03.passe-compose-etre",
+      "prompt": "Il est content.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u03.passe-compose-avoir.g-tiempos-008",
+      "conceptId": "fr-a2.u03.passe-compose-avoir",
+      "prompt": "J'ai faim.",
+      "options": [
+        "presente",
+        "passé composé"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-a2.u04",
-  "version": 1,
+  "version": 2,
   "exercises": [
     {
       "id": "fr-a2.u04.imperfecto-etre-avoir.e001",
@@ -3428,6 +3428,190 @@
         "fr-a2.u04.imperfecto-faire-aller"
       ],
       "exam": true
+    }
+  ],
+  "games": [
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-001",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "Quand j'étais petit, j'avais un chien.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.g-tiempos-001",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "prompt": "Il faisait froid.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.g-tiempos-002",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "prompt": "Nous allions à la plage.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-002",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "Elle avait dix ans.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.g-tiempos-001",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "prompt": "Il fait froid.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.g-tiempos-002",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "prompt": "Il a fait froid hier.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-003",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "C'était super.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-004",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "J'étais fatigué.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-005",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "Ils avaient une grande maison.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.g-tiempos-003",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "prompt": "Le dimanche, nous allions chez ma grand-mère.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-006",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "Il y avait beaucoup de monde.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "imparfait",
+      "why": "Imparfait: terminaciones -ais, -ait, -ions, -iez, -aient (j'étais, il faisait).",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.tiempo-atmosferico.g-tiempos-003",
+      "conceptId": "fr-a2.u04.tiempo-atmosferico",
+      "prompt": "Il a plu tout le week-end.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-etre-avoir.g-tiempos-007",
+      "conceptId": "fr-a2.u04.imperfecto-etre-avoir",
+      "prompt": "J'ai été malade.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "passé composé",
+      "why": "Passé composé: avoir o être en presente + participio.",
+      "game": "tiempos"
+    },
+    {
+      "id": "fr-a2.u04.imperfecto-faire-aller.g-tiempos-004",
+      "conceptId": "fr-a2.u04.imperfecto-faire-aller",
+      "prompt": "Il fait beau aujourd'hui.",
+      "options": [
+        "presente",
+        "passé composé",
+        "imparfait"
+      ],
+      "answer": "presente",
+      "why": "Presente: el verbo solo, conjugado.",
+      "game": "tiempos"
     }
   ]
 }

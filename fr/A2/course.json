@@ -4,14 +4,14 @@
   "language": "fr",
   "instructionLanguage": "es",
   "level": "A2",
-  "version": 20,
+  "version": 21,
   "title": "Francés A2 (MCER)",
   "content": [
     {"unitId": "fr-a2.u01", "path": "fr/A2/content/u01.json", "version": 3},
     {"unitId": "fr-a2.u02", "path": "fr/A2/content/u02.json", "version": 2},
-    {"unitId": "fr-a2.u03", "path": "fr/A2/content/u03.json", "version": 1},
-    {"unitId": "fr-a2.u04", "path": "fr/A2/content/u04.json", "version": 1},
-    {"unitId": "fr-a2.u05", "path": "fr/A2/content/u05.json", "version": 3},
+    {"unitId": "fr-a2.u03", "path": "fr/A2/content/u03.json", "version": 2},
+    {"unitId": "fr-a2.u04", "path": "fr/A2/content/u04.json", "version": 2},
+    {"unitId": "fr-a2.u05", "path": "fr/A2/content/u05.json", "version": 4},
     {"unitId": "fr-a2.u06", "path": "fr/A2/content/u06.json", "version": 3},
     {"unitId": "fr-a2.u07", "path": "fr/A2/content/u07.json", "version": 1},
     {"unitId": "fr-a2.u08", "path": "fr/A2/content/u08.json", "version": 2},
@@ -25,7 +25,8 @@
     {"id": "determinantes", "title": "Mon, ma, mes · ce, cette", "icon": "🎯", "description": "Eliges el posesivo o el demostrativo que va con el sustantivo", "pace": "quick"},
     {"id": "partitivos", "title": "Du, de la, des… o de", "icon": "🥖", "description": "Eliges el artículo partitivo, o de tras una cantidad o una negación", "pace": "read"},
     {"id": "lugares", "title": "À, en, au, aux", "icon": "🗺️", "description": "Eliges la preposición de la ciudad, el país o el transporte", "pace": "read"},
-    {"id": "pronombres", "title": "Le, la, qui, que…", "icon": "👉", "description": "Eliges el pronombre de complemento o el relativo que falta", "pace": "read"}
+    {"id": "pronombres", "title": "Le, la, qui, que…", "icon": "👉", "description": "Eliges el pronombre de complemento o el relativo que falta", "pace": "read"},
+    {"id": "tiempos", "title": "¿Qué tiempo es?", "icon": "⏳", "description": "Lees una frase y eliges en qué tiempo está el verbo", "pace": "read"}
   ],
   "teaching": {
     "languageName": "francés",
