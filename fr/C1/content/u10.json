@@ -1,7 +1,1476 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-c1.u10",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-c1.u10.registros-c1.e001",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Moi, les maths, j'y comprends rien» es registro…",
+      "options": [
+        {
+          "text": "familiar",
+          "correct": true
+        },
+        {
+          "text": "cuidado",
+          "why": "Hay dislocación y falta ne."
+        },
+        {
+          "text": "literario",
+          "why": "Es familiar."
+        },
+        {
+          "text": "administrativo",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e002",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Je n'y entends rien aux mathématiques» es registro…",
+      "options": [
+        {
+          "text": "cuidado",
+          "correct": true
+        },
+        {
+          "text": "familiar",
+          "why": "Lleva ne y léxico culto."
+        },
+        {
+          "text": "vulgar",
+          "why": "Es cuidado."
+        },
+        {
+          "text": "infantil",
+          "why": "Es cuidado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e003",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "La omisión de «ne» es marca de…",
+      "options": [
+        {
+          "text": "oralidad familiar",
+          "correct": true
+        },
+        {
+          "text": "escritura formal",
+          "why": "Es oral."
+        },
+        {
+          "text": "registro literario",
+          "why": "Es oral."
+        },
+        {
+          "text": "error grave",
+          "why": "Es oral habitual."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e004",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Bagnole» equivale en registro corriente a…",
+      "options": [
+        {
+          "text": "voiture",
+          "correct": true
+        },
+        {
+          "text": "bateau",
+          "why": "Es coche."
+        },
+        {
+          "text": "vélo",
+          "why": "Es coche."
+        },
+        {
+          "text": "maison",
+          "why": "Es coche."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e005",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Bosser» equivale a…",
+      "options": [
+        {
+          "text": "travailler",
+          "correct": true
+        },
+        {
+          "text": "dormir",
+          "why": "Es trabajar."
+        },
+        {
+          "text": "manger",
+          "why": "Es trabajar."
+        },
+        {
+          "text": "boire",
+          "why": "Es trabajar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e006",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Un mec» equivale a…",
+      "options": [
+        {
+          "text": "un homme",
+          "correct": true
+        },
+        {
+          "text": "un enfant",
+          "why": "Es hombre."
+        },
+        {
+          "text": "un ami íntimo",
+          "why": "Es hombre en general."
+        },
+        {
+          "text": "un chef",
+          "why": "Es hombre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e007",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "Equivalente cuidado de «c'est super»:",
+      "options": [
+        {
+          "text": "c'est remarquable",
+          "correct": true
+        },
+        {
+          "text": "c'est génial",
+          "why": "Es familiar."
+        },
+        {
+          "text": "c'est trop bien",
+          "why": "Es familiar."
+        },
+        {
+          "text": "c'est top",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e008",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Le fric» equivale a…",
+      "options": [
+        {
+          "text": "l'argent",
+          "correct": true
+        },
+        {
+          "text": "le froid",
+          "why": "Es dinero."
+        },
+        {
+          "text": "la frite",
+          "why": "Es dinero."
+        },
+        {
+          "text": "le frigo",
+          "why": "Es dinero."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e009",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Demeurer» es la versión cuidada de…",
+      "options": [
+        {
+          "text": "habiter / rester",
+          "correct": true
+        },
+        {
+          "text": "dormir",
+          "why": "Es vivir o quedarse."
+        },
+        {
+          "text": "partir",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "mourir",
+          "why": "Es vivir."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e010",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Ça» frente a «cela»: «cela» es…",
+      "options": [
+        {
+          "text": "más cuidado",
+          "correct": true
+        },
+        {
+          "text": "más familiar",
+          "why": "Ça es familiar."
+        },
+        {
+          "text": "incorrecto",
+          "why": "Es correcto."
+        },
+        {
+          "text": "solo oral",
+          "why": "Es escrito."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e011",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "El verlan («meuf» = femme) es…",
+      "options": [
+        {
+          "text": "argot que invierte sílabas",
+          "correct": true
+        },
+        {
+          "text": "francés antiguo",
+          "why": "Es argot."
+        },
+        {
+          "text": "registro literario",
+          "why": "Es argot."
+        },
+        {
+          "text": "un dialecto regional",
+          "why": "Es argot."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e012",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "choice",
+      "prompt": "«Se casser» (familiar) significa…",
+      "options": [
+        {
+          "text": "irse",
+          "correct": true
+        },
+        {
+          "text": "romperse siempre",
+          "why": "En familiar es irse."
+        },
+        {
+          "text": "casarse",
+          "why": "Es se marier."
+        },
+        {
+          "text": "cansarse",
+          "why": "Es se fatiguer."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e001",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "Verre, vert, vers, ver, vair son…",
+      "options": [
+        {
+          "text": "homófonos",
+          "correct": true
+        },
+        {
+          "text": "sinónimos",
+          "why": "Suenan igual, significan distinto."
+        },
+        {
+          "text": "antónimos",
+          "why": "Suenan igual."
+        },
+        {
+          "text": "homógrafos",
+          "why": "Se escriben distinto."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e002",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Il a un verre dans le nez» significa…",
+      "options": [
+        {
+          "text": "está un poco borracho",
+          "correct": true
+        },
+        {
+          "text": "tiene un cristal en la nariz",
+          "why": "Es figurado."
+        },
+        {
+          "text": "es curioso",
+          "why": "Es borracho."
+        },
+        {
+          "text": "está resfriado",
+          "why": "Es borracho."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e003",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Ce n'est pas la mer à boire» significa…",
+      "options": [
+        {
+          "text": "no es tan difícil",
+          "correct": true
+        },
+        {
+          "text": "no hay que beber agua de mar",
+          "why": "Es figurado."
+        },
+        {
+          "text": "es imposible",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "no hay playa",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e004",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Mer», «mère» y «maire» son…",
+      "options": [
+        {
+          "text": "homófonos",
+          "correct": true
+        },
+        {
+          "text": "sinónimos",
+          "why": "Suenan igual."
+        },
+        {
+          "text": "parónimos",
+          "why": "Suenan idéntico."
+        },
+        {
+          "text": "antónimos",
+          "why": "Suenan igual."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e005",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "Un juego de palabras basado en un doble sentido es…",
+      "options": [
+        {
+          "text": "un calembour",
+          "correct": true
+        },
+        {
+          "text": "un calendrier",
+          "why": "Es un calendario."
+        },
+        {
+          "text": "une calomnie",
+          "why": "Es una calumnia."
+        },
+        {
+          "text": "un calcul",
+          "why": "Es un cálculo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e006",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Les carottes sont cuites» significa…",
+      "options": [
+        {
+          "text": "ya no hay nada que hacer",
+          "correct": true
+        },
+        {
+          "text": "la cena está lista",
+          "why": "Es figurado."
+        },
+        {
+          "text": "hay zanahorias",
+          "why": "Es figurado."
+        },
+        {
+          "text": "todo va bien",
+          "why": "Es lo contrario."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e007",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Tomber dans les pommes» significa…",
+      "options": [
+        {
+          "text": "desmayarse",
+          "correct": true
+        },
+        {
+          "text": "caerse en un manzano",
+          "why": "Es figurado."
+        },
+        {
+          "text": "enamorarse",
+          "why": "Es desmayarse."
+        },
+        {
+          "text": "comer fruta",
+          "why": "Es desmayarse."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e008",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "Un eslogan «Vers le vert» juega con…",
+      "options": [
+        {
+          "text": "la homofonía",
+          "correct": true
+        },
+        {
+          "text": "la rima interna solo",
+          "why": "Es homofonía."
+        },
+        {
+          "text": "la ironía",
+          "why": "Es homofonía."
+        },
+        {
+          "text": "la anáfora",
+          "why": "Es homofonía."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e009",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Sain», «saint», «sein» y «seing»…",
+      "options": [
+        {
+          "text": "suenan igual",
+          "correct": true
+        },
+        {
+          "text": "se escriben igual",
+          "why": "Suenan igual."
+        },
+        {
+          "text": "significan lo mismo",
+          "why": "Suenan igual."
+        },
+        {
+          "text": "son verbos",
+          "why": "Suenan igual."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e010",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Avoir la pêche» significa…",
+      "options": [
+        {
+          "text": "estar en plena forma",
+          "correct": true
+        },
+        {
+          "text": "tener un melocotón",
+          "why": "Es figurado."
+        },
+        {
+          "text": "ir de pesca",
+          "why": "Es figurado."
+        },
+        {
+          "text": "tener pecado",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e011",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Raconter des salades» juega con…",
+      "options": [
+        {
+          "text": "una imagen literal",
+          "correct": true
+        },
+        {
+          "text": "la homofonía",
+          "why": "Es una imagen."
+        },
+        {
+          "text": "una rima",
+          "why": "Es una imagen."
+        },
+        {
+          "text": "un número",
+          "why": "Es una imagen."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e012",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "choice",
+      "prompt": "«Poser une colle» (familiar) significa…",
+      "options": [
+        {
+          "text": "hacer una pregunta difícil",
+          "correct": true
+        },
+        {
+          "text": "pegar algo",
+          "why": "Es figurado."
+        },
+        {
+          "text": "aprobar",
+          "why": "Es pregunta difícil."
+        },
+        {
+          "text": "castigar siempre",
+          "why": "Es pregunta difícil."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e013",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Registro: familier, courant, ___ (cuidado).",
+      "answers": [
+        "soutenu"
+      ],
+      "explanation": "Soutenu."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e014",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Une ___ (coche, familiar).",
+      "answers": [
+        "bagnole"
+      ],
+      "explanation": "Une bagnole."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e015",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "___ (trabajar, familiar).",
+      "answers": [
+        "bosser"
+      ],
+      "explanation": "Bosser."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e016",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Le ___ (dinero, familiar).",
+      "answers": [
+        "fric"
+      ],
+      "explanation": "Le fric."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e017",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Un ___ (tío, familiar).",
+      "answers": [
+        "mec"
+      ],
+      "explanation": "Un mec."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e018",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Une ___ (mujer, verlan).",
+      "answers": [
+        "meuf"
+      ],
+      "explanation": "Une meuf."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e019",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Le ___ (argot que invierte sílabas).",
+      "answers": [
+        "verlan"
+      ],
+      "explanation": "Le verlan."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e020",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Versión cuidada de «ça»: ___.",
+      "answers": [
+        "cela"
+      ],
+      "explanation": "Cela."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e021",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Versión cuidada de «habiter»: ___.",
+      "answers": [
+        "demeurer"
+      ],
+      "explanation": "Demeurer."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e022",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Se ___ (irse, familiar).",
+      "answers": [
+        "casser"
+      ],
+      "explanation": "Se casser."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e023",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Un ___ (libro, familiar).",
+      "answers": [
+        "bouquin"
+      ],
+      "explanation": "Un bouquin."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e024",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "La ___ (comida, familiar).",
+      "answers": [
+        "bouffe"
+      ],
+      "explanation": "La bouffe."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e025",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Un ___ (curro, familiar).",
+      "answers": [
+        "boulot"
+      ],
+      "explanation": "Un boulot."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e026",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "Les ___ (padres, verlan de parents)...",
+      "answers": [
+        "rempes"
+      ],
+      "explanation": "Les rempes."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.e027",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "type": "gap",
+      "prompt": "La ___ (dislocación): «moi, je…».",
+      "answers": [
+        "dislocation"
+      ],
+      "explanation": "La dislocation."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e013",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Il a un ___ dans le nez.",
+      "answers": [
+        "verre"
+      ],
+      "explanation": "Un verre dans le nez."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e014",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Ce n'est pas la ___ à boire.",
+      "answers": [
+        "mer"
+      ],
+      "explanation": "La mer à boire."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e015",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Un ___ (juego de palabras).",
+      "answers": [
+        "calembour",
+        "jeu de mots"
+      ],
+      "explanation": "Un calembour."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e016",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Les ___ (homófonos).",
+      "answers": [
+        "homophones"
+      ],
+      "explanation": "Homophones."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e017",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Les carottes sont ___.",
+      "answers": [
+        "cuites"
+      ],
+      "explanation": "Les carottes sont cuites."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e018",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Tomber dans les ___.",
+      "answers": [
+        "pommes"
+      ],
+      "explanation": "Tomber dans les pommes."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e019",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Avoir la ___ (estar en forma).",
+      "answers": [
+        "pêche"
+      ],
+      "explanation": "Avoir la pêche."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e020",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Poser une ___ (pregunta difícil).",
+      "answers": [
+        "colle"
+      ],
+      "explanation": "Poser une colle."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e021",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Un double ___ (sentido).",
+      "answers": [
+        "sens"
+      ],
+      "explanation": "Un double sens."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.e022",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "type": "gap",
+      "prompt": "Prendre au pied de la ___.",
+      "answers": [
+        "lettre"
+      ],
+      "explanation": "Au pied de la lettre."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c1.u10.l01",
+      "kind": "listening",
+      "title": "Deux registres",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "T'as vu le mec d'hier ? Il bosse plus, il s'est cassé de sa boîte."
+        },
+        {
+          "speaker": "B",
+          "text": "Traduis, s'il te plaît : je n'y comprends rien."
+        },
+        {
+          "speaker": "A",
+          "text": "En bon français : l'homme d'hier ne travaille plus, il a quitté son entreprise."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, voilà qui est plus clair !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u10.l01.q1",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Quel registre emploie A au début ?",
+          "options": [
+            {
+              "text": "Familier",
+              "correct": true
+            },
+            {
+              "text": "Soutenu",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Littéraire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Administratif",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.l01.q2",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Que signifie « il bosse plus » ?",
+          "options": [
+            {
+              "text": "Il ne travaille plus",
+              "correct": true
+            },
+            {
+              "text": "Il travaille plus",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il dort",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il voyage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.l01.q3",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Que signifie « il s'est cassé de sa boîte » ?",
+          "options": [
+            {
+              "text": "Il a quitté son entreprise",
+              "correct": true
+            },
+            {
+              "text": "Il s'est blessé",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a cassé une boîte",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a été promu",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.l01.q4",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Comment réagit B à la traduction ?",
+          "options": [
+            {
+              "text": "Il comprend mieux",
+              "correct": true
+            },
+            {
+              "text": "Il se fâche",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il ne comprend toujours pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il rit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.l02",
+      "kind": "listening",
+      "title": "Le slogan",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Pour la campagne écologique, j'ai pensé à « Vers le vert »."
+        },
+        {
+          "speaker": "B",
+          "text": "Joli jeu de mots : on entend deux fois la même chose."
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, c'est un calembour simple. Le public va adorer, ce n'est pas la mer à boire."
+        },
+        {
+          "speaker": "B",
+          "text": "Méfie-toi quand même : un mauvais jeu de mots peut tomber à plat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u10.l02.q1",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Quel slogan propose A ?",
+          "options": [
+            {
+              "text": "Vers le vert",
+              "correct": true
+            },
+            {
+              "text": "Le verre vert",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Vert de rage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le ver de terre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.l02.q2",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Sur quoi repose le jeu de mots ?",
+          "options": [
+            {
+              "text": "Sur l'homophonie",
+              "correct": true
+            },
+            {
+              "text": "Sur une rime",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sur l'ironie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Sur un chiffre",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.l02.q3",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Que veut dire « ce n'est pas la mer à boire » ?",
+          "options": [
+            {
+              "text": "Ce n'est pas difficile",
+              "correct": true
+            },
+            {
+              "text": "C'est impossible",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est cher",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faut boire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.l02.q4",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Quel risque signale B ?",
+          "options": [
+            {
+              "text": "Que le jeu de mots tombe à plat",
+              "correct": true
+            },
+            {
+              "text": "Que le public ne lise pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Que le slogan soit trop long",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Qu'il soit illégal",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.r01",
+      "kind": "reading",
+      "title": "Le français à plusieurs vitesses",
+      "text": "Un même locuteur change de registre plusieurs fois par jour : familier avec ses amis, courant au travail, soutenu dans une lettre officielle. Maîtriser une langue, c'est savoir passer de l'un à l'autre. L'étudiant étranger, souvent formé au registre courant, est désarçonné par le verlan des jeunes comme par les tournures littéraires.",
+      "questions": [
+        {
+          "id": "fr-c1.u10.r01.q1",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Combien de fois un locuteur change-t-il de registre ?",
+          "options": [
+            {
+              "text": "Plusieurs fois par jour",
+              "correct": true
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une fois par an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Seulement à l'écrit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.r01.q2",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Quel registre dans une lettre officielle ?",
+          "options": [
+            {
+              "text": "Soutenu",
+              "correct": true
+            },
+            {
+              "text": "Familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Verlan",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Argotique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.r01.q3",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Que signifie maîtriser une langue ?",
+          "options": [
+            {
+              "text": "Passer d'un registre à l'autre",
+              "correct": true
+            },
+            {
+              "text": "Parler vite",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Connaître la grammaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avoir un bon accent",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.r01.q4",
+          "conceptId": "fr-c1.u10.registros-c1",
+          "prompt": "Qu'est-ce qui désarçonne l'étudiant étranger ?",
+          "options": [
+            {
+              "text": "Le verlan et les tournures littéraires",
+              "correct": true
+            },
+            {
+              "text": "Le registre courant",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les chiffres",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La prononciation",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u10.r02",
+      "kind": "reading",
+      "title": "L'humour des homophones",
+      "text": "Le français, riche en homophones, se prête aux calembours. Les enseignes de commerce en raffolent, et les journaux satiriques en font leurs titres. Mais ces jeux de mots sont presque intraduisibles : ils reposent sur des sons que seule la langue d'origine possède. Les comprendre est souvent le dernier pas vers la maîtrise d'une langue étrangère.",
+      "questions": [
+        {
+          "id": "fr-c1.u10.r02.q1",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Pourquoi le français se prête-t-il aux calembours ?",
+          "options": [
+            {
+              "text": "Il est riche en homophones",
+              "correct": true
+            },
+            {
+              "text": "Il a beaucoup de verbes",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il est ancien",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il a des accents",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.r02.q2",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Qui aime les calembours ?",
+          "options": [
+            {
+              "text": "Les commerces et les journaux satiriques",
+              "correct": true
+            },
+            {
+              "text": "Les juges",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les médecins",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les banques",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.r02.q3",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Pourquoi sont-ils presque intraduisibles ?",
+          "options": [
+            {
+              "text": "Ils reposent sur des sons propres à la langue",
+              "correct": true
+            },
+            {
+              "text": "Ils sont vulgaires",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont trop longs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Ils sont interdits",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u10.r02.q4",
+          "conceptId": "fr-c1.u10.juegos-palabras",
+          "prompt": "Que représente leur compréhension ?",
+          "options": [
+            {
+              "text": "Le dernier pas vers la maîtrise",
+              "correct": true
+            },
+            {
+              "text": "Le premier pas",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un détail inutile",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un exercice d'enfant",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "el coche (fam.)",
+        "la bagnole"
+      ],
+      [
+        "trabajar (fam.)",
+        "bosser"
+      ],
+      [
+        "el dinero (fam.)",
+        "le fric"
+      ],
+      [
+        "el tío (fam.)",
+        "le mec"
+      ],
+      [
+        "la tía (fam.)",
+        "la meuf"
+      ],
+      [
+        "el libro (fam.)",
+        "le bouquin"
+      ],
+      [
+        "la comida (fam.)",
+        "la bouffe"
+      ],
+      [
+        "el curro",
+        "le boulot"
+      ],
+      [
+        "irse (fam.)",
+        "se casser"
+      ],
+      [
+        "el registro cuidado",
+        "le registre soutenu"
+      ],
+      [
+        "el juego de palabras",
+        "le calembour"
+      ],
+      [
+        "el homófono",
+        "l'homophone"
+      ],
+      [
+        "el doble sentido",
+        "le double sens"
+      ],
+      [
+        "estar achispado",
+        "avoir un verre dans le nez"
+      ],
+      [
+        "no es para tanto",
+        "ce n'est pas la mer à boire"
+      ],
+      [
+        "desmayarse",
+        "tomber dans les pommes"
+      ],
+      [
+        "estar en forma",
+        "avoir la pêche"
+      ],
+      [
+        "ya no hay remedio",
+        "les carottes sont cuites"
+      ],
+      [
+        "pregunta difícil",
+        "une colle"
+      ],
+      [
+        "al pie de la letra",
+        "au pied de la lettre"
+      ]
+    ],
+    "related": [
+      [
+        "femme",
+        "meuf"
+      ],
+      [
+        "parents",
+        "rempes"
+      ],
+      [
+        "fou",
+        "ouf"
+      ],
+      [
+        "louche",
+        "chelou"
+      ],
+      [
+        "bizarre",
+        "zarbi"
+      ],
+      [
+        "lourd",
+        "relou"
+      ],
+      [
+        "fête",
+        "teuf"
+      ],
+      [
+        "méchant",
+        "chanmé"
+      ],
+      [
+        "pourri",
+        "ripou"
+      ],
+      [
+        "mère",
+        "reum"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c1.u10.prosodia-c1.p001",
+      "conceptId": "fr-c1.u10.prosodia-c1",
+      "sentence": "Y a pas d'problème."
+    },
+    {
+      "id": "fr-c1.u10.prosodia-c1.p002",
+      "conceptId": "fr-c1.u10.prosodia-c1",
+      "sentence": "Il n'y a pas de problème."
+    },
+    {
+      "id": "fr-c1.u10.prosodia-c1.p003",
+      "conceptId": "fr-c1.u10.prosodia-c1",
+      "sentence": "T'sais, j'sais pas trop."
+    },
+    {
+      "id": "fr-c1.u10.prosodia-c1.p004",
+      "conceptId": "fr-c1.u10.prosodia-c1",
+      "sentence": "Tu sais, je ne sais pas trop."
+    },
+    {
+      "id": "fr-c1.u10.registros-c1.p001",
+      "conceptId": "fr-c1.u10.registros-c1",
+      "sentence": "Moi, les maths, j'y comprends rien."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.p001",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "sentence": "Il a un verre dans le nez."
+    },
+    {
+      "id": "fr-c1.u10.juegos-palabras.p002",
+      "conceptId": "fr-c1.u10.juegos-palabras",
+      "sentence": "Ce n'est pas la mer à boire."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c1.u10.w01",
+      "prompt": "Reescribe en registro cuidado un diálogo muy familiar entre amigos.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u10.registros-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u10.w02",
+      "prompt": "Inventa tres eslóganes con juegos de palabras y explícalos.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u10.juegos-palabras"
+      ]
+    },
+    {
+      "id": "fr-c1.u10.w03",
+      "prompt": "Escribe sobre cómo cambias de registro en tu día a día.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u10.registros-c1",
+        "fr-c1.u10.juegos-palabras"
+      ]
+    },
+    {
+      "id": "fr-c1.u10.w04",
+      "prompt": "Examen: ensayo sobre el humor: ¿es lo más difícil de aprender en una lengua extranjera?",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c1.u10.registros-c1",
+        "fr-c1.u10.juegos-palabras"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-c1.u10.registros-c1.g-registros-001",
