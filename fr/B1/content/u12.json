@@ -1,7 +1,2013 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u12",
-  "version": 1,
+  "version": 2,
+  "exercises": [
+    {
+      "id": "fr-b1.u12.futuro-completo.e001",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de pouvoir con je:",
+      "options": [
+        {
+          "text": "je pourrai",
+          "correct": true
+        },
+        {
+          "text": "je pourrais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "je pouvrai",
+          "why": "Raíz pourr-."
+        },
+        {
+          "text": "je peux",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e002",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de venir con tu:",
+      "options": [
+        {
+          "text": "tu viendras",
+          "correct": true
+        },
+        {
+          "text": "tu viendrais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "tu veniras",
+          "why": "Raíz viendr-."
+        },
+        {
+          "text": "tu viens",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e003",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de voir con nous:",
+      "options": [
+        {
+          "text": "nous verrons",
+          "correct": true
+        },
+        {
+          "text": "nous verrions",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "nous voirons",
+          "why": "Raíz verr-."
+        },
+        {
+          "text": "nous voyons",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e004",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de devoir con il:",
+      "options": [
+        {
+          "text": "il devra",
+          "correct": true
+        },
+        {
+          "text": "il devrait",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "il devoira",
+          "why": "Raíz devr-."
+        },
+        {
+          "text": "il doit",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e005",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de savoir con vous:",
+      "options": [
+        {
+          "text": "vous saurez",
+          "correct": true
+        },
+        {
+          "text": "vous sauriez",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "vous savrez",
+          "why": "Raíz saur-."
+        },
+        {
+          "text": "vous savez",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e006",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de vouloir con ils:",
+      "options": [
+        {
+          "text": "ils voudront",
+          "correct": true
+        },
+        {
+          "text": "ils voudraient",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "ils vouleront",
+          "why": "Raíz voudr-."
+        },
+        {
+          "text": "ils veulent",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e007",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de falloir:",
+      "options": [
+        {
+          "text": "il faudra",
+          "correct": true
+        },
+        {
+          "text": "il faudrait",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "il fallra",
+          "why": "Raíz faudr-."
+        },
+        {
+          "text": "il faut",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e008",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de envoyer con j':",
+      "options": [
+        {
+          "text": "j'enverrai",
+          "correct": true
+        },
+        {
+          "text": "j'envoierai",
+          "why": "Raíz enverr-."
+        },
+        {
+          "text": "j'enverrais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "j'envoie",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e009",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de recevoir con elle:",
+      "options": [
+        {
+          "text": "elle recevra",
+          "correct": true
+        },
+        {
+          "text": "elle recevrait",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "elle recevoira",
+          "why": "Raíz recevr-."
+        },
+        {
+          "text": "elle reçoit",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e010",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "choice",
+      "prompt": "Futuro de courir con tu:",
+      "options": [
+        {
+          "text": "tu courras",
+          "correct": true
+        },
+        {
+          "text": "tu courrais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "tu couriras",
+          "why": "Raíz courr-."
+        },
+        {
+          "text": "tu cours",
+          "why": "Es presente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e001",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Quand j'___ mon diplôme, je chercherai du travail.",
+      "options": [
+        {
+          "text": "aurai",
+          "correct": true
+        },
+        {
+          "text": "ai",
+          "why": "Acción futura tras quand: futuro."
+        },
+        {
+          "text": "aurais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "aie",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e002",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Dès que tu ___, appelle-moi.",
+      "options": [
+        {
+          "text": "arriveras",
+          "correct": true
+        },
+        {
+          "text": "arrives",
+          "why": "Acción futura tras dès que: futuro."
+        },
+        {
+          "text": "arriverais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "arrivais",
+          "why": "Es imparfait."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e003",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Quand il ___ beau, nous sortirons.",
+      "options": [
+        {
+          "text": "fera",
+          "correct": true
+        },
+        {
+          "text": "fait",
+          "why": "Futuro tras quand."
+        },
+        {
+          "text": "ferait",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "fasse",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e004",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Lorsque vous ___ prêts, nous partirons.",
+      "options": [
+        {
+          "text": "serez",
+          "correct": true
+        },
+        {
+          "text": "êtes",
+          "why": "Futuro tras lorsque."
+        },
+        {
+          "text": "seriez",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "soyez",
+          "why": "Es subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e005",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "En castellano «cuando tenga tiempo» se traduce…",
+      "options": [
+        {
+          "text": "quand j'aurai le temps",
+          "correct": true
+        },
+        {
+          "text": "quand j'aie le temps",
+          "why": "No se usa subjuntivo tras quand."
+        },
+        {
+          "text": "quand j'ai le temps",
+          "why": "Para el futuro: futuro."
+        },
+        {
+          "text": "quand j'aurais le temps",
+          "why": "Es conditionnel, no futuro."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e006",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Aussitôt qu'elle ___ la nouvelle, elle t'écrira.",
+      "options": [
+        {
+          "text": "saura",
+          "correct": true
+        },
+        {
+          "text": "sait",
+          "why": "Futuro."
+        },
+        {
+          "text": "saurait",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "sache",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e007",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Quand nous ___ à Paris, nous visiterons le Louvre.",
+      "options": [
+        {
+          "text": "serons",
+          "correct": true
+        },
+        {
+          "text": "sommes",
+          "why": "Futuro."
+        },
+        {
+          "text": "serions",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "soyons",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e008",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Je t'appellerai quand je ___ le résultat.",
+      "options": [
+        {
+          "text": "connaîtrai",
+          "correct": true
+        },
+        {
+          "text": "connais",
+          "why": "Futuro."
+        },
+        {
+          "text": "connaîtrais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "connaisse",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e009",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Dès qu'il ___ son travail, il partira.",
+      "options": [
+        {
+          "text": "finira",
+          "correct": true
+        },
+        {
+          "text": "finit",
+          "why": "Futuro."
+        },
+        {
+          "text": "finirait",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "finisse",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e010",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "choice",
+      "prompt": "Quand tu ___ grand, que feras-tu ?",
+      "options": [
+        {
+          "text": "seras",
+          "correct": true
+        },
+        {
+          "text": "es",
+          "why": "Futuro."
+        },
+        {
+          "text": "serais",
+          "why": "Es conditionnel, no futuro."
+        },
+        {
+          "text": "sois",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e001",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«S'inscrire» significa…",
+      "options": [
+        {
+          "text": "matricularse / inscribirse",
+          "correct": true
+        },
+        {
+          "text": "escribirse",
+          "why": "Es inscribirse."
+        },
+        {
+          "text": "suscribirse a una revista solamente",
+          "why": "Es inscribirse."
+        },
+        {
+          "text": "escribir",
+          "why": "Escribir es écrire."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e002",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«Redoubler» significa…",
+      "options": [
+        {
+          "text": "repetir curso",
+          "correct": true
+        },
+        {
+          "text": "doblar",
+          "why": "En educación: repetir curso."
+        },
+        {
+          "text": "redoblar",
+          "why": "Es repetir curso."
+        },
+        {
+          "text": "aprobar",
+          "why": "Aprobar es réussir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e003",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«Passer un examen» significa…",
+      "options": [
+        {
+          "text": "presentarse a un examen",
+          "correct": true
+        },
+        {
+          "text": "aprobar un examen",
+          "why": "Aprobar es réussir."
+        },
+        {
+          "text": "saltarse un examen",
+          "why": "Es presentarse."
+        },
+        {
+          "text": "suspender",
+          "why": "Suspender es échouer / rater."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e004",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«Une bourse» en estudios es…",
+      "options": [
+        {
+          "text": "una beca",
+          "correct": true
+        },
+        {
+          "text": "una bolsa",
+          "why": "En estudios: beca."
+        },
+        {
+          "text": "la bolsa (finanzas)",
+          "why": "En estudios: beca."
+        },
+        {
+          "text": "un bolso",
+          "why": "Es une beca."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e005",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«La licence» en Francia es…",
+      "options": [
+        {
+          "text": "el grado universitario",
+          "correct": true
+        },
+        {
+          "text": "la licencia de conducir",
+          "why": "Es le permis."
+        },
+        {
+          "text": "el máster",
+          "why": "Es le master."
+        },
+        {
+          "text": "el doctorado",
+          "why": "Es le doctorat."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e006",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "Suspender un examen:",
+      "options": [
+        {
+          "text": "rater un examen",
+          "correct": true
+        },
+        {
+          "text": "passer un examen",
+          "why": "Es presentarse."
+        },
+        {
+          "text": "réussir un examen",
+          "why": "Es aprobar."
+        },
+        {
+          "text": "suspendre un examen",
+          "why": "Suspendre es aplazar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e007",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«La formation continue» es…",
+      "options": [
+        {
+          "text": "la formación permanente",
+          "correct": true
+        },
+        {
+          "text": "la formación inicial",
+          "why": "Es continua/permanente."
+        },
+        {
+          "text": "la formación militar",
+          "why": "Es permanente."
+        },
+        {
+          "text": "el curso intensivo",
+          "why": "Es permanente."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e008",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "Completa: Elle a obtenu son ___ en juin.",
+      "options": [
+        {
+          "text": "diplôme",
+          "correct": true
+        },
+        {
+          "text": "diplomate",
+          "why": "Diplomate es diplomático."
+        },
+        {
+          "text": "diploma",
+          "why": "No es francés."
+        },
+        {
+          "text": "diplômé",
+          "why": "Diplômé es titulado."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e009",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "«Réussir du premier coup» significa…",
+      "options": [
+        {
+          "text": "aprobar a la primera",
+          "correct": true
+        },
+        {
+          "text": "aprobar con un golpe",
+          "why": "Es a la primera."
+        },
+        {
+          "text": "suspender",
+          "why": "Es aprobar."
+        },
+        {
+          "text": "aprobar por los pelos",
+          "why": "Eso es de justesse."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.educacion.e010",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "choice",
+      "prompt": "El colegio (primaria):",
+      "options": [
+        {
+          "text": "l'école primaire",
+          "correct": true
+        },
+        {
+          "text": "le collège",
+          "why": "Le collège es secundaria inferior."
+        },
+        {
+          "text": "le lycée",
+          "why": "Le lycée es bachillerato."
+        },
+        {
+          "text": "l'université",
+          "why": "Es la universidad."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e001",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para empezar una presentación:",
+      "options": [
+        {
+          "text": "Je vais vous présenter notre projet.",
+          "correct": true
+        },
+        {
+          "text": "Bon, voilà, c'est fini.",
+          "why": "Es para acabar."
+        },
+        {
+          "text": "Merci de votre attention.",
+          "why": "Es para acabar."
+        },
+        {
+          "text": "Des questions ?",
+          "why": "Es para acabar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e002",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para anunciar las partes:",
+      "options": [
+        {
+          "text": "D'abord…, ensuite…, enfin…",
+          "correct": true
+        },
+        {
+          "text": "Bref, bref, bref.",
+          "why": "No organiza."
+        },
+        {
+          "text": "Soudain…",
+          "why": "Es de relato."
+        },
+        {
+          "text": "Pourtant…",
+          "why": "Es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e003",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para concluir:",
+      "options": [
+        {
+          "text": "Pour conclure, je vous remercie de votre attention.",
+          "correct": true
+        },
+        {
+          "text": "Pour commencer…",
+          "why": "Es para empezar."
+        },
+        {
+          "text": "Ensuite…",
+          "why": "Es intermedio."
+        },
+        {
+          "text": "D'abord…",
+          "why": "Es para empezar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e004",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para invitar a preguntar:",
+      "options": [
+        {
+          "text": "Avez-vous des questions ?",
+          "correct": true
+        },
+        {
+          "text": "Pas de questions.",
+          "why": "Cierra la puerta."
+        },
+        {
+          "text": "Taisez-vous.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "C'est clair, non ?",
+          "why": "No invita."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e005",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "«Passons maintenant à…» sirve para…",
+      "options": [
+        {
+          "text": "pasar a otro punto",
+          "correct": true
+        },
+        {
+          "text": "terminar",
+          "why": "Es pasar a otro punto."
+        },
+        {
+          "text": "saludar",
+          "why": "Es pasar a otro punto."
+        },
+        {
+          "text": "disculparse",
+          "why": "Es pasar a otro punto."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e006",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para destacar algo:",
+      "options": [
+        {
+          "text": "Je voudrais insister sur ce point.",
+          "correct": true
+        },
+        {
+          "text": "Ce point n'est pas important.",
+          "why": "Es al revés."
+        },
+        {
+          "text": "Oublions ce point.",
+          "why": "Es al revés."
+        },
+        {
+          "text": "Ce point, bof.",
+          "why": "Es al revés."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e007",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "«Comme vous pouvez le voir sur ce graphique» sirve para…",
+      "options": [
+        {
+          "text": "comentar un apoyo visual",
+          "correct": true
+        },
+        {
+          "text": "hacer una pregunta",
+          "why": "Es comentar."
+        },
+        {
+          "text": "terminar",
+          "why": "Es comentar."
+        },
+        {
+          "text": "saludar",
+          "why": "Es comentar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e008",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Completa: Notre projet ___ trois parties.",
+      "options": [
+        {
+          "text": "comporte",
+          "correct": true
+        },
+        {
+          "text": "comporter",
+          "why": "Verbo conjugado."
+        },
+        {
+          "text": "comporté",
+          "why": "Es participio."
+        },
+        {
+          "text": "comportent",
+          "why": "Projet es singular."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e009",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para resumir al final:",
+      "options": [
+        {
+          "text": "En résumé, notre projet est simple et utile.",
+          "correct": true
+        },
+        {
+          "text": "Pour commencer…",
+          "why": "Es para empezar."
+        },
+        {
+          "text": "Premièrement…",
+          "why": "Es para empezar."
+        },
+        {
+          "text": "Bonjour à tous.",
+          "why": "Es para saludar."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e010",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "choice",
+      "prompt": "Para agradecer:",
+      "options": [
+        {
+          "text": "Merci de votre attention.",
+          "correct": true
+        },
+        {
+          "text": "Merci pour rien.",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Attention !",
+          "why": "Es advertir."
+        },
+        {
+          "text": "Faites attention.",
+          "why": "Es advertir."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e011",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de venir: je ___.",
+      "answers": [
+        "viendrai"
+      ],
+      "explanation": "Viendr- + ai."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e012",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de voir: tu ___.",
+      "answers": [
+        "verras"
+      ],
+      "explanation": "Verr- + as."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e013",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de pouvoir: il ___.",
+      "answers": [
+        "pourra"
+      ],
+      "explanation": "Pourr- + a."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e014",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de devoir: nous ___.",
+      "answers": [
+        "devrons"
+      ],
+      "explanation": "Devr- + ons."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e015",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de savoir: vous ___.",
+      "answers": [
+        "saurez"
+      ],
+      "explanation": "Saur- + ez."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e016",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de vouloir: ils ___.",
+      "answers": [
+        "voudront"
+      ],
+      "explanation": "Voudr- + ont."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e017",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de falloir: il ___.",
+      "answers": [
+        "faudra"
+      ],
+      "explanation": "Faudr- + a."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e018",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de tenir: je ___.",
+      "answers": [
+        "tiendrai"
+      ],
+      "explanation": "Tiendr- + ai."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e019",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de envoyer: tu ___.",
+      "answers": [
+        "enverras"
+      ],
+      "explanation": "Enverr- + as."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.e020",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "type": "gap",
+      "prompt": "Futuro de mourir: il ___.",
+      "answers": [
+        "mourra"
+      ],
+      "explanation": "Mourr- + a."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e011",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Quand j'___ (avoir) vingt ans, je voyagerai.",
+      "answers": [
+        "aurai"
+      ],
+      "explanation": "Futuro tras quand."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e012",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Dès que tu ___ (finir), on part.",
+      "answers": [
+        "finiras"
+      ],
+      "explanation": "Futuro tras dès que."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e013",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Quand il ___ (pleuvoir), on restera ici.",
+      "answers": [
+        "pleuvra"
+      ],
+      "explanation": "Futuro tras quand."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e014",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Lorsque nous ___ (être) vieux…",
+      "answers": [
+        "serons"
+      ],
+      "explanation": "Futuro tras lorsque."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e015",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Appelle-moi dès que tu ___ (savoir).",
+      "answers": [
+        "sauras"
+      ],
+      "explanation": "Futuro tras dès que."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e016",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Quand vous ___ (venir), je vous montrerai.",
+      "answers": [
+        "viendrez"
+      ],
+      "explanation": "Futuro tras quand."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e017",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Quand elle ___ (pouvoir), elle t'aidera.",
+      "answers": [
+        "pourra"
+      ],
+      "explanation": "Futuro tras quand."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e018",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Dès qu'ils ___ (recevoir) la lettre…",
+      "answers": [
+        "recevront"
+      ],
+      "explanation": "Futuro tras dès que."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e019",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Quand je ___ (aller) à Rome, je t'écrirai.",
+      "answers": [
+        "irai"
+      ],
+      "explanation": "Futuro tras quand."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.e020",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "type": "gap",
+      "prompt": "Aussitôt que tu ___ (voir) Paul, dis-lui bonjour.",
+      "answers": [
+        "verras"
+      ],
+      "explanation": "Futuro tras aussitôt que."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e011",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "Matricularse: s'___.",
+      "answers": [
+        "inscrire"
+      ],
+      "explanation": "S'inscrire."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e012",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "Repetir curso: ___.",
+      "answers": [
+        "redoubler"
+      ],
+      "explanation": "Redoubler."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e013",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "Una beca: une ___.",
+      "answers": [
+        "bourse"
+      ],
+      "explanation": "Une bourse."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e014",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "Aprobar un examen: ___ un examen.",
+      "answers": [
+        "réussir"
+      ],
+      "explanation": "Réussir."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e015",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "Suspender: ___ un examen.",
+      "answers": [
+        "rater"
+      ],
+      "explanation": "Rater / échouer à."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e016",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "El título: le ___.",
+      "answers": [
+        "diplôme"
+      ],
+      "explanation": "Le diplôme."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e017",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "El bachillerato (centro): le ___.",
+      "answers": [
+        "lycée"
+      ],
+      "explanation": "Le lycée."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e018",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "La asignatura: la ___.",
+      "answers": [
+        "matière"
+      ],
+      "explanation": "La matière."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e019",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "Las notas: les ___.",
+      "answers": [
+        "notes"
+      ],
+      "explanation": "Les notes."
+    },
+    {
+      "id": "fr-b1.u12.educacion.e020",
+      "conceptId": "fr-b1.u12.educacion",
+      "type": "gap",
+      "prompt": "La formación: la ___.",
+      "answers": [
+        "formation"
+      ],
+      "explanation": "La formation."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e011",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "Je vais vous ___ (presentar) notre projet.",
+      "answers": [
+        "présenter"
+      ],
+      "explanation": "Présenter."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e012",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "D'___ (primero), le contexte.",
+      "answers": [
+        "abord"
+      ],
+      "explanation": "D'abord."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e013",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "___ (después), les résultats.",
+      "answers": [
+        "Ensuite"
+      ],
+      "explanation": "Ensuite."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e014",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "___ (por último), la conclusion.",
+      "answers": [
+        "Enfin"
+      ],
+      "explanation": "Enfin."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e015",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "Pour ___ (concluir), merci.",
+      "answers": [
+        "conclure"
+      ],
+      "explanation": "Conclure."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e016",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "Merci de votre ___.",
+      "answers": [
+        "attention"
+      ],
+      "explanation": "Attention."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e017",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "Avez-vous des ___ ?",
+      "answers": [
+        "questions"
+      ],
+      "explanation": "Questions."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e018",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "___ (pasemos) maintenant au deuxième point.",
+      "answers": [
+        "Passons"
+      ],
+      "explanation": "Passons à."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e019",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "En ___ (resumen), c'est un bon projet.",
+      "answers": [
+        "résumé"
+      ],
+      "explanation": "En résumé."
+    },
+    {
+      "id": "fr-b1.u12.presentar-proyecto.e020",
+      "conceptId": "fr-b1.u12.presentar-proyecto",
+      "type": "gap",
+      "prompt": "Je voudrais ___ (insistir) sur ce point.",
+      "answers": [
+        "insister"
+      ],
+      "explanation": "Insister sur."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-b1.u12.l01",
+      "kind": "listening",
+      "title": "Projets d'avenir",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Qu'est-ce que tu feras après le bac ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Je m'inscrirai à l'université pour faire une licence de biologie."
+        },
+        {
+          "speaker": "A",
+          "text": "Et tu resteras ici ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Non, quand j'aurai une bourse, je partirai à Lyon. Dès que je saurai, je te le dirai !"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u12.l01.q1",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Que fera B après le bac ?",
+          "options": [
+            {
+              "text": "Une licence de biologie",
+              "correct": true
+            },
+            {
+              "text": "Un travail",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un voyage",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un master de chimie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.l01.q2",
+          "conceptId": "fr-b1.u12.quand-futuro",
+          "prompt": "Quand partira-t-il à Lyon ?",
+          "options": [
+            {
+              "text": "Quand il aura une bourse",
+              "correct": true
+            },
+            {
+              "text": "Après la licence",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dès demain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Jamais",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.l01.q3",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Où ira-t-il ?",
+          "options": [
+            {
+              "text": "À Lyon",
+              "correct": true
+            },
+            {
+              "text": "À Paris",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À Lille",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il restera ici",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.l01.q4",
+          "conceptId": "fr-b1.u12.quand-futuro",
+          "prompt": "Que promet B ?",
+          "options": [
+            {
+              "text": "Le dire dès qu'il saura",
+              "correct": true
+            },
+            {
+              "text": "Écrire tous les jours",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Revenir souvent",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Faire la fête",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.l02",
+      "kind": "listening",
+      "title": "Une présentation",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour à tous. Je vais vous présenter notre projet de jardin partagé."
+        },
+        {
+          "speaker": "A",
+          "text": "D'abord, je parlerai du terrain. Ensuite, du budget. Enfin, du calendrier."
+        },
+        {
+          "speaker": "B",
+          "text": "Combien coûtera le projet ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Environ trois mille euros. Les travaux commenceront dès que la mairie aura donné son accord."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-b1.u12.l02.q1",
+          "conceptId": "fr-b1.u12.presentar-proyecto",
+          "prompt": "Quel est le projet ?",
+          "options": [
+            {
+              "text": "Un jardin partagé",
+              "correct": true
+            },
+            {
+              "text": "Une école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un parking",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une piscine",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.l02.q2",
+          "conceptId": "fr-b1.u12.presentar-proyecto",
+          "prompt": "De quoi parlera-t-il en premier ?",
+          "options": [
+            {
+              "text": "Du terrain",
+              "correct": true
+            },
+            {
+              "text": "Du budget",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Du calendrier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des voisins",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.l02.q3",
+          "conceptId": "fr-b1.u12.futuro-completo",
+          "prompt": "Combien coûtera le projet ?",
+          "options": [
+            {
+              "text": "Environ trois mille euros",
+              "correct": true
+            },
+            {
+              "text": "Trois cents euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trente mille euros",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Rien",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.l02.q4",
+          "conceptId": "fr-b1.u12.quand-futuro",
+          "prompt": "Quand commenceront les travaux ?",
+          "options": [
+            {
+              "text": "Quand la mairie aura donné son accord",
+              "correct": true
+            },
+            {
+              "text": "Demain",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Après les vacances",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.r01",
+      "kind": "reading",
+      "title": "Reprendre ses études à quarante ans",
+      "text": "Après vingt ans de travail dans une banque, Sylvie a décidé de reprendre ses études. Elle s'est inscrite en formation continue pour devenir infirmière. « Ce sera difficile, mais quand j'aurai mon diplôme, je serai fière », explique-t-elle. Elle suit les cours le soir et le week-end. Grâce à une bourse, elle pourra payer ses frais d'inscription. Elle finira sa formation dans trois ans.",
+      "questions": [
+        {
+          "id": "fr-b1.u12.r01.q1",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Où travaillait Sylvie ?",
+          "options": [
+            {
+              "text": "Dans une banque",
+              "correct": true
+            },
+            {
+              "text": "Dans un hôpital",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans une école",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans un magasin",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.r01.q2",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Que veut-elle devenir ?",
+          "options": [
+            {
+              "text": "Infirmière",
+              "correct": true
+            },
+            {
+              "text": "Médecin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Professeure",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Banquière",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.r01.q3",
+          "conceptId": "fr-b1.u12.futuro-completo",
+          "prompt": "Comment paiera-t-elle les frais ?",
+          "options": [
+            {
+              "text": "Grâce à une bourse",
+              "correct": true
+            },
+            {
+              "text": "Avec son salaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Avec un crédit",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "C'est gratuit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.r01.q4",
+          "conceptId": "fr-b1.u12.futuro-completo",
+          "prompt": "Quand finira-t-elle ?",
+          "options": [
+            {
+              "text": "Dans trois ans",
+              "correct": true
+            },
+            {
+              "text": "Dans un an",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Dans vingt ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cette année",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u12.r02",
+      "kind": "reading",
+      "title": "Le système éducatif français",
+      "text": "En France, l'école est obligatoire de trois à seize ans. Après l'école primaire, les élèves vont au collège pendant quatre ans, puis au lycée, où ils passent le baccalauréat. À l'université, la licence dure trois ans et le master deux ans. Les élèves qui ne réussissent pas peuvent redoubler, mais c'est de plus en plus rare.",
+      "questions": [
+        {
+          "id": "fr-b1.u12.r02.q1",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+          "options": [
+            {
+              "text": "Seize ans",
+              "correct": true
+            },
+            {
+              "text": "Dix-huit ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Quatorze ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Six ans",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.r02.q2",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Combien d'années dure le collège ?",
+          "options": [
+            {
+              "text": "Quatre",
+              "correct": true
+            },
+            {
+              "text": "Trois",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Deux",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.r02.q3",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Où passe-t-on le baccalauréat ?",
+          "options": [
+            {
+              "text": "Au lycée",
+              "correct": true
+            },
+            {
+              "text": "Au collège",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'université",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "À l'école primaire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-b1.u12.r02.q4",
+          "conceptId": "fr-b1.u12.educacion",
+          "prompt": "Combien de temps dure la licence ?",
+          "options": [
+            {
+              "text": "Trois ans",
+              "correct": true
+            },
+            {
+              "text": "Deux ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Cinq ans",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un an",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "matricularse",
+        "s'inscrire"
+      ],
+      [
+        "repetir curso",
+        "redoubler"
+      ],
+      [
+        "la beca",
+        "la bourse"
+      ],
+      [
+        "aprobar",
+        "réussir"
+      ],
+      [
+        "suspender",
+        "rater"
+      ],
+      [
+        "el título",
+        "le diplôme"
+      ],
+      [
+        "el instituto",
+        "le lycée"
+      ],
+      [
+        "la asignatura",
+        "la matière"
+      ],
+      [
+        "las notas",
+        "les notes"
+      ],
+      [
+        "el grado",
+        "la licence"
+      ],
+      [
+        "el máster",
+        "le master"
+      ],
+      [
+        "el alumno",
+        "l'élève"
+      ],
+      [
+        "el estudiante",
+        "l'étudiant"
+      ],
+      [
+        "el profesor",
+        "le professeur"
+      ],
+      [
+        "los deberes",
+        "les devoirs"
+      ],
+      [
+        "la presentación",
+        "l'exposé"
+      ],
+      [
+        "el proyecto",
+        "le projet"
+      ],
+      [
+        "el presupuesto",
+        "le budget"
+      ],
+      [
+        "la etapa",
+        "l'étape"
+      ],
+      [
+        "cuando",
+        "quand"
+      ]
+    ],
+    "related": [
+      [
+        "étudier",
+        "les études"
+      ],
+      [
+        "apprendre",
+        "l'apprentissage"
+      ],
+      [
+        "enseigner",
+        "l'enseignement"
+      ],
+      [
+        "s'inscrire",
+        "l'inscription"
+      ],
+      [
+        "réussir",
+        "la réussite"
+      ],
+      [
+        "échouer",
+        "l'échec"
+      ],
+      [
+        "former",
+        "la formation"
+      ],
+      [
+        "présenter",
+        "la présentation"
+      ],
+      [
+        "examiner",
+        "l'examen"
+      ],
+      [
+        "noter",
+        "la note"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-b1.u12.ritmo-exposicion.p001",
+      "conceptId": "fr-b1.u12.ritmo-exposicion",
+      "sentence": "D'abord, je vais présenter le contexte, puis nos résultats."
+    },
+    {
+      "id": "fr-b1.u12.ritmo-exposicion.p002",
+      "conceptId": "fr-b1.u12.ritmo-exposicion",
+      "sentence": "Notre projet comporte trois parties : le terrain, le budget et le calendrier."
+    },
+    {
+      "id": "fr-b1.u12.ritmo-exposicion.p003",
+      "conceptId": "fr-b1.u12.ritmo-exposicion",
+      "sentence": "Pour conclure, je vous remercie de votre attention."
+    },
+    {
+      "id": "fr-b1.u12.ritmo-exposicion.p004",
+      "conceptId": "fr-b1.u12.ritmo-exposicion",
+      "sentence": "Comme vous pouvez le voir, les chiffres augmentent."
+    },
+    {
+      "id": "fr-b1.u12.futuro-completo.p001",
+      "conceptId": "fr-b1.u12.futuro-completo",
+      "sentence": "Je pourrai venir demain."
+    },
+    {
+      "id": "fr-b1.u12.quand-futuro.p001",
+      "conceptId": "fr-b1.u12.quand-futuro",
+      "sentence": "Quand j'aurai mon diplôme, je chercherai du travail."
+    },
+    {
+      "id": "fr-b1.u12.educacion.p001",
+      "conceptId": "fr-b1.u12.educacion",
+      "sentence": "Elle a obtenu une bourse pour son master."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-b1.u12.w01",
+      "prompt": "Habla de tus estudios: qué estudiaste, qué te gustó y qué te gustaría estudiar en el futuro.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u12.educacion",
+        "fr-b1.u12.futuro-completo"
+      ]
+    },
+    {
+      "id": "fr-b1.u12.w02",
+      "prompt": "Escribe tus planes para los próximos cinco años usando quand y dès que.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u12.quand-futuro",
+        "fr-b1.u12.futuro-completo"
+      ]
+    },
+    {
+      "id": "fr-b1.u12.w03",
+      "prompt": "Prepara el texto de una presentación oral breve sobre un proyecto que te interese.",
+      "minWords": 80,
+      "maxWords": 120,
+      "conceptIds": [
+        "fr-b1.u12.presentar-proyecto",
+        "fr-b1.u12.futuro-completo"
+      ]
+    },
+    {
+      "id": "fr-b1.u12.w04",
+      "prompt": "Examen: presenta por escrito un proyecto de formación o de trabajo: objetivos, etapas, presupuesto y lo que harás cuando termine.",
+      "minWords": 120,
+      "maxWords": 160,
+      "conceptIds": [
+        "fr-b1.u12.presentar-proyecto",
+        "fr-b1.u12.futuro-completo",
+        "fr-b1.u12.quand-futuro",
+        "fr-b1.u12.educacion"
+      ],
+      "exam": true
+    }
+  ],
   "games": [
     {
       "id": "fr-b1.u12.futuro-completo.g-conjugue-001",
