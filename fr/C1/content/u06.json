@@ -1,0 +1,1665 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fr-c1.u06",
+  "version": 1,
+  "exercises": [
+    {
+      "id": "fr-c1.u06.critica.e001",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«L'œuvre s'inscrit dans…» sirve para…",
+      "options": [
+        {
+          "text": "situar la obra en una tradición",
+          "correct": true
+        },
+        {
+          "text": "resumir el final",
+          "why": "Sitúa la obra."
+        },
+        {
+          "text": "dar la nota",
+          "why": "Sitúa la obra."
+        },
+        {
+          "text": "citar al autor",
+          "why": "Sitúa la obra."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e002",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Une réussite en demi-teinte» es…",
+      "options": [
+        {
+          "text": "un éxito a medias",
+          "correct": true
+        },
+        {
+          "text": "un éxito total",
+          "why": "Es a medias."
+        },
+        {
+          "text": "un fracaso total",
+          "why": "Es a medias."
+        },
+        {
+          "text": "una obra en color",
+          "why": "Es figurado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e003",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«On retiendra…» sirve para…",
+      "options": [
+        {
+          "text": "destacar lo esencial",
+          "correct": true
+        },
+        {
+          "text": "criticar duramente",
+          "why": "Destaca."
+        },
+        {
+          "text": "contar la trama",
+          "why": "Destaca."
+        },
+        {
+          "text": "cambiar de tema",
+          "why": "Destaca."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e004",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le parti pris de l'auteur» es…",
+      "options": [
+        {
+          "text": "la elección deliberada del autor",
+          "correct": true
+        },
+        {
+          "text": "el partido político del autor",
+          "why": "Es elección estética."
+        },
+        {
+          "text": "el error del autor",
+          "why": "Es elección."
+        },
+        {
+          "text": "el precio del libro",
+          "why": "Es elección."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e005",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "Para una crítica negativa matizada:",
+      "options": [
+        {
+          "text": "Le film peine à convaincre malgré de belles images.",
+          "correct": true
+        },
+        {
+          "text": "C'est nul.",
+          "why": "No matiza."
+        },
+        {
+          "text": "À fuir !",
+          "why": "No matiza."
+        },
+        {
+          "text": "Quelle horreur.",
+          "why": "No matiza."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e006",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le film tient ses promesses» significa…",
+      "options": [
+        {
+          "text": "cumple lo que prometía",
+          "correct": true
+        },
+        {
+          "text": "hace promesas",
+          "why": "Cumple."
+        },
+        {
+          "text": "decepciona",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "es largo",
+          "why": "Cumple."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e007",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Peine à convaincre» significa…",
+      "options": [
+        {
+          "text": "le cuesta convencer",
+          "correct": true
+        },
+        {
+          "text": "convence sin esfuerzo",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "da pena",
+          "why": "Le cuesta."
+        },
+        {
+          "text": "castiga",
+          "why": "Le cuesta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e008",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "Orden habitual de una crítica:",
+      "options": [
+        {
+          "text": "situar, analizar, valorar",
+          "correct": true
+        },
+        {
+          "text": "valorar, situar, resumir",
+          "why": "Primero se sitúa."
+        },
+        {
+          "text": "contar el final, opinar",
+          "why": "Sin spoilers."
+        },
+        {
+          "text": "solo opinar",
+          "why": "Hay que argumentar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e009",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Un coup de maître» es…",
+      "options": [
+        {
+          "text": "una obra magistral",
+          "correct": true
+        },
+        {
+          "text": "un golpe del profesor",
+          "why": "Es figurado."
+        },
+        {
+          "text": "un fracaso",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "un primer intento",
+          "why": "Es magistral."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e010",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "choice",
+      "prompt": "«Le rythme s'essouffle» significa…",
+      "options": [
+        {
+          "text": "el ritmo decae",
+          "correct": true
+        },
+        {
+          "text": "el ritmo acelera",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "el ritmo es perfecto",
+          "why": "Decae."
+        },
+        {
+          "text": "no hay música",
+          "why": "Es el ritmo narrativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e001",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "Para introducir una cita:",
+      "options": [
+        {
+          "text": "Comme le disait Pascal, « le cœur a ses raisons ».",
+          "correct": true
+        },
+        {
+          "text": "Pascal, il dit que…",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Bon, Pascal…",
+          "why": "Es familiar."
+        },
+        {
+          "text": "Pascal dit genre…",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e002",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "Las comillas francesas son…",
+      "options": [
+        {
+          "text": "« »",
+          "correct": true
+        },
+        {
+          "text": "“ ”",
+          "why": "Son las inglesas."
+        },
+        {
+          "text": "' '",
+          "why": "Son simples."
+        },
+        {
+          "text": "( )",
+          "why": "Son paréntesis."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e003",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Selon les mots de…» significa…",
+      "options": [
+        {
+          "text": "según las palabras de",
+          "correct": true
+        },
+        {
+          "text": "según el diccionario",
+          "why": "Es según las palabras."
+        },
+        {
+          "text": "sin palabras",
+          "why": "Es según las palabras."
+        },
+        {
+          "text": "con otras palabras",
+          "why": "Es autrement dit."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e004",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Pour reprendre l'expression de…» sirve para…",
+      "options": [
+        {
+          "text": "retomar la fórmula de alguien",
+          "correct": true
+        },
+        {
+          "text": "inventar",
+          "why": "Retoma."
+        },
+        {
+          "text": "contradecir",
+          "why": "Retoma."
+        },
+        {
+          "text": "resumir",
+          "why": "Retoma."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e005",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "Tras una cita, hay que…",
+      "options": [
+        {
+          "text": "comentarla",
+          "correct": true
+        },
+        {
+          "text": "cambiar de tema",
+          "why": "Se comenta."
+        },
+        {
+          "text": "repetirla",
+          "why": "Se comenta."
+        },
+        {
+          "text": "traducirla siempre",
+          "why": "Se comenta."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e006",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "En francés, dentro de las comillas « » se pone…",
+      "options": [
+        {
+          "text": "un espacio",
+          "correct": true
+        },
+        {
+          "text": "nada",
+          "why": "Lleva espacio fino."
+        },
+        {
+          "text": "un punto",
+          "why": "Lleva espacio."
+        },
+        {
+          "text": "una coma",
+          "why": "Lleva espacio."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e007",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Je cite» sirve para…",
+      "options": [
+        {
+          "text": "anunciar una cita textual",
+          "correct": true
+        },
+        {
+          "text": "dar una cita médica",
+          "why": "Anuncia cita textual."
+        },
+        {
+          "text": "concluir",
+          "why": "Anuncia."
+        },
+        {
+          "text": "dudar",
+          "why": "Anuncia."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e008",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Fin de citation» significa…",
+      "options": [
+        {
+          "text": "fin de la cita",
+          "correct": true
+        },
+        {
+          "text": "final de la cita médica",
+          "why": "Es la textual."
+        },
+        {
+          "text": "cierre del libro",
+          "why": "Es fin de la cita."
+        },
+        {
+          "text": "conclusión del autor",
+          "why": "Es fin de la cita."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e009",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "Para atribuir una idea sin cita textual:",
+      "options": [
+        {
+          "text": "Pour Montaigne, l'homme est ondoyant et divers.",
+          "correct": true
+        },
+        {
+          "text": "Montaigne il a dit ça.",
+          "why": "Es familiar."
+        },
+        {
+          "text": "« Montaigne »",
+          "why": "No atribuye."
+        },
+        {
+          "text": "Montaigne genre…",
+          "why": "Es familiar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.citas.e010",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "choice",
+      "prompt": "«Comme le souligne l'auteur» sirve para…",
+      "options": [
+        {
+          "text": "apoyarse en el autor",
+          "correct": true
+        },
+        {
+          "text": "refutarlo",
+          "why": "Se apoya."
+        },
+        {
+          "text": "ignorarlo",
+          "why": "Se apoya."
+        },
+        {
+          "text": "burlarse",
+          "why": "Se apoya."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e001",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un chef-d'œuvre» es…",
+      "options": [
+        {
+          "text": "una obra maestra",
+          "correct": true
+        },
+        {
+          "text": "un jefe de obra",
+          "why": "Es obra maestra."
+        },
+        {
+          "text": "un cocinero",
+          "why": "Es obra maestra."
+        },
+        {
+          "text": "un borrador",
+          "why": "Es obra maestra."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e002",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«La portée» de una obra es…",
+      "options": [
+        {
+          "text": "su alcance",
+          "correct": true
+        },
+        {
+          "text": "su portada",
+          "why": "Es la couverture."
+        },
+        {
+          "text": "su puerta",
+          "why": "Es alcance."
+        },
+        {
+          "text": "su precio",
+          "why": "Es alcance."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e003",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Le propos» de una obra es…",
+      "options": [
+        {
+          "text": "su intención, lo que quiere decir",
+          "correct": true
+        },
+        {
+          "text": "su propósito comercial",
+          "why": "Es su intención."
+        },
+        {
+          "text": "su título",
+          "why": "Es su intención."
+        },
+        {
+          "text": "su autor",
+          "why": "Es su intención."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e004",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un ouvrage» es…",
+      "options": [
+        {
+          "text": "una obra, un libro",
+          "correct": true
+        },
+        {
+          "text": "un obrero",
+          "why": "Es un ouvrier."
+        },
+        {
+          "text": "un taller",
+          "why": "Es un atelier."
+        },
+        {
+          "text": "un trabajo pagado",
+          "why": "Es un livre."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e005",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un huis clos» es…",
+      "options": [
+        {
+          "text": "una obra en un espacio cerrado",
+          "correct": true
+        },
+        {
+          "text": "una puerta cerrada de casa",
+          "why": "Es un género."
+        },
+        {
+          "text": "un juicio público",
+          "why": "Es a puerta cerrada."
+        },
+        {
+          "text": "un final feliz",
+          "why": "Es espacio cerrado."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e006",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Une adaptation» es…",
+      "options": [
+        {
+          "text": "una versión de una obra en otro formato",
+          "correct": true
+        },
+        {
+          "text": "una costumbre",
+          "why": "Es versión."
+        },
+        {
+          "text": "una traducción literal",
+          "why": "Es versión."
+        },
+        {
+          "text": "una mudanza",
+          "why": "Es versión."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e007",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«La narration» es…",
+      "options": [
+        {
+          "text": "la manera de contar",
+          "correct": true
+        },
+        {
+          "text": "la natación",
+          "why": "Es la manera de contar."
+        },
+        {
+          "text": "la nación",
+          "why": "Es la manera de contar."
+        },
+        {
+          "text": "el nacimiento",
+          "why": "Es la manera de contar."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e008",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Le dénouement» es…",
+      "options": [
+        {
+          "text": "el desenlace",
+          "correct": true
+        },
+        {
+          "text": "el nudo",
+          "why": "Es le nœud."
+        },
+        {
+          "text": "el comienzo",
+          "why": "Es le début."
+        },
+        {
+          "text": "la denuncia",
+          "why": "Es la dénonciation."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e009",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«Un navet» (cine, familiar) es…",
+      "options": [
+        {
+          "text": "una película muy mala",
+          "correct": true
+        },
+        {
+          "text": "un nabo en la cena",
+          "why": "Es figurado."
+        },
+        {
+          "text": "un éxito",
+          "why": "Es lo contrario."
+        },
+        {
+          "text": "un estreno",
+          "why": "Es una mala película."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e010",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "choice",
+      "prompt": "«La mise en scène» es…",
+      "options": [
+        {
+          "text": "la puesta en escena / dirección",
+          "correct": true
+        },
+        {
+          "text": "la escena final",
+          "why": "Es la dirección."
+        },
+        {
+          "text": "el escenario",
+          "why": "Es la dirección."
+        },
+        {
+          "text": "la entrada",
+          "why": "Es la dirección."
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.critica.e011",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "L'œuvre s'___ dans une tradition.",
+      "answers": [
+        "inscrit"
+      ],
+      "explanation": "S'inscrire."
+    },
+    {
+      "id": "fr-c1.u06.critica.e012",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Une réussite en demi-___.",
+      "answers": [
+        "teinte"
+      ],
+      "explanation": "En demi-teinte."
+    },
+    {
+      "id": "fr-c1.u06.critica.e013",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "On ___ (destacará) la qualité des dialogues.",
+      "answers": [
+        "retiendra"
+      ],
+      "explanation": "On retiendra."
+    },
+    {
+      "id": "fr-c1.u06.critica.e014",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le parti ___ de l'auteur.",
+      "answers": [
+        "pris"
+      ],
+      "explanation": "Le parti pris."
+    },
+    {
+      "id": "fr-c1.u06.critica.e015",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le film peine à ___.",
+      "answers": [
+        "convaincre"
+      ],
+      "explanation": "Peine à convaincre."
+    },
+    {
+      "id": "fr-c1.u06.critica.e016",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le film tient ses ___.",
+      "answers": [
+        "promesses"
+      ],
+      "explanation": "Tient ses promesses."
+    },
+    {
+      "id": "fr-c1.u06.critica.e017",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Un coup de ___ (obra magistral).",
+      "answers": [
+        "maître"
+      ],
+      "explanation": "Un coup de maître."
+    },
+    {
+      "id": "fr-c1.u06.critica.e018",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Le rythme s'___ (decae).",
+      "answers": [
+        "essouffle"
+      ],
+      "explanation": "S'essouffler."
+    },
+    {
+      "id": "fr-c1.u06.critica.e019",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Une critique ___ (elogiosa).",
+      "answers": [
+        "élogieuse"
+      ],
+      "explanation": "Élogieuse."
+    },
+    {
+      "id": "fr-c1.u06.critica.e020",
+      "conceptId": "fr-c1.u06.critica",
+      "type": "gap",
+      "prompt": "Une critique ___ (demoledora).",
+      "answers": [
+        "assassine"
+      ],
+      "explanation": "Assassine."
+    },
+    {
+      "id": "fr-c1.u06.citas.e011",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Comme le ___ Pascal…",
+      "answers": [
+        "disait",
+        "dit"
+      ],
+      "explanation": "Comme le disait."
+    },
+    {
+      "id": "fr-c1.u06.citas.e012",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Selon les ___ de l'auteur…",
+      "answers": [
+        "mots"
+      ],
+      "explanation": "Selon les mots de."
+    },
+    {
+      "id": "fr-c1.u06.citas.e013",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Pour reprendre l'___ de…",
+      "answers": [
+        "expression"
+      ],
+      "explanation": "L'expression."
+    },
+    {
+      "id": "fr-c1.u06.citas.e014",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Les ___ françaises « ».",
+      "answers": [
+        "guillemets"
+      ],
+      "explanation": "Les guillemets."
+    },
+    {
+      "id": "fr-c1.u06.citas.e015",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Je ___ : « … »",
+      "answers": [
+        "cite"
+      ],
+      "explanation": "Je cite."
+    },
+    {
+      "id": "fr-c1.u06.citas.e016",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Fin de ___.",
+      "answers": [
+        "citation"
+      ],
+      "explanation": "Fin de citation."
+    },
+    {
+      "id": "fr-c1.u06.citas.e017",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Comme le ___ l'auteur (subraya)…",
+      "answers": [
+        "souligne"
+      ],
+      "explanation": "Souligner."
+    },
+    {
+      "id": "fr-c1.u06.citas.e018",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Ouvrir les ___.",
+      "answers": [
+        "guillemets"
+      ],
+      "explanation": "Ouvrir les guillemets."
+    },
+    {
+      "id": "fr-c1.u06.citas.e019",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Pour ___ Montaigne (citar)…",
+      "answers": [
+        "citer"
+      ],
+      "explanation": "Pour citer Montaigne."
+    },
+    {
+      "id": "fr-c1.u06.citas.e020",
+      "conceptId": "fr-c1.u06.citas",
+      "type": "gap",
+      "prompt": "Une ___ (cita) célèbre.",
+      "answers": [
+        "citation"
+      ],
+      "explanation": "Une citation."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e011",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un chef-d'___.",
+      "answers": [
+        "œuvre"
+      ],
+      "explanation": "Un chef-d'œuvre."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e012",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "La ___ (alcance) politique du roman.",
+      "answers": [
+        "portée"
+      ],
+      "explanation": "La portée."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e013",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Le ___ (intención) de l'auteur.",
+      "answers": [
+        "propos"
+      ],
+      "explanation": "Le propos."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e014",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un ___ (obra, libro).",
+      "answers": [
+        "ouvrage"
+      ],
+      "explanation": "Un ouvrage."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e015",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un huis ___.",
+      "answers": [
+        "clos"
+      ],
+      "explanation": "Un huis clos."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e016",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Une ___ au cinéma.",
+      "answers": [
+        "adaptation"
+      ],
+      "explanation": "Une adaptation."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e017",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Le ___ (desenlace).",
+      "answers": [
+        "dénouement"
+      ],
+      "explanation": "Le dénouement."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e018",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "La mise en ___.",
+      "answers": [
+        "scène"
+      ],
+      "explanation": "La mise en scène."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e019",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Un ___ (película mala).",
+      "answers": [
+        "navet"
+      ],
+      "explanation": "Un navet."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.e020",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "type": "gap",
+      "prompt": "Le ___ (reparto) du film.",
+      "answers": [
+        "casting"
+      ],
+      "explanation": "Le casting."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "fr-c1.u06.l01",
+      "kind": "listening",
+      "title": "Émission de critique",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ce film s'inscrit dans la tradition du réalisme poétique. Un huis clos étouffant, très réussi."
+        },
+        {
+          "speaker": "B",
+          "text": "Je serai moins enthousiaste : une réussite en demi-teinte. Le rythme s'essouffle au milieu."
+        },
+        {
+          "speaker": "A",
+          "text": "Mais la mise en scène est un coup de maître !"
+        },
+        {
+          "speaker": "B",
+          "text": "Je vous l'accorde. On retiendra surtout la performance de l'actrice principale."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u06.l01.q1",
+          "conceptId": "fr-c1.u06.critica",
+          "prompt": "Dans quelle tradition s'inscrit le film ?",
+          "options": [
+            {
+              "text": "Le réalisme poétique",
+              "correct": true
+            },
+            {
+              "text": "Le western",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La science-fiction",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La comédie musicale",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.l01.q2",
+          "conceptId": "fr-c1.u06.cultura-c1",
+          "prompt": "Quel type de film est-ce ?",
+          "options": [
+            {
+              "text": "Un huis clos",
+              "correct": true
+            },
+            {
+              "text": "Une comédie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un documentaire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un dessin animé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.l01.q3",
+          "conceptId": "fr-c1.u06.critica",
+          "prompt": "Que reproche B ?",
+          "options": [
+            {
+              "text": "Le rythme qui faiblit",
+              "correct": true
+            },
+            {
+              "text": "La mise en scène",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les acteurs",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La musique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.l01.q4",
+          "conceptId": "fr-c1.u06.critica",
+          "prompt": "Que retiendra-t-on selon B ?",
+          "options": [
+            {
+              "text": "La performance de l'actrice",
+              "correct": true
+            },
+            {
+              "text": "Le décor",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La fin",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le scénario",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.l02",
+      "kind": "listening",
+      "title": "Préparer un exposé",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Pour ton exposé, commence par une citation, puis commente-la."
+        },
+        {
+          "speaker": "B",
+          "text": "Je pensais à La Fontaine : « La raison du plus fort est toujours la meilleure »."
+        },
+        {
+          "speaker": "A",
+          "text": "Bon choix, mais n'oublie pas les guillemets français, et explique sa portée aujourd'hui."
+        },
+        {
+          "speaker": "B",
+          "text": "D'accord. Comme le souligne mon professeur, une citation sans commentaire ne sert à rien."
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr-c1.u06.l02.q1",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Par quoi B doit-il commencer ?",
+          "options": [
+            {
+              "text": "Une citation",
+              "correct": true
+            },
+            {
+              "text": "Une conclusion",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une blague",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un résumé",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.l02.q2",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Quel auteur B veut-il citer ?",
+          "options": [
+            {
+              "text": "La Fontaine",
+              "correct": true
+            },
+            {
+              "text": "Molière",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Hugo",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Camus",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.l02.q3",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Que ne faut-il pas oublier ?",
+          "options": [
+            {
+              "text": "Les guillemets français",
+              "correct": true
+            },
+            {
+              "text": "La date",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le titre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La traduction",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.l02.q4",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Que dit le professeur de B ?",
+          "options": [
+            {
+              "text": "Une citation doit être commentée",
+              "correct": true
+            },
+            {
+              "text": "Il faut beaucoup de citations",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Les citations sont inutiles",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Il faut les traduire",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.r01",
+      "kind": "reading",
+      "title": "« Les Murs », critique",
+      "text": "Avec « Les Murs », la romancière Claire Dumas signe un huis clos familial d'une rare intensité. Le parti pris est radical : trois personnages, une maison, une nuit. Si la première moitié tient ses promesses, la seconde peine à convaincre, le dénouement étant trop prévisible. On retiendra néanmoins une narration précise et une portée qui dépasse le simple drame familial.",
+      "questions": [
+        {
+          "id": "fr-c1.u06.r01.q1",
+          "conceptId": "fr-c1.u06.cultura-c1",
+          "prompt": "Quel genre de roman est « Les Murs » ?",
+          "options": [
+            {
+              "text": "Un huis clos familial",
+              "correct": true
+            },
+            {
+              "text": "Un roman policier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une biographie",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un récit de voyage",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.r01.q2",
+          "conceptId": "fr-c1.u06.critica",
+          "prompt": "Quel est le parti pris ?",
+          "options": [
+            {
+              "text": "Trois personnages, une maison, une nuit",
+              "correct": true
+            },
+            {
+              "text": "Un siècle d'histoire",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Des centaines de personnages",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un voyage autour du monde",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.r01.q3",
+          "conceptId": "fr-c1.u06.critica",
+          "prompt": "Quel défaut a la seconde moitié ?",
+          "options": [
+            {
+              "text": "Un dénouement trop prévisible",
+              "correct": true
+            },
+            {
+              "text": "Trop de personnages",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Un style familier",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Trop de descriptions",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.r01.q4",
+          "conceptId": "fr-c1.u06.cultura-c1",
+          "prompt": "Qu'est-ce qui dépasse le drame familial ?",
+          "options": [
+            {
+              "text": "La portée du roman",
+              "correct": true
+            },
+            {
+              "text": "Le prix",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le titre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La couverture",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-c1.u06.r02",
+      "kind": "reading",
+      "title": "Bien citer",
+      "text": "Citer, c'est convoquer une autorité. Encore faut-il le faire avec rigueur : reproduire exactement les mots, les placer entre guillemets, indiquer l'auteur et, si possible, l'œuvre. Mais la citation n'est qu'un point de départ : c'est le commentaire qui montre la pensée de celui qui écrit. Une dissertation faite de citations alignées n'est qu'une compilation.",
+      "questions": [
+        {
+          "id": "fr-c1.u06.r02.q1",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Que fait-on quand on cite ?",
+          "options": [
+            {
+              "text": "On convoque une autorité",
+              "correct": true
+            },
+            {
+              "text": "On invente",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On résume",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "On traduit",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.r02.q2",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Qu'est-ce qu'une citation rigoureuse ?",
+          "options": [
+            {
+              "text": "Des mots exacts entre guillemets avec l'auteur",
+              "correct": true
+            },
+            {
+              "text": "Un résumé libre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une traduction",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Une idée sans source",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.r02.q3",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Qu'est-ce qui montre la pensée de l'auteur du texte ?",
+          "options": [
+            {
+              "text": "Le commentaire",
+              "correct": true
+            },
+            {
+              "text": "La citation",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "Le titre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "La bibliographie",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        },
+        {
+          "id": "fr-c1.u06.r02.q4",
+          "conceptId": "fr-c1.u06.citas",
+          "prompt": "Une dissertation faite de citations est…",
+          "options": [
+            {
+              "text": "une compilation",
+              "correct": true
+            },
+            {
+              "text": "un chef-d'œuvre",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "un essai original",
+              "why": "No es lo que dice el texto."
+            },
+            {
+              "text": "une critique",
+              "why": "No es lo que dice el texto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": {
+    "bilingual": [
+      [
+        "la obra maestra",
+        "le chef-d'œuvre"
+      ],
+      [
+        "el alcance",
+        "la portée"
+      ],
+      [
+        "la intención (de una obra)",
+        "le propos"
+      ],
+      [
+        "la obra (libro)",
+        "l'ouvrage"
+      ],
+      [
+        "la narración",
+        "la narration"
+      ],
+      [
+        "la adaptación",
+        "l'adaptation"
+      ],
+      [
+        "el desenlace",
+        "le dénouement"
+      ],
+      [
+        "la puesta en escena",
+        "la mise en scène"
+      ],
+      [
+        "el reparto",
+        "le casting"
+      ],
+      [
+        "la película mala",
+        "le navet"
+      ],
+      [
+        "la cita",
+        "la citation"
+      ],
+      [
+        "las comillas",
+        "les guillemets"
+      ],
+      [
+        "citar",
+        "citer"
+      ],
+      [
+        "el éxito a medias",
+        "la réussite en demi-teinte"
+      ],
+      [
+        "la elección deliberada",
+        "le parti pris"
+      ],
+      [
+        "obra magistral",
+        "coup de maître"
+      ],
+      [
+        "la crítica",
+        "la critique"
+      ],
+      [
+        "el crítico",
+        "le critique"
+      ],
+      [
+        "el estreno",
+        "la sortie"
+      ],
+      [
+        "la taquilla",
+        "le box-office"
+      ]
+    ],
+    "related": [
+      [
+        "critiquer",
+        "la critique"
+      ],
+      [
+        "citer",
+        "la citation"
+      ],
+      [
+        "adapter",
+        "l'adaptation"
+      ],
+      [
+        "narrer",
+        "la narration"
+      ],
+      [
+        "dénouer",
+        "le dénouement"
+      ],
+      [
+        "interpréter",
+        "l'interprétation"
+      ],
+      [
+        "réaliser",
+        "le réalisateur"
+      ],
+      [
+        "publier",
+        "la publication"
+      ],
+      [
+        "éditer",
+        "l'éditeur"
+      ],
+      [
+        "commenter",
+        "le commentaire"
+      ]
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "fr-c1.u06.critica.p001",
+      "conceptId": "fr-c1.u06.critica",
+      "sentence": "Le film s'inscrit dans la tradition du réalisme poétique."
+    },
+    {
+      "id": "fr-c1.u06.critica.p002",
+      "conceptId": "fr-c1.u06.critica",
+      "sentence": "Une réussite en demi-teinte."
+    },
+    {
+      "id": "fr-c1.u06.citas.p001",
+      "conceptId": "fr-c1.u06.citas",
+      "sentence": "Comme le disait Pascal, le cœur a ses raisons."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.p001",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "sentence": "C'est un huis clos étouffant."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.p002",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "sentence": "La portée politique du roman est évidente."
+    },
+    {
+      "id": "fr-c1.u06.cultura-c1.p003",
+      "conceptId": "fr-c1.u06.cultura-c1",
+      "sentence": "La mise en scène est un coup de maître."
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-c1.u06.w01",
+      "prompt": "Escribe la crítica de una película o un libro reciente: sitúala, analízala y valórala.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u06.critica",
+        "fr-c1.u06.cultura-c1"
+      ]
+    },
+    {
+      "id": "fr-c1.u06.w02",
+      "prompt": "Comenta una cita célebre y explica su alcance hoy.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u06.citas"
+      ]
+    },
+    {
+      "id": "fr-c1.u06.w03",
+      "prompt": "Compara una novela y su adaptación al cine.",
+      "minWords": 200,
+      "maxWords": 250,
+      "conceptIds": [
+        "fr-c1.u06.cultura-c1",
+        "fr-c1.u06.critica"
+      ]
+    },
+    {
+      "id": "fr-c1.u06.w04",
+      "prompt": "Examen: crítica argumentada de una obra cultural con al menos una cita comentada.",
+      "minWords": 250,
+      "maxWords": 300,
+      "conceptIds": [
+        "fr-c1.u06.critica",
+        "fr-c1.u06.citas",
+        "fr-c1.u06.cultura-c1"
+      ],
+      "exam": true
+    }
+  ]
+}
