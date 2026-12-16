@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "unitId": "fr-b1.u07",
-  "version": 2,
+  "version": 3,
   "exercises": [
     {
       "id": "fr-b1.u07.causa-consecuencia.e001",
@@ -966,6 +966,966 @@
     {
       "id": "fr-b1.u07.causa-consecuencia.e011",
       "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il est resté chez lui ___ la grève.",
+      "options": [
+        {
+          "text": "à cause de",
+          "correct": true
+        },
+        {
+          "text": "grâce à",
+          "why": "Causa negativa: à cause de."
+        },
+        {
+          "text": "parce que",
+          "why": "Va con oración."
+        },
+        {
+          "text": "donc",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e012",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "___ son aide, j'ai trouvé un appartement.",
+      "options": [
+        {
+          "text": "Grâce à",
+          "correct": true
+        },
+        {
+          "text": "À cause de",
+          "why": "Causa positiva: grâce à."
+        },
+        {
+          "text": "Puisque",
+          "why": "Va con oración."
+        },
+        {
+          "text": "Alors",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e013",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il a beaucoup neigé, ___ les écoles sont fermées.",
+      "options": [
+        {
+          "text": "c'est pourquoi",
+          "correct": true
+        },
+        {
+          "text": "parce que",
+          "why": "Es causa, no consecuencia."
+        },
+        {
+          "text": "grâce à",
+          "why": "Va con sustantivo."
+        },
+        {
+          "text": "comme",
+          "why": "Va al inicio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e014",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Comme» causal va…",
+      "options": [
+        {
+          "text": "al principio de la frase",
+          "correct": true
+        },
+        {
+          "text": "al final",
+          "why": "Va al principio."
+        },
+        {
+          "text": "en medio siempre",
+          "why": "Al principio."
+        },
+        {
+          "text": "tras el verbo",
+          "why": "Al principio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e015",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Car» se usa sobre todo…",
+      "options": [
+        {
+          "text": "por escrito",
+          "correct": true
+        },
+        {
+          "text": "solo en el habla familiar",
+          "why": "Es escrito."
+        },
+        {
+          "text": "al principio de la frase",
+          "why": "Va en medio."
+        },
+        {
+          "text": "con subjuntivo",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e016",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il n'est pas venu ___ il était malade.",
+      "options": [
+        {
+          "text": "parce qu'",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "grâce à",
+          "why": "Va con sustantivo."
+        },
+        {
+          "text": "alors",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e017",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Du coup» (oral) significa…",
+      "options": [
+        {
+          "text": "así que, por eso",
+          "correct": true
+        },
+        {
+          "text": "de golpe",
+          "why": "Aquí es por eso."
+        },
+        {
+          "text": "de repente",
+          "why": "Es soudain."
+        },
+        {
+          "text": "a causa de",
+          "why": "Es à cause de."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e018",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "Il pleuvait tellement ___ on est rentrés.",
+      "options": [
+        {
+          "text": "qu'",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Tellement… que."
+        },
+        {
+          "text": "car",
+          "why": "Tellement… que."
+        },
+        {
+          "text": "comme",
+          "why": "Tellement… que."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e019",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«Pourquoi ? — ___ !» (respuesta)",
+      "options": [
+        {
+          "text": "Parce que",
+          "correct": true
+        },
+        {
+          "text": "Pourquoi",
+          "why": "Se responde con parce que."
+        },
+        {
+          "text": "Car",
+          "why": "No va solo."
+        },
+        {
+          "text": "Comme",
+          "why": "No responde."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e020",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "choice",
+      "prompt": "«En effet» sirve para…",
+      "options": [
+        {
+          "text": "confirmar o explicar lo dicho",
+          "correct": true
+        },
+        {
+          "text": "oponer",
+          "why": "Confirma."
+        },
+        {
+          "text": "concluir siempre",
+          "why": "Confirma."
+        },
+        {
+          "text": "dudar",
+          "why": "Confirma."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e011",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "___ qu'il soit jeune, il est très sage.",
+      "options": [
+        {
+          "text": "Bien",
+          "correct": true
+        },
+        {
+          "text": "Malgré",
+          "why": "Va con sustantivo."
+        },
+        {
+          "text": "Même",
+          "why": "Même si + indicativo."
+        },
+        {
+          "text": "Pourtant",
+          "why": "Es adverbio."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e012",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Même si tu ___ raison, tu dois t'excuser.",
+      "options": [
+        {
+          "text": "as",
+          "correct": true
+        },
+        {
+          "text": "aies",
+          "why": "Même si + indicativo."
+        },
+        {
+          "text": "auras",
+          "why": "Indicativo presente."
+        },
+        {
+          "text": "aurais",
+          "why": "Tras si, nunca condicional."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e013",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Alors que» puede expresar…",
+      "options": [
+        {
+          "text": "oposición",
+          "correct": true
+        },
+        {
+          "text": "causa",
+          "why": "Opone."
+        },
+        {
+          "text": "finalidad",
+          "why": "Opone."
+        },
+        {
+          "text": "condición",
+          "why": "Opone."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e014",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Il a tout essayé ; ___, rien n'a marché.",
+      "options": [
+        {
+          "text": "pourtant",
+          "correct": true
+        },
+        {
+          "text": "donc",
+          "why": "Es consecuencia."
+        },
+        {
+          "text": "car",
+          "why": "Es causa."
+        },
+        {
+          "text": "puisque",
+          "why": "Es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e015",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "___ son âge, il court le marathon.",
+      "options": [
+        {
+          "text": "Malgré",
+          "correct": true
+        },
+        {
+          "text": "Bien que",
+          "why": "Va con oración."
+        },
+        {
+          "text": "Même si",
+          "why": "Va con oración."
+        },
+        {
+          "text": "Grâce",
+          "why": "Grâce à es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e016",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Au contraire» significa…",
+      "options": [
+        {
+          "text": "al contrario",
+          "correct": true
+        },
+        {
+          "text": "en cambio de dinero",
+          "why": "Es al contrario."
+        },
+        {
+          "text": "además",
+          "why": "Es de plus."
+        },
+        {
+          "text": "por lo tanto",
+          "why": "Es donc."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e017",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Bien que» va con…",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "Bien que + subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "condicional",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e018",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Même si» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Même si + indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "nada",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e019",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "Paul aime le thé ; Marie, ___, préfère le café.",
+      "options": [
+        {
+          "text": "elle",
+          "correct": true
+        },
+        {
+          "text": "lui",
+          "why": "Marie es femenino."
+        },
+        {
+          "text": "donc",
+          "why": "No es consecuencia."
+        },
+        {
+          "text": "car",
+          "why": "No es causa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e020",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "choice",
+      "prompt": "«Pourtant» equivale a…",
+      "options": [
+        {
+          "text": "sin embargo",
+          "correct": true
+        },
+        {
+          "text": "por lo tanto",
+          "why": "Es donc."
+        },
+        {
+          "text": "porque",
+          "why": "Es parce que."
+        },
+        {
+          "text": "además",
+          "why": "Es en plus."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e011",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je mets un réveil ___ ne pas oublier.",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Mismo sujeto: pour + infinitivo."
+        },
+        {
+          "text": "parce que",
+          "why": "Es causa."
+        },
+        {
+          "text": "afin que",
+          "why": "Va con oración."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e012",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "«Pour que» va con…",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "Pour que + subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "condicional",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e013",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Mismo sujeto en los dos verbos: se usa…",
+      "options": [
+        {
+          "text": "pour + infinitivo",
+          "correct": true
+        },
+        {
+          "text": "pour que + subjuntivo",
+          "why": "Solo con sujetos distintos."
+        },
+        {
+          "text": "parce que",
+          "why": "Es causa."
+        },
+        {
+          "text": "donc",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e014",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Il parle doucement de peur de ___ le bébé.",
+      "options": [
+        {
+          "text": "réveiller",
+          "correct": true
+        },
+        {
+          "text": "réveille",
+          "why": "De peur de + infinitivo."
+        },
+        {
+          "text": "réveillé",
+          "why": "Infinitivo."
+        },
+        {
+          "text": "réveillera",
+          "why": "Infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e015",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je t'aide pour que tu ___ plus vite.",
+      "options": [
+        {
+          "text": "finisses",
+          "correct": true
+        },
+        {
+          "text": "finis",
+          "why": "Pour que + subjuntivo."
+        },
+        {
+          "text": "finiras",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "finir",
+          "why": "Sujetos distintos: subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e016",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "«Dans le but de» significa…",
+      "options": [
+        {
+          "text": "con el objetivo de",
+          "correct": true
+        },
+        {
+          "text": "en la meta de la carrera",
+          "why": "Es con el objetivo."
+        },
+        {
+          "text": "a causa de",
+          "why": "Es causa."
+        },
+        {
+          "text": "a pesar de",
+          "why": "Es malgré."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e017",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Elle prend des notes ___ se souvenir.",
+      "options": [
+        {
+          "text": "afin de",
+          "correct": true
+        },
+        {
+          "text": "afin que",
+          "why": "Mismo sujeto: afin de."
+        },
+        {
+          "text": "à cause de",
+          "why": "Es causa."
+        },
+        {
+          "text": "malgré",
+          "why": "Es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e018",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Habla más bajo para que no te oigan:",
+      "options": [
+        {
+          "text": "Parle moins fort pour qu'on ne t'entende pas.",
+          "correct": true
+        },
+        {
+          "text": "… pour ne pas entendre.",
+          "why": "Cambia el sentido."
+        },
+        {
+          "text": "… parce qu'on t'entend.",
+          "why": "Es causa."
+        },
+        {
+          "text": "… donc on t'entend.",
+          "why": "Es consecuencia."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e019",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Je vous appelle ___ vous informer.",
+      "options": [
+        {
+          "text": "pour",
+          "correct": true
+        },
+        {
+          "text": "pour que",
+          "why": "Mismo sujeto: pour + infinitivo."
+        },
+        {
+          "text": "car",
+          "why": "Es causa."
+        },
+        {
+          "text": "bien que",
+          "why": "Es oposición."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e020",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "choice",
+      "prompt": "Afin que tout le monde ___ content…",
+      "options": [
+        {
+          "text": "soit",
+          "correct": true
+        },
+        {
+          "text": "est",
+          "why": "Afin que + subjuntivo."
+        },
+        {
+          "text": "sera",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "serait",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e011",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Je trouve que» va con…",
+      "options": [
+        {
+          "text": "indicativo",
+          "correct": true
+        },
+        {
+          "text": "subjuntivo",
+          "why": "Opinión afirmada: indicativo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Indicativo."
+        },
+        {
+          "text": "condicional siempre",
+          "why": "Indicativo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e012",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Je ne suis pas sûr que» va con…",
+      "options": [
+        {
+          "text": "subjuntivo",
+          "correct": true
+        },
+        {
+          "text": "indicativo",
+          "why": "Duda: subjuntivo."
+        },
+        {
+          "text": "infinitivo",
+          "why": "Subjuntivo."
+        },
+        {
+          "text": "futuro",
+          "why": "Subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e013",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Para dar la razón a medias:",
+      "options": [
+        {
+          "text": "Tu n'as pas tort, mais…",
+          "correct": true
+        },
+        {
+          "text": "Tu as tout à fait tort.",
+          "why": "Es desacuerdo total."
+        },
+        {
+          "text": "N'importe quoi !",
+          "why": "Es grosero."
+        },
+        {
+          "text": "Jamais !",
+          "why": "Es tajante."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e014",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Ça dépend» significa…",
+      "options": [
+        {
+          "text": "depende",
+          "correct": true
+        },
+        {
+          "text": "cuelga",
+          "why": "Es depende."
+        },
+        {
+          "text": "me da igual",
+          "why": "Es ça m'est égal."
+        },
+        {
+          "text": "está claro",
+          "why": "Es c'est clair."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e015",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Ça m'est égal» significa…",
+      "options": [
+        {
+          "text": "me da igual",
+          "correct": true
+        },
+        {
+          "text": "es igual a mí",
+          "why": "Es me da igual."
+        },
+        {
+          "text": "me iguala",
+          "why": "Es me da igual."
+        },
+        {
+          "text": "estoy de acuerdo",
+          "why": "Es je suis d'accord."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e016",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Acuerdo total:",
+      "options": [
+        {
+          "text": "Je suis entièrement d'accord.",
+          "correct": true
+        },
+        {
+          "text": "Je ne suis pas sûr.",
+          "why": "Es duda."
+        },
+        {
+          "text": "Ça dépend.",
+          "why": "Es matiz."
+        },
+        {
+          "text": "Pas du tout.",
+          "why": "Es desacuerdo."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e017",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«D'après moi» significa…",
+      "options": [
+        {
+          "text": "en mi opinión",
+          "correct": true
+        },
+        {
+          "text": "después de mí",
+          "why": "Es en mi opinión."
+        },
+        {
+          "text": "detrás de mí",
+          "why": "Es en mi opinión."
+        },
+        {
+          "text": "sin mí",
+          "why": "Es en mi opinión."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e018",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "Para expresar certeza:",
+      "options": [
+        {
+          "text": "Je suis convaincu que…",
+          "correct": true
+        },
+        {
+          "text": "Je me demande si…",
+          "why": "Es duda."
+        },
+        {
+          "text": "Peut-être que…",
+          "why": "Es duda."
+        },
+        {
+          "text": "Je doute que…",
+          "why": "Es duda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e019",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Je me demande si…» expresa…",
+      "options": [
+        {
+          "text": "duda",
+          "correct": true
+        },
+        {
+          "text": "certeza",
+          "why": "Es duda."
+        },
+        {
+          "text": "acuerdo",
+          "why": "Es duda."
+        },
+        {
+          "text": "orden",
+          "why": "Es duda."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e020",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "choice",
+      "prompt": "«Tu plaisantes ?» expresa…",
+      "options": [
+        {
+          "text": "sorpresa o desacuerdo",
+          "correct": true
+        },
+        {
+          "text": "acuerdo total",
+          "why": "Es sorpresa."
+        },
+        {
+          "text": "tristeza",
+          "why": "Es sorpresa."
+        },
+        {
+          "text": "aburrimiento",
+          "why": "Es sorpresa."
+        }
+      ]
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e021",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "___ (como) il faisait froid, j'ai mis un manteau.",
       "answers": [
@@ -974,7 +1934,7 @@
       "explanation": "Comme al principio."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e012",
+      "id": "fr-b1.u07.causa-consecuencia.e022",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "J'ai réussi ___ à mes parents (gracias a).",
@@ -984,7 +1944,7 @@
       "explanation": "Grâce à."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e013",
+      "id": "fr-b1.u07.causa-consecuencia.e023",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Le vol est annulé à ___ de la neige.",
@@ -994,7 +1954,7 @@
       "explanation": "À cause de."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e014",
+      "id": "fr-b1.u07.causa-consecuencia.e024",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Il pleut, ___ (por lo tanto) je prends un parapluie.",
@@ -1004,7 +1964,7 @@
       "explanation": "Donc."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e015",
+      "id": "fr-b1.u07.causa-consecuencia.e025",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "___ (ya que) tu insistes, je viens.",
@@ -1014,7 +1974,7 @@
       "explanation": "Puisque."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e016",
+      "id": "fr-b1.u07.causa-consecuencia.e026",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Je reste ___ que je suis malade.",
@@ -1024,7 +1984,7 @@
       "explanation": "Parce que."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e017",
+      "id": "fr-b1.u07.causa-consecuencia.e027",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Il était tard, c'est ___ nous sommes partis.",
@@ -1034,7 +1994,7 @@
       "explanation": "C'est pourquoi."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e018",
+      "id": "fr-b1.u07.causa-consecuencia.e028",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Il a crié, si ___ que tout le monde l'a entendu.",
@@ -1044,7 +2004,7 @@
       "explanation": "Si bien que."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e019",
+      "id": "fr-b1.u07.causa-consecuencia.e029",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Elle est absente ___ (porque, culto) elle est malade.",
@@ -1054,7 +2014,7 @@
       "explanation": "Car."
     },
     {
-      "id": "fr-b1.u07.causa-consecuencia.e020",
+      "id": "fr-b1.u07.causa-consecuencia.e030",
       "conceptId": "fr-b1.u07.causa-consecuencia",
       "type": "gap",
       "prompt": "Il est fatigué, ___ (entonces) il dort.",
@@ -1064,7 +2024,7 @@
       "explanation": "Alors."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e011",
+      "id": "fr-b1.u07.oposicion-concesion.e021",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "___ (a pesar de) le froid, il nage.",
@@ -1074,7 +2034,7 @@
       "explanation": "Malgré + sustantivo."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e012",
+      "id": "fr-b1.u07.oposicion-concesion.e022",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Bien qu'il ___ (pleuvoir), on sort.",
@@ -1084,7 +2044,7 @@
       "explanation": "Bien que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e013",
+      "id": "fr-b1.u07.oposicion-concesion.e023",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Même s'il ___ (pleuvoir), on sort.",
@@ -1094,7 +2054,7 @@
       "explanation": "Même si + indicativo."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e014",
+      "id": "fr-b1.u07.oposicion-concesion.e024",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Il est gentil ; ___ (sin embargo), il ment souvent.",
@@ -1105,7 +2065,7 @@
       "explanation": "Pourtant o cependant."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e015",
+      "id": "fr-b1.u07.oposicion-concesion.e025",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Je suis brune ___ que ma sœur est blonde.",
@@ -1115,7 +2075,7 @@
       "explanation": "Alors que."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e016",
+      "id": "fr-b1.u07.oposicion-concesion.e026",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "C'est cher ; par ___, c'est de qualité.",
@@ -1125,7 +2085,7 @@
       "explanation": "Par contre."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e017",
+      "id": "fr-b1.u07.oposicion-concesion.e027",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Bien qu'elle ___ (avoir) peu de temps, elle aide.",
@@ -1135,7 +2095,7 @@
       "explanation": "Bien que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e018",
+      "id": "fr-b1.u07.oposicion-concesion.e028",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Il est petit ___ (pero) fort.",
@@ -1145,7 +2105,7 @@
       "explanation": "Mais."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e019",
+      "id": "fr-b1.u07.oposicion-concesion.e029",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Malgré ___ efforts, il a échoué (sus).",
@@ -1155,7 +2115,7 @@
       "explanation": "Malgré ses efforts."
     },
     {
-      "id": "fr-b1.u07.oposicion-concesion.e020",
+      "id": "fr-b1.u07.oposicion-concesion.e030",
       "conceptId": "fr-b1.u07.oposicion-concesion",
       "type": "gap",
       "prompt": "Même ___ tu ne veux pas, tu dois venir.",
@@ -1165,7 +2125,7 @@
       "explanation": "Même si."
     },
     {
-      "id": "fr-b1.u07.finalidad.e011",
+      "id": "fr-b1.u07.finalidad.e021",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Je travaille ___ (para) payer mes études.",
@@ -1175,7 +2135,7 @@
       "explanation": "Pour + infinitivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e012",
+      "id": "fr-b1.u07.finalidad.e022",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Je parle lentement pour que tu ___ (comprendre).",
@@ -1185,7 +2145,7 @@
       "explanation": "Pour que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e013",
+      "id": "fr-b1.u07.finalidad.e023",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Afin ___ réussir, il faut travailler.",
@@ -1195,7 +2155,7 @@
       "explanation": "Afin de."
     },
     {
-      "id": "fr-b1.u07.finalidad.e014",
+      "id": "fr-b1.u07.finalidad.e024",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Je te donne ma clé afin que tu ___ (pouvoir) entrer.",
@@ -1205,7 +2165,7 @@
       "explanation": "Afin que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e015",
+      "id": "fr-b1.u07.finalidad.e025",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Il court pour ne ___ rater le train.",
@@ -1215,7 +2175,7 @@
       "explanation": "Pour ne pas + infinitivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e016",
+      "id": "fr-b1.u07.finalidad.e026",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Je t'écris pour que tu ___ (savoir) la vérité.",
@@ -1225,7 +2185,7 @@
       "explanation": "Pour que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e017",
+      "id": "fr-b1.u07.finalidad.e027",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Elle étudie ___ devenir médecin.",
@@ -1235,7 +2195,7 @@
       "explanation": "Pour + infinitivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e018",
+      "id": "fr-b1.u07.finalidad.e028",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Fermez la fenêtre pour que le bébé ne ___ (avoir) pas froid.",
@@ -1245,7 +2205,7 @@
       "explanation": "Pour que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.finalidad.e019",
+      "id": "fr-b1.u07.finalidad.e029",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Nous économisons afin ___ acheter une maison.",
@@ -1255,7 +2215,7 @@
       "explanation": "Afin d' ante vocal."
     },
     {
-      "id": "fr-b1.u07.finalidad.e020",
+      "id": "fr-b1.u07.finalidad.e030",
       "conceptId": "fr-b1.u07.finalidad",
       "type": "gap",
       "prompt": "Je te le dis pour que tu ___ (faire) attention.",
@@ -1265,7 +2225,7 @@
       "explanation": "Pour que + subjuntivo."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e011",
+      "id": "fr-b1.u07.opinion-matizada.e021",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Il me ___ que c'est trop cher.",
@@ -1275,7 +2235,7 @@
       "explanation": "Il me semble que."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e012",
+      "id": "fr-b1.u07.opinion-matizada.e022",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Je suis ___ (más bien) d'accord.",
@@ -1285,7 +2245,7 @@
       "explanation": "Plutôt."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e013",
+      "id": "fr-b1.u07.opinion-matizada.e023",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Je ne suis pas tout à ___ d'accord.",
@@ -1295,7 +2255,7 @@
       "explanation": "Pas tout à fait."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e014",
+      "id": "fr-b1.u07.opinion-matizada.e024",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "J'ai l'___ qu'il ment.",
@@ -1305,7 +2265,7 @@
       "explanation": "J'ai l'impression que."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e015",
+      "id": "fr-b1.u07.opinion-matizada.e025",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "À mon ___, il a tort.",
@@ -1315,7 +2275,7 @@
       "explanation": "À mon avis."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e016",
+      "id": "fr-b1.u07.opinion-matizada.e026",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Qu'est-ce que tu ___ penses ?",
@@ -1325,7 +2285,7 @@
       "explanation": "Qu'est-ce que tu en penses."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e017",
+      "id": "fr-b1.u07.opinion-matizada.e027",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Tu as ___ (razón).",
@@ -1335,7 +2295,7 @@
       "explanation": "Avoir raison."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e018",
+      "id": "fr-b1.u07.opinion-matizada.e028",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Il a ___ (no tiene razón).",
@@ -1345,7 +2305,7 @@
       "explanation": "Avoir tort."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e019",
+      "id": "fr-b1.u07.opinion-matizada.e029",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "C'est ___ (verdad), mais…",
@@ -1355,7 +2315,7 @@
       "explanation": "C'est vrai."
     },
     {
-      "id": "fr-b1.u07.opinion-matizada.e020",
+      "id": "fr-b1.u07.opinion-matizada.e030",
       "conceptId": "fr-b1.u07.opinion-matizada",
       "type": "gap",
       "prompt": "Je partage ton ___ (opinión).",
@@ -1363,6 +2323,415 @@
         "avis"
       ],
       "explanation": "Partager l'avis."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e031",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il est resté à ___ de la grève.",
+      "answers": [
+        "cause"
+      ],
+      "explanation": "À cause de."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e032",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "___ à son aide (gracias a)…",
+      "answers": [
+        "Grâce"
+      ],
+      "explanation": "Grâce à."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e033",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il a neigé, c'est ___ (por eso) c'est fermé.",
+      "answers": [
+        "pourquoi"
+      ],
+      "explanation": "C'est pourquoi."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e034",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il n'est pas venu ___ (porque) il était malade.",
+      "answers": [
+        "parce qu'"
+      ],
+      "explanation": "Parce qu'."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e035",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Du ___ (así que, oral), je suis parti.",
+      "answers": [
+        "coup"
+      ],
+      "explanation": "Du coup."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e036",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il pleuvait ___ (tanto) qu'on est rentrés.",
+      "answers": [
+        "tellement",
+        "tant"
+      ],
+      "explanation": "Tellement."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e037",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "En ___ (en efecto), il avait raison.",
+      "answers": [
+        "effet"
+      ],
+      "explanation": "En effet."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e038",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Il est malade ; ___ (por consiguiente), il reste.",
+      "answers": [
+        "par conséquent",
+        "donc"
+      ],
+      "explanation": "Par conséquent."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e039",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Vu ___ (que) il est tard…",
+      "answers": [
+        "qu'"
+      ],
+      "explanation": "Vu qu'."
+    },
+    {
+      "id": "fr-b1.u07.causa-consecuencia.e040",
+      "conceptId": "fr-b1.u07.causa-consecuencia",
+      "type": "gap",
+      "prompt": "Faute de ___ (tiempo), on a annulé.",
+      "answers": [
+        "temps"
+      ],
+      "explanation": "Faute de temps."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e031",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Bien qu'il ___ (être) jeune…",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Soit."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e032",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Même si tu ___ (avoir) raison…",
+      "answers": [
+        "as"
+      ],
+      "explanation": "As."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e033",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Il a tout essayé ; ___ (sin embargo), rien.",
+      "answers": [
+        "pourtant",
+        "cependant"
+      ],
+      "explanation": "Pourtant."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e034",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "___ son âge, il court (a pesar de).",
+      "answers": [
+        "Malgré"
+      ],
+      "explanation": "Malgré."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e035",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Au ___ (al contrario)…",
+      "answers": [
+        "contraire"
+      ],
+      "explanation": "Au contraire."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e036",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Il travaille ___ que (mientras que) je dors.",
+      "answers": [
+        "alors",
+        "tandis"
+      ],
+      "explanation": "Alors que."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e037",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Quoiqu'il ___ (faire), il échoue.",
+      "answers": [
+        "fasse"
+      ],
+      "explanation": "Quoique + subjuntivo."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e038",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Il est riche ; en ___ (en cambio), il est seul.",
+      "answers": [
+        "revanche"
+      ],
+      "explanation": "En revanche."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e039",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Bien que nous ___ (avoir) peu d'argent…",
+      "answers": [
+        "ayons"
+      ],
+      "explanation": "Ayons."
+    },
+    {
+      "id": "fr-b1.u07.oposicion-concesion.e040",
+      "conceptId": "fr-b1.u07.oposicion-concesion",
+      "type": "gap",
+      "prompt": "Malgré la ___ (lluvia), on sort.",
+      "answers": [
+        "pluie"
+      ],
+      "explanation": "La pluie."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e031",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je mets un réveil pour ne pas ___ (oublier).",
+      "answers": [
+        "oublier"
+      ],
+      "explanation": "Oublier."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e032",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je t'aide pour que tu ___ (finir) vite.",
+      "answers": [
+        "finisses"
+      ],
+      "explanation": "Finisses."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e033",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "De peur de ___ (réveiller) le bébé…",
+      "answers": [
+        "réveiller"
+      ],
+      "explanation": "Réveiller."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e034",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Dans le ___ de (con el objetivo de)…",
+      "answers": [
+        "but"
+      ],
+      "explanation": "Dans le but de."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e035",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Elle prend des notes afin de se ___ (souvenir).",
+      "answers": [
+        "souvenir"
+      ],
+      "explanation": "Souvenir."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e036",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Afin que tout le monde ___ (être) content.",
+      "answers": [
+        "soit"
+      ],
+      "explanation": "Soit."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e037",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Pour qu'on ne t'___ (entendre) pas.",
+      "answers": [
+        "entende"
+      ],
+      "explanation": "Entende."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e038",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je vous appelle ___ (para) vous informer.",
+      "answers": [
+        "pour",
+        "afin de"
+      ],
+      "explanation": "Pour."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e039",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "Je parle fort pour que vous m'___ (entendre).",
+      "answers": [
+        "entendiez"
+      ],
+      "explanation": "Entendiez."
+    },
+    {
+      "id": "fr-b1.u07.finalidad.e040",
+      "conceptId": "fr-b1.u07.finalidad",
+      "type": "gap",
+      "prompt": "En ___ de (con vistas a) l'examen, j'étudie.",
+      "answers": [
+        "vue"
+      ],
+      "explanation": "En vue de."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e031",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je ___ (encuentro) que c'est cher.",
+      "answers": [
+        "trouve"
+      ],
+      "explanation": "Je trouve."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e032",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Tu n'as pas ___, mais…",
+      "answers": [
+        "tort"
+      ],
+      "explanation": "Pas tort."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e033",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Ça ___ (depende).",
+      "answers": [
+        "dépend"
+      ],
+      "explanation": "Ça dépend."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e034",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Ça m'est ___ (me da igual).",
+      "answers": [
+        "égal"
+      ],
+      "explanation": "Égal."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e035",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je suis ___ (totalmente) d'accord.",
+      "answers": [
+        "entièrement",
+        "tout à fait",
+        "complètement"
+      ],
+      "explanation": "Entièrement."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e036",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "D'___ moi (en mi opinión)…",
+      "answers": [
+        "après"
+      ],
+      "explanation": "D'après moi."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e037",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je suis ___ (convencido) que…",
+      "answers": [
+        "convaincu",
+        "convaincue"
+      ],
+      "explanation": "Convaincu(e)."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e038",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Je me ___ si c'est vrai.",
+      "answers": [
+        "demande"
+      ],
+      "explanation": "Je me demande."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e039",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Tu ___ ? (¿bromeas?)",
+      "answers": [
+        "plaisantes",
+        "rigoles"
+      ],
+      "explanation": "Tu plaisantes."
+    },
+    {
+      "id": "fr-b1.u07.opinion-matizada.e040",
+      "conceptId": "fr-b1.u07.opinion-matizada",
+      "type": "gap",
+      "prompt": "Selon ___ (yo)…",
+      "answers": [
+        "moi"
+      ],
+      "explanation": "Selon moi."
     }
   ],
   "comprehension": [
